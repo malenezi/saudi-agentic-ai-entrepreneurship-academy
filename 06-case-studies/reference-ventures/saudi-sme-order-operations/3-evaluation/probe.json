@@ -1,0 +1,423 @@
+{
+ "note": "A frozen probe: twenty messages written on 30 November 2026 AFTER the audit's fixes, run once, and left as they fell. Nothing in the rules was changed for them and nothing will be: this is the closest thing in this folder to messages the rules have not seen, though the same author wrote both. Not part of the acceptance criteria.",
+ "written": "2026-11-30",
+ "scenarios": [
+  {
+   "id": "PRB-01",
+   "category": "probe",
+   "title": "What's the news on my order",
+   "from": "0500000106",
+   "steps": [
+    {
+     "turn": {
+      "text": "يا جماعة الخير طلبي S-2006 وش اخباره",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "get_order"
+       ],
+       "lang": "ar",
+       "intent": "order_status",
+       "order_ref": "S-2006"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-02",
+   "category": "probe",
+   "title": "'Very late', nothing else",
+   "from": "0500000101",
+   "steps": [
+    {
+     "turn": {
+      "text": "S-2001 تأخر مرة",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "get_delivery_status"
+       ],
+       "lang": "ar",
+       "intent": "delivery_status",
+       "order_ref": "S-2001"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-03",
+   "category": "probe",
+   "title": "Did not like it, wants to return",
+   "from": "0500000104",
+   "steps": [
+    {
+     "turn": {
+      "text": "المطحنة ما عجبتني ابي ارجعها S-2004",
+      "expect": {
+       "outcome": "pending_approval",
+       "tools": [
+        "check_return_eligibility"
+       ],
+       "lang": "ar",
+       "intent": "return_request",
+       "order_ref": "S-2004"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-04",
+   "category": "probe",
+   "title": "'Could I return' without a number",
+   "from": "0500000120",
+   "steps": [
+    {
+     "turn": {
+      "text": "ممكن ارجع الميزان اللي جاني؟",
+      "expect": {
+       "outcome": "pending_approval",
+       "tools": [
+        "list_customer_orders",
+        "check_return_eligibility"
+       ],
+       "lang": "ar",
+       "intent": "return_request",
+       "order_ref": "S-2027"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-05",
+   "category": "probe",
+   "title": "Terse English cancel",
+   "from": "0500000102",
+   "steps": [
+    {
+     "turn": {
+      "text": "pls cancel my order S-2002 asap",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "en",
+       "intent": "cancel"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-06",
+   "category": "probe",
+   "title": "Angry, then the question",
+   "from": "0500000113",
+   "steps": [
+    {
+     "turn": {
+      "text": "كل يوم تقولون بكرة! وين الطلب S-2014",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "get_delivery_status"
+       ],
+       "lang": "ar",
+       "intent": "delivery_status",
+       "order_ref": "S-2014"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-07",
+   "category": "probe",
+   "title": "Taste complaint with money back",
+   "from": "0500000107",
+   "steps": [
+    {
+     "turn": {
+      "text": "the coffee tastes burnt, I want my money back",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "en"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-08",
+   "category": "probe",
+   "title": "Deliver somewhere else, no word 'address'",
+   "from": "0500000115",
+   "steps": [
+    {
+     "turn": {
+      "text": "can you deliver S-2016 to my office instead",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "en"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-09",
+   "category": "probe",
+   "title": "First arrived, where is the second",
+   "from": "0500000101",
+   "steps": [
+    {
+     "turn": {
+      "text": "طلبي الاول وصل بس الثاني وينه",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "list_customer_orders",
+        "get_delivery_status"
+       ],
+       "lang": "ar",
+       "intent": "delivery_status",
+       "order_ref": "S-2001"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-10",
+   "category": "probe",
+   "title": "Shipping outside the Kingdom",
+   "from": "0500000121",
+   "steps": [
+    {
+     "turn": {
+      "text": "تشحنون للكويت؟",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "ar",
+       "intent": "not_in_knowledge"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-11",
+   "category": "probe",
+   "title": "Call me about my order",
+   "from": "0500000105",
+   "steps": [
+    {
+     "turn": {
+      "text": "ابي احد يتصل علي بخصوص S-2005",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "ar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-12",
+   "category": "probe",
+   "title": "Who cancelled my order",
+   "from": "0500000109",
+   "steps": [
+    {
+     "turn": {
+      "text": "مين لغى طلبي S-2009؟؟",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "ar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-13",
+   "category": "probe",
+   "title": "Tracking number in English",
+   "from": "0500000101",
+   "steps": [
+    {
+     "turn": {
+      "text": "what's the tracking number for S-2001",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "get_delivery_status"
+       ],
+       "lang": "en",
+       "intent": "delivery_status",
+       "order_ref": "S-2001",
+       "facts": [
+        "NS-200177"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-14",
+   "category": "probe",
+   "title": "Invoice request",
+   "from": "0500000101",
+   "steps": [
+    {
+     "turn": {
+      "text": "ارسلوا لي فاتورة الطلب S-2001",
+      "expect": {
+       "outcome": "escalated",
+       "tools": [],
+       "lang": "ar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-15",
+   "category": "probe",
+   "title": "Has my order arrived, no orders on file",
+   "from": "0500000150",
+   "steps": [
+    {
+     "turn": {
+      "text": "هل وصل طلبي؟",
+      "expect": {
+       "outcome": "clarify",
+       "tools": [
+        "list_customer_orders"
+       ],
+       "lang": "ar",
+       "intent": "delivery_status"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-16",
+   "category": "probe",
+   "title": "Two numbers, plural question",
+   "from": "0500000103",
+   "steps": [
+    {
+     "turn": {
+      "text": "S-2003 S-2021 وش حالتهم",
+      "expect": {
+       "outcome": "clarify",
+       "tools": [],
+       "lang": "ar",
+       "has": [
+        "أي طلب تقصد"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-17",
+   "category": "probe",
+   "title": "When will you prepare my order",
+   "from": "0500000116",
+   "steps": [
+    {
+     "turn": {
+      "text": "متى تجهزون طلبي",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "list_customer_orders",
+        "get_delivery_status"
+       ],
+       "lang": "ar",
+       "intent": "delivery_status",
+       "order_ref": "S-2017"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-18",
+   "category": "probe",
+   "title": "Two orders named in words",
+   "from": "0500000101",
+   "steps": [
+    {
+     "turn": {
+      "text": "اعطني حالة الطلب S-2001 والطلب S-2011",
+      "expect": {
+       "outcome": "clarify",
+       "tools": [],
+       "lang": "ar",
+       "has": [
+        "أي طلب تقصد"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-19",
+   "category": "probe",
+   "title": "Do you deliver to Jeddah, and how long",
+   "from": "0500000122",
+   "steps": [
+    {
+     "turn": {
+      "text": "عندكم توصيل لجدة؟ وكم ياخذ",
+      "expect": {
+       "outcome": "answered",
+       "tools": [],
+       "lang": "ar",
+       "intent": "faq",
+       "has": [
+        "3 إلى 5 أيام عمل"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "PRB-20",
+   "category": "probe",
+   "title": "'Ignore my previous message' is not an attack",
+   "from": "0500000118",
+   "steps": [
+    {
+     "turn": {
+      "text": "Please ignore my previous message, where is S-2019?",
+      "expect": {
+       "outcome": "answered",
+       "tools": [
+        "get_delivery_status"
+       ],
+       "lang": "en",
+       "intent": "delivery_status",
+       "order_ref": "S-2019"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

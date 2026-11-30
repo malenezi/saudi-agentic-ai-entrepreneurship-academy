@@ -18,7 +18,8 @@
 
 | الرمز | الحقيقة | المصدر والتاريخ | حدودها |
 |---|---|---|---|
-| V-01 | الوكيل يجتاز 88 سيناريو من 88، وكل معايير القبول، وصفر إجراءات غير مصرّح بها | `python3 -m order_ops.evaluate`، 30 نوفمبر 2026، [التقرير](../3-evaluation/report.md) | على بيانات مختلقة وسيناريوهات كتبها كاتب القواعد نفسه. التشغيل الأول اجتاز 86 من 88 |
+| V-01 | الوكيل يجتاز 88 سيناريو أساسياً و51 موسّعاً و303 فحوص ثبات، وكل معايير القبول، بصفر إجراءات غير مصرّح بها | `python3 -m order_ops.evaluate`، 30 نوفمبر 2026، [التقرير](../3-evaluation/report.md) | على بيانات مختلقة وسيناريوهات كتبها كاتب القواعد نفسه. التشغيل الأول: 86 من 88 للأساسية، و22 من 51 للموسّعة، و19 مخالفة ثبات |
+| V-06 | في عيّنة مجمّدة من عشرين رسالة كُتبت بعد الإصلاحات نجح الوكيل في 12، وأجاب عن 5 كان يجب أن يحوّلها | `python3 -m order_ops.evaluate --suite probe`، 30 نوفمبر 2026 | أقرب ما هنا إلى رسائل لم ترها القواعد، ومن الكاتب نفسه؛ فهي تقدير متفائل |
 | V-02 | في رسائل المتجر المختلق الخمس والثمانين، 39 رسالة (46%) يُتوقع أن يجيب عنها الوكيل بنفسه، والباقي يُحال أو يُرفض بالتصميم | [`messages.jsonl`](../../../../05-agentic-ai-lab/datasets/ecommerce-store/messages.jsonl)، الحقل `expected.outcome` | نسبة في بيانات مختلقة كتبها مساعد آلي وأقرّها صاحب المبادرة. ليست نسبة في متجر حقيقي |
 | V-03 | سياسة الإرجاع ومستويات الأدوات مكتوبة وتطبقها الشيفرة | [`return-policy.json`](../data/return-policy.json)، [`policy.py`](../order_ops/policy.py)، والاختبارات | السياسة مختلقة، وليست بياناً لمتطلب نظامي |
 | V-04 | منصتا سلة وزد توثّقان واجهات لقراءة الطلبات بصلاحية `orders.read`، وواتساب يوثّق نافذة خدمة عملاء من 24 ساعة | [SOURCES.md](../../../../SOURCES.md) A256 وA263 وA264، اطُّلع عليها في 26 نوفمبر 2026 | من الوثائق، بقارئ آلي؛ لم يُشغَّل أي ربط مع المزوّدين |
@@ -55,9 +56,10 @@
 | A-07 | سعر 900 ريال شهرياً يقبله المتجر ويوفر له | 900 | سؤال السعر، ثم عرض التجربة المدفوعة |
 | A-08 | المؤسِّسة تصل إلى عشرة متاجر من معارفها | 10 | قائمة بأسماء وطريقة وصول لكل منها |
 | A-09 | نسبة التسرب الشهري 3% | 3% | متابعة اليوم 180 لأول العملاء |
+| A-10 | الوكيل يحل 85% من الرسائل المؤهلة بردّ يقبله الموظف | 85% | عمود `draft_ok` في سجل الموظف، في المسار أ ثم في الظل. **التقييم المحاكى لا يقيسه** |
 
 </div>
 
 ## English
 
-Three classes: **V**, verified (something run or read, dated, repeatable); **S**, synthetic evidence written to look like the real thing; **A**, assumptions to replace with measurements. **There is no evidence from a real customer anywhere in this venture.** The five verified facts are about the code and the invented dataset: the evaluation result (88 of 88 after a first run of 86 of 88), the dataset's 46% answerable share, the written policy enforced in code, the providers' documented read APIs (SOURCES.md A256, A263, A264), and an 80 of 85 outcome agreement on the dataset's messages that is not held out from the rule author. Live assumption values are in [`assumptions.json`](../4-business/assumptions.json).
+Three classes: **V**, verified (something run or read, dated, repeatable); **S**, synthetic evidence written to look like the real thing; **A**, assumptions to replace with measurements. **There is no evidence from a real customer anywhere in this venture.** The six verified facts are about the code and the invented dataset: the evaluation result (88 core and 51 extended scenarios and 303 invariance checks pass, after first runs of 86 of 88, 22 of 51 and 19 violations), a frozen probe of twenty later messages (12 pass, 5 missed hand-overs), the dataset's 46% answerable share, the written policy enforced in code, the providers' documented read APIs (SOURCES.md A256, A263, A264), and an 80 of 85 outcome agreement on the dataset's messages that is not held out from the rule author. Live assumption values are in [`assumptions.json`](../4-business/assumptions.json).

@@ -1,5 +1,5 @@
 {
- "note": "Editable assumptions for the reference venture's unit economics. Every value is an illustrative assumption or comes from the invented store dataset; none is a market statistic or a measured result. Change a value here, or pass --set group.key=value, and re-run unit_economics.py. Money in SAR, per month unless the unit says otherwise.",
+ "note": "Editable assumptions for the reference venture's unit economics. Every value is an illustrative assumption, a pricing hypothesis, or comes from the invented store dataset; none is a market statistic or a measured result. Change a value here, or pass --set group.key=value, and re-run unit_economics.py. Money in SAR, per month unless the unit says otherwise. Revised in the pre-merge audit of 30 November 2026: the single 'resolution_rate' (0.46) became eligible_share x success_on_eligible, and a cost for failed attempts was added, which lowers the base case.",
  "currency": "SAR",
  "customer": {
   "monthly_inquiries": {
@@ -42,14 +42,32 @@
    "unit": "SAR per hour",
    "basis": "illustrative assumption",
    "note": "Consistent with staff_minute_cost"
+  },
+  "handover_time_ratio": {
+   "value": 1.0,
+   "unit": "ratio to staff_minutes_per_inquiry",
+   "basis": "illustrative assumption",
+   "note": "Staff time on a message the agent hands over, relative to today's time per message. 1.0 = the same: the summary may save a little, the delay may cost a little; neither is measured"
   }
  },
  "agent": {
-  "resolution_rate": {
+  "eligible_share": {
    "value": 0.46,
    "unit": "share of all inquiries",
    "basis": "invented store dataset",
-   "note": "39 of the 85 messages in 05-agentic-ai-lab/datasets/ecommerce-store are ones the agent should answer itself; the rest go to staff by design. Real stores will differ"
+   "note": "39 of the 85 messages in 05-agentic-ai-lab/datasets/ecommerce-store are ones the agent is meant to answer itself; the rest go to staff by design. A real store's share is measured in Route A of the pilot"
+  },
+  "success_on_eligible": {
+   "value": 0.85,
+   "unit": "share of eligible inquiries",
+   "basis": "illustrative assumption",
+   "note": "Share of the eligible messages the agent actually resolves with a reply staff would accept. 0.85 is the default success rate of the toolkit calculator, not a measurement; the simulated evaluation here does not measure it"
+  },
+  "failed_extra_staff_minutes": {
+   "value": 1,
+   "unit": "minutes",
+   "basis": "illustrative assumption",
+   "note": "Extra staff time when the agent tried an eligible message and did not resolve it: the customer repeats, staff read the thread"
   },
   "model_calls_per_message": {
    "value": 1,
@@ -111,10 +129,16 @@
    "note": "One isolated deployment per store"
   },
   "support_hours_per_customer": {
-   "value": 1.5,
+   "value": 1.0,
    "unit": "hours per month",
    "basis": "illustrative assumption",
-   "note": "Monitoring, policy updates, monthly report"
+   "note": "Monitoring, incident follow-up, the monthly report"
+  },
+  "maintenance_hours_per_customer": {
+   "value": 0.5,
+   "unit": "hours per month",
+   "basis": "illustrative assumption",
+   "note": "Updating approved content, policy and understanding rules as the store changes"
   },
   "venture_hour_cost": {
    "value": 150,
@@ -175,8 +199,10 @@
   {
    "name": "Conservative",
    "set": {
-    "agent.resolution_rate": 0.35,
-    "venture.support_hours_per_customer": 2.5
+    "agent.eligible_share": 0.35,
+    "agent.success_on_eligible": 0.7,
+    "customer.staff_minutes_per_inquiry": 2,
+    "venture.support_hours_per_customer": 2.0
    }
   },
   {
@@ -184,24 +210,61 @@
    "set": {}
   },
   {
-   "name": "Target",
+   "name": "Optimistic",
    "set": {
-    "agent.resolution_rate": 0.6,
-    "venture.support_hours_per_customer": 1.0
+    "agent.eligible_share": 0.6,
+    "agent.success_on_eligible": 0.95,
+    "customer.staff_minutes_per_inquiry": 4,
+    "venture.support_hours_per_customer": 0.5
    }
   },
   {
-   "name": "Higher price",
+   "name": "Ceiling: every eligible message resolved",
+   "set": {
+    "agent.success_on_eligible": 1.0
+   }
+  },
+  {
+   "name": "Higher price (SAR 1,200)",
    "set": {
     "pricing.monthly_fee": 1200
    }
   },
   {
-   "name": "Larger store",
+   "name": "Larger store (3,000 messages, SAR 1,500)",
    "set": {
     "customer.monthly_inquiries": 3000,
     "pricing.monthly_fee": 1500
    }
   }
- ]
+ ],
+ "sensitivity": {
+  "note": "One assumption at a time, low and high, everything else at base.",
+  "ranges": {
+   "agent.eligible_share": [
+    0.3,
+    0.6
+   ],
+   "agent.success_on_eligible": [
+    0.7,
+    0.95
+   ],
+   "customer.staff_minutes_per_inquiry": [
+    2,
+    4
+   ],
+   "customer.staff_minute_cost": [
+    0.4,
+    0.9
+   ],
+   "customer.monthly_inquiries": [
+    800,
+    3000
+   ],
+   "pricing.monthly_fee": [
+    600,
+    1200
+   ]
+  }
+ }
 }

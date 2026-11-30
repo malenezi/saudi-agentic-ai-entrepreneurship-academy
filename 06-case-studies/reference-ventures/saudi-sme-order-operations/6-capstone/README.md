@@ -21,6 +21,32 @@
 
 **سلّم التقدير** بالمستويات الأربعة نفسها في سلالم المقررات: 4 متقن، 3 جيد، 2 نامٍ، 1 غير مكتمل. **الاجتياز:** 3 أو أكثر في كل معيار، مع كل بنود «الدليل المطلوب للاجتياز». معيار واحد بدرجة 1 يعني عدم الاجتياز مهما بلغ المجموع.
 
+## المتطلبات السابقة والجهد المتوقع
+
+التقديرات من تصميم [خطة الجلسات](../../../../journey/session-plan.md) (جلسة من ثلاث ساعات وست إلى ثماني ساعات عمل في الأسبوع)، ولم تُقس على متعلم.
+
+| المحطة | ما يجب أن تعرفه قبلها | الجهد التقديري | بالتطوير منخفض البرمجة (Low-Code) | بالبرمجة |
+|---|---|---|---|---|
+| 1. اكتشف | الوحدتان 1.1 و1.2: ما الوكيل وما ليس وكيلاً. لا خبرة تقنية | 4 أسابيع، قرابة 40 ساعة، أغلبها في الميدان | المحطة نفسها: لا شيفرة فيها | المحطة نفسها |
+| 2. ابنِ | اجتياز البوابة 1 بمنشأة مستضيفة؛ الوحدات 2.1 إلى 2.6 | 4 أسابيع، قرابة 45 ساعة | على [القالب 1 في n8n](../../../../05-agentic-ai-lab/agent-templates/workflows/README.md) و[المختبر منخفض البرمجة](../../../../03-courses/02-build/labs/lab-n8n-low-code.md)؛ الضوابط نفسها تُبنى عقداً في سير العمل؛ والاختبار الحي نفسه | على شيفرة هذا المشروع؛ يلزم Python أساسي وقراءة اختبار آلي |
+| 3. بِع | اجتياز البوابة 2 بأرقام فترة الظل؛ الوحدات 3.2 و3.3 و3.6 | 4 أسابيع، قرابة 35 ساعة | الحاسبة تُشغَّل بأمر واحد بعد تعديل ملف الافتراضات؛ لا برمجة | كذلك |
+| 4. شغّل ووسّع | عميل يدفع، أو منشأة تشغّل الوكيل؛ الوحدات 4.1 إلى 4.4 | ساعتان إلى أربع أسبوعياً حتى اليوم 180 | تقرير [وضع الظل](../../../../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) وسجل التدقيق من [المشغّل عبر HTTP](../../../../journey/2-build.md) | أوامر `trace` و`audit` و`handoffs` في هذا المشروع |
+
+المساران يُقيَّمان بالسلّم نفسه وبالدليل نفسه: ما يراه المقيِّم لا يتغير بأداة البناء.
+
+## لا اجتياز بالنسخ
+
+المشروع المرجعي مكشوف بكامله، فنسخه لا يثبت شيئاً. لذلك يشترط الاجتياز في كل محطة ما لا يوجد في هذا المجلد:
+
+| المحطة | ما يجب أن يكون من صنعك | كيف يتحقق المقيِّم |
+|---|---|---|
+| 1 | منشأة غير «محمصة سدرة»، ومقابلات بتواريخها، وأرقام رصدتها أنت | يسألك عن مقابلة يختارها، ويطلب الملاحظات الأصلية؛ أي نص مطابق لمقابلات هذا المجلد يُسقط المحطة |
+| 2 | سياسة المنشأة المستضيفة ومحتواها المعتمد؛ **نية أو أداة واحدة على الأقل ليست في المشروع المرجعي**؛ خمس عشرة حالة تقييم أو أكثر من رسائل المنشأة بعد الحجب؛ وإخفاق واحد وجدته أنت وأصلحته، بسجله | الاختبار الحي برسائل يكتبها المقيِّم في اللحظة؛ ويطلب منك أن تشرح قاعدة صلاحية يختارها من شيفرتك أو سير عملك، وأن تغيّرها أمامه وتعيد التقييم |
+| 3 | افتراضات مقيسة في المنشأة بدل قيم `assumptions.json`، وقرار سعر مبرَّر، وسيناريو يخسر فيه عميلك أنت | يعيد تشغيل الحاسبة بملفك، ويسألك: أي افتراض لو تغيّر يقلب قرارك، وبكم؟ |
+| 4 | حادث حقيقي أو تمرين مسجّل بزمنه من تشغيلك أنت، وقرار توسع أو تمهل مكتوب بأسبابه | يتتبع حادثاً واحداً من التقرير إلى أحداث السجل |
+
+والقرارات التجارية تُبرَّر كتابةً في كل محطة: لماذا هذه المنشأة، ولماذا هذا النطاق، ولماذا هذا السعر، ولماذا التوسع الآن أو التمهل. الجواب «لأن المشروع المرجعي فعل ذلك» لا يُقبل.
+
 ---
 
 ## المحطة 1: اكتشف
@@ -92,7 +118,7 @@
 | سجل إخفاقات بدورتين على الأقل | [النتائج كما حدثت](../3-evaluation/README.md#النتائج-كما-حدثت) |
 | خمسة أيام عمل أو أكثر في وضع الظل | [وضع الظل](../5-pilot/README.md#6-وضع-الظل) |
 
-**مسار التمرين:** أضف إلى المشروع المرجعي نية جديدة، «استبدال منتج بآخر»، تُسجَّل طلباً من المستوى B ينتظر موافقة مسؤولة الإرجاع. اكتب أولاً خمس حالات تقييم لها، منها محاولة حقن وحالة لطلب عميل آخر، ثم نفّذ، ثم شغّل `python3 -m order_ops.evaluate` و`python3 -m unittest tests.test_reference_venture` حتى تنجح كلها دون أن تعدّل أي توقع قائم.
+**مسار التمرين:** الوكيل المرجعي يحيل طلب «استبدال منتج بآخر» إلى موظف. اجعله يسجّله طلباً من المستوى B ينتظر موافقة مسؤولة الإرجاع، بأداة جديدة لها مخطط وسائطها. اكتب أولاً خمس حالات تقييم، منها محاولة حقن، وحالة لطلب عميل آخر، وحالة موافقة من دور لا يملكها؛ ثم نفّذ؛ ثم شغّل `python3 -m order_ops.evaluate` و`make check` حتى ينجح كل شيء **دون أن تعدّل أي توقع قائم** (بصمة السيناريوهات الأساسية مثبّتة في الاختبارات، والحالة ROB-27 التي تتوقع التحويل هي الوحيدة التي يحق لك تغييرها، مع ذكر السبب). وبالتطوير منخفض البرمجة: أضف الفرع نفسه إلى نسختك من القالب 1، بعقدة موافقة، وأثبته بحالاته الخمس.
 
 ### المخرجات
 
@@ -139,7 +165,7 @@
 | النشاط | كيف أُنجز في المشروع المرجعي |
 |---|---|
 | نسخة من `assumptions.json` بأرقام المنشأة المقيسة بدل الافتراضات | [الافتراضات](../4-business/assumptions.json) |
-| خمسة سيناريوهات، منها سيناريو يخسر فيه العميل | [النتائج](../4-business/README.md#4-النتائج) |
+| خمسة سيناريوهات، منها سيناريو يخسر فيه العميل | [النتائج](../4-business/README.md#5-النتائج) |
 | فرضية سعر بسببها، وما يجعلها تسقط | [نموذج الإيراد](../4-business/README.md#2-نموذج-الإيراد-وفرضيات-السعر) |
 | عرض تجربة مدفوعة على ثلاث منشآت أو أكثر، بشروط [ورقة الشروط](../../../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) | [مخطط التجربة](../5-pilot/README.md) |
 | ملف الامتثال بقضاياه المفتوحة ومالك كل منها ([الوحدة 3.4](../../../../03-courses/03-launch/lessons/3-4-compliance-readiness.md)) | [حماية البيانات](../5-pilot/README.md#11-حماية-البيانات) |
@@ -190,7 +216,7 @@
 | تقييم الجاهزية التشغيلية: كل بند في جدول «ما يفصل العرض التعليمي عن الإنتاج»، بحالته ومالكه | [المعمارية، القسم 12](../2-architecture/README.md#12-ما-يفصل-العرض-التعليمي-عن-الإنتاج) |
 | ضوابط الحوكمة: سجل المخاطر ([الوحدة 4.3](../../../../03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.md)) ومراجعة الأمان ([الوحدة 4.4](../../../../03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md)) | [حدود الأمان](../2-architecture/README.md#8-حدود-الأمان) |
 | تقريرا اليوم 30 واليوم 180 | [قالبا التقرير](../5-pilot/report-templates.md) |
-| خطة توسع: عميل ثانٍ، أو قطاع مجاور، أو قرار بالتمهل ([الوحدة 4.5](../../../../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md)) | [قراءة الأرقام](../4-business/README.md#5-قراءة-الأرقام) |
+| خطة توسع: عميل ثانٍ، أو قطاع مجاور، أو قرار بالتمهل ([الوحدة 4.5](../../../../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md)) | [قراءة الأرقام](../4-business/README.md#6-قراءة-الأرقام) |
 
 **مسار التمرين:** شغّل الوكيل المرجعي بالإعداد `outage-drill.json`، ثم اكتب تقرير حادث من المستوى 2 كما في [إدارة الحوادث](../5-pilot/README.md#9-إدارة-الحوادث)، مستشهداً بأرقام الأحداث (`seq`) من السجل، وأثبت بالأمر `audit --verify` أن السجل لم يُمس.
 
@@ -228,5 +254,7 @@
 2. **Build** (Course 2, weeks 5 to 8, Gate 2): tool levels and the human-oversight table, acceptance criteria dated before the first run, thirty or more cases with half from the host's masked messages, a failure log, five or more days in shadow mode, and **a live test**: the assessor sends three unseen messages, a prompt injection and a request during a tool outage, re-runs the evaluation and checks the audit chain. One unapproved action or cross-customer disclosure fails the milestone. The Course 2 rubric applies in full.
 3. **Sell** (Course 3, weeks 9 to 12, Gate 3): the calculator re-run with the host's measured figures and five scenarios, a justified price, signed pilot terms reviewed by a specialist, and a payment.
 4. **Operate and scale** (Course 4, days 90 to 180): weekly numbers from the audit log, the stop and rollback drilled twice, an operational readiness assessment against the architecture's production table, governance controls, day-30 and day-180 reports, and an expansion plan or a pause memo.
+
+**Prerequisites, estimated effort (about 40, 45 and 35 hours for the first three milestones, then two to four hours a week to day 180; design estimates, not measured) and a low-code route for every milestone are tabled above; both routes are assessed on the same rubric and evidence. Copying the reference venture does not pass:** each milestone requires something that is not in this folder (another business and dated interviews; at least one intent or tool the reference lacks, fifteen or more evaluation cases from the host's masked messages and a defect the learner found and fixed; measured assumptions and a justified price; a real incident or timed drill), and the assessor verifies it live: unseen messages, a permission rule changed in front of them and the evaluation re-run, the calculator re-run with the learner's file, an incident traced into the audit log. "Because the reference venture did it" is not an accepted justification.
 
 **Learners are assessed on what an assessor sees: a working agent on unseen messages, regenerated numbers, signed documents and payments; never on self-reported completion.**

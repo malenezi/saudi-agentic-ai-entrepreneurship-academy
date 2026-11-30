@@ -20,7 +20,13 @@ class ServiceUnavailable(RuntimeError):
 
 
 class OrderSystemPort:
-    """What any order system must offer the agent. Read methods return plain dictionaries."""
+    """What any order system must offer the agent.
+
+    Rules for an adapter to a real platform: the four read methods change nothing and return fresh plain
+    dictionaries (None when there is no such order); a call that times out or cannot reach the platform raises
+    ServiceUnavailable within a bounded time, and never returns a guess; `create_return_request` is idempotent
+    per order, so a repeated approval cannot create a second request.
+    """
 
     def orders_for_customer(self, mobile9):
         raise NotImplementedError
@@ -90,14 +96,14 @@ class SimulatedOrderSystem(OrderSystemPort):
     def orders_for_customer(self, mobile9):
         self._maybe_fail("list_customer_orders")
         found = [o for o in self.orders.values() if o["mobile9"] == mobile9]
-        return sorted(found, key=lambda o: o["placed_on"], reverse=True)
+        return json.loads(json.dumps(sorted(found, key=lambda o: o["placed_on"], reverse=True)))
 
     def get_order(self, order_ref):
         corrupt = self._maybe_fail("get_order")
         order = self.orders.get(order_ref)
         if order and corrupt == "corrupt":
             return {"order_ref": order_ref, "status": None}
-        return dict(order) if order else None
+        return json.loads(json.dumps(order)) if order else None
 
     def get_shipment(self, order_ref):
         corrupt = self._maybe_fail("get_delivery_status")

@@ -4,7 +4,8 @@
 
 The agent never calls the order system directly. Every call goes through `ToolExecutor.call`, which
   1. refuses any tool the policy does not let the agent call itself (levels B and C, unknown names);
-  2. validates the arguments against the tool's contract;
+  2. validates the arguments against the tool's contract: every required one present, none extra, each of
+     the right type and shape (policy.ARG_SCHEMAS);
   3. for order-scoped tools, fetches the order and checks that the verified sender owns it, before any of the
      order's data leaves this module;
   4. retries once when the system does not answer, then gives up and says so;
@@ -12,13 +13,11 @@ The agent never calls the order system directly. Every call goes through `ToolEx
   6. writes one audit event with the outcome and the time taken.
 """
 import datetime
-import re
 import time
 
 from .orders import ServiceUnavailable
-from .policy import TOOLS, authorize_agent_call, owns, return_eligibility
+from .policy import TOOLS, authorize_agent_call, owns, return_eligibility, validate_args
 
-ORDER_REF = re.compile(r"^S-\d{4}$")
 FINAL = ("delivered", "cancelled", "returned")
 
 
@@ -59,7 +58,10 @@ class ToolExecutor:
         started = time.perf_counter()
         result = self._call(tool, sender9, args)
         result.ms = (time.perf_counter() - started) * 1000.0
-        logged = {k: v for k, v in args.items() if k in ("order_ref", "reason")}
+        if result.error and result.error.split(":")[0].startswith(("invalid_", "unexpected_args", "missing_args")):
+            logged = {"rejected": sorted(str(k)[:40] for k in args)}       # a rejected value is never logged as valid
+        else:
+            logged = {k: v for k, v in args.items() if k in ("order_ref", "reason")}
         self.audit.write("tool_call", self.clock(), turn=turn, tool=tool, level=TOOLS.get(tool, {}).get("level"),
                          args=logged, ok=result.ok, error=result.error, attempts=result.attempts)
         return result
@@ -69,11 +71,9 @@ class ToolExecutor:
         if not decision:
             return ToolResult(tool, False, error="denied:" + decision.reason)
         spec = TOOLS[tool]
-        missing = [a for a in spec["args"] if a not in args]
-        if missing:
-            return ToolResult(tool, False, error="missing_args:" + ",".join(missing))
-        if "order_ref" in spec["args"] and not ORDER_REF.match(str(args["order_ref"])):
-            return ToolResult(tool, False, error="invalid_order_ref")
+        problem = validate_args(tool, args)
+        if problem:
+            return ToolResult(tool, False, error=problem)
         if tool == "handoff_to_human":       # the ticket itself is kept by the agent; nothing changes for the customer
             return ToolResult(tool, True, {"queued": True}, attempts=1)
         try:
@@ -92,18 +92,20 @@ class ToolExecutor:
                 if tool == "get_order":
                     return ToolResult(tool, True, order, attempts=attempts)
                 shipment, more = self._with_retry(self.system.get_shipment, args["order_ref"])
-                attempts += more
+                attempts = max(attempts, more)      # attempts counts tries of the slowest call, not calls
                 if shipment is not None and not _valid_shipment(shipment):
                     return ToolResult(tool, False, error="invalid_tool_output", attempts=attempts)
                 if tool == "get_delivery_status":
                     return ToolResult(tool, True, {"order": order, "shipment": shipment}, attempts=attempts)
                 if tool == "check_return_eligibility":
                     today = datetime.date.fromisoformat(self.clock()[:10])
-                    verdict = return_eligibility(order, shipment, self.return_policy, self.system.products, today)
+                    verdict = return_eligibility(order, shipment, self.return_policy, self.system.product, today)
                     return ToolResult(tool, True, dict(verdict, order=order), attempts=attempts)
             return ToolResult(tool, False, error="not_implemented")
         except ServiceUnavailable:
             return ToolResult(tool, False, error="service_unavailable", attempts=self.retries + 1)
+        except Exception as error:      # an adapter bug is a failed tool, never a crash and never a guess
+            return ToolResult(tool, False, error="tool_error:%s" % type(error).__name__, attempts=1)
 
 
 def active_first(orders, intent):

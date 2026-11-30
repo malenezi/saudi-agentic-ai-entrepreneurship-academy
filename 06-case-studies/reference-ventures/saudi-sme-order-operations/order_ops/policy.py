@@ -13,6 +13,7 @@ Levels
   C   forbidden to the agent in every mode. Staff do these in the store's own system, outside the agent.
 """
 import datetime
+import re
 
 TOOLS = {
     "list_customer_orders": {"level": "A", "scope": "sender", "args": [],
@@ -32,6 +33,37 @@ TOOLS = {
     "change_address": {"level": "C", "scope": "order", "args": ["order_ref", "address"], "purpose": "Not available to the agent"},
     "apply_discount": {"level": "C", "scope": "order", "args": ["order_ref", "percent"], "purpose": "Not available to the agent"},
 }
+
+
+# The contract of every argument a tool may receive. Anything else is refused before the tool runs.
+ARG_SCHEMAS = {
+    "order_ref": {"type": str, "pattern": re.compile(r"S-[0-9]{4}"), "error": "invalid_order_ref"},
+    "reason": {"type": str, "max": 80, "error": "invalid_reason"},
+    "summary": {"type": str, "max": 600, "error": "invalid_summary"},
+    "amount": {"type": (int, float), "error": "invalid_amount"},
+    "address": {"type": str, "max": 300, "error": "invalid_address"},
+    "percent": {"type": (int, float), "error": "invalid_percent"},
+}
+
+
+def validate_args(tool, args):
+    """None if the arguments match the tool's contract exactly, else an error code. No coercion, no extras."""
+    spec = TOOLS[tool]
+    missing = [name for name in spec["args"] if name not in args]
+    if missing:
+        return "missing_args:" + ",".join(missing)
+    extra = sorted(name for name in args if name not in spec["args"])
+    if extra:
+        return "unexpected_args:" + ",".join(extra)
+    for name in spec["args"]:
+        schema, value = ARG_SCHEMAS[name], args[name]
+        if isinstance(value, bool) or not isinstance(value, schema["type"]):
+            return schema["error"]
+        if "pattern" in schema and not schema["pattern"].fullmatch(value):      # fullmatch: a trailing newline is not part of an order number
+            return schema["error"]
+        if "max" in schema and not 0 < len(value) <= schema["max"]:
+            return schema["error"]
+    return None
 
 
 class Decision:
@@ -88,8 +120,11 @@ def owns(order, sender9):
     return bool(order) and bool(sender9) and order.get("mobile9") == sender9
 
 
-def return_eligibility(order, shipment, policy, products, today):
+def return_eligibility(order, shipment, policy, product_of, today):
     """Apply the approved return policy to one order. Pure function: same inputs, same answer.
+
+    `product_of` maps a SKU to its product record (or None). The window is inclusive: with a seven-day window,
+    an order delivered seven days ago can still be returned.
 
     Returns {"eligible": bool, "reason": code, "days_since_delivery": int or None,
              "eligible_items": [...], "blocked_items": [...]}.
@@ -111,7 +146,7 @@ def return_eligibility(order, shipment, policy, products, today):
     days = (today - datetime.date.fromisoformat(delivered)).days
     result["days_since_delivery"] = days
     for item in order["items"]:
-        product = products.get(item["sku"]) or {}
+        product = product_of(item["sku"]) or {}
         name = product.get("name_ar", item["sku"])
         if product.get("category") in policy["returnable_categories"]:
             result["eligible_items"].append(name)

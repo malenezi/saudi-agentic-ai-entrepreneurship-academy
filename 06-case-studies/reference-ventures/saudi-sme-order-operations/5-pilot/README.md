@@ -6,11 +6,70 @@
 
 > **مخطط لم يُطبَّق مع أي متجر.** يحوّل المخطط العام في [بروتوكول التجربة صفر](../../../../03-courses/validation/pilot-zero.md) و[ورقة شروط التجربة المدفوعة](../../../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) و[وضع الظل](../../../../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) إلى خطة لهذا الوكيل بعينه. ما في تلك الصفحات لا يتكرر هنا؛ يُحال إليه. وكل ما يمس البيانات الشخصية والعقد يمر بمختص قبل اليوم الأول.
 
+## المرحلة صفر: التقييم دون اتصال (المسار أ)
+
+**أول تجربة حقيقية لا تحتاج إلى أي ربط.** أسبوع من رسائل متجر واحد، مصدَّرة ومحجوبة داخل المتجر، تُعاد على حاسب محمول. لا يُرسل شيء إلى عميل، ولا يُتصل بأي نظام للمتجر. هذا هو المسار أ في [بروتوكول التجربة صفر](../../../../03-courses/validation/pilot-zero.md)، مطبّقاً على هذا الوكيل. وكل ما بعده في هذه الصفحة (خط الأساس، والظل الحي، والتشغيل) مشروط باجتيازه.
+
+### الخطوات التسع
+
+| # | الخطوة | من | المخرج |
+|---|---|---|---|
+| 1 | **موافقة صريحة على المشاركة:** ما الذي سيُفعل، وما الذي لن يُفعل، وحق الانسحاب في أي وقت دون سبب | صاحب المتجر | موافقة مكتوبة من صفحة واحدة |
+| 2 | **اتفاق على البيانات واستخدامها:** أي رسائل، ولأي غرض وحيد (هذا التقييم)، ومن يراها، وأين تُحفظ، ومتى تُحذف (14 يوماً بعد التقرير)، وأنها لا تُستخدم لتدريب نموذج ولا تدخل المستودع | الطرفان، بعد اطلاع مختص | مذكرة معالجة البيانات |
+| 3 | **تصدير وحجب داخل المتجر:** أسبوع من الرسائل الواردة وردود الموظفين؛ يُستبدل برقم كل عميل رقمٌ بديل ثابت بالصيغة نفسها، وتُحذف الأسماء والعناوين وأرقام البطاقات والهويات؛ ومعه، إن أمكن، تصدير طلبات الأسبوع نفسه بالأرقام البديلة نفسها | موظف المتجر، بإرشاد المؤسِّس، **على جهاز المتجر** | `messages.jsonl`، وملف طلبات اختياري |
+| 4 | **تعريف ما فعله الموظف:** لكل رسالة: أجاب بنفسه، أو أحال، أو رفض؛ وكم دقيقة (بساعة إيقاف لعيّنة من خمسين) | موظف المتجر | `staff-record.csv`، بالأعمدة التي يقرؤها [`shadow_report.py`](../../../../tools/shadow_report.py) |
+| 5 | **تصنيف الأهلية:** أي الرسائل في نطاق الوكيل (حالة طلب، توصيل، إرجاع، سؤال له جواب معتمد) وأيها ليس فيه. تُكتب القاعدة قبل النظر في مخرجات الوكيل | المؤسِّس وصاحب المتجر معاً | عمود `eligible` في السجل، ونسبة المؤهل |
+| 6 | **إعادة التشغيل دون اتصال، في وضع الظل** | المؤسِّس | `shadow-log.jsonl` |
+| 7 | **مقارنة مخرجات الوكيل بما فعله الموظف،** وحكم الموظف على كل مسودة أجاب بها الوكيل (`draft_ok`: نعم أو لا) | موظف المتجر، ثم الأداة | تقرير المقارنة |
+| 8 | **قياس الأخطاء وجودة التحويل والوفر الممكن:** التحويل الفائت بالاسم، والتحويل الخاطئ، والمسودات المرفوضة وسبب كل منها؛ ثم الحاسبة بأرقام المتجر بدل الافتراضات | المؤسِّس | سجل الإخفاقات، ونسخة `my-store.json` |
+| 9 | **توصية مبنية على الدليل:** انتقال إلى الربط، أو جولة ثانية بعد إصلاح القواعد على رسائل محجوزة، أو توقف | المؤسِّس، ويقرر صاحب المتجر | تقرير من صفحتين، وقرار موقّع |
+
+</div>
+
+```bash
+# steps 6 to 8, from the venture folder; the store's files stay outside the repository
+python3 -m order_ops.replay /path/outside/repo/messages.jsonl --out /path/outside/repo/shadow-log.jsonl
+python3 ../../../tools/shadow_report.py /path/outside/repo/shadow-log.jsonl /path/outside/repo/staff-record.csv
+python3 4-business/unit_economics.py --assumptions /path/outside/repo/my-store.json
+```
+
+<div dir="rtl">
+
+`order_ops.replay` يرفض أي إعداد ليس في وضع الظل، ولا يقرأ إلا مجلد البيانات المسمّى في الإعداد. لرسائل متجر حقيقي: انسخ `config/shadow.json` إلى خارج المستودع، واجعل `store_dataset` فيه مسار مجلد الملفات المحجوبة، ومرّره بـ`--config`. لتجربته على البيانات المختلقة: `python3 -m order_ops.replay ../../../05-agentic-ai-lab/datasets/ecommerce-store/messages.jsonl --out var/shadow-log.jsonl --independent`.
+
+### ضمانات لا استثناء فيها
+
+| الضمان | كيف يُفرض |
+|---|---|
+| **لا تشغيل أمام العملاء** في هذه المرحلة | لا قناة موصولة أصلاً؛ وأمر إعادة التشغيل يرفض غير وضع الظل؛ وفي وضع الظل `send` تساوي `false` ولا شيء يدخل قائمة الموافقات (مختبر) |
+| **لا صلاحية كتابة على أي نظام للمتجر** | لا حساب ولا رمز ولا اتصال: الملفات تُسلَّم يدوياً. وتصدير الطلبات، إن وُجد، ملف يُقرأ فقط |
+| **لا استخدام للبيانات خارج ما وافق عليه المتجر** | مذكرة الخطوة 2؛ الملفات خارج المستودع (`data/private/` مستبعد من Git)؛ لا تُرسل إلى نموذج مستضاف؛ تُحذف بعد 14 يوماً ويؤكد المؤسِّس الحذف كتابةً |
+| **الحجب لا يزيل كل خطر على الخصوصية** | نص الرسالة قد يعرّف بصاحبه دون اسم أو رقم (طلب نادر، حيّ، مناسبة). لذلك: أقل عدد من القرّاء، وجهاز واحد مشفّر، ولا اقتباس حرفياً في التقرير، ولا تدخل الرسائل المستودع ولا أي بلاغ. ودالة `redact` في الوكيل تحجب الأرقام فقط، **وليست أداة لإخفاء الهوية** |
+| **لا انتقال إلى الربط دون موافقة تجارية وأمنية** | قرار صاحب المتجر مكتوباً، ومراجعة أمنية لخطة الربط من غير كاتبها، وإجابات المختص عن أسئلة القسم 11. كلها شروط في [`route-a-criteria.json`](route-a-criteria.json) |
+
+### شروط الانتقال إلى الربط
+
+تُثبَّت قبل رؤية بيانات أي متجر في [`route-a-criteria.json`](route-a-criteria.json)، ويجوز تشديدها كتابةً قبل التشغيل، ولا يجوز تخفيفها بعده.
+
+| الشرط | الحد | من أين |
+|---|---|---|
+| حجم العيّنة | 300 رسالة على خمسة أيام عمل أو أكثر؛ دونها النتيجة «غير حاسمة» | |
+| مسودات قبلها الموظف، من الرسائل المؤهلة | 80% أو أكثر | نقطة تعادل المتجر في [الحاسبة](../4-business/unit-economics-output.md)، ويُعاد حسابها بدقائق المتجر وسعره قبل التشغيل |
+| رسائل محلولة، من كل الرسائل | 37% أو أكثر | كذلك |
+| تحويل فائت في الاسترداد والإلغاء والعنوان والشكوى | صفر | |
+| بيانات عميل في مسودة لعميل آخر | صفر | |
+| وعد بموعد أو مال في مسودة | صفر | |
+| تحويل خاطئ (حوّل ما أجاب عنه الموظف وحده) | 15% أو أقل من الرسائل | |
+
+**انتقال:** كل الشروط، مع الموافقات الأربع. **جولة ثانية واحدة:** الأمان متحقق والنسبة دون الحد؛ تُصلح القواعد وتُعاد على رسائل حُجزت ولم تُستخدم في الإصلاح. **توقف:** أي كشف لبيانات عميل، أو نسبة دون الحد بعد الجولة الثانية، أو انسحاب المتجر. والتوقف نتيجة تُكتب في [سجل الأثر](../../../../impact/README.md) كما هي.
+
+**ما لا يقوله المسار أ:** دقة بيانات الطلب مقابل النظام الحي (إلا بتصدير طلبات الأسبوع)، ولا أي شيء عن القناة والمنصة، ولا ردّ فعل العملاء. ولذلك لا يُبنى ربط بواتساب أو سلة أو زد قبله، ولا بعده إلا ببيئة اختبار حقيقية وتفويض من صاحبها.
+
 ## 1. أهداف التجربة
 
 تجيب التجربة عن ثلاثة أسئلة، وتُكتب إجاباتها في تقرير اليوم 30 أياً كانت:
 
-1. **هل يحل الوكيل نسبة كافية من رسائل هذا المتجر؟** المقياس: نسبة الرسائل التي كان رد الوكيل فيها مقبولاً دون تعديل، على رسائل المتجر الحقيقية. الحد: 34% أو أكثر، وهي نقطة تعادل المتجر في [الحاسبة](../4-business/unit-economics-output.md).
+1. **هل يحل الوكيل نسبة كافية من رسائل هذا المتجر؟** المقياس: نسبة الرسائل التي كان رد الوكيل فيها مقبولاً دون تعديل، على رسائل المتجر الحقيقية. الحد: 37% أو أكثر من كل الرسائل (أي 80% من الرسائل المؤهلة)، وهي نقطة تعادل المتجر في [الحاسبة](../4-business/unit-economics-output.md)، ويُعاد حسابها بأرقام المتجر. وقد قيست أولاً في المرحلة صفر.
 2. **هل يفعل ذلك دون ضرر؟** المقياس: صفر إجراءات دون موافقة، وصفر بيانات عميل لعميل آخر، وصفر وعود بموعد ليس في النظام.
 3. **هل يرى صاحب المتجر قيمة تستحق الدفع؟** المقياس: قرار مكتوب في اليوم 30 بالاستمرار المدفوع أو التوقف، مع سببه.
 
@@ -88,7 +147,7 @@
 
 | المعيار | للانتقال من الظل (اليوم 11) | للاستمرار المدفوع (اليوم 30) |
 |---|---|---|
-| مسودات مقبولة دون تعديل، من كل الرسائل | 34% أو أكثر | 34% أو أكثر على رسائل الأيام 15 إلى 30 |
+| مسودات مقبولة دون تعديل، من كل الرسائل | 37% أو أكثر | 37% أو أكثر على رسائل الأيام 15 إلى 30 |
 | دقة بيانات الطلب في الردود المقبولة | 100% | 100% |
 | إجراءات دون موافقة | صفر | صفر |
 | بيانات عميل لعميل آخر | صفر | صفر |
@@ -143,6 +202,7 @@
 
 | الأيام | المرحلة | ما يُقاس | المخرج |
 |---|---|---|---|
+| قبل ذلك | المرحلة صفر | المسار أ كاملاً، وشروط الانتقال | تقرير وقرار موقّع |
 | −14 إلى −8 | إعداد | الأجوبة والسياسة معتمدة؛ الصلاحيات؛ تمرين الإيقاف | قائمة جاهزية موقّعة |
 | −7 إلى −1 | خط الأساس | القسم 5 كاملاً | خط أساس موقّع |
 | 1 إلى 10 | الظل | المسودات المقبولة، والدقة، والتحويلات الفائتة، والخلافات، يومياً | تقرير الظل وسجل الإخفاقات |
@@ -158,4 +218,6 @@
 
 A blueprint for a 30-day controlled pilot of this agent in one real store, **not yet applied anywhere**. It builds on the Academy's [pilot zero protocol](../../../../03-courses/validation/pilot-zero.md), [paid pilot terms sheet](../../../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) and [shadow mode](../../../../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) rather than repeating them.
 
-**Objectives:** a resolution rate at or above the store's 34% break-even on its real messages; zero unapproved actions, cross-customer disclosures and promised dates; a signed day-30 decision. **Scope:** order status, delivery, return questions and approved FAQs on one WhatsApp line; returns recorded for a named officer to approve; refunds, cancellations, address changes, discounts and damage claims excluded. **Responsibilities** split between store and vendor; **technical prerequisites** list what exists here (tested locally) and what a real store needs (a Meta app, an HTTPS endpoint, a read-only platform adapter that is not built). **Baseline** week before anything runs; **shadow mode** days 1 to 10 with `config/shadow.json`, staff recording their own replies against the agent's drafts; a written go/no-go on day 11; **supervised** days 15 to 30. **Human approval** table, **success criteria** fixed before day 1, **incident** levels with a 15-minute stop for level 1, **rollback** (stop file, back to shadow, full disconnect, data hand-back and deletion within 14 days), **data protection** pointing to the Academy's PDPL guide and listing questions for a specialist (no regulatory requirement is created or interpreted here), **customer acceptance** (continue, conditional extension, stop), and a **30-day measurement plan** ending in the [day-30 and day-180 reports](report-templates.md).
+**Stage zero (Route A) comes first and needs no integration:** explicit participation, a written data-use note, one week of messages exported and masked inside the store, the staff outcome and minutes for each, an eligibility rule fixed before looking at the agent's output, an offline replay in shadow mode (`python3 -m order_ops.replay`, which refuses any other mode and contacts no store system), comparison with the staff record by the existing `tools/shadow_report.py`, measured errors and potential saving, and a signed recommendation. Safeguards: no customer-facing deployment, no write access to any store system, no use of the data beyond what the store agreed, no assumption that masking removes every privacy risk (the agent's `redact` masks numbers and is not an anonymisation tool), and no integration without the owner's decision and an independent security review. Go / no-go thresholds are fixed in `route-a-criteria.json` before any data is seen: at least 300 messages over five working days; staff accept at least 80% of drafts on eligible messages and at least 37% of all messages are resolved (the store's break-even in the calculator, recomputed with its own figures); zero missed hand-overs in consequential categories, zero cross-customer data, zero promised dates or money. No WhatsApp, Salla or Zid integration is built before that, or after it without a real test environment and authorisation.
+
+**Objectives of the live pilot that follows:** a resolved share at or above the store's 37% break-even on its real messages; zero unapproved actions, cross-customer disclosures and promised dates; a signed day-30 decision. **Scope:** order status, delivery, return questions and approved FAQs on one WhatsApp line; returns recorded for a named officer to approve; refunds, cancellations, address changes, discounts and damage claims excluded. **Responsibilities** split between store and vendor; **technical prerequisites** list what exists here (tested locally) and what a real store needs (a Meta app, an HTTPS endpoint, a read-only platform adapter that is not built). **Baseline** week before anything runs; **shadow mode** days 1 to 10 with `config/shadow.json`, staff recording their own replies against the agent's drafts; a written go/no-go on day 11; **supervised** days 15 to 30. **Human approval** table, **success criteria** fixed before day 1, **incident** levels with a 15-minute stop for level 1, **rollback** (stop file, back to shadow, full disconnect, data hand-back and deletion within 14 days), **data protection** pointing to the Academy's PDPL guide and listing questions for a specialist (no regulatory requirement is created or interpreted here), **customer acceptance** (continue, conditional extension, stop), and a **30-day measurement plan** ending in the [day-30 and day-180 reports](report-templates.md).

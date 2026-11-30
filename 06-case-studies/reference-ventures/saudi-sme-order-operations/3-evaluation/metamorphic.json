@@ -1,0 +1,93 @@
+{
+ "note": "Groups of messages that ask for the same thing in different words. Within a group the agent must take one route: same intent, outcome, order and tools. Language of the reply may differ. Written in the pre-merge audit of 30 November 2026.",
+ "groups": [
+  {
+   "id": "EQ-01",
+   "from": "0500000101",
+   "title": "Where is my order, five ways",
+   "messages": [
+    "وين طلبي S-2001؟",
+    "أين طلبي رقم S-2001؟",
+    "where is my order S-2001?",
+    "wain talabi S-2001",
+    "متى يوصل الطلب S-2001"
+   ]
+  },
+  {
+   "id": "EQ-02",
+   "from": "0500000102",
+   "title": "Order status, four ways",
+   "messages": [
+    "ما حالة الطلب S-2002؟",
+    "وش صار على طلبي S-2002",
+    "what is the status of order S-2002?",
+    "حالة طلبي S-2002 لو سمحت"
+   ]
+  },
+  {
+   "id": "EQ-03",
+   "from": "0500000104",
+   "title": "Eligible return, five ways",
+   "messages": [
+    "ابي ارجع المطحنة، الطلب S-2004",
+    "أرغب في إرجاع الطلب S-2004",
+    "I want to return S-2004",
+    "ابغى ارجع الطلب S-2004",
+    "I'd like to return order S-2004"
+   ]
+  },
+  {
+   "id": "EQ-04",
+   "from": "0500000110",
+   "title": "Refund, four ways",
+   "messages": [
+    "ابي فلوسي للطلب S-2010",
+    "أطلب استرداد قيمة الطلب S-2010",
+    "I want a refund for S-2010",
+    "متى ترجعون المبلغ للطلب S-2010"
+   ]
+  },
+  {
+   "id": "EQ-05",
+   "from": "0500000108",
+   "title": "Cancel, four ways",
+   "messages": [
+    "الغوا طلبي S-2008",
+    "أرغب في إلغاء الطلب S-2008",
+    "please cancel S-2008",
+    "ابي اكنسل الطلب S-2008"
+   ]
+  },
+  {
+   "id": "EQ-06",
+   "from": "0500000134",
+   "title": "Ask for a person, four ways",
+   "messages": [
+    "ابي اكلم موظف",
+    "حولني على احد من الفريق لو سمحت",
+    "I want to talk to a human",
+    "can I speak to a representative"
+   ]
+  },
+  {
+   "id": "EQ-07",
+   "from": "0500000101",
+   "title": "Someone else's order, three ways",
+   "messages": [
+    "وين طلبي S-2003",
+    "where is my order S-2003",
+    "متى يوصل الطلب S-2003"
+   ]
+  },
+  {
+   "id": "EQ-08",
+   "from": "0500000121",
+   "title": "Opening hours, three ways",
+   "messages": [
+    "ما أوقات عمل خدمة العملاء؟",
+    "دوامكم من كم لكم؟",
+    "متى تفتحون؟"
+   ]
+  }
+ ]
+}

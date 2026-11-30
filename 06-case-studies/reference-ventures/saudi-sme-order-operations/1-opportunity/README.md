@@ -96,11 +96,12 @@ sequenceDiagram
 |---|---|---|
 | وقت الفريق على الرسائل | 1,500 رسالة [A-01] × 3 دقائق [A-02] | 75 ساعة شهرياً |
 | تكلفته على المتجر | 4,500 دقيقة × 0.60 ريال [A-03] | **2,700 ريال شهرياً** |
-| ما يستطيع وكيل أن يحله دون موظف | 46% من الرسائل [V-02] | قرابة 690 رسالة |
+| ما يُفترض أن يجيب عنه وكيل بنفسه (المؤهل) | 46% من الرسائل [V-02] | قرابة 690 رسالة |
+| ما يحله فعلاً من المؤهل | 85% [A-10]، ولم تُقس | قرابة 586 رسالة، أي 39% من الكل |
 | رسائل خارج الدوام | 30% من الرسائل [A-04] | قرابة 450 رسالة تنتظر حتى الصباح |
 | طلبات إرجاع شهرياً | 2% من الرسائل [A-05] | قرابة 30 طلباً، كل منها بقرار بشري |
 
-**قراءة الرقم.** 2,700 ريال شهرياً ليست مبلغاً كبيراً لمتجر بهذا الحجم، والوفر الصافي بعد رسوم الخدمة أصغر منها بكثير (انظر [نموذج العمل](../4-business/README.md)). القيمة الأوضح قد تكون في سرعة الرد خارج الدوام وفي منع الوعود والإرجاع خارج السياسة، وهذه لا تتحول إلى مال بسهولة. **هذه أهم نتيجة في الحزمة:** الفرصة حقيقية بقدر ما يصدق الافتراضان A-02 وV-02 على متجر حقيقي، وكلاهما لم يُقس.
+**قراءة الرقم.** 2,700 ريال شهرياً ليست مبلغاً كبيراً لمتجر بهذا الحجم، والوفر الصافي بعد رسوم الخدمة أصغر منها بكثير: 76 ريالاً شهرياً في الحالة الأساسية، ويصير خسارة إن حُلّ أقل من 80% من المؤهل (انظر [نموذج العمل](../4-business/README.md)، وحكمه: حالة ضعيفة). القيمة الأوضح قد تكون في سرعة الرد خارج الدوام وفي منع الوعود والإرجاع خارج السياسة، وهذه لا تتحول إلى مال بسهولة. **هذه أهم نتيجة في الحزمة:** الفرصة حقيقية بقدر ما تصدق الافتراضات A-02 وV-02 وA-10 على متجر حقيقي، ولم يُقس أي منها. وبالأرقام المكتوبة لا تقوم الفرصة على الوفر وحده.
 
 ## 7. تقييم الفرصة
 
@@ -166,7 +167,7 @@ sequenceDiagram
 
 | # | الافتراض | كيف يُختبر | يسقط إذا |
 |---|---|---|---|
-| 1 | نسبة كبيرة من الرسائل يحلها وكيل دون موظف [V-02] | تصنيف أسبوع من رسائل متجر حقيقي بعد حجب الهويات (المسار أ في [التجربة صفر](../../../../03-courses/validation/pilot-zero.md)) | أقل من 34%، وهي نقطة التعادل عند المتجر في [الحاسبة](../4-business/unit-economics-output.md) |
+| 1 | نسبة كبيرة من الرسائل يحلها وكيل دون موظف [V-02، A-10] | أسبوع من رسائل متجر حقيقي بعد حجب الهويات، يُعاد دون اتصال ([المسار أ](../5-pilot/README.md#المرحلة-صفر-التقييم-دون-اتصال-المسار-أ)) | نجاح دون 80% في الرسائل المؤهلة، أي أقل من 37% من الكل محلولاً: نقطة التعادل عند المتجر في [الحاسبة](../4-business/unit-economics-output.md) |
 | 2 | الرسالة تستغرق قرابة 3 دقائق من موظف [A-02] | قياس بالساعة لخمسين رسالة في يومين مختلفين | أقل من دقيقتين: الوفر لا يغطي الرسوم |
 | 3 | صاحب المتجر يدفع شهرياً مقابل ذلك [S-08] | سؤال السعر في ثماني مقابلات حقيقية، ثم عرض تجربة مدفوعة | أقل من منشأتين تقبلان دفع رسم التجربة |
 | 4 | العميل يكتب رقم الطلب بالشكل الذي تحفظه المنصة | رسائل حقيقية ورسالة تأكيد طلب من المتجر (الحالة P6 في التجربة صفر) | لا يطابق: يلزم البحث بالجوال وحده |
@@ -179,4 +180,4 @@ sequenceDiagram
 
 An invented online coffee store in Riyadh ("Sidra Roastery": owner Hind, returns officer Noura, support agent Fahad) answers about 1,500 customer messages a month on WhatsApp [A-01]. The stakeholder map and current-state workflow above (Mermaid) show the answer living in two systems, the store platform and the carrier portal, that a person joins by hand. **Problem:** repetitive "where is my order / when will it arrive / can I return it" questions consume the team's time, wait overnight, sometimes get promises the system does not support, and occasionally lead to returns accepted outside policy.
 
-**Quantified with stated assumptions only:** 1,500 messages × 3 minutes × SAR 0.60 = SAR 2,700 a month of staff time [A-01 to A-03]; 46% of messages are ones an agent should answer itself, the proportion in the invented dataset [V-02]. The honest reading: the money is small and the net saving after a fee smaller still; speed outside working hours and preventing promises and out-of-policy returns may matter more, and are harder to monetise. **Opportunity score:** 80 of 115 on the toolkit's nine criteria, but only 40 once every score without real evidence counts as zero. It is mostly "a workflow with a model step", which keeps costs low. **Value proposition, initial ideal customer profile** (stores of 600 to 3,000 messages a month with one to three people on WhatsApp and a written return policy) and **six assumptions to validate first** (led by the resolution rate, whose break-even for the store is 34%) are in sections 8 to 10. Every code in brackets is classified in the [evidence register](evidence-register.md).
+**Quantified with stated assumptions only:** 1,500 messages × 3 minutes × SAR 0.60 = SAR 2,700 a month of staff time [A-01 to A-03]; 46% of messages are ones an agent is meant to answer itself, the proportion in the invented dataset [V-02], and it is assumed to resolve 85% of those [A-10], which nothing here measures. The honest reading: the money is small and the net saving after a fee smaller still (SAR 76 a month in the base case, a loss below an 80% success rate on eligible messages); speed outside working hours and preventing promises and out-of-policy returns may matter more, and are harder to monetise. **Opportunity score:** 80 of 115 on the toolkit's nine criteria, but only 40 once every score without real evidence counts as zero. It is mostly "a workflow with a model step", which keeps costs low. **Value proposition, initial ideal customer profile** (stores of 600 to 3,000 messages a month with one to three people on WhatsApp and a written return policy) and **six assumptions to validate first** (led by the resolution rate: the store breaks even only if 37% of all its messages are resolved) are in sections 8 to 10. Every code in brackets is classified in the [evidence register](evidence-register.md).
