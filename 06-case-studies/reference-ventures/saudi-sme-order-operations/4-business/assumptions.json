@@ -1,0 +1,270 @@
+{
+ "note": "Editable assumptions for the reference venture's unit economics. Every value is an illustrative assumption, a pricing hypothesis, or comes from the invented store dataset; none is a market statistic or a measured result. Change a value here, or pass --set group.key=value, and re-run unit_economics.py. Money in SAR, per month unless the unit says otherwise. Revised in the pre-merge audit of 30 November 2026: the single 'resolution_rate' (0.46) became eligible_share x success_on_eligible, and a cost for failed attempts was added, which lowers the base case.",
+ "currency": "SAR",
+ "customer": {
+  "monthly_inquiries": {
+   "value": 1500,
+   "unit": "messages per month",
+   "basis": "illustrative assumption",
+   "note": "Same volume as the invented store in the Course 3 worked example"
+  },
+  "staff_minutes_per_inquiry": {
+   "value": 3,
+   "unit": "minutes",
+   "basis": "illustrative assumption",
+   "note": "Course 3 worked example; a real store measures it while shadowing the workflow (Module 1.4)"
+  },
+  "staff_minute_cost": {
+   "value": 0.6,
+   "unit": "SAR per minute",
+   "basis": "illustrative assumption",
+   "note": "About SAR 36 an hour of loaded staff cost; replace with the store's own figure, not a wage statistic"
+  },
+  "return_requests_share": {
+   "value": 0.02,
+   "unit": "share of inquiries",
+   "basis": "illustrative assumption",
+   "note": "Messages that end in a return request the store's staff approve"
+  },
+  "approval_minutes": {
+   "value": 1,
+   "unit": "minutes per approval",
+   "basis": "illustrative assumption"
+  },
+  "own_setup_hours": {
+   "value": 8,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "The store owner's and staff's time during onboarding"
+  },
+  "staff_hour_cost": {
+   "value": 36,
+   "unit": "SAR per hour",
+   "basis": "illustrative assumption",
+   "note": "Consistent with staff_minute_cost"
+  },
+  "handover_time_ratio": {
+   "value": 1.0,
+   "unit": "ratio to staff_minutes_per_inquiry",
+   "basis": "illustrative assumption",
+   "note": "Staff time on a message the agent hands over, relative to today's time per message. 1.0 = the same: the summary may save a little, the delay may cost a little; neither is measured"
+  }
+ },
+ "agent": {
+  "eligible_share": {
+   "value": 0.46,
+   "unit": "share of all inquiries",
+   "basis": "invented store dataset",
+   "note": "39 of the 85 messages in 05-agentic-ai-lab/datasets/ecommerce-store are ones the agent is meant to answer itself; the rest go to staff by design. A real store's share is measured in Route A of the pilot"
+  },
+  "success_on_eligible": {
+   "value": 0.85,
+   "unit": "share of eligible inquiries",
+   "basis": "illustrative assumption",
+   "note": "Share of the eligible messages the agent actually resolves with a reply staff would accept. 0.85 is the default success rate of the toolkit calculator, not a measurement; the simulated evaluation here does not measure it"
+  },
+  "failed_extra_staff_minutes": {
+   "value": 1,
+   "unit": "minutes",
+   "basis": "illustrative assumption",
+   "note": "Extra staff time when the agent tried an eligible message and did not resolve it: the customer repeats, staff read the thread"
+  },
+  "model_calls_per_message": {
+   "value": 1,
+   "unit": "calls",
+   "basis": "illustrative assumption",
+   "note": "The understanding step only; replies are written from templates and tool results. 0 with the rule-based default"
+  },
+  "input_tokens_per_call": {
+   "value": 900,
+   "unit": "tokens",
+   "basis": "illustrative assumption"
+  },
+  "output_tokens_per_call": {
+   "value": 120,
+   "unit": "tokens",
+   "basis": "illustrative assumption"
+  },
+  "price_per_million_input_tokens": {
+   "value": 11,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "Same placeholder as the toolkit calculator (04-entrepreneur-toolkit/06-unit-economics.md); use your provider's current price list"
+  },
+  "price_per_million_output_tokens": {
+   "value": 45,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "Placeholder, as above"
+  },
+  "infrastructure_per_message": {
+   "value": 0.02,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "API calls, logging and storage per message. Channel (WhatsApp) fees are the store's and are passed through, not included"
+  },
+  "quality_review_share": {
+   "value": 0.05,
+   "unit": "share of messages",
+   "basis": "illustrative assumption",
+   "note": "Messages the venture's own team samples for quality"
+  },
+  "quality_review_minutes": {
+   "value": 1,
+   "unit": "minutes",
+   "basis": "illustrative assumption"
+  },
+  "venture_minute_cost": {
+   "value": 2.5,
+   "unit": "SAR per minute",
+   "basis": "illustrative assumption",
+   "note": "SAR 150 an hour for the venture's own time"
+  }
+ },
+ "venture": {
+  "hosting_per_customer": {
+   "value": 100,
+   "unit": "SAR per month",
+   "basis": "illustrative assumption",
+   "note": "One isolated deployment per store"
+  },
+  "support_hours_per_customer": {
+   "value": 1.0,
+   "unit": "hours per month",
+   "basis": "illustrative assumption",
+   "note": "Monitoring, incident follow-up, the monthly report"
+  },
+  "maintenance_hours_per_customer": {
+   "value": 0.5,
+   "unit": "hours per month",
+   "basis": "illustrative assumption",
+   "note": "Updating approved content, policy and understanding rules as the store changes"
+  },
+  "venture_hour_cost": {
+   "value": 150,
+   "unit": "SAR per hour",
+   "basis": "illustrative assumption"
+  },
+  "onboarding_hours": {
+   "value": 24,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "Integration, approved-content set-up, shadow period"
+  },
+  "sales_hours_per_customer_won": {
+   "value": 20,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "Includes the prospects who said no"
+  },
+  "marketing_per_customer_won": {
+   "value": 500,
+   "unit": "SAR, one-off",
+   "basis": "illustrative assumption"
+  },
+  "fixed_costs_per_month": {
+   "value": 20000,
+   "unit": "SAR per month",
+   "basis": "illustrative assumption",
+   "note": "Founders' minimum pay, tools, legal and accounting; not a quote"
+  },
+  "monthly_churn": {
+   "value": 0.03,
+   "unit": "share of customers per month",
+   "basis": "illustrative assumption",
+   "note": "No evidence yet; the pilot's day-180 follow-up is the first real data point"
+  }
+ },
+ "pricing": {
+  "monthly_fee": {
+   "value": 900,
+   "unit": "SAR per month",
+   "basis": "pricing hypothesis",
+   "note": "To be tested with the price question in Gate 1 interviews; below the Course 3 example's SAR 1,500 because resolution is lower here"
+  },
+  "setup_fee": {
+   "value": 1500,
+   "unit": "SAR, one-off",
+   "basis": "pricing hypothesis",
+   "note": "Credited against the first month if the store continues after the pilot"
+  },
+  "pilot_fee": {
+   "value": 1800,
+   "unit": "SAR for the pilot",
+   "basis": "pricing hypothesis",
+   "note": "Same as the Course 3 worked example; covers the pilot's running cost"
+  }
+ },
+ "scenarios": [
+  {
+   "name": "Conservative",
+   "set": {
+    "agent.eligible_share": 0.35,
+    "agent.success_on_eligible": 0.7,
+    "customer.staff_minutes_per_inquiry": 2,
+    "venture.support_hours_per_customer": 2.0
+   }
+  },
+  {
+   "name": "Base",
+   "set": {}
+  },
+  {
+   "name": "Optimistic",
+   "set": {
+    "agent.eligible_share": 0.6,
+    "agent.success_on_eligible": 0.95,
+    "customer.staff_minutes_per_inquiry": 4,
+    "venture.support_hours_per_customer": 0.5
+   }
+  },
+  {
+   "name": "Ceiling: every eligible message resolved",
+   "set": {
+    "agent.success_on_eligible": 1.0
+   }
+  },
+  {
+   "name": "Higher price (SAR 1,200)",
+   "set": {
+    "pricing.monthly_fee": 1200
+   }
+  },
+  {
+   "name": "Larger store (3,000 messages, SAR 1,500)",
+   "set": {
+    "customer.monthly_inquiries": 3000,
+    "pricing.monthly_fee": 1500
+   }
+  }
+ ],
+ "sensitivity": {
+  "note": "One assumption at a time, low and high, everything else at base.",
+  "ranges": {
+   "agent.eligible_share": [
+    0.3,
+    0.6
+   ],
+   "agent.success_on_eligible": [
+    0.7,
+    0.95
+   ],
+   "customer.staff_minutes_per_inquiry": [
+    2,
+    4
+   ],
+   "customer.staff_minute_cost": [
+    0.4,
+    0.9
+   ],
+   "customer.monthly_inquiries": [
+    800,
+    3000
+   ],
+   "pricing.monthly_fee": [
+    600,
+    1200
+   ]
+  }
+ }
+}

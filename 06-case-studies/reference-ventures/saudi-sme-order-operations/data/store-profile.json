@@ -1,0 +1,12 @@
+{
+ "note": "Invented store profile used in the agent's replies. A real store writes its own; the owner approves every sentence a customer can receive. Support hours here must match the approved 'hours' answer in the store dataset (a test checks it).",
+ "name_ar": "محمصة سدرة",
+ "name_en": "Sidra Roastery",
+ "support_hours_ar": "السبت إلى الخميس، 9 صباحاً إلى 9 مساءً",
+ "support_hours_en": "Saturday to Thursday, 9 a.m. to 9 p.m.",
+ "order_ref_example": "S-1234",
+ "order_ref_shape_ar": "حرف S ثم أربعة أرقام",
+ "order_ref_shape_en": "the letter S and four digits",
+ "return_review_ar": "يوم عمل",
+ "return_review_en": "one working day"
+}

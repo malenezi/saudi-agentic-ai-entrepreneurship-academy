@@ -1,0 +1,21 @@
+{
+ "name": "reference-default",
+ "note": "Default configuration of the reference venture. Paths are relative to the venture folder. No secret belongs in this file: tokens and model keys come from environment variables.",
+ "mode": "supervised",
+ "clock": "2026-11-23T10:00:00+03:00",
+ "store_dataset": "../../../05-agentic-ai-lab/datasets/ecommerce-store",
+ "venture_data": "data",
+ "understanding": "rules",
+ "tool_retries": 1,
+ "max_message_chars": 1000,
+ "max_failed_lookups": 2,
+ "max_unclear_turns": 1,
+ "repeat_escalation_after": 3,
+ "approval_expiry_hours": 48,
+ "approvers": {
+  "noura": {"role": "returns_officer", "may_approve": ["create_return_request"]},
+  "fahad": {"role": "support_agent", "may_approve": []}
+ },
+ "audit": {"store_message_text": "redacted"},
+ "faults": {}
+}

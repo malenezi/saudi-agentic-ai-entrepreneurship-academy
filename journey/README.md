@@ -44,6 +44,8 @@
 
 يبدأ أول فوج بقطاع واحد: **عمليات الطلبات وخدمة العملاء في المتاجر الإلكترونية.** فيه أنضج ما في المستودع: الوكيل المرجعي للطلبات، والقالب 1 لخدمة العملاء، و[وضع الظل](../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md)، و[المتجر المختلق](../05-agentic-ai-lab/datasets/ecommerce-store/README.md)، و[ورقة شروط التجربة المدفوعة](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md)، و[وصفة الربط بقناة المتجر ومنصته](../05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md) من وثائق المزوّدين، ولم تُشغَّل بعد. القطاعات المنظَّمة (الصحة، والمالية، والمشتريات الحكومية) خارج الفوج الأول.
 
+والقطاع نفسه مطبّق من أوله إلى آخره على متجر مختلق في [المشروع المرجعي](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md): الفرصة، والوكيل وتقييمه، ونموذج العمل، ومخطط التجربة، و[مشروع ختامي](../06-case-studies/reference-ventures/saudi-sme-order-operations/6-capstone/README.md) تقابل محطاته الأربع مراحل هذه الرحلة وبواباتها.
+
 ## الوكلاء معك من الأسبوع الأول
 
 خمسة من [وكلاء المؤسس](../02-saudi-market-knowledge-framework/founder-agents/README.md) يصوغون مسودة كل مُخرج، وأنت تتحقق وتوقّع:

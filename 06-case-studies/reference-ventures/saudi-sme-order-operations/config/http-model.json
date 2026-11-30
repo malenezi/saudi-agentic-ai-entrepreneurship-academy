@@ -1,0 +1,31 @@
+{
+ "name": "reference-http-model",
+ "note": "Optional: the understanding step is a chat-completions endpoint (local Ollama or a hosted service). Set SAAEA_MODEL_BASE_URL and SAAEA_MODEL_NAME, and SAAEA_MODEL_API_KEY if the endpoint needs one. Code still extracts order references, checks ownership, enforces permissions and writes every reply from tool results.",
+ "mode": "supervised",
+ "clock": "2026-11-23T10:00:00+03:00",
+ "store_dataset": "../../../05-agentic-ai-lab/datasets/ecommerce-store",
+ "venture_data": "data",
+ "understanding": "http",
+ "tool_retries": 1,
+ "max_message_chars": 1000,
+ "max_failed_lookups": 2,
+ "max_unclear_turns": 1,
+ "repeat_escalation_after": 3,
+ "approval_expiry_hours": 48,
+ "approvers": {
+  "noura": {
+   "role": "returns_officer",
+   "may_approve": [
+    "create_return_request"
+   ]
+  },
+  "fahad": {
+   "role": "support_agent",
+   "may_approve": []
+  }
+ },
+ "audit": {
+  "store_message_text": "redacted"
+ },
+ "faults": {}
+}

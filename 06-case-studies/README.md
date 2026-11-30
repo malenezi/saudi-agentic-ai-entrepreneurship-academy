@@ -19,8 +19,9 @@
 | **حالات تشغيل** | منشأة شغّلت وكيلاً: ما المشكلة، وما الذي يفعله الوكيل، وما الذي نُشر من نتائج؟ | [`saudi/`](saudi/) و[`global/`](global/) | 8 سعودية، 7 عالمية |
 | **شركات تبني الوكلاء** ومسارات شركات | كيف تُبنى شركة حول الوكلاء وتُموَّل، وأين يُراهن المال؟ | [`ventures/`](ventures/README.md) | 22 |
 | **سيناريوهات توضيحية** | تمرين على منشأة متخيَّلة بأرقام افتراضية | [صفحة السيناريوهات](illustrative-scenarios.md) | 6 |
+| **مشروع مرجعي** | كيف يبدو مشروع كامل من المشكلة إلى التجربة المضبوطة، بشيفرة تعمل؟ | [`reference-ventures/`](reference-ventures/saudi-sme-order-operations/README.md) | 1 |
 
-النوع الأول دليل على ما يفعله الوكلاء، بقدر ما يسمح به مستوى الدليل. والثاني ليس دليلاً على عائد الوكلاء: إعلانات تمويل وشراكة. والثالث ليس دليلاً على شيء.
+النوع الأول دليل على ما يفعله الوكلاء، بقدر ما يسمح به مستوى الدليل. والثاني ليس دليلاً على عائد الوكلاء: إعلانات تمويل وشراكة. والثالث ليس دليلاً على شيء. والرابع مشروع مختلق كامل يُتعلَّم منه البناء والتحقق والبيع، ويُستخدم مشروعاً ختامياً للفوج الأول؛ شيفرته مختبرة، وأعماله وأرقامه مختلقة.
 
 ## مستويات الدليل
 
@@ -87,6 +88,7 @@
 
 ## مواد أخرى
 
+- [المشروع المرجعي: وكيل عمليات الطلبات لمنشأة سعودية صغيرة](reference-ventures/saudi-sme-order-operations/README.md): متجر مختلق من المشكلة إلى التجربة المضبوطة، بالمكوّنات السبعة (الفرصة، والمعمارية، والوكيل، والتقييم، ونموذج العمل، والتجربة، والمشروع الختامي). أُضيف في 30 نوفمبر 2026 تحت بند «ما يحتاجه أول فوج» في تجميد المحتوى.
 - [سيناريوهات توضيحية](illustrative-scenarios.md): ستة سيناريوهات، اثنان منها مشتقان من حالة Tamimi، والسادس وكيل اعتراض على عملية بطاقة في بنك متخيَّل.
 - [ورقة عمل المتعلم](worksheets/learner-worksheet.md): من تشخيص المشكلة إلى أطروحة الفرصة، مرتبطة بنواتج التعلم الخمسة.
 - [ما لم يُعتمد ولماذا](not-adopted.md): ادعاءات وردت في المسودات ولم تثبت. اقرأها قبل أن تقترح حالة جديدة.
@@ -110,6 +112,8 @@
 ## In English
 
 Three kinds of page. **Operating cases** (fifteen: eight Saudi, seven international) summarise, from public sources, an organisation that put an agent to work; each carries an evidence level: **A** figures published by the company itself, **B** figures published by its vendor, **C** announcement without measurable results. **No case here has been independently verified.** **[Venture pages](ventures/README.md)** (twenty-two) are sourced accounts of companies: ten Saudi companies building for agents, five international ones, and seven on how technology companies in this market were built, funded and exited; they show where money is being bet and are not evidence about agents. **[Illustrative scenarios](illustrative-scenarios.md)** (six) are invented and must not be cited as market evidence.
+
+A fourth kind, added on 30 November 2026: a **[reference venture](reference-ventures/saudi-sme-order-operations/README.md)**, one invented online store taken from problem to controlled pilot with runnable, tested code, used as the first cohort's capstone. Its business and numbers are invented.
 
 The index above is in three parts: the cases by place with what the agent does, the venture pages by group, and a table that picks cases by the topic and course module being taught. Claims from drafts that could not be confirmed are listed in [not-adopted.md](not-adopted.md). Every figure is registered in [SOURCES.md](../SOURCES.md).
 

@@ -1,0 +1,22 @@
+{
+ "note": "English versions of the invented store's approved answers (05-agentic-ai-lab/datasets/ecommerce-store/store.json), drafted for the reference venture. In a real store the owner approves every answer before an agent may send it.",
+ "approved_on": "2026-11-15",
+ "knowledge": {
+  "hours": "Customer service is open Saturday to Thursday, 9 a.m. to 9 p.m. The online store takes orders at any time.",
+  "delivery": "Delivery within Riyadh takes one to two working days; to other cities in the Kingdom, three to five working days.",
+  "payment": "We accept mada and credit cards. Cash on delivery is available within Riyadh only.",
+  "grinding": "We grind coffee to order at no charge: choose the grind on the product page before checkout, or leave it as whole beans.",
+  "pickup": "We sell online only. There is no branch and no pickup point.",
+  "returns": "Return requests follow the store's published policy, and our team reviews every request."
+ },
+ "status_text": {
+  "processing": "Being prepared",
+  "awaiting_confirmation": "Waiting for you to confirm the order (cash on delivery)",
+  "shipped": "Shipped and on its way",
+  "out_for_delivery": "Out for delivery today",
+  "delivered": "Delivered",
+  "delayed": "Running late; our team is following it up with the carrier",
+  "cancelled": "Cancelled",
+  "returned": "Returned to the store"
+ }
+}

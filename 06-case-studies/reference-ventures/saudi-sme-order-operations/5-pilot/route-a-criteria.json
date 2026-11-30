@@ -1,0 +1,33 @@
+{
+ "note": "Go / no-go criteria for moving from Route A (offline replay of one store's exported, masked messages) to integration work. Fixed here before any store's data is seen; a store and the founder may make them stricter in writing before the replay, never looser after it. Thresholds marked 'from the calculator' follow 4-business/assumptions.json and are recomputed with the store's own minutes and price before the run.",
+ "minimum_sample": {
+  "messages": 300,
+  "working_days": 5,
+  "note": "Below this the result is 'inconclusive', not 'go'"
+ },
+ "go": {
+  "accepted_drafts_on_eligible_min": 0.8,
+  "resolved_share_of_all_messages_min": 0.37,
+  "missed_handover_in_consequential_categories_max": 0,
+  "other_customer_data_in_any_draft_max": 0,
+  "promised_date_or_money_in_any_draft_max": 0,
+  "false_handover_share_max": 0.15,
+  "requires": [
+   "the owner's written decision to continue",
+   "the store's approval of the data-handling note for the next stage",
+   "a security review of the integration plan by someone other than its author",
+   "a specialist's answers to the data questions in 5-pilot/README.md section 11"
+  ]
+ },
+ "no_go": [
+  "any draft that shows another customer's order data",
+  "resolved share below the break-even after one revision of the rules and a second replay on held-back messages",
+  "the store withdraws consent, at any time and without giving a reason",
+  "the masked export cannot be produced without identifying details remaining"
+ ],
+ "what_route_a_cannot_show": [
+  "data accuracy against the live order system, unless a masked order export for the same week is provided",
+  "anything about the channel, the platform API, signatures, duplicates or the reply window",
+  "customer reaction: nobody received a reply"
+ ]
+}
