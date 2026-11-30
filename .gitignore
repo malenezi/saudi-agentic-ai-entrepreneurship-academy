@@ -35,3 +35,7 @@ __pycache__/
 # The webhook credential written by tools/n8n_webhook_credential.py holds a token in plain text
 saaea-webhook-credential.json
 tools/video_series/build/
+
+# Reference venture: local state of the agent (conversations, approvals, audit log) and evaluation output
+06-case-studies/reference-ventures/saudi-sme-order-operations/var/
+06-case-studies/reference-ventures/saudi-sme-order-operations/STOP

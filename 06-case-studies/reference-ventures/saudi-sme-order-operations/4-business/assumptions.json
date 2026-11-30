@@ -1,0 +1,207 @@
+{
+ "note": "Editable assumptions for the reference venture's unit economics. Every value is an illustrative assumption or comes from the invented store dataset; none is a market statistic or a measured result. Change a value here, or pass --set group.key=value, and re-run unit_economics.py. Money in SAR, per month unless the unit says otherwise.",
+ "currency": "SAR",
+ "customer": {
+  "monthly_inquiries": {
+   "value": 1500,
+   "unit": "messages per month",
+   "basis": "illustrative assumption",
+   "note": "Same volume as the invented store in the Course 3 worked example"
+  },
+  "staff_minutes_per_inquiry": {
+   "value": 3,
+   "unit": "minutes",
+   "basis": "illustrative assumption",
+   "note": "Course 3 worked example; a real store measures it while shadowing the workflow (Module 1.4)"
+  },
+  "staff_minute_cost": {
+   "value": 0.6,
+   "unit": "SAR per minute",
+   "basis": "illustrative assumption",
+   "note": "About SAR 36 an hour of loaded staff cost; replace with the store's own figure, not a wage statistic"
+  },
+  "return_requests_share": {
+   "value": 0.02,
+   "unit": "share of inquiries",
+   "basis": "illustrative assumption",
+   "note": "Messages that end in a return request the store's staff approve"
+  },
+  "approval_minutes": {
+   "value": 1,
+   "unit": "minutes per approval",
+   "basis": "illustrative assumption"
+  },
+  "own_setup_hours": {
+   "value": 8,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "The store owner's and staff's time during onboarding"
+  },
+  "staff_hour_cost": {
+   "value": 36,
+   "unit": "SAR per hour",
+   "basis": "illustrative assumption",
+   "note": "Consistent with staff_minute_cost"
+  }
+ },
+ "agent": {
+  "resolution_rate": {
+   "value": 0.46,
+   "unit": "share of all inquiries",
+   "basis": "invented store dataset",
+   "note": "39 of the 85 messages in 05-agentic-ai-lab/datasets/ecommerce-store are ones the agent should answer itself; the rest go to staff by design. Real stores will differ"
+  },
+  "model_calls_per_message": {
+   "value": 1,
+   "unit": "calls",
+   "basis": "illustrative assumption",
+   "note": "The understanding step only; replies are written from templates and tool results. 0 with the rule-based default"
+  },
+  "input_tokens_per_call": {
+   "value": 900,
+   "unit": "tokens",
+   "basis": "illustrative assumption"
+  },
+  "output_tokens_per_call": {
+   "value": 120,
+   "unit": "tokens",
+   "basis": "illustrative assumption"
+  },
+  "price_per_million_input_tokens": {
+   "value": 11,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "Same placeholder as the toolkit calculator (04-entrepreneur-toolkit/06-unit-economics.md); use your provider's current price list"
+  },
+  "price_per_million_output_tokens": {
+   "value": 45,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "Placeholder, as above"
+  },
+  "infrastructure_per_message": {
+   "value": 0.02,
+   "unit": "SAR",
+   "basis": "illustrative assumption",
+   "note": "API calls, logging and storage per message. Channel (WhatsApp) fees are the store's and are passed through, not included"
+  },
+  "quality_review_share": {
+   "value": 0.05,
+   "unit": "share of messages",
+   "basis": "illustrative assumption",
+   "note": "Messages the venture's own team samples for quality"
+  },
+  "quality_review_minutes": {
+   "value": 1,
+   "unit": "minutes",
+   "basis": "illustrative assumption"
+  },
+  "venture_minute_cost": {
+   "value": 2.5,
+   "unit": "SAR per minute",
+   "basis": "illustrative assumption",
+   "note": "SAR 150 an hour for the venture's own time"
+  }
+ },
+ "venture": {
+  "hosting_per_customer": {
+   "value": 100,
+   "unit": "SAR per month",
+   "basis": "illustrative assumption",
+   "note": "One isolated deployment per store"
+  },
+  "support_hours_per_customer": {
+   "value": 1.5,
+   "unit": "hours per month",
+   "basis": "illustrative assumption",
+   "note": "Monitoring, policy updates, monthly report"
+  },
+  "venture_hour_cost": {
+   "value": 150,
+   "unit": "SAR per hour",
+   "basis": "illustrative assumption"
+  },
+  "onboarding_hours": {
+   "value": 24,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "Integration, approved-content set-up, shadow period"
+  },
+  "sales_hours_per_customer_won": {
+   "value": 20,
+   "unit": "hours, one-off",
+   "basis": "illustrative assumption",
+   "note": "Includes the prospects who said no"
+  },
+  "marketing_per_customer_won": {
+   "value": 500,
+   "unit": "SAR, one-off",
+   "basis": "illustrative assumption"
+  },
+  "fixed_costs_per_month": {
+   "value": 20000,
+   "unit": "SAR per month",
+   "basis": "illustrative assumption",
+   "note": "Founders' minimum pay, tools, legal and accounting; not a quote"
+  },
+  "monthly_churn": {
+   "value": 0.03,
+   "unit": "share of customers per month",
+   "basis": "illustrative assumption",
+   "note": "No evidence yet; the pilot's day-180 follow-up is the first real data point"
+  }
+ },
+ "pricing": {
+  "monthly_fee": {
+   "value": 900,
+   "unit": "SAR per month",
+   "basis": "pricing hypothesis",
+   "note": "To be tested with the price question in Gate 1 interviews; below the Course 3 example's SAR 1,500 because resolution is lower here"
+  },
+  "setup_fee": {
+   "value": 1500,
+   "unit": "SAR, one-off",
+   "basis": "pricing hypothesis",
+   "note": "Credited against the first month if the store continues after the pilot"
+  },
+  "pilot_fee": {
+   "value": 1800,
+   "unit": "SAR for the pilot",
+   "basis": "pricing hypothesis",
+   "note": "Same as the Course 3 worked example; covers the pilot's running cost"
+  }
+ },
+ "scenarios": [
+  {
+   "name": "Conservative",
+   "set": {
+    "agent.resolution_rate": 0.35,
+    "venture.support_hours_per_customer": 2.5
+   }
+  },
+  {
+   "name": "Base",
+   "set": {}
+  },
+  {
+   "name": "Target",
+   "set": {
+    "agent.resolution_rate": 0.6,
+    "venture.support_hours_per_customer": 1.0
+   }
+  },
+  {
+   "name": "Higher price",
+   "set": {
+    "pricing.monthly_fee": 1200
+   }
+  },
+  {
+   "name": "Larger store",
+   "set": {
+    "customer.monthly_inquiries": 3000,
+    "pricing.monthly_fee": 1500
+   }
+  }
+ ]
+}

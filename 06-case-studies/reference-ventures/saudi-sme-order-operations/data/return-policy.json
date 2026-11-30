@@ -1,0 +1,19 @@
+{
+ "note": "Invented return policy of the invented store, written for the reference venture. Not legal advice and not a statement of any Saudi requirement; a real store writes its own and has it reviewed.",
+ "version": "2026-11-15",
+ "approved_by": "صاحبة المتجر (شخصية مختلقة)",
+ "window_days": 7,
+ "window_starts": "delivered_on",
+ "returnable_categories": [
+  "أدوات"
+ ],
+ "non_returnable_categories": {
+  "بن": "food",
+  "قهوة سعودية": "food",
+  "تحضير": "food"
+ },
+ "agent_may": "record a return request for an eligible order; a person approves it",
+ "agent_may_not": "approve a return, promise a refund, quote a refund amount or date, or decide damaged or wrong-item claims",
+ "text_ar": "يمكن طلب استرجاع الأدوات خلال 7 أيام من التسليم إذا كانت غير مستخدمة وفي تغليفها الأصلي. البن والقهوة وأكياس التقطير لا تُسترجع لأنها منتجات غذائية، إلا إذا وصلت تالفة أو مختلفة عن الطلب، وحينها يراجعها الفريق. يراجع الفريق كل طلب استرجاع قبل قبوله.",
+ "text_en": "Equipment can be returned within 7 days of delivery if unused and in its original packaging. Coffee beans, ground coffee and drip bags cannot be returned because they are food, unless they arrive damaged or different from what you ordered; our team reviews those. Our team reviews every return request before accepting it."
+}

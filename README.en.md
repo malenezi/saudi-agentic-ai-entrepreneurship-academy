@@ -26,6 +26,7 @@ What the journey draws on in this repository:
 - **12 founder agents** you paste into any AI assistant
 - **14 bilingual templates and 4 calculators**
 - **8 labs** that run with no key and no cost
+- **[A complete reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md)** that ties it together: an invented store taken from problem to controlled pilot, with a bilingual agent whose permissions are enforced in code, tests, a calculator, a pilot blueprint and a four-milestone capstone. The business and its numbers are invented, and say so
 - **Honest status:** not yet piloted with a cohort, no legal review ([readiness](RELEASE-READINESS.md))
 
 **Try it in a minute** (Python 3.9 or newer, nothing to install):

@@ -18,6 +18,8 @@ Last reviewed: 17 November 2026
 | **3 أطلِق** | هل يدفعون؟ | [المقرر 3: الإطلاق والنموذج التجاري](../03-courses/03-launch/syllabus.md) | منتج أولي وتجربة مع عميل | [من الإطلاق إلى الجذب](https://github.com/malenezi/riyada/blob/main/workflows/03-launch-to-traction.ar.md) | مواقع ثنائية اللغة، تدقيق الاتجاه | [R4](../05-agentic-ai-lab/exercises/r4-financial-model.md)، [B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md)، [B4](../05-agentic-ai-lab/exercises/b4-rtl-audit.md) |
 | **4 احكُم وتوسّع** | هل ينمو بأمان؟ | [المقرر 4: التوسع والحوكمة](../03-courses/04-scale-and-govern/syllabus.md) | معمارية تشغيل وعرض استثماري | [من الخطة إلى التمويل](https://github.com/malenezi/riyada/blob/main/workflows/02-plan-to-funding.ar.md) | عروض HTML | [B3](../05-agentic-ai-lab/exercises/b3-pitch-deck.md) |
 
+والمراحل الأربع كلها مطبّقة على منشأة مختلقة في [المشروع المرجعي لعمليات الطلبات](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md)، ومحطات [مشروعه الختامي](../06-case-studies/reference-ventures/saudi-sme-order-operations/6-capstone/README.md) تقابل المقررات الأربعة؛ ينفع لكل المسارات أدناه مثالاً قبل التطبيق على منشأة حقيقية.
+
 في كل مرحلة، ما يخص المملكة (الأنظمة، الجهات، التمويل، القطاعات) يأتي من [إطار المعرفة بالسوق السعودي](../02-saudi-market-knowledge-framework/README.md).
 
 ## مسارات بحسب المتعلم
@@ -92,7 +94,7 @@ Last reviewed: 17 November 2026
 
 ## English summary
 
-One route across three repositories. The Academy sets what to learn and in what order; Riyada and Bayan are optional tools for doing the work.
+One route across three repositories. The Academy sets what to learn and in what order; Riyada and Bayan are optional tools for doing the work. All four stages are worked through on one invented business in the [order operations reference venture](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md), whose [capstone](../06-case-studies/reference-ventures/saudi-sme-order-operations/6-capstone/README.md) maps to the four courses.
 
 | Stage | Academy course | Riyada workflow | Bayan skills | Lab exercises |
 |---|---|---|---|---|

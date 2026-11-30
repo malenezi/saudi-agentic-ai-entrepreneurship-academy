@@ -24,6 +24,7 @@
 | مدرّس جامعي أو برنامج من 15 أسبوعاً | [حقيبة المدرّس](../01-academy/instructor-kit/README.md): المقررات الأربعة في ثلاثين جلسة، أو في فصلين |
 | مقيّم | [معيار الإتمام](assessment-standard.md) و[مصفوفة النواتج والتقييم](alignment.md) |
 | مختص يراجع المحتوى التنظيمي، أو جهة تجرّب فوجاً | [التحقق](validation/README.md): حزم المراجعة وبروتوكول التجربة |
+| تريد أن ترى المقررات الأربعة مطبّقة على مشروع واحد | [المشروع المرجعي لعمليات الطلبات](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) و[مشروعه الختامي](../06-case-studies/reference-ventures/saudi-sme-order-operations/6-capstone/README.md) بمحطاته الأربع |
 | تريد أن تعرف ما ينقص | [تقرير جاهزية الإصدار](../RELEASE-READINESS.md) |
 
 ## ما في كل مقرر
@@ -76,6 +77,7 @@ Four courses, 76 contact hours, two tracks (a low-code core track and a code dee
 | Design and evaluate an agent | [MVP blueprint](../04-entrepreneur-toolkit/07-ai-mvp-blueprint.md), [agent templates](../05-agentic-ai-lab/agent-templates/README.md), [evaluation template](../05-agentic-ai-lab/evaluation/eval-template.md) |
 | Price and launch | [Unit economics](../04-entrepreneur-toolkit/06-unit-economics.md), [pilot outline](../04-entrepreneur-toolkit/09-pilot-and-loi-outline.md) |
 | Know the rules | [Compliance checklist](../02-saudi-market-knowledge-framework/founder-compliance-checklist.md) |
+| See all four courses applied to one venture | The [order operations reference venture](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) and its [four-milestone capstone](../06-case-studies/reference-ventures/saudi-sme-order-operations/6-capstone/README.md) |
 
 ## Help improve them
 
