@@ -18,6 +18,8 @@ The academy is built iteratively, in the open. Each iteration ships something a 
 
 **Admitted under "what a first cohort needs" (2 December 2026):** the [Opportunity Exchange](opportunities/README.md), a registry format and its validator (`tools/check_opportunities.py`, 18 tests), with one invented example and an empty `records/` folder. It adds no lesson, deck, quiz, card or case page. It is a new place in the repository, so it was admitted on the owner's word, and it carries no version number until a real business has submitted a record.
 
+**Admitted under "what a first cohort needs" (2 December 2026):** the [Venture Challenge](challenge/README.md) documents, namely the public form of the first cohort on the same journey and gates, a [selection rubric](challenge/selection-rubric.md), an [application form](.github/ISSUE_TEMPLATE/challenge-application.md) and a [host agreement sheet](challenge/host-agreement-sheet.md) (the one-page agreement Gate 1 already asks for, for which no template existed). No lesson, deck, quiz, card or case page; no new gate; no version number. Applications are not open.
+
 Contributions of content are still welcome as issues; they are labelled `frozen-content` and taken up after the cohort reports. Corrections, reviews by specialists, a store willing to host a pilot, and builders for the cohort are wanted now.
 
 ## Iterations

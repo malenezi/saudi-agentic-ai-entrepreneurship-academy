@@ -4,6 +4,16 @@
 
 Content is frozen: see the [roadmap](ROADMAP.md#content-freeze-26-november-2026).
 
+### Venture Challenge: operating model, selection rubric, application form and host agreement sheet (2 December 2026)
+
+- **New: [`challenge/`](challenge/README.md).** The first cohort in public form, on the journey's existing gates (no second path, no new gate): sixteen steps, each placed on a journey week or gate. Steps 1 to 13 follow the framework supplied for the Challenge; **steps 14 to 16 (introductions to buyers and investors for Gate 3 passers only, the day-180 follow-up, a cohort report that includes everyone admitted) are a completion**, because the source text stopped at step 13, and are labelled as such.
+- **[Selection rubric](challenge/selection-rubric.md):** two eligibility conditions (nine hours a week; a named business that might host), five criteria weighted to a maximum of 18, admission at 9 or more up to twelve, scoring by two reviewers working alone and blind to names and employers, counts published with the cut-off. It scores access, time, record of finishing and willingness to stop on evidence, not certificates or the appeal of the idea. **Applied to no applicant;** the weights are the designer's.
+- **[Host agreement sheet](challenge/host-agreement-sheet.md):** Gate 1 requires a signed one-page host agreement and no template existed. It is a list of what to agree, filled and signed outside the repository, built on section 9 of the pilot zero protocol. **Not a contract and not reviewed by a lawyer.**
+- **[Application form](.github/ISSUE_TEMPLATE/challenge-application.md)** shows what will be asked, with a warning that applications are not open and a public issue must hold no names.
+- **`tests/test_challenge.py`: 8 tests** (the rubric adds up, the 16 steps are numbered once, the gate links resolve, the cohort size agrees with the ledger's target). Both READMEs and the journey page link the Challenge and say it is not open.
+- **Freeze:** admitted under "what a first cohort needs"; no lesson, deck, quiz, card or case page; no version number.
+- **Limits.** Nothing is open: no lead, reviewer, host business, mentor or applicant exists, no store is chosen for pilot zero, and no lawyer has reviewed the data agreement. 2027 dates are estimates. The rubric has no comparison cohort.
+
 ### Opportunity Exchange: a registry format and a validator (2 December 2026)
 
 - **New: [`opportunities/`](opportunities/README.md)**, a registry of operational problems from Saudi businesses in one record format. One JSON file per opportunity; sixteen content fields (industry and function, problem, current process, limitations, frequency, impact band, candidate application, integrations, data availability and sensitivity, oversight, security and regulatory notes, buyer, pilot scope, validation, classification) plus identity, consent and status history. **No server, accounts or payments.**
