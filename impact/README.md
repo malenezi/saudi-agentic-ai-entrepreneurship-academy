@@ -73,4 +73,5 @@
 | `customer_retained`, `second_customer`, `saving_measured` | Day-180 answers |
 | `venture_status` | `continuing`, `holding` or `stopped` |
 | `evidence_seen` | `yes`, or `claimed` |
+| `opportunity_id`, `opportunity_status`, `source` | The [Opportunity Exchange](../opportunities/README.md) record the participant worked on, its status at this checkpoint, and `exchange` or `own` (a problem the participant brought, entered as a record first) |
 | `notes` | One line, nothing identifying |

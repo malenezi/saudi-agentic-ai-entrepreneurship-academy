@@ -19,6 +19,8 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025). Fou
 
 **How the Academy is measured:** by the [impact ledger](impact/README.md): problems participants validated, agents running in real businesses, and paying customers. **Every number is zero today:** no cohort has started, and the first is planned after Eid al-Fitr 2027. Content is [frozen](ROADMAP.md#content-freeze-26-november-2026) until it has run.
 
+**Four components:** the Academy (knowledge, methods, labs); the [Opportunity Exchange](opportunities/README.md), a registry of real problems from Saudi businesses, each written in one format; the Agentic AI Venture Challenge, the first cohort, run on the same journey and gates; and the impact ledger. **The Exchange and the Challenge have not started in practice:** the registry is empty and enrolment is not open.
+
 What the journey draws on in this repository:
 
 - **4 courses, 28 lessons, 76 hours**, each lesson with a deck and a quiz, on a low-code track and a coding track
@@ -227,6 +229,7 @@ Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code o
 |---|---|
 | [`journey/`](journey/README.md) | **The main path:** the twelve-week venture journey, its four stages and three gates |
 | [`impact/`](impact/README.md) | The impact ledger: what participants achieved, with its evidence rules |
+| [`opportunities/`](opportunities/README.md) | The Opportunity Exchange: a registry of business problems and its validator. Empty today |
 | [`01-academy/`](01-academy/) | Vision and mission, learning framework, competency framework, learning pathways, instructor kit |
 | [`02-saudi-market-knowledge-framework/`](02-saudi-market-knowledge-framework/README.md) | The twelve domains, the regulatory register, the [official directory](02-saudi-market-knowledge-framework/official-directory.md), the compliance toolkit, founder agents |
 | [`03-courses/`](03-courses/README.md) | The four courses, their guides, the completion standard and the validation files |
