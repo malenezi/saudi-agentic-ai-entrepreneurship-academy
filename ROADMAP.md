@@ -16,6 +16,8 @@ The academy is built iteratively, in the open. Each iteration ships something a 
 
 **Admitted under "what a first cohort needs" (30 November 2026):** one [reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md), an invented online store taken from problem to controlled pilot, that serves as the first cohort's capstone in the first sector. It adds no lesson, deck, quiz, card or case page; it reuses the store dataset, the Course 2 reference agent, two toolkit calculators, the journey's gates and the pilot zero protocol, and carries no version number until it has been reviewed.
 
+**Admitted under "what a first cohort needs" (2 December 2026):** the [Opportunity Exchange](opportunities/README.md), a registry format and its validator (`tools/check_opportunities.py`, 18 tests), with one invented example and an empty `records/` folder. It adds no lesson, deck, quiz, card or case page. It is a new place in the repository, so it was admitted on the owner's word, and it carries no version number until a real business has submitted a record.
+
 Contributions of content are still welcome as issues; they are labelled `frozen-content` and taken up after the cohort reports. Corrections, reviews by specialists, a store willing to host a pilot, and builders for the cohort are wanted now.
 
 ## Iterations
