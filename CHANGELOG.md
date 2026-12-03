@@ -13,6 +13,10 @@
 - **Linked from** both landing pages, the static pages' top bar, both READMEs, START-HERE, the guides index, the resource directory and the sitemap.
 - **Limits.** One person chose the resources and set the scores. No founder has used the hub and no provider has confirmed its record. Most records were read in one language only.
 
+### ROADMAP: the diagnostic and the Resource Hub as one founder support loop (3 December 2026)
+
+- On the owner's direction, the [roadmap](ROADMAP.md#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together) makes the readiness diagnostic and the Resource Hub work together as part of the strategic positioning: the diagnostic identifies a founder's gaps, and the hub identifies the external resources and SAAEA tools that address them. The plan: one gap vocabulary (the diagnostic's 30 question IDs on every hub record), external resources in the report, a "for your gaps" view in the hub, aligned stages, and a coverage check in CI. It is the first item of Horizon 2 and is not built yet.
+
 ### Usage fields for the founder agents and the runnable templates (3 December 2026)
 
 - **[Founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own):** a table giving, for each of the twelve agents, what to bring, what you leave with, and a planning estimate of the first session, taken from each definition's own steps.
