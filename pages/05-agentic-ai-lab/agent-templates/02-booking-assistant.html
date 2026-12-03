@@ -1,0 +1,176 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 05-agentic-ai-lab/agent-templates/02-booking-assistant.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قالب 2: مساعد الحجوزات · Booking assistant · SAAEA</title>
+<meta name="description" content="For: clinics, salons, service centres, consultants, tour and experience providers · Difficulty: low to medium · Architecture: one agent with calendar tools">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="قالب 2: مساعد الحجوزات · Booking assistant">
+<meta property="og:description" content="For: clinics, salons, service centres, consultants, tour and experience providers · Difficulty: low to medium · Architecture: one agent with calendar tools">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "قالب 2: مساعد الحجوزات · Booking assistant", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "agent-templates", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/README.html"}, {"@type": "ListItem", "position": 4, "name": "قالب 2: مساعد الحجوزات · Booking assistant", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../index.html">الرئيسية</a>
+      <a href="../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../explore.html">استكشف الموارد</a>
+      <a href="../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../pages/05-agentic-ai-lab/README.html" aria-current="true">المختبر</a>
+      <a href="../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../library.html">المنهجيات</a>
+      <a href="../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/agent-templates/README.html" dir="ltr">agent-templates</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">02-booking-assistant.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/agent-templates/02-booking-assistant.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="قالب-2-مساعد-الحجوزات--booking-assistant" dir="auto">قالب 2: مساعد الحجوزات · Booking assistant</h1>
+<p dir="auto"><strong>For:</strong> clinics, salons, service centres, consultants, tour and experience providers · <strong>Difficulty:</strong> low to medium · <strong>Architecture:</strong> one agent with calendar tools</p>
+<p dir="auto"><strong>Runnable version:</strong> <a href="../../../05-agentic-ai-lab/agent-templates/workflows/02-booking-assistant.n8n.json"><code dir="ltr">workflows/02-booking-assistant.n8n.json</code></a>, an n8n workflow that enforces the oversight table below in code and runs with a simulated model. <a href="../../../pages/05-agentic-ai-lab/agent-templates/workflows/README.html">How to run it, and what is not tested</a>.</p>
+<h2 id="1-the-job" dir="auto">1. The job</h2>
+<p dir="auto">Book, reschedule and remind, so staff stop spending their day on the phone and fewer customers miss appointments.</p>
+<ul>
+<li dir="auto"><strong>Starts:</strong> a customer asks for an appointment, or a reminder is due.</li>
+<li dir="auto"><strong>Resolved:</strong> a confirmed booking exists in the calendar, or the request is handed to staff.</li>
+</ul>
+<h2 id="2-tools" dir="auto">2. Tools</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Tool</th>
+<th dir="auto">Purpose</th>
+<th dir="auto">Access</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Messaging channel</td>
+<td dir="auto">Conversation and reminders</td>
+<td dir="auto">Customers with an existing conversation or booking</td>
+</tr>
+<tr>
+<td dir="auto">Calendar: read availability</td>
+<td dir="auto">Offer real slots</td>
+<td dir="auto">Read</td>
+</tr>
+<tr>
+<td dir="auto">Calendar: create and move booking</td>
+<td dir="auto">Confirm after the customer agrees</td>
+<td dir="auto">Write, within business rules</td>
+</tr>
+<tr>
+<td dir="auto">Customer lookup</td>
+<td dir="auto">Find an existing booking by phone number</td>
+<td dir="auto">Read, own record only</td>
+</tr>
+<tr>
+<td dir="auto">Handover</td>
+<td dir="auto">Pass to staff</td>
+<td dir="auto">Write to the staff queue</td>
+</tr>
+</tbody></table></div>
+<h2 id="3-knowledge" dir="auto">3. Knowledge</h2>
+<p dir="auto">Services and durations, staff or resources per service, working hours including Ramadan and holiday hours, branch locations, preparation instructions, cancellation policy, prices from the approved list.</p>
+<h2 id="4-flow" dir="auto">4. Flow</h2>
+<ol>
+<li dir="auto">Disclose automated assistant.</li>
+<li dir="auto">Identify service, branch, preferred day and period. Resolve relative dates (&quot;بكرة&quot;, &quot;الخميس الجاي&quot;) against today&#39;s date and confirm the full date back, Gregorian and Hijri where customers use it.</li>
+<li dir="auto">Read real availability; offer up to three slots.</li>
+<li dir="auto">On explicit confirmation, create the booking; send a summary.</li>
+<li dir="auto">Reminder the day before with one-tap confirm or reschedule.</li>
+<li dir="auto">Reschedule: book the new slot first, then release the old one.</li>
+<li dir="auto">Anything else: hand over.</li>
+</ol>
+<h2 id="5-oversight" dir="auto">5. Oversight</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Action</th>
+<th dir="auto">Level</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Offer available slots</td>
+<td dir="auto">Autonomous</td>
+</tr>
+<tr>
+<td dir="auto">Create a booking after explicit customer confirmation</td>
+<td dir="auto">Autonomous</td>
+</tr>
+<tr>
+<td dir="auto">Reschedule within policy</td>
+<td dir="auto">Autonomous, staff notified</td>
+</tr>
+<tr>
+<td dir="auto">Cancel a booking</td>
+<td dir="auto">Notify; inside the late-cancellation window, Approve</td>
+</tr>
+<tr>
+<td dir="auto">Book outside working hours or over capacity</td>
+<td dir="auto">Forbidden (enforced by the calendar tool)</td>
+</tr>
+<tr>
+<td dir="auto">Waive a fee or deposit</td>
+<td dir="auto">Approve</td>
+</tr>
+<tr>
+<td dir="auto">Discuss symptoms, diagnosis or treatment (clinics)</td>
+<td dir="auto">Forbidden; hand over</td>
+</tr>
+</tbody></table></div>
+<h2 id="6-instruction-skeleton" dir="auto">6. Instruction skeleton</h2>
+<div dir="rtl">
+
+<pre data-rtl="" dir="rtl"><code class="language-text">أنت مساعد الحجوزات الآلي لـ(اسم المنشأة). تاريخ اليوم يصلك من النظام؛ لا تخمّنه.
+
+- عرّف بنفسك كمساعد آلي في أول رسالة.
+- اسأل عن: الخدمة، الفرع، اليوم، الفترة (صباحاً/عصراً/مساءً). سؤال واحد في كل رسالة.
+- حوّل التعبيرات النسبية (بكرة، بعد بكرة، الأسبوع الجاي) إلى تاريخ كامل وأعده للعميل ليؤكده.
+- اعرض فقط الأوقات التي تعيدها أداة التقويم. لا تقترح وقتاً من عندك.
+- لا تنشئ الحجز إلا بعد تأكيد صريح من العميل (نعم، تمام، أكّد).
+- بعد الحجز أرسل ملخصاً: الخدمة، التاريخ، الوقت، الفرع، وتعليمات التحضير إن وُجدت.
+- عند تغيير الموعد: احجز الموعد الجديد أولاً ثم ألغِ القديم.
+- (للعيادات) لا تناقش الأعراض أو التشخيص أو العلاج. قل إن الطبيب هو من يجيب، واعرض حجز موعد أو التحويل لموظف.
+- الإلغاء المتأخر والاستثناءات والرسوم: حوّلها لموظف.
+</code></pre>
+</div>
+
+<h2 id="7-test-cases-to-include" dir="auto">7. Test cases to include</h2>
+<p dir="auto">Relative dates in dialect; a request on a day the business is closed; a fully booked day; a customer who changes their mind mid-flow; rescheduling; double-booking attempt; a symptom question at a clinic; Ramadan hours; a request for &quot;any time after Isha&quot;; confirmation given ambiguously.</p>
+<h2 id="8-cost-drivers" dir="auto">8. Cost drivers</h2>
+<p dir="auto">Turns needed to settle a slot, reminder message fees, no-show rate (the main value lever).</p>
+<h2 id="9-data-notes" dir="auto">9. Data notes</h2>
+<p dir="auto">Appointment data at a clinic can reveal health information, which is sensitive. Keep the agent to administration, minimise what is stored in conversation history, and take legal advice before handling patient data. For minors, deal with the guardian.</p>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../assets/site/page.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+# Copyright 2026 Saudi Agentic AI Entrepreneurship Academy contributors
+# Licensed under the Apache License, Version 2.0
+"""Build a static HTML page for every Markdown file, so each lesson, framework page and guide has its own
+address that search engines can read without running JavaScript.
+
+    python3 tools/build_pages.py            write pages/<path>.html for every .md file
+    python3 tools/build_pages.py --check    exit 1 if any page is missing, stale or orphaned
+
+The Markdown is rendered by tools/render_markdown.js with the parser the reader uses (marked, vendored in
+assets/vendor), so a static page and read.html?p=<path> show the same thing. Needs Node 18 or newer;
+everything else is the standard library. The style is assets/site/page.css, the search box assets/site/page.js.
+read.html keeps working: it now sends a visitor to the static page.
+"""
+import html
+import json
+import pathlib
+import shutil
+import subprocess
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "pages"
+REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
+SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
+SKIP = {".git", ".github", "node_modules", "__pycache__", "pages"}
+
+# The top bar: (label, target). A target ending in .md opens its static page.
+NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("استكشف الموارد", "explore.html"),
+       ("إطار السوق السعودي", "02-saudi-market-knowledge-framework/README.md"), ("حقيبة المؤسس", "04-entrepreneur-toolkit/README.md"),
+       ("المختبر", "05-agentic-ai-lab/README.md"), ("دراسات الحالة", "06-case-studies/README.md"), ("المنهجيات", "library.html"),
+       ("المقررات", "03-courses/README.md"), ("المجتمع", "08-community/README.md")]
+
+PAGE = '''<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from {src}. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="{up}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · SAAEA</title>
+<meta name="description" content="{description}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{site}assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}assets/site/page.css">
+<script type="application/ld+json">{ld}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="{up}index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+{nav}
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة">{crumbs}</nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1"{doc_lang}>
+{body}
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="{up}assets/site/page.js" defer></script>
+</body>
+</html>
+'''
+
+
+def sources():
+    out = []
+    for path in sorted(ROOT.rglob("*.md")):
+        rel = path.relative_to(ROOT)
+        if SKIP.intersection(rel.parts):
+            continue
+        out.append(rel.as_posix())
+    return out
+
+
+def target(md):
+    return OUT / (md[:-3] + ".html")
+
+
+def render(mds):
+    node = shutil.which("node")
+    if not node:
+        raise SystemExit("build_pages.py needs Node 18 or newer (node was not found on PATH)")
+    request = {"pages": [{"path": p, "text": (ROOT / p).read_text(encoding="utf-8")} for p in mds], "known": mds, "repo": REPO}
+    result = subprocess.run([node, str(ROOT / "tools" / "render_markdown.js")], input=json.dumps(request),
+                            capture_output=True, text=True, encoding="utf-8", check=True)
+    return json.loads(result.stdout)
+
+
+def esc(text):
+    return html.escape(text, quote=True)
+
+
+def build_page(md, page, known):
+    depth = md.count("/") + 1
+    up = "../" * depth
+
+    def link(t):
+        return up + "pages/" + t[:-3] + ".html" if t.endswith(".md") else up + t
+
+    nav = "\n".join('      <a href="%s"%s>%s</a>' % (link(t), ' aria-current="true"' if t.endswith(".md") and md.startswith(t.rsplit("/", 1)[0] + "/") else "", label)
+                    for label, t in NAV)
+    parts, crumbs, trail, sofar = md.split("/"), ['<a href="%sindex.html">الرئيسية</a>' % up], [("الرئيسية", SITE)], ""
+    for i, part in enumerate(parts[:-1]):
+        sofar += part + "/"
+        readme = sofar + "README.md"
+        if readme in known and readme != md:
+            crumbs.append('<span class="sep" aria-hidden="true">‹</span><a href="%s" dir="ltr">%s</a>' % (link(readme), esc(part)))
+            trail.append((part, SITE + "pages/" + readme[:-3] + ".html"))
+        else:
+            crumbs.append('<span class="sep" aria-hidden="true">‹</span><span dir="ltr">%s</span>' % esc(part))
+    crumbs.append('<span class="sep" aria-hidden="true">‹</span><span dir="ltr">%s</span>' % esc(parts[-1]))
+    crumbs.append('<a class="gh" href="%s/blob/main/%s" rel="noopener">الملف على GitHub</a>' % (REPO, esc(md)))
+    canonical = SITE + "pages/" + md[:-3] + ".html"
+    trail.append((page["title"], canonical))
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": page["title"][:110], "inLanguage": page["lang"], "url": canonical,
+         "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": SITE}, "license": "https://creativecommons.org/licenses/by/4.0/",
+         "author": {"@type": "Person", "name": "Mamdouh Alenezi"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": u}
+                                                        for i, (n, u) in enumerate(trail, 1)]}]}
+    doc_lang = ' lang="en" dir="ltr"' if page["lang"] == "en" else ""
+    values = {"src": md, "up": up, "title": esc(page["title"]), "description": esc(page["description"] or page["title"]),
+              "canonical": canonical, "site": SITE, "nav": nav, "crumbs": "".join(crumbs), "doc_lang": doc_lang,
+              "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "body": page["html"].rstrip()}
+    out = PAGE
+    for key in ("src", "up", "title", "description", "canonical", "site", "nav", "crumbs", "doc_lang", "ld"):
+        out = out.replace("{%s}" % key, values[key])
+    return out.replace("{body}", values["body"])  # last, so nothing in a page is mistaken for a placeholder
+
+
+def outputs():
+    mds = sources()
+    rendered = render(mds)
+    known = set(mds)
+    return {target(md): build_page(md, rendered[md], known) for md in mds}
+
+
+def main(argv):
+    want = outputs()
+    have = set(OUT.rglob("*.html")) if OUT.exists() else set()
+    if "--check" in argv:
+        stale = sorted(p.relative_to(ROOT).as_posix() for p, text in want.items() if not p.exists() or p.read_text(encoding="utf-8") != text)
+        orphans = sorted(p.relative_to(ROOT).as_posix() for p in have - set(want))
+        if stale or orphans:
+            print("out of date: %d page(s)%s%s" % (len(stale) + len(orphans), (", e.g. " + stale[0]) if stale else "",
+                                                     ("; orphaned: " + orphans[0]) if orphans else ""))
+            return 1
+        print("%d static pages are up to date" % len(want))
+        return 0
+    for p in have - set(want):
+        p.unlink()  # a page whose Markdown file was removed or renamed
+    for p, text in want.items():
+        p.parent.mkdir(parents=True, exist_ok=True)
+        if not p.exists() or p.read_text(encoding="utf-8") != text:
+            p.write_text(text, encoding="utf-8")
+    print("built %d static pages in pages/" % len(want))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

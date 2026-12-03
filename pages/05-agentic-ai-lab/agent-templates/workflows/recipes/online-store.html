@@ -1,0 +1,428 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وصفة الربط: متجر إلكتروني · Integration recipe: an online store · SAAEA</title>
+<meta name="description" content="Status: written 26 November 2026 from the providers&#x27; own developer documentation · not run with any provider · the adapter&#x27;s deterministic rules are written and tested locally…">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="وصفة الربط: متجر إلكتروني · Integration recipe: an online store">
+<meta property="og:description" content="Status: written 26 November 2026 from the providers&#x27; own developer documentation · not run with any provider · the adapter&#x27;s deterministic rules are written and tested locally…">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "وصفة الربط: متجر إلكتروني · Integration recipe: an online store", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "agent-templates", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/README.html"}, {"@type": "ListItem", "position": 4, "name": "workflows", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html"}, {"@type": "ListItem", "position": 5, "name": "وصفة الربط: متجر إلكتروني · Integration recipe: an online store", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../../../index.html">الرئيسية</a>
+      <a href="../../../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../../../explore.html">استكشف الموارد</a>
+      <a href="../../../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../../../pages/05-agentic-ai-lab/README.html" aria-current="true">المختبر</a>
+      <a href="../../../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../../../library.html">المنهجيات</a>
+      <a href="../../../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../../pages/05-agentic-ai-lab/agent-templates/README.html" dir="ltr">agent-templates</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../../pages/05-agentic-ai-lab/agent-templates/workflows/README.html" dir="ltr">workflows</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">recipes</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">online-store.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="وصفة-الربط-متجر-إلكتروني--integration-recipe-an-online-store" dir="auto">وصفة الربط: متجر إلكتروني · Integration recipe: an online store</h1>
+<p dir="auto"><strong>Status:</strong> written 26 November 2026 from the providers&#39; own developer documentation · <strong>not run with any provider</strong> · the adapter&#39;s deterministic rules are written and tested locally (<code dir="ltr">tools/store_adapter.py</code>, 22 tests) and are not wired into n8n · no lawyer has reviewed the data questions at the end</p>
+<div dir="rtl">
+
+<p dir="auto">كيف يلتقي <a href="../../../../../pages/05-agentic-ai-lab/agent-templates/01-whatsapp-customer-service.html">القالب 1 (خدمة العملاء)</a> بقناة حقيقية ونظام حقيقي في متجر إلكتروني: رسالة عميل تدخل، وطلب يُستعلَم عنه برقمه. هذه أول وصفة ربط في الأكاديمية، وهي لقطاع <a href="../../../../../pages/journey/README.html">رحلة المشروع</a> الأول.</p>
+<blockquote dir="auto">
+<p dir="auto"><strong>ما هذه الوصفة وما ليست.</strong> هي ما تقوله وثائق المزوّدين عن نقاط الربط التي يحتاجها القالب، مع ما لم تقله. <strong>لم تُشغَّل مع أي مزوّد.</strong> ليست سير عمل جاهزاً: المحوّل الموصوف في القسم 4 لم يُبنَ بعد، وأول تشغيل له يكون في متجر حقيقي في وضع الظل. ما تكشفه تلك التجربة يُصحَّح هنا.</p>
+</blockquote>
+<blockquote dir="auto">
+<p dir="auto"><strong>تسمية المزوّد ليست تزكية له.</strong> سُمّيت «سلة» و«زد» و«منصة واتساب للأعمال» لأن الوصفة لا تُكتب دون وثائق بعينها. الأكاديمية لا توصي بمزوّد، ولا علاقة لها بأي منهم. إن كان متجرك على منصة أخرى فالبنية واحدة، والأسماء تتغير.</p>
+</blockquote>
+<blockquote dir="auto">
+<p dir="auto"><strong>كيف قُرئت المصادر.</strong> فُتحت كل صفحة في 26 نوفمبر 2026 بقراءة آلية تجيب عن أسئلة محددة، لا بقراءة إنسان للصفحة كاملة. كل بند في الجداول يحمل رقم مصدره في <a href="../../../../../pages/SOURCES.html">سجل المصادر</a> (A254 إلى A265). <strong>قبل أن تبني على بند، افتح صفحته.</strong></p>
+</blockquote>
+<h2 id="ما-المنفَّذ-وما-المختبَر-وما-المتحقَّق-منه" dir="auto">ما المنفَّذ، وما المختبَر، وما المتحقَّق منه</h2>
+<p dir="auto">ثلاث حالات لا رابعة: <strong>تحقق مع المزوّد</strong> (بدليل من تشغيل فعلي)، أو <strong>اختُبر محلياً</strong> (على حمولات مبنية من الوثائق)، أو <strong>لم يُتحقق منه</strong>.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">القدرة</th>
+<th dir="auto">منفَّذة</th>
+<th dir="auto">مختبَرة محلياً</th>
+<th dir="auto">متحقَّق منها مع المزوّد</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">التحقق من توقيع إشعار القناة (<code dir="ltr">X-Hub-Signature-256</code>)</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">التحقق من نقطة الاستقبال (<code dir="ltr">hub.challenge</code>)</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">توقيع إشعارات سلة، وبيانات زد الأساسية</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">إزالة التكرار بمعرّف الرسالة، لأكثر من سبعة أيام</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">قراءة الرسالة النصية من حمولة القناة</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">استخراج رقم الطلب مما يكتبه العميل</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم، على أمثلة مختلقة</td>
+<td dir="auto"><strong>لا.</strong> لم تُرَ رسالة عميل حقيقية</td>
+</tr>
+<tr>
+<td dir="auto">الاستعلام عن الطلب في سلة وزد</td>
+<td dir="auto">الطلب موصوف، ولا يُرسَل</td>
+<td dir="auto">صيغة الطلب فقط</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">مطابقة رقم المرسل برقم صاحب الطلب</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا.</strong> صيغة الرقم العائدة من المنصتين لم تُرَ</td>
+</tr>
+<tr>
+<td dir="auto">تعليم الرسالة بأن نافذة الرد أُغلقت</td>
+<td dir="auto">نعم</td>
+<td dir="auto">نعم</td>
+<td dir="auto"><strong>لا</strong></td>
+</tr>
+<tr>
+<td dir="auto">الربط بالقالب 1 داخل n8n</td>
+<td dir="auto"><strong>لا</strong></td>
+<td dir="auto">لا</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto">الإرسال إلى العميل</td>
+<td dir="auto"><strong>لا، ومعطّل عمداً</strong></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">تجديد رمز الوصول</td>
+<td dir="auto"><strong>لا</strong></td>
+<td dir="auto">لا</td>
+<td dir="auto">لا</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">القواعد في <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/store_adapter.py"><code dir="ltr">tools/store_adapter.py</code></a> واختباراتها في <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tests/test_store_adapter.py"><code dir="ltr">tests/test_store_adapter.py</code></a>. الاختبارات تثبت أن القواعد تعمل كما كُتبت؛ <strong>ولا تثبت أن المزوّد يتصرف كما تقول وثائقه.</strong> خطة التحقق في <a href="../../../../../pages/03-courses/validation/pilot-zero.html">بروتوكول التجربة صفر</a>.</p>
+<h2 id="1-ما-يحتاجه-القالب-من-الخارج" dir="auto">1. ما يحتاجه القالب من الخارج</h2>
+<p dir="auto">القالب 1 يستقبل نص رسالة ورقم مرسلها على نقطة استقبال محمية برمز، ويقرر بالشيفرة. يحتاج من الخارج ثلاثة أشياء فقط:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">#</th>
+<th dir="auto">الحاجة</th>
+<th dir="auto">من أين</th>
+<th dir="auto">في وضع الظل</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1</td>
+<td dir="auto">رسالة العميل الواردة: نصها، ورقم مرسلها، ومعرّفها</td>
+<td dir="auto">قناة المراسلة</td>
+<td dir="auto">تُستقبل</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">حالة طلب واحد برقمه، ورقم جوال صاحبه للمطابقة</td>
+<td dir="auto">منصة المتجر</td>
+<td dir="auto">يُستعلَم (قراءة فقط)</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">إرسال الرد</td>
+<td dir="auto">قناة المراسلة</td>
+<td dir="auto"><strong>لا يُرسَل.</strong> يُسجَّل الرد المقترح ويُقارن برد الموظف</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">لا شيء غير ذلك. القالب لا يسترجع مبلغاً ولا يلغي طلباً ولا يعدّله، فلا تُطلب من المنصة صلاحية كتابة على الطلبات.</p>
+<h2 id="2-القناة-منصة-واتساب-للأعمال-cloud-api" dir="auto">2. القناة: منصة واتساب للأعمال (Cloud API)</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">ما تقوله الوثائق</th>
+<th dir="auto">المصدر</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">إشعار <code dir="ltr">messages</code> يحمل الرسائل التي يرسلها مستخدم واتساب إلى المنشأة، وحالة تسليم ما ترسله المنشأة. الصلاحية المطلوبة له <code dir="ltr">whatsapp_business_messaging</code></td>
+<td dir="auto">A254</td>
+</tr>
+<tr>
+<td dir="auto">الحمولة تصل إلى 3 ميغابايت. إن ردّت نقطتك بغير 200 أعادت Meta المحاولة بتواتر متناقص حتى سبعة أيام، <strong>فقد يصلك الإشعار نفسه أكثر من مرة</strong></td>
+<td dir="auto">A254</td>
+</tr>
+<tr>
+<td dir="auto">التحقق من نقطة الاستقبال: طلب GET فيه <code dir="ltr">hub.mode</code> و<code dir="ltr">hub.challenge</code> و<code dir="ltr">hub.verify_token</code>؛ تقارن الرمز بما خزّنته وتردّ بـ200 مع قيمة <code dir="ltr">hub.challenge</code></td>
+<td dir="auto">A255</td>
+</tr>
+<tr>
+<td dir="auto">التحقق من كل إشعار: ترويسة <code dir="ltr">X-Hub-Signature-256</code> بصيغة <code dir="ltr">sha256=…</code>، وهي HMAC-SHA256 على نص الطلب الخام بسرّ التطبيق</td>
+<td dir="auto">A255</td>
+</tr>
+<tr>
+<td dir="auto">الخادم يحتاج إلى شهادة TLS صالحة، والشهادات الموقّعة ذاتياً غير مقبولة</td>
+<td dir="auto">A255</td>
+</tr>
+<tr>
+<td dir="auto">حين يراسلك مستخدم تبدأ «نافذة خدمة العملاء» ومدتها 24 ساعة، وتتجدد بكل رسالة منه. داخلها تُرسَل الرسائل النصية وغيرها؛ وبعد إغلاقها لا يُرسَل إلا قالب معتمد مسبقاً</td>
+<td dir="auto">A256</td>
+</tr>
+<tr>
+<td dir="auto">الإرسال: <code dir="ltr">POST /&lt;WHATSAPP_BUSINESS_PHONE_NUMBER_ID&gt;/messages</code></td>
+<td dir="auto">A256</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما لم تقله الصفحات المقروءة:</strong> بنية حمولة الرسالة الواردة حقلاً حقلاً (لم تُفتح صفحتها المرجعية)، والتسعير، وشروط استخدام النماذج اللغوية مع المنصة، وإجراءات توثيق المنشأة. كلها تُقرأ من مصدرها قبل أي تشغيل فعلي.</p>
+<p dir="auto"><strong>ما يعنيه ذلك للقالب:</strong></p>
+<ul>
+<li dir="auto"><strong>أزل التكرار قبل القالب.</strong> خزّن معرّف كل رسالة عالجتها، وتجاهل ما يعود. إعادة المحاولة سبعة أيام تعني أن رسالة واحدة قد تُعالج مرتين إن لم تفعل.</li>
+<li dir="auto"><strong>تحقق من التوقيع قبل أي شيء آخر،</strong> على النص الخام لا على ما بعد تحليله.</li>
+<li dir="auto"><strong>الرد خارج النافذة ليس رداً حراً.</strong> إن تأخر رد يحتاج إلى موافقة موظف أكثر من 24 ساعة، فما يُرسَل قالب معتمد، لا نص الوكيل.</li>
+<li dir="auto"><strong>رقم المرسل بيان شخصي.</strong> يُحجب في سجل التدقيق كما يفعل <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/reality_run.py">المشغّل</a>، ولا يدخل مجموعة تقييم.</li>
+</ul>
+<h2 id="3-منصة-المتجر-الاستعلام-عن-الطلب" dir="auto">3. منصة المتجر: الاستعلام عن الطلب</h2>
+<p dir="auto">المتجر على منصة واحدة. اختر جدولها.</p>
+<h3 id="31-سلة" dir="auto">3.1 سلة</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">ما تقوله الوثائق</th>
+<th dir="auto">المصدر</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">الدخول بـOAuth، والترويسة <code dir="ltr">Authorization: Bearer &lt;ACCESS_TOKEN&gt;</code>. رمز الوصول يعيش 14 يوماً، ورمز التجديد شهراً ويُستعمل مرة واحدة</td>
+<td dir="auto">A257</td>
+</tr>
+<tr>
+<td dir="auto">نمطان للحصول على الرمز: «السهل»، وفيه ترسل سلة الرمز إلى نقطة استقبالك مع حدث <code dir="ltr">app.store.authorize</code>؛ و«المخصص»، وفيه يبادل تطبيقك رمز التفويض بالرمز</td>
+<td dir="auto">A257</td>
+</tr>
+<tr>
+<td dir="auto">تفاصيل الطلب: <code dir="ltr">GET /orders/{order_id}</code>، والصلاحية <code dir="ltr">orders.read</code></td>
+<td dir="auto">A258</td>
+</tr>
+<tr>
+<td dir="auto">صفحة تفاصيل الطلب تذكر <code dir="ltr">reference_id</code> في ملاحظاتها معامل استعلام يُجلب به الطلب، <strong>ولا تعرّفه في قائمة المعاملات</strong></td>
+<td dir="auto">A258</td>
+</tr>
+<tr>
+<td dir="auto">الصيغة الخفيفة <code dir="ltr">format=light</code> تحذف الشحنات والأصناف. وحقول التتبع (<code dir="ltr">tracking_number</code>، <code dir="ltr">tracking_link</code>) تظهر في مثال الصيغة الكاملة الموسوم بأنه متقادم</td>
+<td dir="auto">A258</td>
+</tr>
+<tr>
+<td dir="auto">إشعارات المتجر تُسجَّل من صفحة التطبيق في بوابة الشركاء أو عبر الواجهة. من أحداث الطلب: <code dir="ltr">order.created</code>، <code dir="ltr">order.status.updated</code>، <code dir="ltr">order.shipment.created</code>، <code dir="ltr">order.cancelled</code>، <code dir="ltr">order.refunded</code></td>
+<td dir="auto">A259</td>
+</tr>
+<tr>
+<td dir="auto">الحماية الافتراضية «Signature»: ترويستا <code dir="ltr">X-Salla-Security-Strategy</code> و<code dir="ltr">X-Salla-Signature</code>، وأمثلة الصفحة تحسب HMAC-SHA256 بالسرّ</td>
+<td dir="auto">A259</td>
+</tr>
+<tr>
+<td dir="auto">تنتظر سلة الرد نحو 30 ثانية، وتعيد إرسال الحدث ثلاث مرات بفاصل نحو خمس دقائق</td>
+<td dir="auto">A259</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما لم تقله، أو قالته ملتبساً:</strong> عنوان الخادم الأساس لم يرد في صفحتَي الطلبات (ظهر <code dir="ltr">https://api.salla.dev/admin/v2</code> في مقتطف بحث لصفحة أخرى، ولم تُفتح). وصف استراتيجية «Token» في صفحة الإشعارات متعارض مع جدولها وأمثلتها. و«ثلاث مرات» لا يتبين منها أهي ثلاث محاولات أم ثلاث إعادات. وصلاحية الطلبات <code dir="ltr">orders.read</code> في صفحة و<code dir="ltr">orders.read_write</code> في صفحة التفويض: <strong>اطلب القراءة وحدها إن أتاحتها البوابة.</strong></p>
+<h3 id="32-زد" dir="auto">3.2 زد</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">ما تقوله الوثائق</th>
+<th dir="auto">المصدر</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">عرض الطلب: <code dir="ltr">GET /v1/managers/store/orders/{order-id}/view</code>، والصلاحية <code dir="ltr">orders.read</code></td>
+<td dir="auto">A260</td>
+</tr>
+<tr>
+<td dir="auto">الترويسات: <code dir="ltr">Authorization</code> وهو رمز تطبيق الشريك الصادر من زد، و<code dir="ltr">X-Manager-Token</code> وهو رمز المتجر الناتج من OAuth، و<code dir="ltr">Accept-Language</code> بقيمة <code dir="ltr">ar</code> أو <code dir="ltr">en</code></td>
+<td dir="auto">A260، A261</td>
+</tr>
+<tr>
+<td dir="auto">في الرد: <code dir="ltr">order_status</code> و<code dir="ltr">display_status</code> و<code dir="ltr">payment_status</code> و<code dir="ltr">histories</code>، وفي الشحن <code dir="ltr">shipping.method.tracking</code> برقمه وحالته ورابطه</td>
+<td dir="auto">A260</td>
+</tr>
+<tr>
+<td dir="auto">إنشاء إشعار: <code dir="ltr">POST https://api.zid.sa/v1/managers/webhooks</code> بالحقول <code dir="ltr">event</code> و<code dir="ltr">target_url</code> و<code dir="ltr">original_id</code>، والصلاحية <code dir="ltr">third_webhook_write</code></td>
+<td dir="auto">A261</td>
+</tr>
+<tr>
+<td dir="auto">أحداث الطلب: <code dir="ltr">order.create</code>، <code dir="ltr">order.status.update</code>، <code dir="ltr">order.payment_status.update</code>. والأولان يقبلان شروطاً: الحالة، وخيار التوصيل، وطريقة الدفع</td>
+<td dir="auto">A262</td>
+</tr>
+<tr>
+<td dir="auto">للتحقق من المرسل: إن زوّدت <code dir="ltr">username</code> و<code dir="ltr">password</code> عند الإنشاء أرسلت زد ترويسة <code dir="ltr">Authorization: Basic …</code> مع كل إشعار</td>
+<td dir="auto">A261</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما لم تقله:</strong> لا توقيع للإشعارات غير Basic، ولا سياسة لإعادة المحاولة، في الصفحات المقروءة. وصفحة عرض الطلب تسم <code dir="ltr">X-Manager-Token</code> اختيارياً وصفحة إنشاء الإشعار تسمه مطلوباً. ومعنى <code dir="ltr">original_id</code> ملتبس بين طلبه ورده. ولم يُعثر على طريقة للاستعلام برقم الطلب كما يراه العميل إن اختلف عن <code dir="ltr">order-id</code>.</p>
+<h3 id="33-ما-يعنيه-ذلك-للقالب" dir="auto">3.3 ما يعنيه ذلك للقالب</h3>
+<ul>
+<li dir="auto"><strong>رقم الطلب الذي يكتبه العميل ليس بالضرورة معرّف الطلب في الواجهة.</strong> التفصيل في القسم 3.4.</li>
+<li dir="auto"><strong>«لصاحبه فقط» قاعدة في الشيفرة.</strong> قارن رقم جوال المرسل برقم جوال العميل في الطلب قبل أن يرى النموذج أي تفصيل. إن لم يتطابقا فالقرار تحويل إلى موظف، لا جواب.</li>
+<li dir="auto"><strong>لا تعتمد على الإشعارات لمعرفة حالة الطلب.</strong> استعلم عند السؤال. إشعارات الأحداث تنفع لاحقاً لتنبيه العميل ابتداءً، وهذا خارج القالب 1.</li>
+<li dir="auto"><strong>رمز الوصول ينتهي.</strong> في سلة بعد 14 يوماً، وتجديده مرة واحدة لكل رمز تجديد. تشغيل يتوقف في اليوم الخامس عشر عيب في الربط لا في الوكيل.</li>
+</ul>
+<h3 id="34-رقم-الطلب-ما-يكتبه-العميل-وما-تسأل-به-الواجهة" dir="auto">3.4 رقم الطلب: ما يكتبه العميل، وما تسأل به الواجهة</h3>
+<p dir="auto">في كل منصة أكثر من معرّف للطلب الواحد، والوثائق لا تقول أيها يراه العميل:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">المنصة</th>
+<th dir="auto">المعرّفات</th>
+<th dir="auto">ما تقوله الوثائق</th>
+<th dir="auto">المصدر</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">سلة</td>
+<td dir="auto"><code dir="ltr">id</code> و<code dir="ltr">reference_id</code></td>
+<td dir="auto"><code dir="ltr">GET /orders/{order_id}</code> يأخذ <code dir="ltr">id</code>. و<code dir="ltr">GET /orders</code> يقبل <code dir="ltr">reference_id</code> معاملاً، ووصفه أنه الرقم المرجعي الذي يظهر <strong>لصاحب المتجر</strong>. ولا تقول الصفحة أي الرقمين يراه العميل</td>
+<td dir="auto">A258، A263</td>
+</tr>
+<tr>
+<td dir="auto">زد</td>
+<td dir="auto"><code dir="ltr">id</code> و<code dir="ltr">invoice_number</code> و<code dir="ltr">code</code></td>
+<td dir="auto"><code dir="ltr">code</code> موصوف بأنه «رمز الطلب العام»، ومنه يُبنى رابط الطلب. ولا معامل للبحث به مطابقةً؛ البحث بـ<code dir="ltr">search_term</code> وهو بحث حر في الرمز والجوال والبريد والاسم</td>
+<td dir="auto">A260، A264</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>القاعدة المعتمدة في الشيفرة، إلى أن يحسمها متجر حقيقي:</strong></p>
+<ol>
+<li dir="auto">لا يُستعلَم بمسار <code dir="ltr">/{order_id}</code> بما كتبه العميل أبداً. يُستعلَم بالقائمة: في سلة بـ<code dir="ltr">reference_id</code>، وفي زد بـ<code dir="ltr">search_term</code>.</li>
+<li dir="auto"><strong>نتيجة البحث لا يُوثق بها وحدها.</strong> يُقبل الطلب إن ساوى أحد معرّفاته ما كتبه العميل حرفاً بحرف، وكان واحداً. غير ذلك تحويل إلى موظف.</li>
+<li dir="auto">ثم مطابقة رقم الجوال. رقم طلب صحيح من رقم غير رقم صاحبه لا يكشف شيئاً.</li>
+<li dir="auto">رقمان في رسالة واحدة: تحويل إلى موظف.</li>
+</ol>
+<p dir="auto"><strong>ما يبقى مفتوحاً، ولا يُغلق إلا بدليل:</strong> أي الأرقام في رسالة تأكيد الطلب التي تصل العميل (الحالة P6 في <a href="../../../../../pages/03-courses/validation/pilot-zero.html">البروتوكول</a>)، وبأي الصيغ يكتبه العملاء فعلاً (القياس R4). إن تبيّن أن العميل يرى رقماً ثالثاً، فالقاعدة 2 تحوّله إلى موظف ولا تخطئ فيه.</p>
+<h2 id="4-المحوّل-قواعده-مكتوبة-ومختبَرة-محلياً-وربطه-لم-يُبنَ" dir="auto">4. المحوّل: قواعده مكتوبة ومختبَرة محلياً، وربطه لم يُبنَ</h2>
+<p dir="auto">ما يقف أمام القالب 1 ولا يغيّره. قواعده الحتمية في <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/store_adapter.py"><code dir="ltr">tools/store_adapter.py</code></a>؛ أما سير العمل الذي يستدعيها من n8n ويستعلم من المنصة فعلاً فلم يُبنَ:</p>
+</div>
+
+<pre dir="ltr"><code>Provider webhook -&gt; Verify signature -&gt; Deduplicate by message id -&gt; Extract text and sender
+   -&gt; Look up order (read only) -&gt; Match sender to order&#39;s customer -&gt; Template 1 webhook (header token)
+   -&gt; Shadow log (proposed reply, not sent)
+</code></pre>
+<div dir="rtl">
+
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الخطوة</th>
+<th dir="auto">حتمية أم نموذج</th>
+<th dir="auto">إن فشلت</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">التحقق من التوقيع</td>
+<td dir="auto">حتمية</td>
+<td dir="auto">يُرفض الطلب، ولا يصل شيء إلى القالب</td>
+</tr>
+<tr>
+<td dir="auto">إزالة التكرار</td>
+<td dir="auto">حتمية</td>
+<td dir="auto">تُتجاهل الرسالة المكررة</td>
+</tr>
+<tr>
+<td dir="auto">الاستعلام عن الطلب</td>
+<td dir="auto">حتمية، قراءة فقط</td>
+<td dir="auto">تحويل إلى موظف مع السبب</td>
+</tr>
+<tr>
+<td dir="auto">مطابقة المرسل بصاحب الطلب</td>
+<td dir="auto">حتمية</td>
+<td dir="auto">تحويل إلى موظف، دون كشف أي تفصيل</td>
+</tr>
+<tr>
+<td dir="auto">فهم الرسالة وصياغة الرد</td>
+<td dir="auto">النموذج، ثم «Decide» بالشيفرة</td>
+<td dir="auto">كما في القالب</td>
+</tr>
+<tr>
+<td dir="auto">الإرسال</td>
+<td dir="auto"><strong>معطّل في وضع الظل</strong></td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>شرط الاكتمال:</strong> تشغيل في متجر واحد خمسة أيام عمل في <a href="../../../../../pages/05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.html">وضع الظل</a>، يُسجَّل بعده هنا ما وافق الوثائق وما خالفها، ويتغير سطر الحالة في أعلى الصفحة.</p>
+<h2 id="5-أسئلة-تحتاج-إلى-مختص-قبل-أي-رسالة-حقيقية" dir="auto">5. أسئلة تحتاج إلى مختص قبل أي رسالة حقيقية</h2>
+<p dir="auto">ليست أجوبة. جوابها عند محامٍ وعلى الصفحات الرسمية:</p>
+<ol>
+<li dir="auto">بأي أساس نظامي تُعالَج رسائل عملاء المتجر، ومن المتحكم ومن المعالج في هذا الترتيب؟</li>
+<li dir="auto">هل تغادر الرسائل المملكة حين يُستعمل نموذج لغوي مستضاف خارجها أو قناة تعالج خارجها، وما الذي يلزم لذلك؟</li>
+<li dir="auto">ما الذي يجب أن يُخبَر به العميل عن أن وكيلاً آلياً يقرأ رسالته، ومتى؟</li>
+<li dir="auto">كم تُحفظ الرسائل وسجل التدقيق، وكيف تُتلف؟</li>
+<li dir="auto">ما الذي تشترطه شروط كل مزوّد على تطبيق طرف ثالث يقرأ الطلبات؟</li>
+<li dir="auto">هل يلزم إبلاغ جهة أو عميل عند حادثة بيانات، ومتى؟</li>
+</ol>
+<p dir="auto">البداية من <a href="../../../../../pages/02-saudi-market-knowledge-framework/founder-compliance-checklist.html">قائمة الامتثال للمؤسس</a>، ولا تغني عن المختص.</p>
+</div>
+
+<hr>
+<h2 id="english" dir="auto">English</h2>
+<p dir="auto">How <a href="../../../../../pages/05-agentic-ai-lab/agent-templates/01-whatsapp-customer-service.html">template 1 (customer service)</a> meets a real channel and a real system in an online store: a customer&#39;s message comes in, and one order is looked up by its number. This is the Academy&#39;s first integration recipe, for the first sector of the <a href="../../../../../pages/journey/README.html">venture journey</a>.</p>
+<p dir="auto"><strong>What it is and is not.</strong> It records what the providers&#39; documentation says about the three connection points the template needs, and what it does not say. <strong>It has not been run with any provider.</strong> The adapter&#39;s deterministic rules are written in <code dir="ltr">tools/store_adapter.py</code> and tested locally on payloads built from the documentation (22 tests); they are not wired into n8n, the order lookup is described and never sent, and token refresh is not written. The tests show the rules behave as written, not that a provider behaves as documented. The table at the top of the Arabic section gives each capability one of three states: verified with the provider (none yet), tested locally, or not verified.</p>
+<p dir="auto"><strong>Naming a provider is not endorsing it.</strong> Salla, Zid and the WhatsApp Business Platform are named because a recipe cannot be written without specific documentation. The Academy recommends no provider and has no relationship with any of them.</p>
+<p dir="auto"><strong>How the sources were read.</strong> Each page was opened on 26 November 2026 by an automated reader answering set questions, not read in full by a person. Every row carries its entry in <a href="../../../../../pages/SOURCES.html">SOURCES.md</a> (A254 to A265). Open the page before you build on a row.</p>
+<p dir="auto"><strong>What the template needs:</strong> the inbound message (text, sender, message id) from the channel; one order&#39;s status and its customer&#39;s phone number from the store platform, read only; and a way to send the reply, which is <strong>switched off in shadow mode</strong>.</p>
+<p dir="auto"><strong>Channel (A254 to A256).</strong> The <code dir="ltr">messages</code> webhook carries user-to-business messages; the permission is <code dir="ltr">whatsapp_business_messaging</code>. Failed deliveries are retried for up to seven days, so deduplicate by message id. The endpoint is verified with <code dir="ltr">hub.mode</code>, <code dir="ltr">hub.challenge</code> and <code dir="ltr">hub.verify_token</code>; each payload is validated with <code dir="ltr">X-Hub-Signature-256</code>, an HMAC-SHA256 of the raw body with the app secret. A valid TLS certificate is required. A 24-hour customer service window opens when a user writes; outside it only pre-approved templates may be sent. Not read: the inbound payload reference, pricing, and any terms on using language models with the platform.</p>
+<p dir="auto"><strong>Salla (A257 to A259).</strong> OAuth with a bearer token that lasts 14 days and a single-use refresh token that lasts a month. Order details at <code dir="ltr">GET /orders/{order_id}</code> with scope <code dir="ltr">orders.read</code>; <code dir="ltr">reference_id</code> is mentioned in the page&#39;s notes and not defined in its parameter list. Webhooks are signed by default (<code dir="ltr">X-Salla-Signature</code>), time out at about 30 seconds and are sent three times about five minutes apart. Unclear on the pages read: the base URL, the &quot;Token&quot; strategy, and whether three means attempts or retries.</p>
+<p dir="auto"><strong>Zid (A260 to A262).</strong> View an order at <code dir="ltr">GET /v1/managers/store/orders/{order-id}/view</code> with scope <code dir="ltr">orders.read</code>, sending the partner token in <code dir="ltr">Authorization</code> and the store token in <code dir="ltr">X-Manager-Token</code>; the response carries <code dir="ltr">order_status</code>, <code dir="ltr">payment_status</code> and <code dir="ltr">shipping.method.tracking</code>. Webhooks are created at <code dir="ltr">POST https://api.zid.sa/v1/managers/webhooks</code>; the sender is verified by Basic credentials you supply at creation. Not stated on the pages read: any signature, any retry policy, and how to look an order up by the number the customer sees.</p>
+<p dir="auto"><strong>Order numbers.</strong> Each platform has more than one identifier for an order and neither says which the customer sees: Salla has <code dir="ltr">id</code> and <code dir="ltr">reference_id</code>, and <code dir="ltr">GET /orders</code> accepts <code dir="ltr">reference_id</code>, described as the number shown to the store owner (A263); Zid has <code dir="ltr">id</code>, <code dir="ltr">invoice_number</code> and a public <code dir="ltr">code</code>, searchable only through the free-text <code dir="ltr">search_term</code> (A264). The rule in code until a real store settles it: never call the by-id path with what a customer typed; look up through the list endpoint; accept a hit only if one of its own identifiers equals the typed value exactly and it is the only one; then match the mobile number. Still open, and closed only by evidence: which number the customer&#39;s order confirmation shows, and how customers actually write it.</p>
+<p dir="auto"><strong>For the template.</strong> &quot;Only for its owner&quot; is a rule in code: match the sender&#39;s phone to the order&#39;s customer before the model sees any detail, and hand over if they differ. Look the order up when asked rather than relying on events. Plan for token expiry.</p>
+<p dir="auto"><strong>Before any real message, a specialist must answer:</strong> the legal basis and the controller and processor roles; whether messages leave the Kingdom with a hosted model or channel and what that requires; what the customer must be told about an automated agent; retention and disposal; and each provider&#39;s terms for a third-party app reading orders.</p>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../../../assets/site/page.js" defer></script>
+</body>
+</html>

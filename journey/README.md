@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-**المسار الرئيس في الأكاديمية.** اثنا عشر أسبوعاً تأخذك من مشكلة حقيقية لدى منشأة في المملكة إلى عميل يدفع. لا تُقاس الرحلة بعدد الدروس التي أتممتها، وإنما بثلاث بوابات تُجتاز بالدليل.
+**مسار موجَّه اختياري.** لا يلزمك لتنتفع بموارد الأكاديمية، ويناسب من يريد أن يبني مشروعاً بإيقاع محدد. اثنا عشر أسبوعاً تأخذك من مشكلة حقيقية لدى منشأة في المملكة إلى عميل يدفع. لا تُقاس الرحلة بعدد الدروس التي أتممتها، وإنما بثلاث بوابات تُجتاز بالدليل.
 
 > **لم تخضع هذه الرحلة للاختبار حتى الآن.** صُمّمت في 26 نوفمبر 2026 من مواد المقررات الأربعة القائمة، ولم يسلكها أي مشارك. يُخطَّط لأول فوج بعد عيد الفطر 1448هـ (2027)، وتُعدَّل بعده بما يظهره.
 
@@ -70,7 +70,7 @@
 
 ## English
 
-**The Academy's main path.** Twelve weeks from a real problem inside a Saudi business to a paying customer. Progress is decided at three gates passed on evidence, not by lessons completed.
+**An optional guided path.** You do not need it to use the Academy's resources; it suits those who want to build a venture at a set pace. Twelve weeks from a real problem inside a Saudi business to a paying customer. Progress is decided at three gates passed on evidence, not by lessons completed.
 
 > **Not yet tested.** Designed on 26 November 2026 from the material of the four existing courses. No participant has taken it. A first cohort is planned after Eid al-Fitr 2027, and the journey will change with what it shows.
 

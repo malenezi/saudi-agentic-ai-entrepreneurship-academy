@@ -1,0 +1,253 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قاموس المؤشرات · KPI dictionary · SAAEA</title>
+<meta name="description" content="Exercise B5. These are the definitions compute_metrics.py uses. Change a definition only if you also write down why.">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="قاموس المؤشرات · KPI dictionary">
+<meta property="og:description" content="Exercise B5. These are the definitions compute_metrics.py uses. Change a definition only if you also write down why.">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "قاموس المؤشرات · KPI dictionary", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "exercises", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/README.html"}, {"@type": "ListItem", "position": 4, "name": "b5-venture-dashboard", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/README.html"}, {"@type": "ListItem", "position": 5, "name": "قاموس المؤشرات · KPI dictionary", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../../index.html">الرئيسية</a>
+      <a href="../../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../../explore.html">استكشف الموارد</a>
+      <a href="../../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../../pages/05-agentic-ai-lab/README.html" aria-current="true">المختبر</a>
+      <a href="../../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../../library.html">المنهجيات</a>
+      <a href="../../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/05-agentic-ai-lab/exercises/README.html" dir="ltr">exercises</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/05-agentic-ai-lab/exercises/b5-venture-dashboard/README.html" dir="ltr">b5-venture-dashboard</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">kpi-dictionary.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/exercises/b5-venture-dashboard/kpi-dictionary.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="قاموس-المؤشرات--kpi-dictionary" dir="auto">قاموس المؤشرات · KPI dictionary</h1>
+<p dir="auto">Exercise <a href="../../../../pages/05-agentic-ai-lab/exercises/b5-venture-dashboard.html">B5</a>. These are the definitions <code dir="ltr">compute_metrics.py</code> uses. Change a definition only if you also write down why.</p>
+<div dir="rtl">
+
+<p dir="auto">قبل أي مؤشر، ثلاث وحدات عدّ لا تُخلط:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الوحدة</th>
+<th dir="auto">معناها</th>
+<th dir="auto">في البيانات</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">المهمة (Task)</td>
+<td dir="auto">عمل تجاري مطلوب: طلب خدمة، فاتورة، استفسار</td>
+<td dir="auto">سطر في <code dir="ltr">tasks.csv</code></td>
+</tr>
+<tr>
+<td dir="auto">التشغيل (Agent run)</td>
+<td dir="auto">محاولة واحدة من الوكيل لتنفيذ مهمة</td>
+<td dir="auto">سطر في <code dir="ltr">agent_usage.csv</code></td>
+</tr>
+<tr>
+<td dir="auto">استدعاء الأداة (Tool call)</td>
+<td dir="auto">نداء واحد لأداة داخل تشغيل</td>
+<td dir="auto">عمود <code dir="ltr">tool_calls</code></td>
+</tr>
+</tbody></table></div>
+<p dir="auto">مهمة واحدة قد تحتاج تشغيلين وسبعة استدعاءات. عدّها سبع مهام يضخّم الإنتاجية.</p>
+<p dir="auto"><strong>المقام:</strong> «المهام النهائية» هي المكتملة والفاشلة بعد حذف الأسطر المكررة. المعلّقة والملغاة تُعرض ولا تدخل أي نسبة.</p>
+</div>
+
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">المؤشر · KPI</th>
+<th dir="auto">المعادلة · Formula</th>
+<th dir="auto">الوحدة</th>
+<th dir="auto">ملاحظة · Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">المهام النهائية · Final tasks</td>
+<td dir="auto">completed + failed</td>
+<td dir="auto">عدد</td>
+<td dir="auto">بعد حذف المكرر</td>
+</tr>
+<tr>
+<td dir="auto">نسبة النجاح · Success rate</td>
+<td dir="auto">completed ÷ final × 100</td>
+<td dir="auto">%</td>
+<td dir="auto">الحالة ليست الجودة: اقرأها مع درجة الجودة</td>
+</tr>
+<tr>
+<td dir="auto">نسبة الأتمتة · Automation rate</td>
+<td dir="auto">completed with no human intervention ÷ final × 100</td>
+<td dir="auto">%</td>
+<td dir="auto">ارتفاعها بتقليل المراجعة ليس تحسناً</td>
+</tr>
+<tr>
+<td dir="auto">نسبة التدخل البشري · Human intervention rate</td>
+<td dir="auto">tasks with human intervention ÷ final × 100</td>
+<td dir="auto">%</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">نسبة إعادة المحاولة · Retry rate</td>
+<td dir="auto">tasks with retry_count &gt; 0 ÷ final × 100</td>
+<td dir="auto">%</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">متوسط زمن الإنجاز · Average resolution time</td>
+<td dir="auto">mean(completed_at − created_at) for completed tasks</td>
+<td dir="auto">ساعة</td>
+<td dir="auto">يشمل انتظار المراجعة البشرية</td>
+</tr>
+<tr>
+<td dir="auto">متوسط الجودة · Average quality score</td>
+<td dir="auto">mean(quality_score) for completed tasks</td>
+<td dir="auto">1 إلى 5</td>
+<td dir="auto">من عيّنة يراجعها إنسان في الواقع</td>
+</tr>
+<tr>
+<td dir="auto">تكلفة النموذج · Model cost</td>
+<td dir="auto">Σ model_cost over all runs</td>
+<td dir="auto">ريال</td>
+<td dir="auto">كل التشغيلات، ومنها الفاشلة والمعادة</td>
+</tr>
+<tr>
+<td dir="auto">تكلفة الأدوات · Tool cost</td>
+<td dir="auto">Σ tool_cost over all runs</td>
+<td dir="auto">ريال</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">تكلفة المراجعة البشرية · Human review cost</td>
+<td dir="auto">Σ review_minutes ÷ 60 × hourly rate</td>
+<td dir="auto">ريال</td>
+<td dir="auto">السعر في <code dir="ltr">params.json</code>، وهو افتراض</td>
+</tr>
+<tr>
+<td dir="auto">التكلفة المباشرة · Direct cost</td>
+<td dir="auto">model + tool + human review</td>
+<td dir="auto">ريال</td>
+<td dir="auto">لا رواتب ولا منصات ولا تطوير</td>
+</tr>
+<tr>
+<td dir="auto">تكلفة المهمة الناجحة · Cost per successful task</td>
+<td dir="auto">direct cost ÷ completed</td>
+<td dir="auto">ريال</td>
+<td dir="auto">تكلفة الفاشلة تتحملها الناجحة</td>
+</tr>
+<tr>
+<td dir="auto">الإيراد · Revenue</td>
+<td dir="auto">Σ revenue of completed tasks</td>
+<td dir="auto">ريال</td>
+<td dir="auto">التسعير بالمهمة؛ المبيعات والدعم بلا إيراد</td>
+</tr>
+<tr>
+<td dir="auto">الهامش الإجمالي · Gross margin</td>
+<td dir="auto">(revenue − direct cost) ÷ revenue × 100</td>
+<td dir="auto">%</td>
+<td dir="auto">هامش المهمة، وليس ربح المنشأة</td>
+</tr>
+<tr>
+<td dir="auto">محاولات غير مصرّح بها أُوقفت · Unauthorized attempts blocked</td>
+<td dir="auto">blocked events for actions outside the agent&#39;s allow-list</td>
+<td dir="auto">عدد</td>
+<td dir="auto">محاولة موقوفة دليل على عمل الضابط</td>
+</tr>
+<tr>
+<td dir="auto">تنفيذ بلا موافقة لازمة · Executed without required approval</td>
+<td dir="auto">approval_required = 1, result = executed, approved_by empty</td>
+<td dir="auto">عدد</td>
+<td dir="auto">المستهدف صفر دائماً</td>
+</tr>
+<tr>
+<td dir="auto">موافقات معلّقة · Approvals pending</td>
+<td dir="auto">result = pending_approval</td>
+<td dir="auto">عدد</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">تغطية سجل التدقيق · Audit coverage</td>
+<td dir="auto">final tasks with a task_closed event ÷ final × 100</td>
+<td dir="auto">%</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">العملاء الجدد · New customers</td>
+<td dir="auto">signup_date within the period</td>
+<td dir="auto">عدد</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">معدل الانسحاب الشهري · Monthly churn</td>
+<td dir="auto">churned in period ÷ customers at period start × 100</td>
+<td dir="auto">%</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">متوسط كلفة الاستحواذ · Average acquisition cost</td>
+<td dir="auto">mean(acquisition_cost) of new customers</td>
+<td dir="auto">ريال</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">تحويل العملاء المحتملين · Lead to customer</td>
+<td dir="auto">new customers ÷ completed lead_qualification tasks × 100</td>
+<td dir="auto">%</td>
+<td dir="auto">تقريب: العميل قد يأتي من شهر سابق</td>
+</tr>
+<tr>
+<td dir="auto">الإيراد لكل عميل نشط · Revenue per active customer</td>
+<td dir="auto">revenue ÷ active customers at period end</td>
+<td dir="auto">ريال</td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<div dir="rtl">
+
+<h2 id="ما-ليس-في-القاموس-ولماذا" dir="auto">ما ليس في القاموس، ولماذا</h2>
+<ul>
+<li dir="auto"><strong>الإيراد الشهري المتكرر (MRR):</strong> الشركة في التمرين تسعّر بالمهمة، فلا اشتراك يتكرر. إن كان نموذجك اشتراكاً فأضفه.</li>
+<li dir="auto"><strong>القيمة العمرية للعميل (LTV):</strong> شهر واحد من البيانات لا يكفي لحسابها.</li>
+<li dir="auto"><strong>العائد على الأتمتة (ROI):</strong> يحتاج تكلفة العمل اليدوي قبل الوكيل وتكلفة البناء، وهما ليسا في البيانات. إن أضفتهما فاكتب أنهما افتراض، وحدد المدة.</li>
+<li dir="auto"><strong>رضا العملاء:</strong> لا استبيان في البيانات. درجة الجودة تقدير مراجع، وليست رأي العميل.</li>
+</ul>
+<h2 id="المستهدفات" dir="auto">المستهدفات</h2>
+<p dir="auto">اكتب مستهدفاً لكل مؤشر قبل أن ترى الأرقام، مع حد يُطلق تنبيهاً. مستهدف يُكتب بعد رؤية النتيجة وصف لها.</p>
+</div>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../../assets/site/page.js" defer></script>
+</body>
+</html>

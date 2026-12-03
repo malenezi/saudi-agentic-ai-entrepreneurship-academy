@@ -26,7 +26,7 @@ def target(href):
         return None
     if href.startswith("read.html?p="):
         return href[len("read.html?p="):].split("#")[0]
-    return href.split("?")[0].split("#")[0]
+    return href.split("?")[0].split("#")[0]  # includes pages/<path>.html, the static pages
 
 
 class Catalog(unittest.TestCase):
@@ -124,13 +124,15 @@ class Directory(unittest.TestCase):
             page = read(name)
             self.assertIn('href="%s"' % explore, page, name)
             for _tid, guide, _ar, _en in catalog_data.TASKS:
-                self.assertIn("read.html?p=" + guide, page, name)
+                self.assertIn("pages/%s.html" % guide[:-3], page, name)
             self.assertNotIn("{", re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S), name)
 
     def test_the_sitemap_lists_every_markdown_page(self):
         sitemap = read("sitemap.xml")
         for path in glob.glob(os.path.join(ROOT, "**", "*.md"), recursive=True):
-            self.assertIn("read.html?p=" + os.path.relpath(path, ROOT).replace(os.sep, "/"), sitemap)
+            rel = os.path.relpath(path, ROOT).replace(os.sep, "/")
+            if not rel.startswith(".github/"):
+                self.assertIn("pages/" + rel[:-3] + ".html", sitemap)
         self.assertIn("explore.en.html", sitemap)
 
 

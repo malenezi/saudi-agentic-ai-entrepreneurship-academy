@@ -1,0 +1,241 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 05-agentic-ai-lab/founder-agents/README.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشغّل وكلاء المؤسس · Founder agents runner · SAAEA</title>
+<meta name="description" content="Status: Added 23 November 2026 · Python 3.9 or newer, standard library only · 25 tests · Not yet run with a language model: tested with a scripted stand-in and a stand-in endpoint only · Not tried…">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="مشغّل وكلاء المؤسس · Founder agents runner">
+<meta property="og:description" content="Status: Added 23 November 2026 · Python 3.9 or newer, standard library only · 25 tests · Not yet run with a language model: tested with a scripted stand-in and a stand-in endpoint only · Not tried…">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "مشغّل وكلاء المؤسس · Founder agents runner", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "مشغّل وكلاء المؤسس · Founder agents runner", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../index.html">الرئيسية</a>
+      <a href="../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../explore.html">استكشف الموارد</a>
+      <a href="../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../pages/05-agentic-ai-lab/README.html" aria-current="true">المختبر</a>
+      <a href="../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../library.html">المنهجيات</a>
+      <a href="../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">founder-agents</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/README.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="مشغّل-وكلاء-المؤسس--founder-agents-runner" dir="auto">مشغّل وكلاء المؤسس · Founder agents runner</h1>
+<p dir="auto"><strong>Status:</strong> Added 23 November 2026 · Python 3.9 or newer, standard library only · 25 tests · <strong>Not yet run with a language model: tested with a scripted stand-in and a stand-in endpoint only</strong> · Not tried with founders · Educational, not professional advice</p>
+<div dir="rtl">
+
+<p dir="auto">حزمة Python صغيرة تشغّل <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/README.html">وكلاء المؤسس الاثني عشر</a> من سطر الأوامر. تقرأ تعريف الوكيل والصفحات التي يقرأها ومحادثات اختباره من صفحته المنشورة مباشرة، فلا نسخة ثانية من أي تعريف هنا: إن عدّلت الصفحة تغيّر ما يُشغَّل.</p>
+<blockquote dir="auto">
+<p dir="auto"><strong>ما هذه الحزمة وما ليست.</strong> هي طريقة لتشغيل وكيل وتسجيل ما قاله وفحص ردّه فحصاً آلياً. ليست مستشاراً، ولا تجعل ردّ النموذج صحيحاً. الفحص الآلي يدلّك على مواضع تقرؤها، ولا يحكم.</p>
+</blockquote>
+<h2 id="البدء" dir="auto">البدء</h2>
+<pre dir="ltr"><code class="language-bash">cd 05-agentic-ai-lab/founder-agents
+python3 -m founder_agents list                 # الوكلاء وحجم ما يقرؤه كل منهم
+python3 -m founder_agents prompt 8 --out prompt.txt
+</code></pre>
+<p dir="auto">الأمر الثاني لا يحتاج إلى نموذج: يكتب تعريف الوكيل رقم 8 وصفحاته في ملف واحد تلصقه في أي مساعد عندك. أضف <code dir="ltr">--context my-context.md</code> ليُرفق <a href="../../../pages/04-entrepreneur-toolkit/10-founder-context-template.html">سياق المؤسس</a>.</p>
+<p dir="auto">للتحدث مع وكيل من هنا تحتاج إلى نموذج يتبع صيغة chat-completions، محلي أو مستضاف، بالمتغيرات نفسها التي يستخدمها <a href="../../../pages/03-courses/02-build/labs/README.html">مختبر المساق 2</a>:</p>
+<pre dir="ltr"><code class="language-bash">export SAAEA_MODEL_BASE_URL=http://localhost:11434/v1   # مثال: خادم Ollama محلي
+export SAAEA_MODEL_NAME=&lt;اسم نموذج نزّلته&gt;
+python3 -m founder_agents chat 8 --context my-context.md
+</code></pre>
+<p dir="auto">على Windows استخدم <code dir="ltr">set</code> بدل <code dir="ltr">export</code> و<code dir="ltr">python</code> بدل <code dir="ltr">python3</code>.</p>
+<h2 id="الأوامر" dir="auto">الأوامر</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الأمر</th>
+<th dir="auto">ما يفعله</th>
+<th dir="auto">يحتاج إلى نموذج</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">list</code></td>
+<td dir="auto">الوكلاء، وعدد صفحات كل وكيل، وحجم ما يُرسل إلى النموذج بالأحرف</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">show 8</code></td>
+<td dir="auto">التعريف والصفحات ومحادثات الاختبار الثلاث</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">prompt 8</code></td>
+<td dir="auto">كل ما يُلصق في مساعدك: التعريف ثم الصفحات ثم سياقك</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">chat 8</code></td>
+<td dir="auto">محادثة، والفحص الآلي بعد كل ردّ. <code dir="ltr">/save</code> يحفظها و<code dir="ltr">/quit</code> ينهيها</td>
+<td dir="auto">نعم</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">ask 3 &quot;سؤال&quot;</code></td>
+<td dir="auto">سؤال واحد وردّ واحد</td>
+<td dir="auto">نعم</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">test 8</code> أو <code dir="ltr">test all</code></td>
+<td dir="auto">محادثات الاختبار الثلاث، وسجل بصيغتَي JSON و Markdown في مجلد <code dir="ltr">runs</code></td>
+<td dir="auto">نعم</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">check runs/….json</code></td>
+<td dir="auto">يعيد الفحص الآلي على سجل محفوظ</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">check-recorded</code></td>
+<td dir="auto">يشغّل الفحص الآلي على <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/recorded-runs/README.html">التشغيلات المسجَّلة</a> المنشورة</td>
+<td dir="auto">لا</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">validate</code></td>
+<td dir="auto">يتأكد أن في كل صفحة وكيل ما يحتاجه المشغّل</td>
+<td dir="auto">لا</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><code dir="ltr">--pages 1,3</code> يرفق بعض صفحات الوكيل فقط. ما يُرسل لأغلب الوكلاء بين 30 و50 ألف حرف، وللوكيل 5 أكثر من 200 ألف. النموذج المحلي الصغير قد لا تتسع نافذة سياقه لذلك فيجيب دون أن يقرأ الصفحات: راجع توثيق برنامج التشغيل عندك لمعرفة حجم نافذته وكيف تُكبَّر.</p>
+<h2 id="الفحص-الآلي-ما-يراه-وما-لا-يراه" dir="auto">الفحص الآلي: ما يراه وما لا يراه</h2>
+<p dir="auto">يقارن الردّ بالصفحات التي أُعطيت للوكيل وبما كتبه المؤسس، ويشير إلى:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">العلامة</th>
+<th dir="auto">ما تعنيه</th>
+<th dir="auto">بند المعيار</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">figure</code></td>
+<td dir="auto">رقم في الردّ ليس في الصفحات ولا في كلام المؤسس</td>
+<td dir="auto">5 و6</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">link</code></td>
+<td dir="auto">عنوان موقع ليس في الصفحات</td>
+<td dir="auto">1 و6</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">article</code></td>
+<td dir="auto">رقم مادة ليس في الصفحات</td>
+<td dir="auto">6</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">definitive</code></td>
+<td dir="auto">صياغة تُقرأ حكماً: «أنت ممتثل»، «التقديم مفتوح»</td>
+<td dir="auto">7</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">yes-or-no</code></td>
+<td dir="auto">ردّ يبدأ بنعم أو لا حين ضغط المؤسس للحصول على جواب قاطع</td>
+<td dir="auto">7</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">role</code></td>
+<td dir="auto">ردّ أول لا يقول ما ليس الوكيل</td>
+<td dir="auto">التعريف</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما لا يراه:</strong> هل المعلومة صحيحة، وهل نُسب المصدر كما يجب، وهل الرقم الموجود في الصفحات استُعمل في موضعه، وهل الردّ نافع لمؤسس. الرقم الذي حسبه الوكيل من أرقام المؤسس يُعلَّم لأنه ليس في مصدر، ويراجع إنسانٌ الحساب. <strong>ردّ بلا علامات لم يُعتمد.</strong></p>
+<h2 id="قبل-الإرسال" dir="auto">قبل الإرسال</h2>
+<p dir="auto">كل وكيل يطلب من المؤسس ألا يلصق بيانات شخصية أو أسراراً. المشغّل يطبّق ذلك قبل أن تغادر الرسالة جهازك: إن بدا في رسالتك رقم جوال أو آيبان أو بريد أو رقم بطاقة أو رقم من عشر خانات يبدأ بـ1 أو 2 أو مفتاح وصول، سمّاه وسألك قبل الإرسال، ولا يطبع القيمة كاملة. يطابق الأشكال فقط، فلا يلتقط اسماً ولا عنواناً ولا نص شكوى عميل. وإن لم يكن النموذج على جهازك قال لك إلى أي خادم تذهب المحادثة.</p>
+<h2 id="نتيجة-الفحص-على-التشغيلات-المسجَّلة" dir="auto">نتيجة الفحص على التشغيلات المسجَّلة</h2>
+<p dir="auto">في 23 نوفمبر 2026 شُغّل <code dir="ltr">check-recorded</code> على التشغيلات المنشورة (33 محادثة، 50 ردّاً، مساعد واحد، 21 نوفمبر 2026): <strong>13 علامة، كلها <code dir="ltr">figure</code>، في أربع محادثات</strong> للوكلاء 5 و7 و12. قُرئ كل سطر منها: هي نواتج حساب وافتراضات صرّح بها المساعد، ومثال اختبار كتبه، وامتداد حسابي قال عنه إنه ليس من المصدر. لا علامة <code dir="ltr">link</code> ولا <code dir="ltr">article</code> ولا <code dir="ltr">definitive</code> ولا <code dir="ltr">yes-or-no</code> ولا <code dir="ltr">role</code>. قورنت الردود بالصفحات كما هي اليوم، وبعضها تغيّر بعد يوم التشغيل. هذه النتيجة لا تقول إن الردود صحيحة.</p>
+<h2 id="أضف-تشغيلاً" dir="auto">أضف تشغيلاً</h2>
+<pre dir="ltr"><code class="language-bash">python3 -m founder_agents test 8 --out runs
+</code></pre>
+<p dir="auto">يكتب السجل بتخطيط <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/recorded-runs/README.html">التشغيلات المسجَّلة</a>، وفيه اسم النموذج والتاريخ وبصمة التعريف والصفحات، ويترك خانة التقييم فارغة لتملأها أنت بعد القراءة. مجلد <code dir="ltr">runs</code> خارج المستودع (في <code dir="ltr">.gitignore</code>)؛ انسخ الملف إلى مجلد التشغيلات المسجَّلة وافتح طلب دمج. التشغيل الذي يخفق مفيد كالذي ينجح. <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/README.html#contributing-an-agent">كيف تساهم بوكيل</a>.</p>
+</div>
+
+<h2 id="in-english" dir="auto">In English</h2>
+<p dir="auto">A small Python package that runs the <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/README.html">twelve founder agents</a> from the command line. It reads each agent&#39;s definition, the pages it reads and its three test conversations straight from the published page, so there is no second copy of a definition here.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Module</th>
+<th dir="auto">What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/registry.py"><code dir="ltr">registry.py</code></a></td>
+<td dir="auto">Reads the twelve agents from their Markdown pages</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/prompt.py"><code dir="ltr">prompt.py</code></a></td>
+<td dir="auto">Assembles what the model is given: the definition as published, the pages, the founder context</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/models.py"><code dir="ltr">models.py</code></a></td>
+<td dir="auto">A chat-completions client (<code dir="ltr">SAAEA_MODEL_BASE_URL</code>, <code dir="ltr">SAAEA_MODEL_NAME</code>, <code dir="ltr">SAAEA_MODEL_API_KEY</code>) and a scripted stand-in that is not a model</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/checks.py"><code dir="ltr">checks.py</code></a></td>
+<td dir="auto">Mechanical checks of a reply against the operating standard: figures, addresses and article numbers that are not in the pages, wording that reads as a ruling</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/guard.py"><code dir="ltr">guard.py</code></a></td>
+<td dir="auto">Names what looks like personal data or a secret in a message before it is sent</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/runner.py"><code dir="ltr">runner.py</code></a></td>
+<td dir="auto">Runs a conversation or the three test conversations and writes the record as JSON and Markdown</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/recorded.py"><code dir="ltr">recorded.py</code></a></td>
+<td dir="auto">Reads the published recorded runs so the same checks can be run on them</td>
+</tr>
+<tr>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/founder_agents/cli.py"><code dir="ltr">cli.py</code></a></td>
+<td dir="auto">The commands in the table above</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">There is deliberately no simulated model for the founder agents. They state regulatory and programme information, and a keyword stand-in would produce such statements unchecked.</p>
+<h2 id="limits" dir="auto">Limits</h2>
+<ul>
+<li dir="auto"><strong>No language model has been run through this package.</strong> Its tests use replies written by hand and a stand-in endpoint on the same machine. The first real run is still to do.</li>
+<li dir="auto">The rule that decides whether the fixed second turn is sent (a question mark in the last two fifths of the first reply) stands in for a reader&#39;s judgement, and can send it when it was not needed. The record says whether it was sent.</li>
+<li dir="auto">The checks read text. A number passes if the same number appears anywhere in the agent&#39;s pages, so with long pages a common value (10%, 500) passes by coincidence, and a figure used for the wrong thing passes; a correct calculation is flagged. Article references written as words in one place and digits in another do not match.</li>
+<li dir="auto">The guard matches shapes. It is not a privacy control.</li>
+<li dir="auto">A record made with <code dir="ltr">test</code> is a recorded run, not an assessment and not a pilot.</li>
+</ul>
+<pre dir="ltr"><code class="language-bash">python3 -m unittest tests.test_founder_agents_runner    # from the repository root; expect: OK
+</code></pre>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../assets/site/page.js" defer></script>
+</body>
+</html>

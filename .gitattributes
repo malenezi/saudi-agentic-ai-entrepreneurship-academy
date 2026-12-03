@@ -8,3 +8,9 @@ library.html linguist-generated=true
 site-index.json linguist-generated=true
 *.n8n.json linguist-generated=true
 09-methodology-library/diagrams/*.svg linguist-generated=true
+# Written by tools/build_catalog.py and tools/build_pages.py (3 December 2026).
+pages/** linguist-generated=true
+explore.html linguist-generated=true
+explore.en.html linguist-generated=true
+catalog/catalog.json linguist-generated=true
+sitemap.xml linguist-generated=true

@@ -229,7 +229,12 @@ Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code o
 
 | Path | Contents |
 |---|---|
-| [`journey/`](journey/README.md) | **The main path:** the twelve-week venture journey, its four stages and three gates |
+| [`guides/`](guides/README.md) | Ten question guides: from a practical question to the resources that answer it |
+| [`knowledge/`](knowledge/README.md) | Knowledge base: the 28 lessons by topic (generated) |
+| [`ecosystem/`](ecosystem/README.md) | Identity, content architecture, migration record, governance, impact model, four horizons |
+| `catalog/`, `explore.html` | The resource catalog and its filterable directory (generated) |
+| `pages/` | A static page for every Markdown file, built by `tools/build_pages.py` |
+| [`journey/`](journey/README.md) | **An optional guided path:** the twelve-week venture journey, its four stages and three gates |
 | [`impact/`](impact/README.md) | The impact ledger: what participants achieved, with its evidence rules |
 | [`opportunities/`](opportunities/README.md) | The Opportunity Exchange: a registry of business problems and its validator. Empty today |
 | [`challenge/`](challenge/README.md) | The Venture Challenge: its sixteen steps, the selection rubric and the host agreement sheet. Applications are not open |

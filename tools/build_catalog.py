@@ -225,7 +225,7 @@ def collect():
 def href(it):
     p = it["p"]
     if p.endswith(".md"):
-        return "read.html?p=" + p
+        return "pages/" + p[:-3] + ".html"  # the static page built by tools/build_pages.py
     if p.endswith(".py"):
         return REPO + "/blob/main/" + p
     return p
@@ -246,7 +246,7 @@ def catalog():
         it["href"] = href(it)
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""
         if twin and (ROOT / twin).exists():
-            it["href_ar"] = "read.html?p=" + twin  # the fuller Arabic version, opened from the Arabic directory
+            it["href_ar"] = "pages/" + twin[:-3] + ".html"  # the fuller Arabic version, opened from the Arabic directory
     return data
 
 
@@ -274,8 +274,8 @@ UI = {
            "q": "ابحث بالعربية أو الإنجليزية", "any": "الكل", "pillar": "المحور", "type": "النوع", "aud": "أنا", "task": "أريد أن", "stage": "المرحلة",
            "ev": "مستوى الدليل", "reset": "امسح التصفية", "count": "مورد", "none": "لا توجد نتيجة. جرّب كلمة أخرى أو امسح التصفية.",
            "home": "الرئيسية", "other": "English", "other_href": "explore.en.html", "home_href": "index.html", "guides": "أدلة الأسئلة",
-           "guides_href": "read.html?p=guides/README.md", "note": "مستوى الدليل يصف أعلى ما بلغه المورد: «موثّق» أو «مختبَر تقنياً» على بيانات مختلقة. لم يبلغ أي مورد بعد مراجعة مختص ولا تجربة مع مستخدمين ولا تشغيلاً في منشأة حقيقية.",
-           "evidence_href": "read.html?p=ecosystem/governance.md", "evidence_link": "ما تعنيه المستويات",
+           "guides_href": "pages/guides/README.html", "note": "مستوى الدليل يصف أعلى ما بلغه المورد: «موثّق» أو «مختبَر تقنياً» على بيانات مختلقة. لم يبلغ أي مورد بعد مراجعة مختص ولا تجربة مع مستخدمين ولا تشغيلاً في منشأة حقيقية.",
+           "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "ما تعنيه المستويات",
            "illustrative": "مختلق للتعليم", "simulated": "تشغيل محاكى", "published": "من مصادر منشورة", "skip": "انتقل إلى النتائج"},
     "en": {"lang": "en", "dir": "ltr", "title": "Explore the resources · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
@@ -283,8 +283,8 @@ UI = {
            "q": "Search in English or Arabic", "any": "All", "pillar": "Pillar", "type": "Type", "aud": "I am", "task": "I want to", "stage": "Stage",
            "ev": "Evidence", "reset": "Clear filters", "count": "resources", "none": "Nothing found. Try another word or clear the filters.",
            "home": "Home", "other": "العربية", "other_href": "explore.html", "home_href": "index.en.html", "guides": "Question guides",
-           "guides_href": "read.html?p=guides/README.md", "note": "The evidence level is the highest a resource has reached: documented, or technically tested on invented data. No resource has yet been reviewed by a specialist, tried with users or deployed in a real business.",
-           "evidence_href": "read.html?p=ecosystem/governance.md", "evidence_link": "What the levels mean",
+           "guides_href": "pages/guides/README.html", "note": "The evidence level is the highest a resource has reached: documented, or technically tested on invented data. No resource has yet been reviewed by a specialist, tried with users or deployed in a real business.",
+           "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "What the levels mean",
            "illustrative": "invented for teaching", "simulated": "simulated run", "published": "published sources", "skip": "Skip to results"},
 }
 

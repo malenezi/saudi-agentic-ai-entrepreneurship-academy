@@ -1,13 +1,16 @@
-.PHONY: check links opportunities test
+.PHONY: check links opportunities pages test
 
-# Everything CI runs. Python 3.9 or newer, standard library only.
-check: links opportunities test
+# Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
+check: links opportunities pages test
 
 links:
 	python3 tools/check_repo.py
 
 opportunities:
 	python3 tools/check_opportunities.py
+
+pages:
+	python3 tools/build_pages.py --check
 
 test:
 	python3 -m unittest discover -s tests

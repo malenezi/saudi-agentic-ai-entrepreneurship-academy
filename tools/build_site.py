@@ -284,7 +284,7 @@ def lists(lang, data):
         lv, what, now = (row[0], row[1], row[2]) if ar else (row[3], row[4], row[5])
         levels.append("        <tr><th scope=\"row\">%s</th><td>%s</td><td>%s</td></tr>" % (lv, what, now))
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "أدلة الأسئلة" if ar else "Question guides",
-          "itemListElement": [{"@type": "ListItem", "position": i, "name": t[lang], "url": SITE + "read.html?p=" + t["guide"]}
+          "itemListElement": [{"@type": "ListItem", "position": i, "name": t[lang], "url": SITE + "pages/" + t["guide"][:-3] + ".html"}
                               for i, t in enumerate(data["tasks"], 1)]}
     return {"{QUESTIONS}": "\n".join(questions), "{AUDIENCES}": "\n".join(audiences), "{PILLARS}": "\n".join(pillars),
             "{DOMAINS}": "\n".join(domains), "{LEVELS}": "\n".join(levels),
@@ -305,7 +305,13 @@ def fill(page, make, lang):
     for key in ("1", "2", "3", "4", "G"):
         page = page.replace("{C%s}" % key, make(key))
     decks = sum(len(slides.COURSES[key][1]) for key in ("1", "2", "3", "4"))
-    return page.replace("{N}", str(decks)).replace("{G}", REPO).replace("{S}", SITE)
+    page = page.replace("{N}", str(decks)).replace("{G}", REPO).replace("{S}", SITE)
+    return static(page)
+
+
+def static(page):
+    """Point links at the static page of each Markdown file (tools/build_pages.py) rather than at the reader."""
+    return re.sub(r'href="read\.html\?p=([^"#]+)\.md', r'href="pages/\1.html', page)
 
 
 def build():
@@ -348,13 +354,13 @@ def site_index():
 
 
 def sitemap():
-    """Every page a search engine should know: the HTML pages, then every Markdown page through the reader."""
+    """Every page a search engine should know: the HTML pages, then the static page of every Markdown file."""
     urls = ["", "index.en.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html"]
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)
         if SKIP.intersection(rel.parts):
             continue
-        urls.append("read.html?p=" + rel.as_posix())
+        urls.append("pages/" + rel.as_posix()[:-3] + ".html")
     rows = ["  <url><loc>%s</loc></url>" % esc(SITE + u) for u in urls]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % "\n".join(rows)
 
