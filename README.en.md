@@ -6,9 +6,11 @@
 
 > Think like an entrepreneur, build like an AI engineer, operate like an agent-native company.
 
-Two thirds of Saudi establishments have not started using AI (GASTAT, 2025). Founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA is a free, Arabic-first path from a real problem inside a Saudi business to a working agent and a paying customer.
+Two thirds of Saudi establishments have not started using AI (GASTAT, 2025). Founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**: usable today, with no registration and no cohort to wait for, from a real problem inside a Saudi business to a working agent and a paying customer.
 
-**The main path is the [venture journey](journey/README.md):** twelve weeks in four stages, with progress decided at three gates passed on evidence.
+**Start from what you need, not from the curriculum.** Ten [question guides](guides/README.md) route a practical question to the resources that answer it (finding an opportunity, agents in an existing business, a first agent, Saudi regulations, pricing, founding and funding, evaluation, integration, Saudi cases, first customers). The [resource directory](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) filters everything by role, question, pillar and evidence level; the [knowledge base](knowledge/README.md) regroups the lessons by topic; [identity and ecosystem](ecosystem/README.md) sets out the positioning and the eight pillars.
+
+**For a guided path, the [venture journey](journey/README.md)**, which is optional: twelve weeks in four stages, with progress decided at three gates passed on evidence.
 
 | Stage | You leave with | Gate |
 |---|---|---|
@@ -17,11 +19,11 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025). Fou
 | [3. Sell](journey/3-sell.md) | A paid pilot on signed terms | A business has paid |
 | [4. Operate](journey/4-operate.md) | A retained customer or a measured saving | Day-180 follow-up |
 
-**How the Academy is measured:** by the [impact ledger](impact/README.md): problems participants validated, agents running in real businesses, and paying customers. **Every number is zero today:** no cohort has started, and the first is planned after Eid al-Fitr 2027. Content is [frozen](ROADMAP.md#content-freeze-26-november-2026) until it has run.
+**How the initiative is measured:** on [five levels](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort; the top levels are the [impact ledger](impact/README.md): problems participants validated, agents running in real businesses, and paying customers. **Every number is zero today:** no cohort has started, and the first is planned after Eid al-Fitr 2027. Content is [frozen](ROADMAP.md#content-freeze-26-november-2026) until it has run.
 
 **Four components:** the Academy (knowledge, methods, labs); the [Opportunity Exchange](opportunities/README.md), a registry of real problems from Saudi businesses, each written in one format; the [Agentic AI Venture Challenge](challenge/README.md), the first cohort, run on the same journey and gates; and the impact ledger. **The Exchange and the Challenge have not started in practice:** the registry is empty and enrolment is not open.
 
-What the journey draws on in this repository:
+Available to every visitor in this repository:
 
 - **4 courses, 28 lessons, 76 hours**, each lesson with a deck and a quiz, on a low-code track and a coding track
 - **Saudi Market Knowledge Framework:** 12 domains, every fact sourced and dated

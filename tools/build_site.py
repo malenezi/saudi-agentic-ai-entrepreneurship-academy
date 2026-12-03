@@ -3,7 +3,7 @@
 # Licensed under the Apache License, Version 2.0
 """Build index.html and index.en.html, the Arabic and English landing pages served by GitHub Pages.
 
-    python3 tools/build_site.py            write index.html, index.en.html and site-index.json
+    python3 tools/build_site.py            write index.html, index.en.html, site-index.json and sitemap.xml
     python3 tools/build_site.py --check    exit 1 if any of them is out of date
 
 The deck list and slide counts come from tools/build_slides.py, so neither page can
@@ -16,6 +16,8 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_slides as slides  # noqa: E402
+import build_catalog  # noqa: E402
+import site_bodies  # noqa: E402
 
 ROOT = slides.ROOT
 REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
@@ -31,8 +33,8 @@ PAGE = r'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA)</title>
-<meta name="description" content="أكاديمية سعودية مفتوحة المصدر لريادة الأعمال بالذكاء الاصطناعي: اكتشاف الفرص التجارية، وبناء الوكلاء الأذكياء، وتأسيس الشركات التقنية في السعودية. مبادرة شخصية مستقلة.">
+<title>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): مرجع مفتوح لبناء مشاريع الوكلاء الأذكياء في المملكة</title>
+<meta name="description" content="مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في السعودية: أنظمة المملكة وسوقها بمصادرها، وقوالب وحاسبات، ووكلاء للمؤسس، ومختبرات، ودراسات حالة، ومقررات. يُستخدم دون تسجيل.">
 <link rel="canonical" href="{S}">
 <link rel="alternate" hreflang="ar" href="{S}">
 <link rel="alternate" hreflang="en" href="{S}index.en.html">
@@ -42,8 +44,8 @@ PAGE = r'''<!doctype html>
 <meta property="og:locale" content="ar_SA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="{S}">
-<meta property="og:title" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA)">
-<meta property="og:description" content="أكاديمية سعودية مفتوحة لتمكين رواد الأعمال والمطورين من اكتشاف الفرص التجارية، وبناء الوكلاء الأذكياء، وإطلاق منتجات قابلة للتشغيل والتوسع في السوق السعودي.">
+<meta property="og:title" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): مرجع مفتوح">
+<meta property="og:description" content="مرجع مفتوح لبناء مشاريع الذكاء الاصطناعي الوكيلي في المملكة: معرفة بالسوق السعودي وأنظمته، وأدوات، ومختبرات، وحالات، ومقررات. يُستخدم اليوم دون تسجيل.">
 <meta property="og:image" content="{S}assets/brand/saaea-banner.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="576">
@@ -117,6 +119,20 @@ h3 { font-size: 21px; margin-block-start: 36px; }
 .state .wait { border-block-start-color: var(--wait); }
 .state ul { margin: 0; padding-inline-start: 1.2em; font-size: 16px; line-height: 1.8; color: var(--muted); }
 .state li + li { margin-block-start: 6px; }
+.grid.six { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.grid.six a { padding: 12px 16px; border-block-start-width: 3px; }
+.grid.six .t { font-size: 17px; }
+.grid .k { font: 600 13px var(--font-en); color: var(--muted); }
+.chips { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips a { display: grid; gap: 0; padding: 10px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); }
+.chips a:hover { border-color: var(--accent); }
+.chips b { font-size: 16.5px; }
+.chips span { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
+.levels { inline-size: 100%; border-collapse: collapse; margin-block-start: 16px; font-size: 16px; background: var(--card); border-radius: 12px; overflow: hidden; }
+.levels th, .levels td { text-align: start; padding: 10px 14px; border-block-end: 1px solid var(--line); vertical-align: top; }
+.levels th { background: #f1f5f9; font-size: 15px; }
+.levels td:last-child { color: var(--muted); white-space: nowrap; }
+@media (max-width: 640px) { .levels td:last-child { white-space: normal; } }
 .more { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
 footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); padding-block: 28px 48px; color: var(--muted); font-size: 15px; }
 @media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 44px; padding-block: 56px 40px; } }
@@ -132,217 +148,16 @@ footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); pa
   "alternateName": ["SAAEA", "Saudi Agentic AI Entrepreneurship Academy"],
   "url": "{S}",
   "inLanguage": ["ar", "en"],
-  "description": "أكاديمية سعودية مفتوحة المصدر لريادة الأعمال بالذكاء الاصطناعي: اكتشاف الفرص التجارية، وبناء الوكلاء الأذكياء، وتأسيس الشركات التقنية في السعودية. مبادرة شخصية مستقلة.",
+  "description": "مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في السعودية. مبادرة شخصية مستقلة.",
   "isAccessibleForFree": true,
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "author": { "@type": "Person", "name": "ممدوح العنزي", "alternateName": "Mamdouh Alenezi" },
-  "keywords": ["الذكاء الاصطناعي الوكيلي", "الذكاء الاصطناعي القائم على الوكلاء", "ريادة الأعمال بالذكاء الاصطناعي", "بناء الوكلاء الأذكياء", "تأسيس الشركات التقنية", "الذكاء الاصطناعي في السعودية", "Agentic AI", "AI agents", "Saudi Arabia"]
+  "keywords": ["الذكاء الاصطناعي الوكيلي", "الذكاء الاصطناعي القائم على الوكلاء", "ريادة الأعمال بالذكاء الاصطناعي", "بناء الوكلاء الأذكياء", "تأسيس الشركات التقنية", "الذكاء الاصطناعي في السعودية", "أنظمة الذكاء الاصطناعي في السعودية", "Agentic AI", "AI agents", "Saudi Arabia"]
 }
 </script>
+{LD_GUIDES}
 </head>
-<body>
-<a class="skip" href="#main">انتقل إلى المحتوى</a>
-<header>
-  <div class="wrap hero">
-    <div>
-      <p class="eyebrow">مبادرة معرفية مفتوحة المصدر · محتوى عربي في سياق المملكة</p>
-      <h1>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</h1>
-      <p class="lead">أكاديمية سعودية مفتوحة لتمكين رواد الأعمال والمطورين من اكتشاف الفرص التجارية، وتصميم حلول الذكاء الاصطناعي القائمة على الوكلاء <bdi dir="ltr" lang="en">(Agentic AI)</bdi> وبنائها، وإطلاق منتجات قابلة للتشغيل والتوسع في السوق السعودي.</p>
-      <p>تبدأ من مشكلة حقيقية لدى منشأة في المملكة، وتنتهي بوكيل ذكي قابل للتشغيل ومنتج ذي قيمة تجارية. محتواها باللغة العربية أساساً، مع المصطلحات الإنجليزية عند الحاجة، ويستند إلى أنظمة المملكة وسوقها.</p>
-      <div class="actions">
-        <a class="btn" href="read.html?p=journey/README.md">رحلة المشروع</a>
-        <a class="btn ghost" href="read.html?p=START-HERE.md">ابدأ من هنا</a>
-        <a class="btn ghost" href="#h-courses">استعرض المقررات</a>
-        <a class="btn ghost" href="{G}">المستودع على <bdi dir="ltr" lang="en">GitHub</bdi></a>
-        <a class="btn ghost" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
-      </div>
-    </div>
-    <img src="assets/brand/saaea-banner.jpg" alt="شعار الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): تعلّم، ابنِ، انطلق" width="1024" height="576">
-  </div>
-  <div class="wrap">
-    <ul class="stats" aria-label="رحلة المشروع في أرقام">
-      <li><b><bdi dir="ltr">12</bdi></b><span>أسبوعاً من مشكلة حقيقية إلى عميل يدفع</span></li>
-      <li><b><bdi dir="ltr">4</bdi></b><span>مراحل: اكتشف، ابنِ، بِع، شغّل</span></li>
-      <li><b><bdi dir="ltr">3</bdi></b><span>بوابات تُجتاز بالدليل، لا بإتمام الدروس</span></li>
-      <li><b><bdi dir="ltr">0</bdi></b><span>عملاء يدفعون حتى الآن: لم يبدأ أي فوج بعد</span></li>
-    </ul>
-  </div>
-  <nav class="subnav" aria-label="أقسام الصفحة">
-    <div class="wrap">
-      <a href="#h-journey">رحلة المشروع</a>
-      <a href="#h-why">لماذا الأكاديمية</a>
-      <a href="#h-videos">الفيديوهات</a>
-      <a href="#h-courses">المقررات</a>
-      <a href="#h-paths">اختر مسارك</a>
-      <a href="#h-start">المحتويات</a>
-      <a href="#h-state">الجاهزية والشفافية</a>
-      <a href="#h-decks">العروض التقديمية</a>
-      <a href="#h-join">ساهم معنا</a>
-    </div>
-  </nav>
-</header>
-<main class="wrap" id="main">
-  <p class="note">مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي. ليست جهة حكومية، ولا تمثل أي جهة، ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
-
-  <section class="start" aria-labelledby="h-journey">
-    <h2 id="h-journey">المسار الرئيس: رحلة المشروع</h2>
-    <p>اثنا عشر أسبوعاً بأربع مراحل. يُحسم التقدم عند ثلاث بوابات تُجتاز بدليل يراه المقيِّم: ملاحظات مقابلات مؤرخة، أو تقرير تشغيل في منشأة حقيقية، أو توقيع وفاتورة. والمقررات الأربعة مادتها المساندة.</p>
-    <ul class="grid four">
-      <li><a href="read.html?p=journey/1-find.md"><span class="meta">الأسابيع 1 إلى 4 · البوابة 1</span><span class="t">1. اكتشف</span><span class="d">مشكلة تقبل منشأة بعينها أن تدفع لحلها.</span></a></li>
-      <li><a href="read.html?p=journey/2-build.md"><span class="meta">الأسابيع 5 إلى 8 · البوابة 2</span><span class="t">2. ابنِ</span><span class="d">وكيل يؤدي العمل الفعلي إلى جانب الموظفين، في وضع الظل.</span></a></li>
-      <li><a href="read.html?p=journey/3-sell.md"><span class="meta">الأسابيع 9 إلى 12 · البوابة 3</span><span class="t">3. بِع</span><span class="d">تجربة مدفوعة بشروط موقّعة، وأول فاتورة.</span></a></li>
-      <li><a href="read.html?p=journey/4-operate.md"><span class="meta">من اليوم 90 إلى اليوم 180</span><span class="t">4. شغّل</span><span class="d">عميل مستمر، أو وفر مَقيس، وقرار مبني على أرقام.</span></a></li>
-    </ul>
-    <p class="src"><strong>بمَ تُقاس الأكاديمية:</strong> بما ينجزه المشاركون، لا بعدد مقرراتها. الأرقام اليوم كلها أصفار، ويُخطَّط لأول فوج بعد عيد الفطر <bdi dir="ltr">1448</bdi>هـ (<bdi dir="ltr">2027</bdi>). لم تخضع الرحلة للاختبار حتى الآن. <a href="read.html?p=impact/README.md">سجل الأثر</a> · <a href="read.html?p=journey/gates.md">البوابات الثلاث</a> · <a href="read.html?p=journey/session-plan.md">خطة الجلسات</a> · <a href="read.html?p=ROADMAP.md">لماذا جُمِّد المحتوى</a></p>
-  </section>
-
-  <section class="start" aria-labelledby="h-why">
-    <h2 id="h-why">لماذا هذه الأكاديمية؟</h2>
-    <p>تفيد الهيئة العامة للإحصاء بأن <bdi dir="ltr">33.1%</bdi> من المنشآت في المملكة استخدمت تقنيات الذكاء الاصطناعي في عام 2025؛ أي أن نحو ثلثي المنشآت لم تبدأ بعد. وفي المقابل، يغلب على المحتوى المتاح لمن يسعى إلى بناء حلول لهذه المنشآت الطابع العام واللغة الإنجليزية، دون مراعاة كافية لأنظمة المملكة وسياقها.</p>
-    <p class="src">المصدر: «إحصاءات نفاذ واستخدام تقنية المعلومات والاتصالات للمنشآت 2025»، الهيئة العامة للإحصاء. تاريخ التحقق: 20 نوفمبر 2026 (البند <bdi dir="ltr">A1</bdi> في <a href="read.html?p=SOURCES.md">سجل المصادر</a>).</p>
-    <ul class="grid four">
-      <li><div class="card"><span class="t">من الفرصة إلى المنتج</span><span class="d">مسار واحد يجمع ريادة الأعمال والهندسة والتشغيل والحوكمة. غايته تأسيس المشاريع وإطلاق المنتجات، لا التدريب النظري وحده.</span></div></li>
-      <li><div class="card"><span class="t">المحتوى باللغة العربية أساساً</span><span class="d">دروس وأمثلة ونماذج بالعربية الفصحى واللهجة السعودية، مع المصطلحات الإنجليزية عند الحاجة.</span></div></li>
-      <li><div class="card"><span class="t">سياق المملكة</span><span class="d">الأنظمة والتمويل والقطاعات كما هي في المملكة، لا أمثلة مترجمة من أسواق أخرى.</span></div></li>
-      <li><div class="card"><span class="t">لا معلومة رقمية دون مصدر</span><span class="d">لكل معلومة خارجية مصدر موثوق وتاريخ تحقق، مقيَّدان في سجل المصادر.</span></div></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-videos">
-    <h2 id="h-videos">شاهد: من الفرصة إلى المشروع</h2>
-    <p>أربعة فيديوهات قصيرة، في كل منها معرفة قابلة للتطبيق: الفرصة، ثم التقنية، ثم التحقق من الطلب، ثم السوق السعودي.</p>
-    <ul class="videos">
-      <li><video controls preload="none" poster="assets/videos/01-opportunity.jpg" aria-label="الفيديو 1: أكبر فرصة تجارية قد تكون أمامك الآن"><source src="assets/videos/01-opportunity.mp4" type="video/mp4"><a href="assets/videos/01-opportunity.mp4">نزّل الفيديو</a></video><div class="cap"><span class="meta">الفيديو 1 · <bdi dir="ltr">1:36</bdi></span><span class="t">أكبر فرصة تجارية قد تكون أمامك الآن</span><span class="d">ثلثا المنشآت في المملكة لم تبدأ بعد: أين الفرصة، وكيف تتحول عملية متكررة إلى منتج؟</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/02-chatbot-vs-agent.jpg" aria-label="الفيديو 2: ما الفرق بين Chatbot والوكيل الذكي؟"><source src="assets/videos/02-chatbot-vs-agent.mp4" type="video/mp4"><a href="assets/videos/02-chatbot-vs-agent.mp4">نزّل الفيديو</a></video><div class="cap"><span class="meta">الفيديو 2 · <bdi dir="ltr">1:31</bdi></span><span class="t">ما الفرق بين <bdi dir="ltr" lang="en">Chatbot</bdi> والوكيل الذكي؟</span><span class="d">الفرق بين نموذج يجيب ووكيل ينفّذ، وعناصر الوكيل الأربعة، وحدود استقلاليته.</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/03-validate-before-build.jpg" aria-label="الفيديو 3: لا تبنِ منتجاً قبل أن تثبت أن أحداً يريد شراءه"><source src="assets/videos/03-validate-before-build.mp4" type="video/mp4"><a href="assets/videos/03-validate-before-build.mp4">نزّل الفيديو</a></video><div class="cap"><span class="meta">الفيديو 3 · <bdi dir="ltr">1:35</bdi></span><span class="t">لا تبنِ منتجاً قبل أن تثبت أن أحداً يريد شراءه</span><span class="d">ثلاثة أسئلة قبل أول سطر برمجي، ومثال متجر إلكتروني من المقابلة إلى القياس.</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/04-saudi-market.jpg" aria-label="الفيديو 4: كيف تبني شركة ذكاء اصطناعي في السوق السعودي؟"><source src="assets/videos/04-saudi-market.mp4" type="video/mp4"><a href="assets/videos/04-saudi-market.mp4">نزّل الفيديو</a></video><div class="cap"><span class="meta">الفيديو 4 · <bdi dir="ltr">1:48</bdi></span><span class="t">كيف تبني شركة ذكاء اصطناعي في السوق السعودي؟</span><span class="d">أربعة أبعاد لا يستغني عنها مشروع وكلاء في المملكة، وما تتيحه الأكاديمية.</span></div></li>
-    </ul>
-    <p class="src">رسوم حركية وتعليق بصوت اصطناعي وموسيقى مولّدة؛ لا مشاهد مصوّرة. <a href="read.html?p=assets/videos/transcripts.md">نصوص التعليق</a> · <a href="read.html?p=assets/videos/README.md">كيف صُنعت وما حدودها</a></p>
-  </section>
-
-  <section aria-labelledby="h-courses">
-    <h2 id="h-courses">المقررات الأربعة: ما الذي ستنجزه؟</h2>
-    <p>أربعة مقررات متتابعة في 76 ساعة تدريبية، بمسارين: مسار أساسي للتطوير منخفض البرمجة <bdi dir="ltr" lang="en">(Low-Code)</bdi>، ومسار عميق لمن يبرمج. ينتهي كل مقرر بمُخرَج تجاري يُقيَّم بالدليل.</p>
-    <ul class="grid four">
-      <li><a href="read.html?p=03-courses/01-opportunity/syllabus.md"><span class="meta">المقرر 1 · 16 ساعة · مبتدئ</span><span class="t">اكتشاف الفرصة الوكيلية</span><span class="d">سبعة دروس تجيب عن سؤال: أي مشكلة تستحق الحل؟ وتنتهي بأطروحة فرصة مدعومة بمقابلات عملاء.</span></a></li>
-      <li><a href="read.html?p=03-courses/02-build/syllabus.md"><span class="meta">المقرر 2 · 24 ساعة · مبتدئ إلى متوسط</span><span class="t">بناء الوكلاء الأذكياء</span><span class="d">ثمانية دروس تجيب عن سؤال: هل يعمل الوكيل؟ وتنتهي بوكيل ذكي قابل للتشغيل، ومعه دليل تقييمه.</span></a></li>
-      <li><a href="read.html?p=03-courses/03-launch/syllabus.md"><span class="meta">المقرر 3 · 20 ساعة · متوسط</span><span class="t">الإطلاق وبناء النموذج التجاري</span><span class="d">سبعة دروس تجيب عن سؤال: هل يدفع العميل؟ وتنتهي بمنتج أولي يستخدمه عميل حقيقي، وسعر محسوب من سجل التشغيل.</span></a></li>
-      <li><a href="read.html?p=03-courses/04-scale-and-govern/syllabus.md"><span class="meta">المقرر 4 · 16 ساعة · متقدم</span><span class="t">التوسع والحوكمة</span><span class="d">ستة دروس تجيب عن سؤال: هل ينمو المشروع بأمان؟ وتنتهي بمعمارية تشغيل وسجل مخاطر وعرض استثماري.</span></a></li>
-    </ul>
-    <p class="src">الإصدار الأول من محتوى المقررات الأربعة متاح، ولم يخضع أي مقرر منها لتجربة تدريبية مع فوج حتى الآن.</p>
-  </section>
-
-  <section class="start" aria-labelledby="h-paths">
-    <h2 id="h-paths">اختر مسارك</h2>
-    <p>نقطة بداية لكل فئة. والمسار الكامل في <a href="read.html?p=01-academy/learning-pathways.md">مسارات التعلّم</a>.</p>
-    <ul class="grid">
-      <li><a href="read.html?p=04-entrepreneur-toolkit/10-founder-context-template.md"><span class="t">رائد أعمال غير تقني</span><span class="d">ابدأ بقالب سياق المؤسس، ثم المقرر 1 بالمسار الأساسي.</span></a></li>
-      <li><a href="read.html?p=04-entrepreneur-toolkit/02-ai-opportunity-assessment.md"><span class="t">صاحب منشأة صغيرة أو متوسطة</span><span class="d">طبّق تقييم فرص الوكلاء على عمليات منشأتك، ثم راجع قائمة الامتثال للمؤسس.</span></a></li>
-      <li><a href="read.html?p=03-courses/01-opportunity/syllabus.md"><span class="t">مؤسس تقني</span><span class="d">ادرس المقرر 1 مكثفاً، ثم المقرر 2 بالمسار العميق.</span></a></li>
-      <li><a href="read.html?p=04-entrepreneur-toolkit/README.md"><span class="t">طالب أو مستقل</span><span class="d">ابدأ بحقيبة المؤسس، ثم المقررات بالترتيب ودراسات الحالة.</span></a></li>
-      <li><a href="read.html?p=03-courses/TRAINER-GUIDE.md"><span class="t">مدرب، أو جهة تشغّل فوجاً</span><span class="d">دليل المدرب للبرنامج: المتطلبات والتقييم والتحضير لتقديم المقررات الأربعة.</span></a></li>
-      <li><a href="read.html?p=02-saudi-market-knowledge-framework/README.md"><span class="t">باحث عن الأنظمة والمتطلبات</span><span class="d">إطار المعرفة بالسوق السعودي، ثم السجل التنظيمي.</span></a></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-start">
-    <h2 id="h-start">محتويات الأكاديمية</h2>
-    <p>المحتوى كله في المستودع، ويُفتح صفحاتٍ على هذا الموقع.</p>
-    <ul class="grid">
-      <li><a href="read.html?p=02-saudi-market-knowledge-framework/README.md"><span class="t">إطار المعرفة بالسوق السعودي</span><span class="d">اثنا عشر مجالاً، منها التأسيس والبيانات والضرائب والتمويل، مع مصدر لكل معلومة وتاريخ التحقق منها.</span></a></li>
-      <li><a href="read.html?p=04-entrepreneur-toolkit/README.md"><span class="t">حقيبة المؤسس</span><span class="d">أربعة عشر قالب أعمال ثنائي اللغة، وأربع حاسبات.</span></a></li>
-      <li><a href="read.html?p=05-agentic-ai-lab/README.md"><span class="t">مختبر الذكاء الاصطناعي الوكيلي</span><span class="d">مهارات ريادية، وقوالب وكلاء، وقالب تقييم، وسبعة عشر تمريناً.</span></a></li>
-      <li><a href="read.html?p=02-saudi-market-knowledge-framework/founder-agents/README.md"><span class="t">وكلاء المؤسس</span><span class="d">اثنا عشر وكيلاً ذكياً، يُضاف تعريف كل منها إلى أي مساعد ذكي. لم يستخدمها مؤسسون حتى الآن.</span></a></li>
-      <li><a href="library.html"><span class="t">مكتبة المنهجيات والنماذج</span><span class="d">بطاقة موحّدة لكل نموذج يحتاج إليه المؤسس، بمصدره وقالبه ومثاله، تُصفّى بحسب المرحلة والمستوى. فيها النماذج الأساسية والتطبيقية ونماذج الأكاديمية الخاصة بالوكلاء، ومخططات من رسم الأكاديمية، والبقية تُكتب تباعاً.</span></a></li>
-      <li><a href="read.html?p=06-case-studies/README.md"><span class="t">دراسات الحالة</span><span class="d">خمس عشرة حالة تشغيل من مصادر منشورة، ثمانٍ منها سعودية، مع مستوى الدليل في كل حالة.</span></a></li>
-      <li><a href="workbook/index.html"><span class="t">دفتر المشروع</span><span class="d">بوابات المقررات الأربعة في صفحة واحدة، ولكل بند دليله. يُحفظ في متصفحك، ويُصدَّر ملفاً نصياً.</span></a></li>
-      <li><a href="read.html?p=03-courses/TRAINER-GUIDE.md"><span class="t">دليل المدرب للبرنامج</span><span class="d">ما يحتاج إليه مدرب أو جهة لتقديم المقررات الأربعة: المتطلبات، والتقييم، والتحضير.</span></a></li>
-      <li><a href="read.html?p=START-HERE.md"><span class="t">ابدأ من هنا</span><span class="d">صفحة واحدة للزائر الجديد: ما الأكاديمية، ومن أين تبدأ، وإجابات الأسئلة الشائعة.</span></a></li>
-    </ul>
-  </section>
-
-  <section class="state" aria-labelledby="h-state">
-    <h2 id="h-state">الجاهزية والشفافية</h2>
-    <p>نعرض ما أُنجز كما هو، دون زيادة، ونفصل بين المتاح وما هو جارٍ تطويره وما لم يخضع للاختبار حتى الآن.</p>
-    <ul class="grid">
-      <li><div class="card ok"><span class="t">متاح للاستخدام</span>
-        <ul>
-          <li>الإصدار الأول من محتوى المقررات الأربعة.</li>
-          <li>إطار المعرفة: دليل منشور واحد على الأقل لكل مجال.</li>
-          <li>حقيبة المؤسس، والمختبر، ودراسات الحالة.</li>
-          <li>وكلاء المؤسس الاثنا عشر، وقوالب الوكلاء الخمسة القابلة للتشغيل.</li>
-        </ul></div></li>
-      <li><div class="card"><span class="t">جارٍ تطويره</span>
-        <ul>
-          <li>إعادة ما حُذف من السجل التنظيمي ودليل التمويل بعد توثيقه من مصدره.</li>
-          <li>حالات سعودية يكتبها أصحابها.</li>
-          <li>نسخ إنجليزية من الدروس.</li>
-          <li>ربط القوالب القابلة للتشغيل بقنوات وأنظمة حقيقية.</li>
-        </ul></div></li>
-      <li><div class="card wait"><span class="t">لم يخضع للاختبار حتى الآن</span>
-        <ul>
-          <li>لم يُجرَّب أي مقرر مع فوج من المتدربين.</li>
-          <li>لم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني.</li>
-          <li>لم يستخدم مؤسسون وكلاء المؤسس.</li>
-          <li>لم تُجرَّب التمارين ولا دفتر المشروع ولا حقيبة المدرّس مع متعلمين.</li>
-        </ul></div></li>
-    </ul>
-    <p class="more"><a href="read.html?p=RELEASE-READINESS.md">تقرير جاهزية الإصدار</a><a href="read.html?p=ROADMAP.md">خارطة الطريق</a><a href="read.html?p=SOURCES.md">سجل المصادر</a></p>
-  </section>
-
-  <section aria-labelledby="h-decks">
-    <h2 id="h-decks">العروض التقديمية</h2>
-    <p><bdi dir="ltr">{N}</bdi> عرضاً بالعربية للمقررات الأربعة، وعرض مرافق، تعمل كلها في المتصفح مباشرة. داخل العرض: السهم الأيسر أو مفتاح المسافة للتقدم، و<bdi dir="ltr">N</bdi> لملاحظات المتحدث، و<bdi dir="ltr">F</bdi> لملء الشاشة، و<bdi dir="ltr">P</bdi> للطباعة. الأمثلة والأرقام المختلقة معلَّمة على شرائحها.</p>
-
-    <h3 id="h-c1">المقرر 1: اكتشاف الفرصة الوكيلية</h3>
-    <ul class="grid">
-{C1}
-    </ul>
-
-    <h3 id="h-c2">المقرر 2: بناء الوكلاء الأذكياء</h3>
-    <ul class="grid">
-{C2}
-    </ul>
-
-    <h3 id="h-c3">المقرر 3: الإطلاق وبناء النموذج التجاري</h3>
-    <ul class="grid">
-{C3}
-    </ul>
-
-    <h3 id="h-c4">المقرر 4: التوسع والحوكمة</h3>
-    <ul class="grid">
-{C4}
-    </ul>
-
-    <h3 id="h-cg">عرض مرافق: دليل المؤسس للتخطيط</h3>
-    <p>عرض واحد للمقررات الأربعة: ما يُخطَّط له وما يُجرَّب. ليس وحدة في مقرر.</p>
-    <ul class="grid">
-{CG}
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-join">
-    <h2 id="h-join">ساهم معنا</h2>
-    <p>تُبنى الأكاديمية علناً وعلى مراحل، وكل مساهمة مرحَّب بها: تصحيح خطأ، أو تحديث رابط، أو تجربة من عملك، أو دليل كامل. ولا يُشترط أن تكون مبرمجاً.</p>
-    <div class="actions">
-      <a class="btn" href="read.html?p=CONTRIBUTING.md">دليل المساهمة</a>
-      <a class="btn line" href="{G}/issues/new/choose">أرسل ملاحظة عبر <bdi dir="ltr" lang="en">GitHub</bdi></a>
-    </div>
-  </section>
-
-  <section class="start" aria-labelledby="h-co">
-    <h2 id="h-co">المستودعان المرافقان</h2>
-    <p>يعمل كل منهما مستقلاً، وتكتمل المقررات بدونهما. نربط ولا ننسخ.</p>
-    <ul class="grid">
-      <li><a href="https://github.com/malenezi/riyada"><span class="t">ريادة</span><span class="d">مهارات وملفات سياق وقوالب لمؤسس يبني منشأته ويشغّلها بالوكلاء.</span></a></li>
-      <li><a href="https://github.com/malenezi/bayan"><span class="t">بيان</span><span class="d">مهارات ومدققات لواجهات وعروض ونصوص عربية سليمة.</span></a></li>
-    </ul>
-  </section>
-</main>
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>، ومحرك العروض من «بيان» برخصة <bdi dir="ltr" lang="en">MIT</bdi>. مبادرة شخصية مستقلة. لم تُجرَّب المقررات مع فوج حتى الآن، ولم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني.</div>
-</footer>
-</body>
+{BODY}
 </html>
 '''
 
@@ -359,8 +174,8 @@ PAGE_EN = r'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saudi Agentic AI Entrepreneurship Academy (SAAEA)</title>
-<meta name="description" content="An open-source, Arabic-first academy and Saudi market knowledge framework for entrepreneurs building with agentic AI. An independent personal initiative.">
+<title>Saudi Agentic AI Entrepreneurship Academy (SAAEA): an open reference for building agentic AI businesses in Saudi Arabia</title>
+<meta name="description" content="An open, Arabic-first reference for agentic AI entrepreneurship in Saudi Arabia: sourced Saudi regulatory and market knowledge, templates and calculators, founder agents, labs, cases and courses. Free to use without registration.">
 <link rel="canonical" href="{S}index.en.html">
 <link rel="alternate" hreflang="ar" href="{S}">
 <link rel="alternate" hreflang="en" href="{S}index.en.html">
@@ -370,8 +185,8 @@ PAGE_EN = r'''<!doctype html>
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_SA">
 <meta property="og:url" content="{S}index.en.html">
-<meta property="og:title" content="Saudi Agentic AI Entrepreneurship Academy (SAAEA)">
-<meta property="og:description" content="Open-source, Arabic-first academy and Saudi market knowledge framework for entrepreneurs building with agentic AI.">
+<meta property="og:title" content="Saudi Agentic AI Entrepreneurship Academy (SAAEA): an open reference">
+<meta property="og:description" content="An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia, usable today without registration.">
 <meta property="og:image" content="{S}assets/brand/saaea-banner.jpg">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="576">
@@ -388,135 +203,11 @@ h1, h2, h3, .grid .t { font-family: var(--font-en); line-height: 1.35; }
 header .ar { font-size: 17px; }
 .grid .ar { font-size: 15px; color: var(--muted); text-align: end; }
 .grid .lang { font: 600 13px var(--font-en); color: var(--accent-ink); }
+.chips a, .levels { font-family: var(--font-en); }
 </style>
+{LD_GUIDES}
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header>
-  <div class="wrap hero">
-    <div>
-      <h1>Saudi Agentic AI Entrepreneurship Academy</h1>
-      <p class="lead">An open-source, Arabic-first path from a real problem inside a Saudi business to a working AI agent and a paying customer: a twelve-week venture journey with three evidence gates, drawing on four courses, a Saudi market knowledge framework, a founder toolkit and a lab.</p>
-      <p class="ar" lang="ar" dir="rtl">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</p>
-      <div class="actions">
-        <a class="btn" href="read.html?p=journey/README.md#english">The venture journey</a>
-        <a class="btn ghost" href="read.html?p=README.en.md">Read the overview</a>
-        <a class="btn ghost" href="{G}">Repository on GitHub</a>
-        <a class="btn ghost" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
-      </div>
-    </div>
-    <img src="assets/brand/saaea-banner.jpg" alt="Saudi Agentic AI Entrepreneurship Academy (SAAEA): learn, build, launch" width="1024" height="576">
-  </div>
-</header>
-<main class="wrap" id="main">
-  <p class="note">An independent personal initiative, founded and maintained by Prof. Mamdouh Alenezi. It is not a government body and represents none. The content is educational, not legal, tax or financial advice.</p>
-
-  <section class="start" aria-labelledby="h-journey">
-    <h2 id="h-journey">The main path: the venture journey</h2>
-    <p>Twelve weeks in four stages. Progress is decided at three gates, each passed on evidence an assessor can see: dated interview notes, a run report from a real business, a signature and an invoice. The four courses are its support material.</p>
-    <ul class="grid">
-      <li><a href="read.html?p=journey/1-find.md"><span class="t">1. Find</span><span class="lang">Weeks 1 to 4</span><span class="d">A problem a named business will pay to solve. Gate 1: problem evidence.</span></a></li>
-      <li><a href="read.html?p=journey/2-build.md"><span class="t">2. Build</span><span class="lang">Weeks 5 to 8</span><span class="d">An agent doing the real work beside staff. Gate 2: agent in shadow mode.</span></a></li>
-      <li><a href="read.html?p=journey/3-sell.md"><span class="t">3. Sell</span><span class="lang">Weeks 9 to 12</span><span class="d">A paid pilot on signed terms. Gate 3: a business has paid.</span></a></li>
-      <li><a href="read.html?p=journey/4-operate.md"><span class="t">4. Operate</span><span class="lang">Day 90 to 180</span><span class="d">A retained customer or a measured saving, and a decision made on numbers.</span></a></li>
-      <li><a href="read.html?p=impact/README.md#english"><span class="t">Impact ledger</span><span class="d">How the Academy is measured: by what participants achieve. Every number is zero today; no cohort has started.</span></a></li>
-      <li><a href="read.html?p=journey/gates.md#english"><span class="t">The three gates</span><span class="d">Criteria and evidence for each gate, and the day-180 follow-up.</span></a></li>
-    </ul>
-    <p>No paying customers yet: no cohort has started. The journey has not been tested; a first cohort is planned after Eid al-Fitr 2027, and content is frozen until it has run. <a href="read.html?p=journey/session-plan.md">Session plan</a> · <a href="read.html?p=ROADMAP.md">Why content is frozen</a></p>
-  </section>
-
-  <section class="start" aria-labelledby="h-start">
-    <h2 id="h-start">What you will find</h2>
-    <p>Everything is in the repository, and every page opens on this site. Arabic is the Academy's first language: lessons and slide decks are in Arabic with English terms; syllabi, the trainer guide, the knowledge framework's domain pages and the lab code are in English or in both.</p>
-    <ul class="grid">
-      <li><a href="read.html?p=03-courses/01-opportunity/syllabus.md"><span class="t">Course 1: Finding your agentic opportunity</span><span class="d">Seven lessons that end in an opportunity thesis backed by customer interviews.</span></a></li>
-      <li><a href="read.html?p=03-courses/02-build/syllabus.md"><span class="t">Course 2: Building AI agents</span><span class="d">Eight lessons that end in a working agent and the evidence that it works.</span></a></li>
-      <li><a href="read.html?p=03-courses/03-launch/syllabus.md"><span class="t">Course 3: Launch and business model</span><span class="d">Seven lessons that end in a first product used by a real customer and a price computed from the log.</span></a></li>
-      <li><a href="read.html?p=03-courses/04-scale-and-govern/syllabus.md"><span class="t">Course 4: Scale and govern</span><span class="d">Six lessons that end in an operating architecture, a risk register and an investor pitch.</span></a></li>
-      <li><a href="read.html?p=03-courses/TRAINER-GUIDE.md"><span class="t">Programme trainer guide</span><span class="d">What a trainer or an organisation needs to deliver the four courses: requirements, assessment, preparation.</span></a></li>
-      <li><a href="read.html?p=02-saudi-market-knowledge-framework/README.md"><span class="t">Saudi market knowledge framework</span><span class="d">Twelve domains, among them establishment, data, tax and funding, with a source for every fact.</span></a></li>
-      <li><a href="read.html?p=04-entrepreneur-toolkit/README.md"><span class="t">Founder toolkit</span><span class="d">Fourteen bilingual business templates and four calculators.</span></a></li>
-      <li><a href="read.html?p=05-agentic-ai-lab/README.md"><span class="t">Agentic AI lab</span><span class="d">Skills, agent templates, an evaluation template and seventeen exercises.</span></a></li>
-      <li><a href="library.html"><span class="t">Methodology library</span><span class="d">One standard card per framework a founder needs, with its source, template and example: the essential and practitioner frameworks and the Academy's own agent models so far, with diagrams drawn in the repository; in Arabic with English terms.</span></a></li>
-      <li><a href="workbook/index.html"><span class="t">Venture workbook</span><span class="lang">Arabic</span><span class="d">The gates of the four courses on one page, with evidence for each item. Saved in your browser and exported as a text file.</span></a></li>
-      <li><a href="read.html?p=CONTRIBUTING.md"><span class="t">Contribute</span><span class="d">Every contribution is welcome, and you do not need to be a programmer.</span></a></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-videos">
-    <h2 id="h-videos">Watch: from opportunity to venture</h2>
-    <p>Four short videos in Arabic: the opportunity, the technology, checking demand before building, and the Saudi market. Motion graphics with a synthetic voice and generated music; no filmed footage. <a href="read.html?p=assets/videos/README.md">How they were made, and their limits</a>.</p>
-    <ul class="videos">
-      <li><video controls preload="none" poster="assets/videos/01-opportunity.jpg" lang="ar" aria-label="Video 1: The biggest business opportunity may be in front of you now"><source src="assets/videos/01-opportunity.mp4" type="video/mp4"><a href="assets/videos/01-opportunity.mp4">Download the video</a></video><div class="cap"><span class="meta">Video 1 · 1:36 · Arabic</span><span class="t">The biggest business opportunity may be in front of you now</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/02-chatbot-vs-agent.jpg" lang="ar" aria-label="Video 2: What separates a chatbot from an AI agent?"><source src="assets/videos/02-chatbot-vs-agent.mp4" type="video/mp4"><a href="assets/videos/02-chatbot-vs-agent.mp4">Download the video</a></video><div class="cap"><span class="meta">Video 2 · 1:31 · Arabic</span><span class="t">What separates a chatbot from an AI agent?</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/03-validate-before-build.jpg" lang="ar" aria-label="Video 3: Do not build before you have shown that someone will buy"><source src="assets/videos/03-validate-before-build.mp4" type="video/mp4"><a href="assets/videos/03-validate-before-build.mp4">Download the video</a></video><div class="cap"><span class="meta">Video 3 · 1:35 · Arabic</span><span class="t">Do not build before you have shown that someone will buy</span></div></li>
-      <li><video controls preload="none" poster="assets/videos/04-saudi-market.jpg" lang="ar" aria-label="Video 4: How to build an AI company in the Saudi market"><source src="assets/videos/04-saudi-market.mp4" type="video/mp4"><a href="assets/videos/04-saudi-market.mp4">Download the video</a></video><div class="cap"><span class="meta">Video 4 · 1:48 · Arabic</span><span class="t">How to build an AI company in the Saudi market</span></div></li>
-    </ul>
-  </section>
-
-  <section class="start" aria-labelledby="h-state">
-    <h2 id="h-state">Where it stands</h2>
-    <p>All four courses have their first content. No course has been piloted with a cohort, no founder has used the founder agents, and no lawyer, tax adviser or security specialist has reviewed the regulatory content.</p>
-    <ul class="grid">
-      <li><a href="read.html?p=ROADMAP.md"><span class="t">Roadmap</span><span class="d">What each release added, the known gaps, and where help matters most.</span></a></li>
-      <li><a href="read.html?p=RELEASE-READINESS.md"><span class="t">Release readiness</span><span class="d">The status of every gap, course by course.</span></a></li>
-      <li><a href="read.html?p=SOURCES.md"><span class="t">Source register</span><span class="d">Every external fact, its source, and the date it was checked.</span></a></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-c1">
-    <h2 id="h-c1">Course 1 decks: Finding your agentic opportunity</h2>
-    <p>Seven decks, in Arabic. Inside a deck: left arrow or space to advance, <kbd>N</kbd> for speaker notes, <kbd>F</kbd> for full screen, <kbd>P</kbd> to print.</p>
-    <ul class="grid">
-{C1}
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-c2">
-    <h2 id="h-c2">Course 2 decks: Building AI agents</h2>
-    <p>Eight decks, in Arabic. Invented examples and figures are marked on each slide.</p>
-    <ul class="grid">
-{C2}
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-c3">
-    <h2 id="h-c3">Course 3 decks: Launch and business model</h2>
-    <p>Seven decks, in Arabic. Invented examples and figures are marked on their slides.</p>
-    <ul class="grid">
-{C3}
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-c4">
-    <h2 id="h-c4">Course 4 decks: Scale and govern</h2>
-    <p>Six decks, in Arabic. Invented examples and figures are marked on their slides.</p>
-    <ul class="grid">
-{C4}
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-cg">
-    <h2 id="h-cg">Companion deck: Founder planning guide</h2>
-    <p>One deck for all four courses: what to plan and what to test. It is not a course module.</p>
-    <ul class="grid">
-{CG}
-    </ul>
-  </section>
-
-  <section class="start" aria-labelledby="h-co">
-    <h2 id="h-co">Companion repositories</h2>
-    <p>Each works on its own. We link; we do not copy.</p>
-    <ul class="grid">
-      <li><a href="https://github.com/malenezi/riyada"><span class="t">Riyada</span><span class="d">Skills, context files and templates for a founder who builds and runs a company with agents.</span></a></li>
-      <li><a href="https://github.com/malenezi/bayan"><span class="t">Bayan</span><span class="d">Skills and linters for correct Arabic interfaces, presentations and text.</span></a></li>
-    </ul>
-  </section>
-</main>
-<footer>
-  <div class="wrap">Content under CC BY 4.0; code under Apache-2.0. The slide engine is from Bayan, under MIT. The courses have not been piloted with a cohort, and the regulatory content has not been reviewed by a lawyer, a tax adviser or a security specialist.</div>
-</footer>
-</body>
+{BODY}
 </html>
 '''
 
@@ -560,7 +251,57 @@ def cards_en(course):
     return "\n".join(rows)
 
 
-def fill(page, make):
+def esc(text):
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def lists(lang, data):
+    """The parts of a landing page that come from the resource catalog."""
+    ar = lang == "ar"
+    explore = "explore.html" if ar else "explore.en.html"
+    questions = []
+    for i, t in enumerate(data["tasks"], 1):
+        alt = t["en"] if ar else t["ar"]
+        questions.append('      <li><a href="read.html?p=%s"><span class="k">%s</span><span class="t">%s</span><span class="%s" lang="%s" dir="%s">%s</span></a></li>'
+                         % (t["guide"], "%02d" % i, esc(t[lang]), "en" if ar else "ar", "en" if ar else "ar", "ltr" if ar else "rtl", esc(alt)))
+    audiences = ['      <li><a href="%s?aud=%s"><b>%s</b><span>%s</span></a></li>' % (explore, a["id"], esc(a[lang]), esc(a["need_ar" if ar else "need_en"]))
+                 for a in data["audiences"]]
+    pillars = []
+    for i, pl in enumerate(data["pillars"], 1):
+        hub = pl["hub"] if pl["hub"].endswith(".html") else "read.html?p=" + pl["hub"]
+        pillars.append('      <li><a href="%s"><span class="k">%d</span><span class="t">%s</span><span class="d">%s</span></a></li>'
+                       % (hub, i, esc(pl[lang]), esc(pl["d_ar" if ar else "d_en"])))
+    domains = []
+    for it in data["items"]:
+        if it["type"] == "domain":
+            num = it["p"].split("/")[1][:2]
+            title = it["t_ar"] if ar else it["t_en"]
+            title = re.sub(r"^(المجال|Domain) \d+: ", "", title)
+            href = it.get("href_ar", it["href"]) if ar else it["href"]
+            domains.append('      <li><a href="%s"><span class="k">%s</span><span class="t">%s</span></a></li>' % (href, num, esc(title)))
+    levels = []
+    for row in site_bodies.LEVELS:
+        lv, what, now = (row[0], row[1], row[2]) if ar else (row[3], row[4], row[5])
+        levels.append("        <tr><th scope=\"row\">%s</th><td>%s</td><td>%s</td></tr>" % (lv, what, now))
+    ld = {"@context": "https://schema.org", "@type": "ItemList", "name": "أدلة الأسئلة" if ar else "Question guides",
+          "itemListElement": [{"@type": "ListItem", "position": i, "name": t[lang], "url": SITE + "read.html?p=" + t["guide"]}
+                              for i, t in enumerate(data["tasks"], 1)]}
+    return {"{QUESTIONS}": "\n".join(questions), "{AUDIENCES}": "\n".join(audiences), "{PILLARS}": "\n".join(pillars),
+            "{DOMAINS}": "\n".join(domains), "{LEVELS}": "\n".join(levels),
+            "{LD_GUIDES}": '<script type="application/ld+json">\n%s\n</script>' % json.dumps(ld, ensure_ascii=False, indent=1)}
+
+
+def fill(page, make, lang):
+    data = build_catalog.catalog()
+    n = build_catalog.counts(data)
+    page = page.replace("{BODY}", site_bodies.BODY_AR if lang == "ar" else site_bodies.BODY_EN)
+    for key, value in lists(lang, data).items():
+        page = page.replace(key, value)
+    numbers = {"{N_DOMAINS}": n["domains"], "{N_TEMPLATES}": n["templates"], "{N_CALC}": n.get("calculator", 0),
+               "{N_AGENTS}": n.get("agent", 0), "{N_LABS}": n["labs"], "{N_CARDS}": n.get("method", 0),
+               "{N_LESSONS}": n.get("lesson", 0), "{N_CASES}": n["cases"], "{N_SAUDI}": n["saudi_cases"]}
+    for key, value in numbers.items():
+        page = page.replace(key, str(value))
     for key in ("1", "2", "3", "4", "G"):
         page = page.replace("{C%s}" % key, make(key))
     decks = sum(len(slides.COURSES[key][1]) for key in ("1", "2", "3", "4"))
@@ -568,11 +309,11 @@ def fill(page, make):
 
 
 def build():
-    return fill(PAGE, cards)
+    return fill(PAGE, cards, "ar")
 
 
 def build_en():
-    return fill(PAGE_EN.replace("{STYLE}", STYLE), cards_en)
+    return fill(PAGE_EN.replace("{STYLE}", STYLE), cards_en, "en")
 
 
 SKIP = {".git", ".github", "node_modules", "__pycache__"}
@@ -606,11 +347,24 @@ def site_index():
     return json.dumps({"pages": pages}, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
+def sitemap():
+    """Every page a search engine should know: the HTML pages, then every Markdown page through the reader."""
+    urls = ["", "index.en.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html"]
+    for path in sorted(ROOT.rglob("*.md")):
+        rel = path.relative_to(ROOT)
+        if SKIP.intersection(rel.parts):
+            continue
+        urls.append("read.html?p=" + rel.as_posix())
+    rows = ["  <url><loc>%s</loc></url>" % esc(SITE + u) for u in urls]
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % "\n".join(rows)
+
+
 def main(argv):
-    targets = [(ROOT / "index.html", build()), (ROOT / "index.en.html", build_en()), (ROOT / "site-index.json", site_index())]
+    targets = [(ROOT / "index.html", build()), (ROOT / "index.en.html", build_en()), (ROOT / "site-index.json", site_index()),
+               (ROOT / "sitemap.xml", sitemap())]
     if "--check" in argv:
         stale = [out.name for out, text in targets if not out.exists() or out.read_text(encoding="utf-8") != text]
-        print("index.html, index.en.html and site-index.json are up to date" if not stale else "out of date: " + ", ".join(stale))
+        print("index.html, index.en.html, site-index.json and sitemap.xml are up to date" if not stale else "out of date: " + ", ".join(stale))
         return 1 if stale else 0
     for out, text in targets:
         out.write_text(text, encoding="utf-8")

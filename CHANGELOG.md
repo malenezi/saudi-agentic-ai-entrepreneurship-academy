@@ -4,6 +4,20 @@
 
 Content is frozen: see the [roadmap](ROADMAP.md#content-freeze-26-november-2026).
 
+### Repositioning: from an academy that runs a programme to an open reference (3 December 2026)
+
+- **Identity.** The name, acronym, repository and licences are unchanged. The descriptor becomes "an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia". New mission, vision, seven principles, eight pillars and the academy's new place (the 12-week journey is an optional guided path; a cohort is an activation mechanism, not the product): [`ecosystem/README.md`](ecosystem/README.md).
+- **Landing pages rebuilt around intent** (`tools/build_site.py`, `tools/site_bodies.py`): what you can do here, who you are, the eight pillars, Saudi market knowledge given its own prominent section, build and experiment, learn, cases and opportunities, contribute, and evidence. Every former section is kept: the four courses, the videos, all 29 decks, readiness, companion repositories. The hero no longer counts the journey or shows "0 paying customers"; that figure moved to a five-level impact table where every unmeasured level says so.
+- **New: resource catalog and directory.** `tools/build_catalog.py` finds 285 resources on disk by rule and writes `catalog/catalog.json`, `explore.html` and `explore.en.html`: filters by question, role, pillar, type, stage and evidence level, with search in both languages and shareable filter links (`explore.html?aud=sme`). No server and no account.
+- **New: ten question guides** in [`guides/`](guides/README.md), each routing a practical question to existing resources and stating what is untested, with an English summary; and a [knowledge base](knowledge/README.md) that regroups the 28 lessons under nine topics (generated).
+- **New: governance pages** in `ecosystem/`: content architecture and complete inventory, a [migration record](ecosystem/migration.md) (nothing moved, renamed or deleted; no redirects needed), evidence levels and content lifecycle, a five-level impact model that does not depend on a cohort, a discoverability plan, and four horizons.
+- **Search:** `sitemap.xml` (generated), `ItemList` structured data for the guides, rewritten titles and descriptions. Pre-rendering the Markdown pages for search engines is recorded as the main Horizon 2 task.
+- **Reader:** the top bar now leads with the guides, the directory, the Saudi framework and the library.
+- **`tests/test_catalog.py`:** fails if a counted asset goes missing, if a resource claims an evidence level nothing has reached, if a guide or hub link breaks, or if the generated pages are stale. `tools/check_repo.py` and the landing-page test now check a link with a query string against the file it names.
+- **README, README.en, START-HERE, ROADMAP:** openings lead with "start from your question"; the journey is kept, reframed as optional; the freeze admits the navigation pages.
+- **Freeze and version:** no lesson, deck, quiz, card, case or framework page; no version number.
+- **Limits.** No user has tried the guides or the directory. Pages are still rendered from Markdown in the browser, so search engines see little of them until Horizon 2. Nothing in the repository is above "technically tested".
+
 ### Venture Challenge: operating model, selection rubric, application form and host agreement sheet (2 December 2026)
 
 - **New: [`challenge/`](challenge/README.md).** The first cohort in public form, on the journey's existing gates (no second path, no new gate): sixteen steps, each placed on a journey week or gate. Steps 1 to 13 follow the framework supplied for the Challenge; **steps 14 to 16 (introductions to buyers and investors for Gate 3 passers only, the day-180 follow-up, a cohort report that includes everyone admitted) are a completion**, because the source text stopped at step 13, and are labelled as such.

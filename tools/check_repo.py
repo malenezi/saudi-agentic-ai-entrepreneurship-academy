@@ -68,6 +68,7 @@ def check(path):
         if re.match(r"[a-z][a-z0-9+.-]*:", target):
             continue
         file_part, _, fragment = target.partition("#")
+        file_part = file_part.split("?", 1)[0]  # a query string selects a view of a page (explore.html?aud=sme), not a file
         dest = path if not file_part else os.path.normpath(os.path.join(os.path.dirname(path), file_part))
         if not os.path.exists(dest):
             problems.append(f"{rel}: link to a missing file: {target}")
