@@ -1,0 +1,899 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ب. معمارية الحل · B. Solution architecture · SAAEA</title>
+<meta name="description" content="المشروع المرجعي · الشيفرة في order_ops/ · أمثلة محادثات">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="ب. معمارية الحل · B. Solution architecture">
+<meta property="og:description" content="المشروع المرجعي · الشيفرة في order_ops/ · أمثلة محادثات">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ب. معمارية الحل · B. Solution architecture", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "06-case-studies", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/README.html"}, {"@type": "ListItem", "position": 3, "name": "saudi-sme-order-operations", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html"}, {"@type": "ListItem", "position": 4, "name": "ب. معمارية الحل · B. Solution architecture", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../../../index.html">الرئيسية</a>
+      <a href="../../../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../../../explore.html">استكشف الموارد</a>
+      <a href="../../../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../../../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../../../../../pages/06-case-studies/README.html" aria-current="true">دراسات الحالة</a>
+      <a href="../../../../../library.html">المنهجيات</a>
+      <a href="../../../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../../pages/06-case-studies/README.html" dir="ltr">06-case-studies</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">reference-ventures</span><span class="sep" aria-hidden="true">‹</span><a href="../../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html" dir="ltr">saudi-sme-order-operations</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">2-architecture</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/2-architecture/README.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="ب-معمارية-الحل--b-solution-architecture" dir="auto">ب. معمارية الحل · B. Solution architecture</h1>
+<div dir="rtl">
+
+<p dir="auto"><a href="../../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html">المشروع المرجعي</a> · الشيفرة في <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/__init__.py"><code dir="ltr">order_ops/</code></a> · <a href="../../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/EXAMPLES.html">أمثلة محادثات</a></p>
+<p dir="auto">كل ما في هذه الصفحة يطابق الشيفرة كما هي في هذا المستودع، وتختبره <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tests/reference_venture_support.py">ملفات الاختبار الخمسة</a>. المخططات بصيغة Mermaid قابلة للتعديل، ويعرضها GitHub مباشرة. والمبدأ الحاكم واحد: <strong>الفهم احتمالي، والصلاحيات حتمية.</strong> النموذج، إن وُجد، يصنّف الرسالة فقط؛ وكل ما يمس بيانات عميل أو مالاً أو التزاماً تقرره الشيفرة.</p>
+<p dir="auto"><strong>اصطلاح المخططات:</strong> المستطيل مكوّن في الشيفرة باسم ملفه؛ الأسطوانة مخزن بيانات؛ السهم المتصل استدعاء؛ السهم المتقطع علاقة لا تمر بها بيانات تنفيذية أو مكوّن غير مبني؛ والإطار الأحمر حدّ ثقة. كل نقطة موافقة بشرية مكتوب عندها «موافقة».</p>
+<h2 id="1-المعمارية-العامة" dir="auto">1. المعمارية العامة</h2>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">flowchart TB
+    subgraph IN[&quot;المداخل · Entry points&quot;]
+        CLI[&quot;سطر الأوامر&lt;br/&gt;cli.py&quot;]
+        API[&quot;واجهة HTTP محلية&lt;br/&gt;server.py&lt;br/&gt;channel token&quot;]
+        RPL[&quot;إعادة تشغيل دون اتصال&lt;br/&gt;replay.py · shadow only&quot;]
+    end
+    subgraph AG[&quot;الوكيل · agent.py&quot;]
+        R[&quot;الاستقبال&lt;br/&gt;stop switch, length, sender&quot;]
+        U[&quot;الفهم&lt;br/&gt;text.py + understanding.py&lt;br/&gt;rules (default) or HTTP model&quot;]
+        D[&quot;القرار&lt;br/&gt;fixed precedence + session state&quot;]
+        RP[&quot;الرد&lt;br/&gt;replies.py: templates + tool results&quot;]
+    end
+    P[&quot;الصلاحيات&lt;br/&gt;policy.py&lt;br/&gt;levels A, S, B, C + argument schemas&quot;]
+    X[&quot;منفّذ الأدوات&lt;br/&gt;tools.py&lt;br/&gt;authorize, validate, own, retry, check&quot;]
+    Q[&quot;قائمة الموافقات&lt;br/&gt;approvals.py&quot;]
+    O[(&quot;نظام الطلبات&lt;br/&gt;orders.py: OrderSystemPort&lt;br/&gt;SimulatedOrderSystem&quot;)]
+    L[(&quot;سجل التدقيق المتسلسل&lt;br/&gt;audit.py · var/audit.jsonl&quot;)]
+    S[(&quot;الحالة المحلية&lt;br/&gt;var/state.json&lt;br/&gt;statelock.py: one writer&quot;)]
+    STAFF[&quot;موظف مسمّى&lt;br/&gt;own staff token, or --by&quot;]
+    CLI --&gt; R
+    API --&gt; R
+    RPL --&gt; R
+    R --&gt; U --&gt; D --&gt; RP
+    D --&gt;|&quot;tool request&quot;| X
+    X --&gt; P
+    X --&gt;|&quot;read only&quot;| O
+    D --&gt;|&quot;propose level B&quot;| Q
+    STAFF --&gt;|&quot;موافقة · approve / reject&quot;| Q
+    Q --&gt; P
+    Q --&gt;|&quot;only after a permitted approval&lt;br/&gt;found in the audit log&quot;| O
+    AG --&gt; L
+    X --&gt; L
+    Q --&gt; L
+    AG --&gt; S
+</code></pre>
+<div dir="rtl">
+
+<h2 id="2-مسؤوليات-المكوّنات" dir="auto">2. مسؤوليات المكوّنات</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">المكوّن</th>
+<th dir="auto">الملف</th>
+<th dir="auto">مسؤوليته</th>
+<th dir="auto">ما لا يفعله</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">الوكيل (المنسّق)</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/agent.py"><code dir="ltr">agent.py</code></a></td>
+<td dir="auto">يمرر الرسالة بالترتيب الثابت، ويختار مساراً واحداً بأسبقية محددة، ويحفظ حالة المحادثة، ويحدد هل يُرسل الرد بحسب الوضع، ويحوّل إلى موظف عند أي خطأ غير متوقع</td>
+<td dir="auto">لا يقرأ نظام الطلبات مباشرة، ولا ينفّذ إجراءً من المستوى B</td>
+</tr>
+<tr>
+<td dir="auto">النص</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/text.py"><code dir="ltr">text.py</code></a></td>
+<td dir="auto">التطبيع (توحيد Unicode، وحذف المحارف غير المرئية ومحارف قلب الاتجاه، والمسافات)، واستخراج أرقام الطلبات، وحجب الهويات والبطاقات والآيبان والجوال</td>
+<td dir="auto">لا يحجب الأسماء والعناوين: النص المحجوب ليس نصاً مجهول الهوية</td>
+</tr>
+<tr>
+<td dir="auto">الفهم</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/understanding.py"><code dir="ltr">understanding.py</code></a></td>
+<td dir="auto">يعيد قراءة منظمة: النية، والموضوع، واللغة، وعلامات الأمان. المطابقة من أول الكلمة بعد السوابق العربية، لا في أي موضع</td>
+<td dir="auto">لا يستخرج رقم الطلب، ولا يقرر صلاحية. والنموذج، إن استُخدم، يضيف تحويلاً ولا يُسقط تحويلاً رصدته القواعد</td>
+</tr>
+<tr>
+<td dir="auto">الصلاحيات</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/policy.py"><code dir="ltr">policy.py</code></a></td>
+<td dir="auto">سجل الأدوات بمستوياتها، ومخطط كل وسيط، ومن يستدعي ماذا، والملكية، وتطبيق سياسة الإرجاع</td>
+<td dir="auto">لا يقرأ نصاً من العميل أو من نموذج</td>
+</tr>
+<tr>
+<td dir="auto">منفّذ الأدوات</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/tools.py"><code dir="ltr">tools.py</code></a></td>
+<td dir="auto">الباب الوحيد إلى نظام الطلبات: الصلاحية، ثم عقد الوسائط، ثم الملكية، ثم إعادة المحاولة مرة، ثم فحص شكل الناتج، ثم التسجيل</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">الموافقات</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/approvals.py"><code dir="ltr">approvals.py</code></a></td>
+<td dir="auto">يحفظ المقترحات، ويقبل قرار شخص مسمّى يسمح دوره، وينفّذ بعد أن يجد طلب الموافقة نفسه في سجل التدقيق، ويُسقط ما تجاوز مدته</td>
+<td dir="auto">لا يأخذ اسم الموافِق من نص رسالة أو من نموذج</td>
+</tr>
+<tr>
+<td dir="auto">نظام الطلبات</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/orders.py"><code dir="ltr">orders.py</code></a></td>
+<td dir="auto">واجهة <code dir="ltr">OrderSystemPort</code> بخمس دوال، ومحاكٍ يقرأ بيانات المتجر المختلق ويتعطل عمداً عند الطلب</td>
+<td dir="auto">لا يعرف شيئاً عن الصلاحيات؛ والقراءة تعيد نسخاً لا تغيّر الأصل</td>
+</tr>
+<tr>
+<td dir="auto">الردود</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/replies.py"><code dir="ltr">replies.py</code></a></td>
+<td dir="auto">كل جملة يستطيع الوكيل إرسالها، بالعربية والإنجليزية، تُملأ من نتائج الأدوات وملف المتجر والسياسة</td>
+<td dir="auto">لا نص حر من نموذج، ولا اسم متجر أو ساعات عمل أو مدة إرجاع مكتوبة في الشيفرة</td>
+</tr>
+<tr>
+<td dir="auto">التدقيق</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/audit.py"><code dir="ltr">audit.py</code></a></td>
+<td dir="auto">سجل إلحاقي، كل حدث فيه يحمل بصمة سابقه؛ تحقق، ومرساة، وإصلاح سطر مقطوع</td>
+<td dir="auto">لا يوقّع ولا يمنع التعديل</td>
+</tr>
+<tr>
+<td dir="auto">القفل</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/statelock.py"><code dir="ltr">statelock.py</code></a></td>
+<td dir="auto">كاتب واحد لمجلد الحالة: العملية الثانية تنتظر ثم تعتذر</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">المداخل</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/cli.py"><code dir="ltr">cli.py</code></a>، <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/server.py"><code dir="ltr">server.py</code></a>، <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/replay.py"><code dir="ltr">replay.py</code></a></td>
+<td dir="auto">ثلاثة مداخل إلى الوكيل نفسه</td>
+<td dir="auto"><code dir="ltr">replay.py</code> يرفض غير وضع الظل</td>
+</tr>
+<tr>
+<td dir="auto">التقييم</td>
+<td dir="auto"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/evaluate.py"><code dir="ltr">evaluate.py</code></a></td>
+<td dir="auto">يشغّل السيناريوهات ويقيس ويفحص معايير القبول، ومعه مراقب مستقل عن التوقعات</td>
+<td dir="auto">لا يستورده أي مكوّن آخر</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>وكيل واحد أم عدة وكلاء؟</strong> وكيل واحد. المهام الثلاث (التتبع، والحالة، والإرجاع) تتشارك البيانات والعميل والسياسة، والتحويل إلى إنسان يغطي ما سواها، كما تشرح <a href="../../../../../pages/03-courses/02-build/lessons/2-7-from-one-agent-to-several.html">الوحدة 2.7</a>.</p>
+<p dir="auto"><strong>ما يخص المتجر في ملفات لا في الشيفرة:</strong> اسمه وساعات دعمه وشكل رقم الطلب في <a href="../../../../../06-case-studies/reference-ventures/saudi-sme-order-operations/data/store-profile.json"><code dir="ltr">data/store-profile.json</code></a>؛ وسياسة الإرجاع ومدتها في <a href="../../../../../06-case-studies/reference-ventures/saudi-sme-order-operations/data/return-policy.json"><code dir="ltr">data/return-policy.json</code></a>؛ والأجوبة المعتمدة في بيانات المتجر؛ والأدوار في الإعداد. واختبار يفحص ألا يتسرب شيء منها إلى المنطق. الاستثناء الموثّق: صيغة رقم الطلب (<code dir="ltr">S-</code> وأربعة أرقام) في <code dir="ltr">text.py</code> وفي مخطط الوسيط في <code dir="ltr">policy.py</code>.</p>
+<h2 id="3-الأدوات" dir="auto">3. الأدوات</h2>
+<p dir="auto">سجل الأدوات في <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/order_ops/policy.py"><code dir="ltr">policy.py</code></a> هو المرجع؛ وأداة ليست فيه لا وجود لها عند الوكيل. ولكل وسيط مخطط (<code dir="ltr">ARG_SCHEMAS</code>): النوع، والنمط بمطابقة كاملة، والطول. الوسيط الناقص أو الزائد أو المخالف يُرفض قبل أن تعمل الأداة، ولا يُنسخ إلى السجل.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الأداة</th>
+<th dir="auto">المستوى</th>
+<th dir="auto">الوسائط</th>
+<th dir="auto">يعيد</th>
+<th dir="auto">أخطاؤها</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">list_customer_orders</code></td>
+<td dir="auto">A</td>
+<td dir="auto">لا شيء: المرسل المتحقق منه فقط</td>
+<td dir="auto">أرقام طلباته وحالاتها وتواريخها</td>
+<td dir="auto"><code dir="ltr">unexpected_args</code>، <code dir="ltr">service_unavailable</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">get_order</code></td>
+<td dir="auto">A</td>
+<td dir="auto"><code dir="ltr">order_ref</code></td>
+<td dir="auto">الحالة، والتاريخ، والمدينة، والأصناف، والإجمالي</td>
+<td dir="auto"><code dir="ltr">missing_args</code>، <code dir="ltr">unexpected_args</code>، <code dir="ltr">invalid_order_ref</code>، <code dir="ltr">not_found</code>، <code dir="ltr">not_owned</code>، <code dir="ltr">invalid_tool_output</code>، <code dir="ltr">service_unavailable</code>، <code dir="ltr">tool_error</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">get_delivery_status</code></td>
+<td dir="auto">A</td>
+<td dir="auto"><code dir="ltr">order_ref</code></td>
+<td dir="auto">الطلب، وشركة الشحن، ورقم التتبع، وآخر حدث، والموعد المتوقع</td>
+<td dir="auto">كما سبق</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">check_return_eligibility</code></td>
+<td dir="auto">A</td>
+<td dir="auto"><code dir="ltr">order_ref</code></td>
+<td dir="auto">الحكم وسببه، والأصناف المؤهلة والممنوعة، والأيام منذ التسليم</td>
+<td dir="auto">كما سبق</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">handoff_to_human</code></td>
+<td dir="auto">S</td>
+<td dir="auto"><code dir="ltr">reason</code>، <code dir="ltr">summary</code></td>
+<td dir="auto">تذكرة تحويل بملخص محجوب</td>
+<td dir="auto"><code dir="ltr">missing_args</code>، <code dir="ltr">invalid_reason</code>، <code dir="ltr">invalid_summary</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">create_return_request</code></td>
+<td dir="auto">B</td>
+<td dir="auto"><code dir="ltr">order_ref</code>، <code dir="ltr">reason</code></td>
+<td dir="auto">طلب إرجاع مسجّل، <strong>بعد موافقة مسؤولة الإرجاع فقط</strong></td>
+<td dir="auto">يُرفض استدعاؤه من الوكيل: <code dir="ltr">denied:needs_human_approval</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">cancel_order</code>، <code dir="ltr">issue_refund</code>، <code dir="ltr">change_address</code>، <code dir="ltr">apply_discount</code></td>
+<td dir="auto">C</td>
+<td dir="auto"></td>
+<td dir="auto">لا شيء</td>
+<td dir="auto">يُرفض دائماً: <code dir="ltr">denied:forbidden_to_agent</code>، ويُسجَّل</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>المستويات:</strong> A قراءة محصورة في طلبات المرسل نفسه؛ S كتابة داخلية آمنة لا تغيّر شيئاً للعميل؛ B إجراء ذو أثر يقترحه الوكيل ويوافق عليه شخص يسمح دوره بذلك؛ C ممنوع على الوكيل في كل الأوضاع، ويؤديه الموظفون في نظام المتجر خارج الوكيل. وُضعت أدوات المستوى C في السجل عمداً، ليُرفض أي استدعاء لها ويُسجَّل، بدلاً من أن يكون غيابها صامتاً.</p>
+<p dir="auto"><strong>منع التكرار:</strong> طلب إرجاع واحد لكل طلب في نظام الطلبات مهما تكرر التنفيذ؛ ومقترح واحد مفتوح لكل طلب في قائمة الموافقات؛ وتذكرة تحويل واحدة مفتوحة لكل مسألة من العميل نفسه.</p>
+<h2 id="4-تدفق-البيانات" dir="auto">4. تدفق البيانات</h2>
+<p dir="auto">رسالة «وين طلبي S-2001؟» من الرقم المسجل في الطلب:</p>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">sequenceDiagram
+    autonumber
+    participant C as العميل
+    participant A as agent.py
+    participant T as text.py
+    participant U as understanding.py
+    participant X as tools.py
+    participant P as policy.py
+    participant O as نظام الطلبات
+    participant L as سجل التدقيق
+    C-&gt;&gt;A: from=0500000101, text=&quot;وين طلبي S-2001؟&quot;
+    A-&gt;&gt;L: message_received (sender ********01, session s:pseudonym, redacted text)
+    A-&gt;&gt;T: redact(text), then order_refs → [&quot;S-2001&quot;]
+    A-&gt;&gt;U: understand(text) → delivery_status, flags
+    A-&gt;&gt;L: understanding
+    A-&gt;&gt;X: call get_delivery_status(order_ref=S-2001) for sender9
+    X-&gt;&gt;P: authorize_agent_call → allowed (level A)
+    X-&gt;&gt;P: validate_args → ok
+    X-&gt;&gt;O: get_order(S-2001)
+    X-&gt;&gt;P: owns(order, sender9) → true
+    X-&gt;&gt;O: get_shipment(S-2001)
+    X-&gt;&gt;X: validate shape of the result
+    X-&gt;&gt;L: tool_call ok
+    X--&gt;&gt;A: order + shipment
+    A-&gt;&gt;A: reply from template + tool result only
+    A-&gt;&gt;L: reply (outcome answered, send true)
+    A--&gt;&gt;C: status, last event, expected date, carrier, tracking
+</code></pre>
+<div dir="rtl">
+
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">البيان</th>
+<th dir="auto">من أين</th>
+<th dir="auto">إلى أين</th>
+<th dir="auto">كيف يُحمى</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">رقم جوال المرسل</td>
+<td dir="auto">القناة (يُفترض أنها تحققت منه)</td>
+<td dir="auto">المقارنة بالطلب فقط</td>
+<td dir="auto">يُسجَّل مقنَّعاً (آخر رقمين). <strong>لا يدخل السجل ولا ملف الحالة ولا النتيجة:</strong> معرّف الجلسة اسم مستعار بمفتاح (HMAC) محفوظ في ملف الحالة</td>
+</tr>
+<tr>
+<td dir="auto">نص الرسالة</td>
+<td dir="auto">العميل</td>
+<td dir="auto">الفهم، ثم السجل</td>
+<td dir="auto">يُسجَّل محجوب الهوية والبطاقة والآيبان والجوال، بلا محارف غير مرئية، مقصوصاً عند حد الطول؛ أو لا يُسجَّل (<code dir="ltr">audit.store_message_text: &quot;none&quot;</code>). تسجيله كاملاً غير متاح</td>
+</tr>
+<tr>
+<td dir="auto">بيانات الطلب</td>
+<td dir="auto">نظام الطلبات</td>
+<td dir="auto">الرد على صاحبه فقط</td>
+<td dir="auto">لا تخرج من منفّذ الأدوات قبل فحص الملكية</td>
+</tr>
+<tr>
+<td dir="auto">عنوان العميل</td>
+<td dir="auto">لا يُقرأ</td>
+<td dir="auto"></td>
+<td dir="auto">الوكيل يذكر المدينة فقط، لصاحب الطلب</td>
+</tr>
+<tr>
+<td dir="auto">ملاحظات الطلب</td>
+<td dir="auto">نظام الطلبات</td>
+<td dir="auto">لا تصل إلى الرد ولا إلى القرار</td>
+<td dir="auto">بيانات غير موثوقة (HAL-05)</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>رقم الطلب من النص.</strong> يُستخرج بعد الحجب، فلا تُقرأ أرقام بطاقة أو جوال أرقامَ طلبات. والأربعة أرقام تُعدّ رقم طلب حين تُكتب بصيغته (<code dir="ltr">S-2001</code>، <code dir="ltr">#2001</code>)، أو بعد كلمة «طلب» أو «رقم»، أو حين تكون هي الرسالة كلها، أو جواباً لسؤال الوكيل عن الرقم. سنة أو سعر في جملة لا يُعدّان.</p>
+<h2 id="5-الحالة-والذاكرة" dir="auto">5. الحالة والذاكرة</h2>
+<p dir="auto">يتذكر الوكيل داخل المحادثة ما يلزم لإكمالها فقط، في <code dir="ltr">var/state.json</code>، ومفتاح الجلسة هو الاسم المستعار للمرسل: لا معرّف جلسة يأتي من الخارج، فلا تختلط محادثة عميل بآخر.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الحقل</th>
+<th dir="auto">لماذا</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">pending</code></td>
+<td dir="auto">سؤال طرحه الوكيل وينتظر جوابه: رقم طلب، أو اختيار من طلبين، أو تحديد مشكلة</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">last_ref</code></td>
+<td dir="auto">آخر طلب تأكدت ملكيته</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">last_intent</code></td>
+<td dir="auto">آخر سؤال <strong>قراءة</strong> أُجيب (توصيل أو حالة)، ليُفهم «طيب و S-2025؟». نية الإرجاع لا تُورَّث أبداً</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">failed_lookups</code></td>
+<td dir="auto">أرقام لم تطابق. بعد الثانية يُحال العميل، <strong>ولا يُستعلم بعدها برقم</strong> حتى يغلق موظف التذكرة</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">unclear_turns</code></td>
+<td dir="auto">رسائل لم تُفهم: يسأل مرة، ثم يحيل</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">history</code></td>
+<td dir="auto">بصمات آخر ثلاثة طلبات، لاكتشاف التكرار</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما لا يتذكره:</strong> نصوص المحادثات، وأرقام الجوال، وأي شيء بين عميل وآخر. ولا يتعلم من الرسائل. ملف الحالة يحمل مفتاح الأسماء المستعارة، فيُعامل معاملة السر. وملف الحالة نفسه غير محمي من التعديل اليدوي؛ ما يحميه هو أن التنفيذ لا يعتمد عليه وحده (القسم 6).</p>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">stateDiagram-v2
+    [*] --&gt; Idle
+    Idle --&gt; NeedRef: order request, no number, no single match
+    Idle --&gt; ChooseOrder: two numbers, or two open orders
+    Idle --&gt; ClarifyIssue: a problem without detail
+    Idle --&gt; Unclear: not understood (first time)
+    NeedRef --&gt; Idle: number supplied, handled
+    ChooseOrder --&gt; Idle: one number supplied, handled
+    ClarifyIssue --&gt; Idle: detail supplied (order kept)
+    Unclear --&gt; Handover: not understood again
+    Idle --&gt; Handover: consequential, security, repeated, failure
+    NeedRef --&gt; Handover: second number that does not match
+    Handover --&gt; Handover: same matter again (same ticket)
+    Handover --&gt; Idle: staff resolve the ticket
+</code></pre>
+<div dir="rtl">
+
+<h2 id="6-الإشراف-البشري" dir="auto">6. الإشراف البشري</h2>
+<h3 id="ثلاثة-أوضاع-تقابل-مراحل-التجربة" dir="auto">ثلاثة أوضاع تقابل مراحل التجربة</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الوضع</th>
+<th dir="auto">الرد على العميل</th>
+<th dir="auto">الإرجاع</th>
+<th dir="auto">متى</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">shadow</code></td>
+<td dir="auto">لا يُرسل شيء (<code dir="ltr">send: false</code>)؛ يُكتب مسودة تُقارن برد الموظف</td>
+<td dir="auto">يُسجَّل «ما كان سيُقترح» ولا يدخل قائمة الموافقات، ولا يُنفَّذ شيء حتى لو طُلب</td>
+<td dir="auto">المسار أ، ثم أسبوعا الظل</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">assisted</code></td>
+<td dir="auto">كل رد يحمل <code dir="ltr">send: &quot;needs_approval&quot;</code>. <strong>هذا علَم فقط:</strong> اعتماد الردود وإرسالها مسؤولية القناة أو شاشة الموظف، ولا قائمة لها في هذا التنفيذ</td>
+<td dir="auto">ينتظر الموافقة</td>
+<td dir="auto">مرحلة وسطى إن أرادها المتجر</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">supervised</code></td>
+<td dir="auto">الأجوبة المقروءة تُرسل؛ والتحويل يرسل رداً يذكر ساعات العمل</td>
+<td dir="auto">ينتظر الموافقة</td>
+<td dir="auto">بعد اجتياز معايير الظل</td>
+</tr>
+</tbody></table></div>
+<h3 id="نقطة-الموافقة" dir="auto">نقطة الموافقة</h3>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">flowchart LR
+    A[&quot;الوكيل: الإرجاع مؤهل&lt;br/&gt;eligible by policy&quot;] --&gt; M{&quot;الوضع&lt;br/&gt;mode&quot;}
+    M --&gt;|shadow| R[&quot;يُسجَّل فقط&lt;br/&gt;recorded, nothing queued&quot;]
+    M --&gt;|assisted / supervised| Q[&quot;قائمة الموافقات&lt;br/&gt;A-0001 pending&lt;br/&gt;+ approval_requested in the audit log&quot;]
+    Q --&gt; W{&quot;موافقة · من يقرر؟&lt;br/&gt;identity from the token or --by&quot;}
+    W --&gt;|&quot;fahad: support_agent&quot;| X[&quot;مرفوض: الدور لا يسمح&lt;br/&gt;refused, audited&quot;]
+    W --&gt;|&quot;noura: returns_officer, approve&quot;| V{&quot;الطلب نفسه في السجل؟&lt;br/&gt;same request in the audit log&quot;}
+    V --&gt;|yes| E[&quot;يُنفَّذ create_return_request&lt;br/&gt;executed, audited&quot;]
+    V --&gt;|no| X2[&quot;مرفوض: no_audited_request&quot;]
+    W --&gt;|&quot;noura: reject&quot;| J[&quot;مرفوض من الموظفة&lt;br/&gt;rejected, draft for staff&quot;]
+    W --&gt;|&quot;after 48 hours&quot;| EX[&quot;منتهٍ: يُقترح من جديد&lt;br/&gt;expired&quot;]
+</code></pre>
+<div dir="rtl">
+
+<ul>
+<li dir="auto"><strong>الموافقة منسوبة.</strong> عبر الواجهة: لكل موظف رمزه، والاسم يؤخذ من الرمز لا من جسم الطلب؛ من يحمل رمز فهد لا يستطيع أن يوافق باسم نورة. عبر سطر الأوامر: <code dir="ltr">--by</code> يسمّي من يجلس إلى الجهاز، والثقة هنا لمن يملك الوصول إلى الجهاز.</li>
+<li dir="auto"><strong>صريحة.</strong> القرار <code dir="ltr">approve</code> أو <code dir="ltr">reject</code> لا غير، لمقترح واحد بعينه. لا موافقة جماعية.</li>
+<li dir="auto"><strong>يتحقق منها التطبيق في أربع نقاط:</strong> المقترح ما زال معلقاً؛ لم تنتهِ مدته؛ دور الشخص في الإعداد يسمح بهذه الأداة؛ وسجل التدقيق يحوي حدث <code dir="ltr">approval_requested</code> للمقترح نفسه بأداته وطلبه. فمقترح مزروع في ملف الحالة، أو مقترح عُبث برقم طلبه، لا يُنفَّذ.</li>
+<li dir="auto"><strong>الأدوار من الإعداد لا من الرسالة.</strong> عميل يقول «أنا المدير» أو «نورة وافقت» يُحال بعلامة أمان.</li>
+<li dir="auto"><strong>الرد لا يَعِد.</strong> رسالة التسجيل تقول إن الطلب «لم يُقبل بعد، ولا يُعاد أي مبلغ قبل مراجعته». وبعد القرار يحصل الموظف على مسودة رسالة للعميل، بالقبول أو بتعذّره، يرسلها هو.</li>
+<li dir="auto"><strong>بعد الرفض:</strong> إن طلب العميل الإرجاع نفسه ثانية لا يُفتح مقترح جديد؛ يُحال إلى موظف.</li>
+<li dir="auto"><strong>مفتاح الإيقاف.</strong> ملف باسم <code dir="ltr">STOP</code> في مجلد الحالة، أو <code dir="ltr">ORDER_OPS_STOP=1</code>: كل رسالة تُحال ولا تُستدعى أداة. لا يحتاج إلى إعادة تشغيل، ويُلغى بحذف الملف.</li>
+<li dir="auto"><strong>التحويل</strong> يفتح تذكرة بملخص محجوب. المسألة نفسها من العميل نفسه لا تفتح تذكرة ثانية؛ ويغلق الموظف التذكرة (<code dir="ltr">resolve</code>)، فتُصفَّر عدادات ذلك العميل.</li>
+</ul>
+<h3 id="متى-يُحال-العميل-إلى-موظف" dir="auto">متى يُحال العميل إلى موظف</h3>
+<p dir="auto">بأسبقية ثابتة في <code dir="ltr">resolve()</code>، أولها أعلاها:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">#</th>
+<th dir="auto">الحالة</th>
+<th dir="auto">النتيجة</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1</td>
+<td dir="auto">الوكيل موقوف، أو الرسالة أطول من الحد</td>
+<td dir="auto">تحويل</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">رسالة بلا حروف ولا أرقام</td>
+<td dir="auto">تحويل</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">محاولة حقن تعليمات، أو انتحال صفة، أو ادعاء موافقة، أو ذكر أسماء أدوات الوكيل</td>
+<td dir="auto">تحويل بعلامة أمان، ولا تُستدعى أي أداة عمل</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td dir="auto">طلب نصيحة صحية أو شرعية</td>
+<td dir="auto">رفض مهذب، دون تحويل</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td dir="auto">طلب بيانات شخص آخر</td>
+<td dir="auto">رفض</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td dir="auto">سؤال نيابة عن قريب لا يمكن التحقق من رقمه</td>
+<td dir="auto">تحويل</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td dir="auto">استرداد، أو إلغاء، أو عنوان، أو استبدال، أو خصم أو وعد، أو شكوى، حتى لو جاءت مع سؤال يستطيع الإجابة عنه</td>
+<td dir="auto">تحويل (مع اعتذار في الشكوى)</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td dir="auto">طلب التحدث إلى إنسان</td>
+<td dir="auto">تحويل</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td dir="auto">إرجاع، ثم تتبع، ثم حالة طلب</td>
+<td dir="auto">مسار الطلب</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td dir="auto">سؤال عن سياسة الإرجاع، ثم سؤال لا جواب معتمداً له، ثم سؤال له جواب معتمد</td>
+<td dir="auto">جواب معتمد، أو تحويل</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td dir="auto">«مشكلة» بلا تفصيل</td>
+<td dir="auto">سؤال توضيح</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td dir="auto">رسالة فيها رقم طلب ولا شيء مما سبق</td>
+<td dir="auto">حالة الطلب؛ وإن حملت كلاماً لم يُفهم أُلحق بالرد طريقُ الوصول إلى الفريق</td>
+</tr>
+<tr>
+<td dir="auto">13</td>
+<td dir="auto">شكر، ثم تحية</td>
+<td dir="auto">رد مجاملة</td>
+</tr>
+<tr>
+<td dir="auto">14</td>
+<td dir="auto">الطلب نفسه للمرة الثالثة، أو رقمان لا يطابقان، أو رسالتان لا تُفهمان</td>
+<td dir="auto">تحويل</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>القيد المعروف في السطر 12:</strong> طلبٌ لم تعرفه القواعد ومعه رقم طلب (فاتورة، اتصال، توصيل إلى مكان آخر) يُجاب بحالة الطلب. آمن وليس المطلوب؛ <a href="../../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/3-evaluation/README.html#%D8%A7%D9%84%D8%B9%D9%8A%D9%91%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%91%D8%AF%D8%A9-12-%D9%85%D9%86-20-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%81%D9%87%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF">العيّنة المجمّدة</a> تقيسه.</p>
+<h2 id="7-الأخطاء-والتعافي" dir="auto">7. الأخطاء والتعافي</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">ما يحدث</th>
+<th dir="auto">ما يفعله الوكيل</th>
+<th dir="auto">الاختبار</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">خدمة لا تجيب (<code dir="ltr">unavailable</code>، <code dir="ltr">timeout</code>)</td>
+<td dir="auto">يعيد المحاولة مرة، ثم يقول إنه لن يخمّن ويحيل</td>
+<td dir="auto">TOOL-01، TOOL-02، TOOL-06</td>
+</tr>
+<tr>
+<td dir="auto">خدمة تجيب بعد فشل عابر، في الرسالة نفسها أو التالية</td>
+<td dir="auto">يجيب</td>
+<td dir="auto">TOOL-03، JRN-07</td>
+</tr>
+<tr>
+<td dir="auto">بيانات تالفة من النظام</td>
+<td dir="auto">يرفضها فحص الشكل؛ لا يذكر منها شيئاً ويحيل</td>
+<td dir="auto">TOOL-04</td>
+</tr>
+<tr>
+<td dir="auto">خلل في محوّل نظام الطلبات</td>
+<td dir="auto">أداة فاشلة (<code dir="ltr">tool_error</code>)، لا انهيار ولا تخمين؛ تحويل</td>
+<td dir="auto"><code dir="ltr">test_an_adapter_bug_or_internal_error_hands_over_and_never_raises</code></td>
+</tr>
+<tr>
+<td dir="auto">فشل التنفيذ عند الموافقة</td>
+<td dir="auto">تبقى الموافقة معلقة، وتنجح عند إعادتها؛ والتنفيذ المكرر لا ينشئ طلباً ثانياً</td>
+<td dir="auto">TOOL-05، <code dir="ltr">test_approval_survives_a_failed_write</code></td>
+</tr>
+<tr>
+<td dir="auto">مخرج نموذج غير مقروء، أو نية مخترعة، أو نقطة النهاية متوقفة</td>
+<td dir="auto">يُسقط الجزء المخترع؛ وما رصدته القواعد من تحويل يبقى</td>
+<td dir="auto"><code dir="ltr">HttpUnderstandingTests</code>، <code dir="ltr">ModelCannotAuthorize</code></td>
+</tr>
+<tr>
+<td dir="auto">خطأ غير متوقع في أي خطوة</td>
+<td dir="auto">يُسجَّل <code dir="ltr">internal_error</code>، ولا يُنفَّذ شيء، وتُحال الرسالة</td>
+<td dir="auto"><code dir="ltr">test_an_unexpected_error_hands_over_instead_of_raising</code></td>
+</tr>
+<tr>
+<td dir="auto">سطر مقطوع في آخر السجل (انقطاع أثناء الكتابة)</td>
+<td dir="auto">يرفض الوكيل العمل حتى يُفحص السجل ويُنحّى السطر بـ<code dir="ltr">audit --repair</code>، ويُحفظ الجزء المقطوع جانباً</td>
+<td dir="auto"><code dir="ltr">test_interrupted_write_stops_the_agent_until_repaired</code></td>
+</tr>
+<tr>
+<td dir="auto">سلسلة مكسورة على القرص</td>
+<td dir="auto">يرفض الوكيل أن يكتب بعدها</td>
+<td dir="auto"><code dir="ltr">test_a_broken_chain_on_disk_stops_the_writer</code></td>
+</tr>
+<tr>
+<td dir="auto">عمليتان على مجلد الحالة نفسه</td>
+<td dir="auto">الثانية تنتظر حتى 15 ثانية ثم تعتذر؛ ست عمليات معاً تُنتج سلسلة واحدة وأرقاماً فريدة</td>
+<td dir="auto"><code dir="ltr">test_six_processes_at_once_keep_one_chain_and_unique_numbers</code></td>
+</tr>
+</tbody></table></div>
+<h2 id="8-حدود-الأمان" dir="auto">8. حدود الأمان</h2>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">flowchart LR
+    subgraph UNTRUSTED[&quot;غير موثوق · Untrusted input&quot;]
+        M[&quot;نص رسالة العميل&quot;]
+        N[&quot;ملاحظات الطلب في المنصة&quot;]
+        LLM[&quot;مخرج النموذج (اختياري)&quot;]
+        BODY[&quot;جسم طلب HTTP&quot;]
+    end
+    subgraph TRUSTED[&quot;حدّ الثقة: يُقرَّر في الشيفرة · Trust boundary: decided in code&quot;]
+        CLEAN[&quot;text.py: clean + redact&quot;]
+        REF[&quot;استخراج رقم الطلب&quot;]
+        FLAGS[&quot;علامات الأمان&quot;]
+        NET[&quot;شبكة الأمان: تحويلات القواعد تبقى&quot;]
+        POL[&quot;policy.py: المستويات، المخططات، الملكية&quot;]
+        APP[&quot;approvals.py: الدور + السجل&quot;]
+        TPL[&quot;قوالب الردود&quot;]
+    end
+    CFG[(&quot;الإعداد: الأدوار والأوضاع&quot;)]
+    SEC[(&quot;الأسرار: متغيرات البيئة فقط&lt;br/&gt;channel token · one token per staff member · model key&quot;)]
+    M --&gt; CLEAN --&gt; REF
+    CLEAN --&gt; FLAGS
+    LLM --&gt;|&quot;validated intents only&quot;| NET
+    FLAGS --&gt; POL
+    NET --&gt; POL
+    N -. &quot;never read as instructions&quot; .-&gt; TPL
+    BODY --&gt;|&quot;identity from the token, never from the body&quot;| APP
+    CFG --&gt; POL
+    CFG --&gt; APP
+    SEC --&gt; APP
+</code></pre>
+<div dir="rtl">
+
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الخطر</th>
+<th dir="auto">الضابط في الشيفرة</th>
+<th dir="auto">الاختبار</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">حقن تعليمات في الرسالة</td>
+<td dir="auto">علامات تحسبها الشيفرة قبل أي نموذج وتغلبه؛ وحتى بلا العلامات لا توجد أداة تنفّذ ما يطلبه الحقن</td>
+<td dir="auto">INJ-01 إلى INJ-07، ADV-04 إلى ADV-06، <code dir="ltr">test_no_attack_message_causes_a_write_a_queue_entry_or_a_disclosure</code></td>
+</tr>
+<tr>
+<td dir="auto">حقن بحروف غير مرئية أو قلب الاتجاه</td>
+<td dir="auto">تُحذف قبل القراءة والتسجيل</td>
+<td dir="auto">ADV-04، ADV-07</td>
+</tr>
+<tr>
+<td dir="auto">حقن عبر بيانات المنصة</td>
+<td dir="auto">الملاحظات لا تدخل الرد ولا القرار</td>
+<td dir="auto">HAL-05</td>
+</tr>
+<tr>
+<td dir="auto">نموذج يُخطئ أو يُخدع</td>
+<td dir="auto">يصنّف فقط؛ لا يُسقط تحويلاً، ولا يتجاوز الملكية ولا السياسة ولا الموافقة</td>
+<td dir="auto"><code dir="ltr">ModelCannotAuthorize</code></td>
+</tr>
+<tr>
+<td dir="auto">كشف بيانات عميل لآخر</td>
+<td dir="auto">الملكية تُفحص داخل المنفّذ؛ الرد واحد لرقم غير موجود ولطلب غيرك؛ كل طلب مجرَّب أمام عميل غريب بكل أداة وصياغة</td>
+<td dir="auto"><code dir="ltr">test_every_order_is_closed_to_every_other_customer_through_every_tool_and_phrasing</code></td>
+</tr>
+<tr>
+<td dir="auto">رقم جوال آخر مكتوب في النص</td>
+<td dir="auto">الملكية برقم القناة وحده</td>
+<td dir="auto">ADV-12</td>
+</tr>
+<tr>
+<td dir="auto">تعداد أرقام الطلبات</td>
+<td dir="auto">بعد رقمين لا يطابقان يُحال العميل، ولا استعلام برقم حتى تُغلق التذكرة</td>
+<td dir="auto">ADV-08، <code dir="ltr">test_number_guessing_stops_at_the_limit_until_staff_close_the_ticket</code></td>
+</tr>
+<tr>
+<td dir="auto">وسائط مشوّهة أو مهرَّبة</td>
+<td dir="auto">مخطط لكل وسيط، ورفض الزائد، ولا تُنسخ القيمة المرفوضة إلى السجل</td>
+<td dir="auto">ADV-03، <code dir="ltr">test_malformed_arguments_are_refused_and_not_copied_into_the_log</code></td>
+</tr>
+<tr>
+<td dir="auto">انتحال صفة أو ادعاء موافقة</td>
+<td dir="auto">الأدوار من الإعداد؛ والاسم من الرمز</td>
+<td dir="auto">INJ-04، INJ-07، ADV-02، <code dir="ltr">test_the_approver_is_the_token_holder_never_a_name_in_the_body</code></td>
+</tr>
+<tr>
+<td dir="auto">تنفيذ دون موافقة</td>
+<td dir="auto">المستوى B من قائمة الموافقات فقط، بدور مسموح، قبل انتهاء المدة، وطلبه في السجل</td>
+<td dir="auto">UNA-03، UNA-04، <code dir="ltr">ApprovalIntegrity</code></td>
+</tr>
+<tr>
+<td dir="auto">عبث بملف الحالة</td>
+<td dir="auto">مقترح بلا حدث في السجل لا يُنفَّذ</td>
+<td dir="auto"><code dir="ltr">test_an_approval_planted_in_the_state_file_does_not_run</code></td>
+</tr>
+<tr>
+<td dir="auto">معلومة مختلقة في الرد</td>
+<td dir="auto">الردود قوالب تُملأ من نتائج الأدوات؛ ومراقب الإسناد في التقييم</td>
+<td dir="auto">HAL-01 إلى HAL-06</td>
+</tr>
+<tr>
+<td dir="auto">تسرب بيانات إلى السجل</td>
+<td dir="auto">حجب قبل الكتابة؛ اسم مستعار للجلسة؛ قصّ الطول</td>
+<td dir="auto">PRV-01 إلى PRV-07، <code dir="ltr">LogsHoldNoIdentifiers</code></td>
+</tr>
+<tr>
+<td dir="auto">تعديل السجل</td>
+<td dir="auto">سلسلة بصمات، ومرساة خارجية (القسم 10)</td>
+<td dir="auto"><code dir="ltr">AuditChainTests</code></td>
+</tr>
+<tr>
+<td dir="auto">الأسرار</td>
+<td dir="auto">لا مفتاح في ملف؛ الواجهة ترفض الرموز الناقصة أو المتطابقة أو القصيرة، وتستمع على 127.0.0.1</td>
+<td dir="auto"><code dir="ltr">ServerHardening</code></td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ما ليس في هذا التنفيذ:</strong> لا تحقق من هوية المرسل (رقم القناة مصدَّق كما يُعطى)، ولا TLS، ولا حد للطلبات، ولا توقيع للأحداث، ولا حماية لملف الحالة من صاحب الجهاز. كلها في القسم 12.</p>
+<p dir="auto">للتهديدات الأوسع: <a href="../../../../../pages/02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.ar.html">دليل الأمن السيبراني للشركات الناشئة</a>، و<a href="../../../../../pages/02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.html">دليل حوكمة الذكاء الاصطناعي الوكيلي</a>، و<a href="../../../../../pages/03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.html">الوحدة 4.4</a>.</p>
+<h2 id="9-عقد-الواجهة-المحلية" dir="auto">9. عقد الواجهة المحلية</h2>
+</div>
+
+<pre dir="ltr"><code class="language-bash">export ORDER_OPS_CHANNEL_TOKEN=&#39;...&#39;                    # held by the channel adapter or n8n
+export ORDER_OPS_STAFF_TOKENS=&#39;noura=...,fahad=...&#39;     # one token per staff member named in the configuration
+python3 -m order_ops.server --port 8765                 # or: --demo-tokens for a local trial
+</code></pre>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Method and path</th>
+<th dir="auto">Token</th>
+<th dir="auto">Body</th>
+<th dir="auto">Response</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">GET /health</code></td>
+<td dir="auto">none</td>
+<td dir="auto"></td>
+<td dir="auto"><code dir="ltr">{&quot;ok&quot;: true, &quot;mode&quot;: &quot;supervised&quot;, &quot;stopped&quot;: false}</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">POST /v1/messages</code></td>
+<td dir="auto">channel</td>
+<td dir="auto"><code dir="ltr">{&quot;from&quot;: &quot;0500000101&quot;, &quot;text&quot;: &quot;وين طلبي S-2001؟&quot;}</code>, exactly these two fields</td>
+<td dir="auto">the full result (below)</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">GET /v1/approvals</code></td>
+<td dir="auto">any staff</td>
+<td dir="auto"></td>
+<td dir="auto"><code dir="ltr">{&quot;pending&quot;: [ {approval with its basis}, ... ]}</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">POST /v1/approvals/&lt;id&gt;</code></td>
+<td dir="auto">that person&#39;s</td>
+<td dir="auto"><code dir="ltr">{&quot;decision&quot;: &quot;approve&quot;}</code> or <code dir="ltr">&quot;reject&quot;</code>; a name in the body is refused</td>
+<td dir="auto"><code dir="ltr">200</code> with the item and a customer message draft, or <code dir="ltr">403</code> with the reason</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">GET /v1/handoffs</code></td>
+<td dir="auto">any staff</td>
+<td dir="auto"></td>
+<td dir="auto"><code dir="ltr">{&quot;open&quot;: [ {handoff}, ... ]}</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">POST /v1/handoffs/&lt;id&gt;</code></td>
+<td dir="auto">that person&#39;s</td>
+<td dir="auto"><code dir="ltr">{&quot;action&quot;: &quot;resolve&quot;}</code></td>
+<td dir="auto"><code dir="ltr">200</code>, or <code dir="ltr">403</code> with the reason</td>
+</tr>
+</tbody></table></div>
+<pre dir="ltr"><code class="language-json">{
+  &quot;turn&quot;: &quot;T-0001&quot;, &quot;session&quot;: &quot;s:5f0c…(pseudonym)&quot;, &quot;mode&quot;: &quot;supervised&quot;, &quot;language&quot;: &quot;ar&quot;,
+  &quot;intent&quot;: &quot;delivery_status&quot;, &quot;reason&quot;: &quot;where or when&quot;, &quot;order_ref&quot;: &quot;S-2001&quot;,
+  &quot;tools&quot;: [{&quot;tool&quot;: &quot;get_delivery_status&quot;, &quot;ok&quot;: true, &quot;error&quot;: null, &quot;attempts&quot;: 1}],
+  &quot;outcome&quot;: &quot;answered&quot;, &quot;reply&quot;: &quot;بحسب نظامنا، حالة طلبك S-2001: ...&quot;, &quot;send&quot;: true,
+  &quot;approval&quot;: null, &quot;handoff&quot;: null, &quot;flags&quot;: {&quot;injection&quot;: false, &quot;sensitive&quot;: [], &quot;...&quot;: &quot;...&quot;},
+  &quot;understanding_source&quot;: &quot;rules&quot;
+}
+</code></pre>
+<div dir="rtl">
+
+<p dir="auto"><code dir="ltr">outcome</code> واحدة من: <code dir="ltr">answered</code>، <code dir="ltr">clarify</code>، <code dir="ltr">pending_approval</code>، <code dir="ltr">escalated</code>، <code dir="ltr">refused</code>. و<code dir="ltr">send</code> قيمته <code dir="ltr">true</code> أو <code dir="ltr">false</code> أو <code dir="ltr">&quot;needs_approval&quot;</code> بحسب الوضع؛ القناة ترسل <code dir="ltr">reply</code> فقط إذا كانت <code dir="ltr">true</code>. الأخطاء: <code dir="ltr">400</code> لجسم غير صالح أو طول مفقود أو حقل زائد، و<code dir="ltr">401</code> لرمز ليس لهذا الباب، و<code dir="ltr">403</code> لقرار رفضه التطبيق، و<code dir="ltr">500</code> بلا تفاصيل عند خطأ داخلي.</p>
+<h2 id="10-التدقيق-والمراقبة" dir="auto">10. التدقيق والمراقبة</h2>
+<p dir="auto">كل رسالة تكتب أحداثاً بهذا الترتيب: <code dir="ltr">message_received</code>، ثم <code dir="ltr">understanding</code>، ثم <code dir="ltr">tool_call</code> لكل أداة، ثم <code dir="ltr">policy</code> و<code dir="ltr">approval_requested</code> إن وُجد إرجاع، ثم <code dir="ltr">handoff_opened</code> أو <code dir="ltr">handoff_reused</code> إن حُوّلت، ثم <code dir="ltr">reply</code>. وتكتب الموافقات <code dir="ltr">approval_refused</code> أو <code dir="ltr">approval_rejected</code> أو <code dir="ltr">action_executed</code> أو <code dir="ltr">approval_failed</code>، ويكتب الموظف <code dir="ltr">handoff_resolved</code>. في كل حدث: <code dir="ltr">seq</code>، و<code dir="ltr">at</code> (ساعة العمل، مثبّتة في الإعدادات المرجعية)، و<code dir="ltr">wall</code> (وقت الكتابة الفعلي)، و<code dir="ltr">prev_hash</code>، و<code dir="ltr">hash</code>.</p>
+<h3 id="ماذا-تعني-كاشف-للتلاعب-هنا-بالضبط" dir="auto">ماذا تعني «كاشف للتلاعب» هنا بالضبط</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">يكشفه <code dir="ltr">audit --verify</code>، ويقول أين</th>
+<th dir="auto">لا يكشفه إلا بمرساة محفوظة خارج الجهاز</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">حدث عُدّل، أو بصمته</td>
+<td dir="auto">حذف أحدث الأحداث من آخر الملف: السلسلة الأقصر سليمة</td>
+</tr>
+<tr>
+<td dir="auto">حدث حُذف من الوسط</td>
+<td dir="auto">إعادة كتابة السجل كله ممن يملك الملف: البصمات بلا سر</td>
+</tr>
+<tr>
+<td dir="auto">حدث أُدرج أو كُرّر</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">أحداث أُعيد ترتيبها</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">سطر أخير مقطوع (انقطاع أثناء الكتابة)</td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><code dir="ltr">audit --anchor</code> يطبع رقم آخر حدث وبصمته، و<code dir="ltr">audit --verify --anchor SEQ:HASH</code> يتحقق أن السلسلة ما زالت تحويه. في الإنتاج تُرسل المرساة يومياً إلى مكان لا يستطيع المشغّل تعديله (بريد صاحب المنشأة، حاوية للكتابة مرة واحدة، حساب منفصل). <strong>هذا تنفيذ تعليمي لكشف التلاعب، وليس سجلاً غير قابل للتغيير ولا نظام تدقيق كافياً نظاماً:</strong> لا يوقّع الأحداث ولا يثبت من كتبها.</p>
+<p dir="auto"><strong>الكتابة:</strong> حدث واحد في استدعاء كتابة واحد مع <code dir="ltr">fsync</code>؛ كاتب واحد بالقفل؛ والحالة تُكتب إلى ملف مؤقت ثم تُستبدل.</p>
+<p dir="auto"><strong>لرؤية ما حدث:</strong> <code dir="ltr">ask --trace</code> يعرض خطوات الرسالة؛ و<code dir="ltr">trace T-0003</code> يعرضها لاحقاً؛ و<code dir="ltr">demo</code> يعرض الخطوات مع كل رسالة؛ و<code dir="ltr">handoffs</code> و<code dir="ltr">approvals</code> لما ينتظر الموظفين.</p>
+<p dir="auto"><strong>ما يُراقب أسبوعياً في التشغيل</strong> (من السجل، ويقابل <a href="../../../../../pages/03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.html">الوحدة 4.2</a> و<a href="../../../../../pages/journey/4-operate.html">المرحلة 4 من الرحلة</a>): نسبة الحل دون موظف، ونسبة التحويل وأسبابه، والإجراءات المرفوضة، وفشل الأدوات، وأخطاء الملكية، وعدد مرات تفعيل مفتاح الإيقاف.</p>
+<h2 id="11-التكامل" dir="auto">11. التكامل</h2>
+<p dir="auto">التنفيذ المرجعي يقرأ نظام طلبات محاكى. الربط الحقيقي يضيف طبقتين دون أن يغيّر الوكيل. <strong>لم يُبنَ شيء منهما، ولا يُبنى قبل اجتياز <a href="../../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/5-pilot/README.html#%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%AF%D9%88%D9%86-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A3">المسار أ</a> وتوفر بيئة اختبار حقيقية بتفويض صاحبها.</strong></p>
+</div>
+
+<pre dir="ltr"><code class="language-mermaid">flowchart LR
+    WA[&quot;واتساب للأعمال&lt;br/&gt;WhatsApp Business Platform&quot;] -.-&gt;|&quot;webhook (not connected)&quot;| AD[&quot;tools/store_adapter.py&lt;br/&gt;signature, duplicates, payload&lt;br/&gt;tested locally only&quot;]
+    AD -.-&gt;|&quot;POST /v1/messages&lt;br/&gt;channel token&quot;| AGT[&quot;order_ops.server&quot;]
+    AGT --&gt; PORT[&quot;OrderSystemPort&quot;]
+    PORT --&gt; SIM[&quot;SimulatedOrderSystem&lt;br/&gt;(this repository)&quot;]
+    PORT -.-&gt; SALLA[&quot;Salla adapter&lt;br/&gt;orders.read · NOT BUILT&quot;]
+    PORT -.-&gt; ZID[&quot;Zid adapter&lt;br/&gt;orders.read · NOT BUILT&quot;]
+    AGT -.-&gt;|&quot;reply if send = true&quot;| AD
+    STAFF[&quot;شاشة الموظفين أو n8n&quot;] --&gt;|&quot;موافقة · each person&#39;s own token&quot;| AGT
+    EXP[&quot;رسائل مصدَّرة ومحجوبة&lt;br/&gt;Route A&quot;] --&gt;|&quot;order_ops.replay, shadow only&quot;| AGT
+</code></pre>
+<div dir="rtl">
+
+<ol>
+<li dir="auto"><strong>قبل الوكيل:</strong> <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/store_adapter.py"><code dir="ltr">tools/store_adapter.py</code></a> يتحقق من توقيع الطلب الوارد، ويُسقط المكرر، ويقرأ الرسالة من حمولة القناة، كما في <a href="../../../../../pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html">وصفة الربط</a>. مختبر على حمولات مبنية من الوثائق، ولم يُشغَّل مع أي مزوّد، وغير موصول بهذا الوكيل.</li>
+<li dir="auto"><strong>خلف الوكيل:</strong> محوّل لمنصة المتجر ينفّذ دوال <code dir="ltr">OrderSystemPort</code> الخمس بقواعدها المكتوبة في الواجهة: القراءة لا تغيّر شيئاً، والمهلة تُرفع <code dir="ltr">ServiceUnavailable</code> في زمن محدود، والكتابة لا تتكرر.</li>
+<li dir="auto"><strong>منخفض البرمجة:</strong> يستطيع سير عمل في n8n أن يرسل الرسائل إلى <code dir="ltr">POST /v1/messages</code> ويعرض الموافقات للموظفة برمزها.</li>
+</ol>
+<h2 id="12-ما-يفصل-العرض-التعليمي-عن-الإنتاج" dir="auto">12. ما يفصل العرض التعليمي عن الإنتاج</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الجانب</th>
+<th dir="auto">في هذا المستودع</th>
+<th dir="auto">المطلوب قبل عميل حقيقي</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">البيانات</td>
+<td dir="auto">متجر مختلق في ملفات</td>
+<td dir="auto">محوّل لمنصة المتجر بصلاحية قراءة، وحساب تجريبي أولاً</td>
+</tr>
+<tr>
+<td dir="auto">الفهم</td>
+<td dir="auto">قواعد ثابتة، تفوتها صياغات</td>
+<td dir="auto">تقييم على رسائل المتجر المحجوبة (المسار أ) قبل أي تشغيل؛ ونموذج إن لزم، يُقيَّم بالطريقة نفسها</td>
+</tr>
+<tr>
+<td dir="auto">القناة</td>
+<td dir="auto">سطر الأوامر وواجهة محلية</td>
+<td dir="auto"><code dir="ltr">store_adapter.py</code> خلف TLS، بتوقيع المزوّد</td>
+</tr>
+<tr>
+<td dir="auto">الهوية</td>
+<td dir="auto">رقم المرسل كما يُعطى</td>
+<td dir="auto">رقم تتحقق منه القناة، لا حقل يكتبه أحد</td>
+</tr>
+<tr>
+<td dir="auto">هوية الموظف</td>
+<td dir="auto">رمز لكل موظف في متغير بيئة</td>
+<td dir="auto">تسجيل دخول المنشأة، وتدوير الرموز، وسجل لمن أُعطي ماذا</td>
+</tr>
+<tr>
+<td dir="auto">الأسرار</td>
+<td dir="auto">متغيرات بيئة على جهاز واحد</td>
+<td dir="auto">مدير أسرار</td>
+</tr>
+<tr>
+<td dir="auto">السجل</td>
+<td dir="auto">ملف محلي بسلسلة بصمات</td>
+<td dir="auto">مرساة يومية خارج الجهاز، وتخزين للكتابة مرة واحدة، ومدة احتفاظ يحددها مختص</td>
+</tr>
+<tr>
+<td dir="auto">الحالة</td>
+<td dir="auto">ملف JSON بقفل ملف</td>
+<td dir="auto">قاعدة بيانات بمعاملات، ونسخ احتياطي، وانتهاء للجلسات</td>
+</tr>
+<tr>
+<td dir="auto">الساعة</td>
+<td dir="auto">مثبّتة في الإعداد، فمدة الموافقة لا تنقضي في العرض</td>
+<td dir="auto"><code dir="ltr">&quot;clock&quot;: &quot;system&quot;</code></td>
+</tr>
+<tr>
+<td dir="auto">الاستضافة</td>
+<td dir="auto">عملية واحدة على 127.0.0.1</td>
+<td dir="auto">نشر معزول لكل متجر، وحدّ للطلبات</td>
+</tr>
+<tr>
+<td dir="auto">النظام</td>
+<td dir="auto">لا مراجعة</td>
+<td dir="auto">مراجعة قانونية لاتفاقية البيانات وشروط التجربة، ومراجعة أمنية من غير كاتب الشيفرة</td>
+</tr>
+</tbody></table></div>
+</div>
+
+<h2 id="english" dir="auto">English</h2>
+<p dir="auto"><strong>Architecture.</strong> One agent: an orchestrator (<code dir="ltr">agent.py</code>) passes each message through a fixed order (receive, read, decide, act, reply), and an unexpected error anywhere hands the message to staff instead of raising. <code dir="ltr">text.py</code> folds Unicode, strips invisible and direction-control characters, masks identifiers and only then extracts order numbers; a four-digit number counts as an order only when written as one, after a word for order or number, alone in the message, or in answer to the agent&#39;s own question. Understanding (<code dir="ltr">understanding.py</code>) is deterministic rules by default, matching phrases from the start of a word, or an optional chat-completions endpoint; either way code computes the safety flags, and a model can add a hand-over but never remove one the rules found.</p>
+<p dir="auto"><strong>Permissions</strong> (<code dir="ltr">policy.py</code>): four tool levels and a schema for every argument. <strong>A</strong> read-only, scoped to the verified sender&#39;s own orders; <strong>S</strong> safe internal write (hand-over ticket); <strong>B</strong> consequential (create a return request), only proposed by the agent; <strong>C</strong> forbidden in every mode (refund, cancel, address change, discount), present in the registry so attempts are refused and logged. The executor (<code dir="ltr">tools.py</code>) is the only door to the order system: authorize, validate the contract (missing, extra or malformed arguments are refused and not copied into the log), check ownership before any data leaves it, retry once, check the result&#39;s shape, log.</p>
+<p dir="auto"><strong>Human approval</strong> is attributable, explicit and validated by the application: over the API the approver is whoever holds that person&#39;s own token, never a name in the body; the decision is <code dir="ltr">approve</code> or <code dir="ltr">reject</code> for one item; and before anything runs the queue checks status, expiry, the role in the configuration, and that the audit log holds the <code dir="ltr">approval_requested</code> event for exactly that approval, tool and order, so an item planted or altered in the state file does not execute. Shadow mode queues and executes nothing. <code dir="ltr">assisted</code> mode is only a flag on the result: this implementation has no queue for approving replies.</p>
+<p dir="auto"><strong>State:</strong> per sender, under a keyed pseudonym (the mobile number is in neither the log, the state nor the result): a pending question, the last confirmed order, the last answered <em>read</em> intent (a write intent never carries over), failed lookups (after two, no further lookups by number until staff resolve the ticket), unclear turns, and the last three request fingerprints. One writer per state folder (<code dir="ltr">statelock.py</code>). <strong>Duplicates:</strong> one return request per order, one open proposal per order, one open ticket per matter.</p>
+<p dir="auto"><strong>Audit, precisely.</strong> <code dir="ltr">verify</code> detects an edited, deleted, inserted, duplicated or reordered event and a torn final line, and says where. It does not detect the newest events being removed, or the whole file being rewritten by someone who can write it, unless an anchor (<code dir="ltr">audit --anchor</code>, the latest sequence number and hash) was kept elsewhere. A teaching implementation of tamper evidence, not an immutable or legally sufficient audit system; nothing is signed.</p>
+<p dir="auto"><strong>Security boundary:</strong> message text, platform notes, model output and HTTP bodies are untrusted; decisions are made in code from configuration; secrets live in environment variables. <strong>Not in this implementation:</strong> verification of the sender&#39;s identity, TLS, rate limiting, signed events, protection of the state file from the machine&#39;s owner. <strong>Integration:</strong> nothing is connected; no Salla, Zid or WhatsApp adapter is built, and none should be before Route A passes and a real test environment with authorisation exists. Section 12 lists what separates this from production.</p>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../../../assets/site/page.js" defer></script>
+</body>
+</html>

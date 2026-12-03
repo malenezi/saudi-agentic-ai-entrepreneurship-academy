@@ -2,7 +2,8 @@
 <!--
   SAAEA · the reader. One page that shows any Markdown file of the repository as a web page.
   It fetches the file from this same site and renders it in the browser (marked, MIT, in assets/vendor).
-  Nothing is generated per page, so the site cannot drift from the repository.
+  Since 3 December 2026 every Markdown file also has a static page in pages/ (tools/build_pages.py), and this page
+  sends visitors there, so links shared before then keep working. Add &live=1 to render from the repository instead.
   Address: read.html?p=<path to a .md file from the repository root>
   Licence: Apache-2.0 (this page), CC BY 4.0 (the content it shows).
 -->
@@ -136,6 +137,13 @@ footer { border-block-start: 1px solid var(--line); background: var(--card); col
 
   // Only Markdown files of this site, by a plain relative path. Anything else is refused.
   var safe = /^[A-Za-z0-9][A-Za-z0-9._\/-]*\.md$/.test(path) && path.indexOf("..") === -1;
+
+  // Every Markdown file now has a static page (pages/, built by tools/build_pages.py). Old reader links go there;
+  // add &live=1 to render the file from the repository in the browser instead.
+  if (safe && !params.has("live")) {
+    location.replace("pages/" + encodeURI(path.replace(/\.md$/, ".html")) + location.hash);
+    return;
+  }
 
   function el(tag, text, attrs) {
     var node = document.createElement(tag);

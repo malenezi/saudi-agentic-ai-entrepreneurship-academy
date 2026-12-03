@@ -4,6 +4,14 @@
 
 Content is frozen: see the [roadmap](ROADMAP.md#content-freeze-26-november-2026).
 
+### A static page for every Markdown file (3 December 2026)
+
+- **New: `pages/`**, 499 static pages, one per Markdown file, built by `tools/build_pages.py`. They render with the reader's own parser (`marked`, vendored) under Node via `tools/render_markdown.js`, and are dressed as the reader dresses them: GitHub-style heading anchors, per-block direction, scrollable tables, right-to-left Arabic code blocks. Each page has its own title, description, canonical URL, `Article` and `BreadcrumbList` structured data, breadcrumbs, top bar and title search (`assets/site/page.css`, `assets/site/page.js`).
+- **Links:** the landing pages, the directory (`catalog/catalog.json`) and `sitemap.xml` now link to the static pages. `read.html?p=` forwards to them, so every link shared earlier keeps working; `&live=1` renders from the repository as before.
+- **Checks:** `tests/test_pages.py` (5 tests) fails if a page is missing, stale or orphaned, if any of about 12,600 links or anchors in the pages does not resolve, or if a page runs any script except the search box. `make check` and CI run `tools/build_pages.py --check`. The pages are marked `linguist-generated`.
+- **Contributors:** after editing Markdown, run `python3 tools/build_pages.py` (Node 18 or newer), or say in the pull request that you could not and a maintainer will.
+- **Limits.** Search engines have not indexed anything yet; the sitemap still has to be submitted from the owner's Search Console and Bing accounts. The pages add about 9.5 MB to the repository.
+
 ### Repositioning: from an academy that runs a programme to an open reference (3 December 2026)
 
 - **Identity.** The name, acronym, repository and licences are unchanged. The descriptor becomes "an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia". New mission, vision, seven principles, eight pillars and the academy's new place (the 12-week journey is an optional guided path; a cohort is an activation mechanism, not the product): [`ecosystem/README.md`](ecosystem/README.md).

@@ -25,7 +25,7 @@
 | | |
 |---|---|
 | **Objective** | Every resource is easy to use alone and findable from a search engine |
-| **Deliverables** | Pre-rendered static pages for every Markdown file; the eight usage fields (problem, user, instructions, inputs and outputs, example, limitations, links) at the top of each toolkit item; verification dates surfaced and filterable; reconciliation of the 13 `.md`/`.ar.md` framework twins; monthly GitHub traffic record; an "I used this" issue form; first community activation (announcing the guides, inviting corrections) |
+| **Deliverables** | Pre-rendered static pages for every Markdown file (**done 3 December 2026**); the eight usage fields (problem, user, instructions, inputs and outputs, example, limitations, links) at the top of each toolkit item; verification dates surfaced and filterable; reconciliation of the 13 `.md`/`.ar.md` framework twins; monthly GitHub traffic record; an "I used this" issue form; first community activation (announcing the guides, inviting corrections) |
 | **Dependencies** | Maintainer time; no outside party |
 | **Effort** | Several pull requests over weeks |
 | **Success indicators** | Pages indexed individually; first level-1 and level-2 numbers recorded with their source; at least one outside correction merged |

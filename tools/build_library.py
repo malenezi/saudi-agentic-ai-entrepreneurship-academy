@@ -137,8 +137,8 @@ def readme(registry):
            '<div dir="rtl">', "",
            "بطاقة موحّدة لكل نموذج أو منهجية يحتاج إليها رائد الأعمال في رحلته: ما غرضه، ومتى يُستخدم ومتى لا يُستخدم، وخطواته، وقالبه، "
            "ومثال توضيحي، وكيف يعين الوكيل الذكي على تطبيقه، وأين يرد في مقررات الأكاديمية وأدواتها.", "",
-           "> **مرجع، لا مسار.** المسار الرئيس في الأكاديمية هو [رحلة المشروع](../journey/README.md). المكتبة مغلقة عند عددها الحالي إلى أن يُنجَز أول فوج. · "
-           "*Reference, not the main path: see the [venture journey](../journey/README.md). Closed at its current count until a first cohort has run.*", "",
+           "> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به. والمكتبة مغلقة عند عددها الحالي إلى أن يُنجَز أول فوج. · "
+           "*A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Closed at its current count until a first cohort has run.*", "",
            "**في المكتبة الآن %d بطاقة، و%d نموذجاً مسمّى لم تُكتب بطاقته.** تصفّحها في [صفحة المكتبة](../library.html) بحسب المرحلة والمجال والمستوى."
            % (len(cards), waiting), "",
            "**ثلاث قواعد:**", "",

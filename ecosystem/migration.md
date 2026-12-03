@@ -24,7 +24,8 @@ The numbered folders already correspond closely to the pillars (02 framework, 04
 |---|---|---|
 | `/` (`index.html`) | Academy landing page, led by the 12-week journey and a "0 paying customers" counter | Reference landing page, led by what a visitor can do today. Same URL |
 | `/index.en.html` | English landing page | Rewritten in parallel. Same URL |
-| `/read.html?p=<path>` | Markdown reader | Unchanged; top navigation adds the guides, the directory and the library |
+| `/read.html?p=<path>` | Markdown reader | Top navigation adds the guides, the directory and the library. Later the same day: forwards to the static page (`&live=1` renders as before) |
+| `/pages/<path>.html` | | **New (3 December, second change):** a static page for every Markdown file |
 | `/library.html` | Methodology library | Unchanged |
 | `/workbook/index.html` | Project workbook | Unchanged |
 | `/03-courses/*/slides/*.html` | 29 decks | Unchanged; still listed on both landing pages |

@@ -400,7 +400,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/01-discover-and-validate-an-opportunity.md"
+   "href": "pages/guides/01-discover-and-validate-an-opportunity.html"
   },
   {
    "id": "guides-02-agentic-ai-in-your-business",
@@ -418,7 +418,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/02-agentic-ai-in-your-business.md"
+   "href": "pages/guides/02-agentic-ai-in-your-business.html"
   },
   {
    "id": "guides-03-build-your-first-agent",
@@ -436,7 +436,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/03-build-your-first-agent.md"
+   "href": "pages/guides/03-build-your-first-agent.html"
   },
   {
    "id": "guides-04-saudi-regulations-for-ai-founders",
@@ -454,7 +454,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/04-saudi-regulations-for-ai-founders.md"
+   "href": "pages/guides/04-saudi-regulations-for-ai-founders.html"
   },
   {
    "id": "guides-05-price-an-agent-and-estimate-economics",
@@ -472,7 +472,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/05-price-an-agent-and-estimate-economics.md"
+   "href": "pages/guides/05-price-an-agent-and-estimate-economics.html"
   },
   {
    "id": "guides-06-start-an-ai-native-company",
@@ -490,7 +490,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/06-start-an-ai-native-company.md"
+   "href": "pages/guides/06-start-an-ai-native-company.html"
   },
   {
    "id": "guides-07-evaluate-an-agent-before-deployment",
@@ -508,7 +508,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/07-evaluate-an-agent-before-deployment.md"
+   "href": "pages/guides/07-evaluate-an-agent-before-deployment.html"
   },
   {
    "id": "guides-08-integrate-an-agent-into-a-workflow",
@@ -526,7 +526,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/08-integrate-an-agent-into-a-workflow.md"
+   "href": "pages/guides/08-integrate-an-agent-into-a-workflow.html"
   },
   {
    "id": "guides-09-saudi-agentic-ai-cases",
@@ -544,7 +544,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/09-saudi-agentic-ai-cases.md"
+   "href": "pages/guides/09-saudi-agentic-ai-cases.html"
   },
   {
    "id": "guides-10-take-an-agentic-product-to-market",
@@ -562,7 +562,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=guides/10-take-an-agentic-product-to-market.md"
+   "href": "pages/guides/10-take-an-agentic-product-to-market.html"
   },
   {
    "id": "04-entrepreneur-toolkit-01-startup-idea-canvas",
@@ -586,7 +586,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/01-startup-idea-canvas.md"
+   "href": "pages/04-entrepreneur-toolkit/01-startup-idea-canvas.html"
   },
   {
    "id": "04-entrepreneur-toolkit-02-ai-opportunity-assessment",
@@ -611,7 +611,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/02-ai-opportunity-assessment.md"
+   "href": "pages/04-entrepreneur-toolkit/02-ai-opportunity-assessment.html"
   },
   {
    "id": "04-entrepreneur-toolkit-03-customer-discovery",
@@ -635,7 +635,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/03-customer-discovery.md"
+   "href": "pages/04-entrepreneur-toolkit/03-customer-discovery.html"
   },
   {
    "id": "04-entrepreneur-toolkit-04-competitor-benchmark",
@@ -660,7 +660,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/04-competitor-benchmark.md"
+   "href": "pages/04-entrepreneur-toolkit/04-competitor-benchmark.html"
   },
   {
    "id": "04-entrepreneur-toolkit-05-ai-business-model-canvas",
@@ -685,7 +685,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/05-ai-business-model-canvas.md"
+   "href": "pages/04-entrepreneur-toolkit/05-ai-business-model-canvas.html"
   },
   {
    "id": "04-entrepreneur-toolkit-06-unit-economics",
@@ -709,7 +709,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/06-unit-economics.md"
+   "href": "pages/04-entrepreneur-toolkit/06-unit-economics.html"
   },
   {
    "id": "04-entrepreneur-toolkit-07-ai-mvp-blueprint",
@@ -733,7 +733,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/07-ai-mvp-blueprint.md"
+   "href": "pages/04-entrepreneur-toolkit/07-ai-mvp-blueprint.html"
   },
   {
    "id": "04-entrepreneur-toolkit-08-pitch-deck-outline",
@@ -756,7 +756,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/08-pitch-deck-outline.md"
+   "href": "pages/04-entrepreneur-toolkit/08-pitch-deck-outline.html"
   },
   {
    "id": "04-entrepreneur-toolkit-09-pilot-and-loi-outline",
@@ -779,7 +779,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/09-pilot-and-loi-outline.md"
+   "href": "pages/04-entrepreneur-toolkit/09-pilot-and-loi-outline.html"
   },
   {
    "id": "04-entrepreneur-toolkit-10-founder-context-template",
@@ -805,7 +805,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/10-founder-context-template.md"
+   "href": "pages/04-entrepreneur-toolkit/10-founder-context-template.html"
   },
   {
    "id": "04-entrepreneur-toolkit-11-first-ten-customers-plan",
@@ -828,7 +828,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/11-first-ten-customers-plan.md"
+   "href": "pages/04-entrepreneur-toolkit/11-first-ten-customers-plan.html"
   },
   {
    "id": "04-entrepreneur-toolkit-12-agentic-due-diligence-pack",
@@ -852,7 +852,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md"
+   "href": "pages/04-entrepreneur-toolkit/12-agentic-due-diligence-pack.html"
   },
   {
    "id": "04-entrepreneur-toolkit-13-hybrid-planning-sheet",
@@ -876,7 +876,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   "href": "pages/04-entrepreneur-toolkit/13-hybrid-planning-sheet.html"
   },
   {
    "id": "04-entrepreneur-toolkit-14-paid-pilot-terms-sheet",
@@ -900,7 +900,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md"
+   "href": "pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html"
   },
   {
    "id": "05-agentic-ai-lab-evaluation-eval-template",
@@ -923,7 +923,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/evaluation/eval-template.md"
+   "href": "pages/05-agentic-ai-lab/evaluation/eval-template.html"
   },
   {
    "id": "04-entrepreneur-toolkit-cost-per-resolved-task",
@@ -1045,7 +1045,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-compliance-checklist.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-compliance-checklist.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-agent-security-assessment",
@@ -1070,7 +1070,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.md"
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-ai-risk-register",
@@ -1094,7 +1094,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/compliance-toolkit/ai-risk-register.md"
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/ai-risk-register.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-human-oversight-matrix",
@@ -1119,7 +1119,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md"
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-pdpl-self-assessment",
@@ -1143,7 +1143,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/compliance-toolkit/pdpl-self-assessment.md"
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/pdpl-self-assessment.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-third-party-provider-assessment",
@@ -1168,7 +1168,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md"
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-readme",
@@ -1194,7 +1194,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-02-saudi-startup-advisor",
@@ -1220,7 +1220,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-03-pdpl-compliance-assistant",
@@ -1246,7 +1246,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/03-pdpl-compliance-assistant.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/03-pdpl-compliance-assistant.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-04-ai-governance-advisor",
@@ -1273,7 +1273,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/04-ai-governance-advisor.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/04-ai-governance-advisor.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-05-saudi-market-researcher",
@@ -1299,7 +1299,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/05-saudi-market-researcher.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/05-saudi-market-researcher.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-06-business-model-designer",
@@ -1326,7 +1326,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/06-business-model-designer.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/06-business-model-designer.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-07-financial-advisor",
@@ -1352,7 +1352,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/07-financial-advisor.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/07-financial-advisor.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-08-funding-opportunity-finder",
@@ -1378,7 +1378,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-09-investor-pitch-coach",
@@ -1404,7 +1404,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-10-saudi-ecommerce-advisor",
@@ -1431,7 +1431,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/10-saudi-ecommerce-advisor.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/10-saudi-ecommerce-advisor.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-11-government-tender-assistant",
@@ -1457,7 +1457,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-12-ai-startup-architect",
@@ -1484,7 +1484,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/founder-agents/12-ai-startup-architect.md"
+   "href": "pages/02-saudi-market-knowledge-framework/founder-agents/12-ai-startup-architect.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-01-whatsapp-customer-service",
@@ -1510,7 +1510,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/01-whatsapp-customer-service.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/01-whatsapp-customer-service.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-02-booking-assistant",
@@ -1534,7 +1534,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/02-booking-assistant.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-03-lead-qualification",
@@ -1559,7 +1559,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/03-lead-qualification.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-04-invoice-reconciliation",
@@ -1584,7 +1584,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/04-invoice-reconciliation.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/04-invoice-reconciliation.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-05-tender-summariser",
@@ -1609,7 +1609,7 @@
    ],
    "ev": "tested",
    "nature": "simulated",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/05-tender-summariser.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/05-tender-summariser.html"
   },
   {
    "id": "06-case-studies-reference-ventures-saudi-sme-order-operations-readme",
@@ -1641,7 +1641,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=06-case-studies/reference-ventures/saudi-sme-order-operations/README.md"
+   "href": "pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-establishment-walkthrough",
@@ -1667,7 +1667,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md"
+   "href": "pages/02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-02-ai-regulations-agentic-ai-governance-playbook",
@@ -1692,8 +1692,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-02-ai-regulations-ai-ethics-and-governance",
@@ -1718,8 +1718,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-03-data-protection-pdpl-pdpl-founder-guide",
@@ -1744,8 +1744,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-03-data-protection-pdpl-worked-example-customer-service-agent",
@@ -1770,7 +1770,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/03-data-protection-pdpl/worked-example-customer-service-agent.md"
+   "href": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/worked-example-customer-service-agent.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-04-cybersecurity-cybersecurity-for-agentic-startups",
@@ -1795,8 +1795,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-05-tax-accounting-finance-adviser-review-pack",
@@ -1822,7 +1822,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md"
+   "href": "pages/02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-05-tax-accounting-finance-foreign-supplier-payment-register",
@@ -1848,7 +1848,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/05-tax-accounting-finance/foreign-supplier-payment-register.md"
+   "href": "pages/02-saudi-market-knowledge-framework/05-tax-accounting-finance/foreign-supplier-payment-register.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-05-tax-accounting-finance-tax-basics-for-founders",
@@ -1874,7 +1874,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md"
+   "href": "pages/02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-06-funding-investment-funding-and-investment",
@@ -1899,8 +1899,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-07-intellectual-property-ip-for-agentic-founders",
@@ -1925,7 +1925,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md"
+   "href": "pages/02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-08-ecommerce-digital-business-selling-online-with-an-agent",
@@ -1951,7 +1951,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md"
+   "href": "pages/02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-09-employment-hr-first-hire-in-an-agent-native-company",
@@ -1976,7 +1976,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
+   "href": "pages/02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-10-sector-regulations-am-i-regulated",
@@ -2001,7 +2001,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md"
+   "href": "pages/02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-11-market-intelligence-sectors-and-opportunities",
@@ -2027,8 +2027,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-12-government-procurement-selling-to-government",
@@ -2054,7 +2054,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md"
+   "href": "pages/02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.html"
   },
   {
    "id": "05-agentic-ai-lab-arabic-models",
@@ -2077,7 +2077,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/arabic-models.md"
+   "href": "pages/05-agentic-ai-lab/arabic-models.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-regulatory-register",
@@ -2103,8 +2103,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/regulatory-register.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/regulatory-register.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/regulatory-register.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/regulatory-register.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-official-directory",
@@ -2131,7 +2131,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/official-directory.md"
+   "href": "pages/02-saudi-market-knowledge-framework/official-directory.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-06-funding-investment-funding-directory",
@@ -2157,7 +2157,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   "href": "pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-06-funding-investment-startup-ecosystem",
@@ -2183,8 +2183,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-readme",
@@ -2215,7 +2215,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/01-business-establishment/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/01-business-establishment/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-02-ai-regulations-readme",
@@ -2245,8 +2245,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/README.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/02-ai-regulations/README.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/README.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/README.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-03-data-protection-pdpl-readme",
@@ -2276,8 +2276,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/03-data-protection-pdpl/README.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/03-data-protection-pdpl/README.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/README.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/README.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-04-cybersecurity-readme",
@@ -2307,8 +2307,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/04-cybersecurity/README.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/04-cybersecurity/README.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/README.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/README.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-05-tax-accounting-finance-readme",
@@ -2339,7 +2339,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/05-tax-accounting-finance/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/05-tax-accounting-finance/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-06-funding-investment-readme",
@@ -2369,8 +2369,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/README.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/06-funding-investment/README.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/06-funding-investment/README.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/README.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-07-intellectual-property-readme",
@@ -2400,7 +2400,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/07-intellectual-property/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/07-intellectual-property/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-08-ecommerce-digital-business-readme",
@@ -2431,7 +2431,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/08-ecommerce-digital-business/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/08-ecommerce-digital-business/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-09-employment-hr-readme",
@@ -2461,7 +2461,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/09-employment-hr/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/09-employment-hr/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-10-sector-regulations-readme",
@@ -2491,7 +2491,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/10-sector-regulations/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/10-sector-regulations/README.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-11-market-intelligence-readme",
@@ -2522,8 +2522,8 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/11-market-intelligence/README.md",
-   "href_ar": "read.html?p=02-saudi-market-knowledge-framework/11-market-intelligence/README.ar.md"
+   "href": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/README.html",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/README.ar.html"
   },
   {
    "id": "02-saudi-market-knowledge-framework-12-government-procurement-readme",
@@ -2554,7 +2554,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=02-saudi-market-knowledge-framework/12-government-procurement/README.md"
+   "href": "pages/02-saudi-market-knowledge-framework/12-government-procurement/README.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-1-design-sheet",
@@ -2578,7 +2578,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-1-design-sheet.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-1-design-sheet.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-2-context-and-glossary",
@@ -2602,7 +2602,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-2-context-and-glossary.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-2-context-and-glossary.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-3-tools-and-contracts",
@@ -2626,7 +2626,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-3-tools-and-contracts.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-3-tools-and-contracts.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-4-comparing-two-models",
@@ -2650,7 +2650,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-4-comparing-two-models.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-4-comparing-two-models.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-5-evaluation-baseline",
@@ -2675,7 +2675,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-5-evaluation-baseline.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-5-evaluation-baseline.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-6-guardrails",
@@ -2699,7 +2699,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-6-guardrails.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-6-guardrails.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-7-one-agent-or-several",
@@ -2723,7 +2723,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-7-one-agent-or-several.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-7-one-agent-or-several.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-2-8-improvement-cycles",
@@ -2748,7 +2748,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-2-8-improvement-cycles.md"
+   "href": "pages/03-courses/02-build/labs/lab-2-8-improvement-cycles.html"
   },
   {
    "id": "03-courses-02-build-labs-lab-n8n-low-code",
@@ -2772,7 +2772,7 @@
    ],
    "ev": "tested",
    "nature": "illustrative",
-   "href": "read.html?p=03-courses/02-build/labs/lab-n8n-low-code.md"
+   "href": "pages/03-courses/02-build/labs/lab-n8n-low-code.html"
   },
   {
    "id": "05-agentic-ai-lab-datasets-ecommerce-store-readme",
@@ -2796,7 +2796,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/datasets/ecommerce-store/README.md"
+   "href": "pages/05-agentic-ai-lab/datasets/ecommerce-store/README.html"
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-workflows-readme",
@@ -2820,7 +2820,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/agent-templates/workflows/README.md"
+   "href": "pages/05-agentic-ai-lab/agent-templates/workflows/README.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-a1-pitch-room",
@@ -2844,7 +2844,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/a1-pitch-room.md"
+   "href": "pages/05-agentic-ai-lab/exercises/a1-pitch-room.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-a2-interview-rehearsal",
@@ -2868,7 +2868,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/a2-interview-rehearsal.md"
+   "href": "pages/05-agentic-ai-lab/exercises/a2-interview-rehearsal.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-a3-sourced-case",
@@ -2890,7 +2890,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/a3-sourced-case.md"
+   "href": "pages/05-agentic-ai-lab/exercises/a3-sourced-case.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b1-agent-messages-in-arabic",
@@ -2914,7 +2914,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b2-bilingual-landing-page",
@@ -2938,7 +2938,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b2-bilingual-landing-page.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b3-pitch-deck",
@@ -2962,7 +2962,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b3-pitch-deck.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b3-pitch-deck.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b4-rtl-audit",
@@ -2984,7 +2984,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b4-rtl-audit.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b4-rtl-audit.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b5-venture-dashboard",
@@ -3008,7 +3008,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b5-venture-dashboard.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b5-venture-dashboard.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-b6-terminology",
@@ -3030,7 +3030,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/b6-terminology.md"
+   "href": "pages/05-agentic-ai-lab/exercises/b6-terminology.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r1-evidence-scorecard-and-experiment",
@@ -3054,7 +3054,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r1-evidence-scorecard-and-experiment.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r1-evidence-scorecard-and-experiment.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r2-context-pack",
@@ -3078,7 +3078,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r2-context-pack.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r2-context-pack.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r3-role-card-and-approval-matrix",
@@ -3102,7 +3102,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r3-role-card-and-approval-matrix.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r3-role-card-and-approval-matrix.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r4-financial-model",
@@ -3126,7 +3126,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r4-financial-model.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r4-financial-model.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r5-market-intelligence",
@@ -3150,7 +3150,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r5-market-intelligence.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r5-market-intelligence.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r6-agent-evaluation",
@@ -3174,7 +3174,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r6-agent-evaluation.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r6-agent-evaluation.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r7-agent-red-teaming",
@@ -3198,7 +3198,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r7-agent-red-teaming.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r7-agent-red-teaming.html"
   },
   {
    "id": "05-agentic-ai-lab-exercises-r8-data-governance",
@@ -3222,7 +3222,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=05-agentic-ai-lab/exercises/r8-data-governance.md"
+   "href": "pages/05-agentic-ai-lab/exercises/r8-data-governance.html"
   },
   {
    "id": "06-case-studies-saudi-alsaif-gallery",
@@ -3247,7 +3247,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/alsaif-gallery.md"
+   "href": "pages/06-case-studies/saudi/alsaif-gallery.html"
   },
   {
    "id": "06-case-studies-saudi-aramco-digital-orbitronai",
@@ -3272,7 +3272,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/aramco-digital-orbitronai.md"
+   "href": "pages/06-case-studies/saudi/aramco-digital-orbitronai.html"
   },
   {
    "id": "06-case-studies-saudi-humain-replit",
@@ -3297,7 +3297,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/humain-replit.md"
+   "href": "pages/06-case-studies/saudi/humain-replit.html"
   },
   {
    "id": "06-case-studies-saudi-kfsh-patient-flow",
@@ -3322,7 +3322,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/kfsh-patient-flow.md"
+   "href": "pages/06-case-studies/saudi/kfsh-patient-flow.html"
   },
   {
    "id": "06-case-studies-saudi-nana",
@@ -3347,7 +3347,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/nana.md"
+   "href": "pages/06-case-studies/saudi/nana.html"
   },
   {
    "id": "06-case-studies-saudi-panda",
@@ -3372,7 +3372,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/panda.md"
+   "href": "pages/06-case-studies/saudi/panda.html"
   },
   {
    "id": "06-case-studies-saudi-saudia-cargo",
@@ -3397,7 +3397,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/saudia-cargo.md"
+   "href": "pages/06-case-studies/saudi/saudia-cargo.html"
   },
   {
    "id": "06-case-studies-saudi-tamimi-markets-askbaba",
@@ -3422,7 +3422,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/saudi/tamimi-markets-askbaba.md"
+   "href": "pages/06-case-studies/saudi/tamimi-markets-askbaba.html"
   },
   {
    "id": "06-case-studies-global-klarna",
@@ -3448,7 +3448,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/klarna.md"
+   "href": "pages/06-case-studies/global/klarna.html"
   },
   {
    "id": "06-case-studies-global-oplog",
@@ -3474,7 +3474,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/oplog.md"
+   "href": "pages/06-case-studies/global/oplog.html"
   },
   {
    "id": "06-case-studies-global-orange-nexus",
@@ -3500,7 +3500,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/orange-nexus.md"
+   "href": "pages/06-case-studies/global/orange-nexus.html"
   },
   {
    "id": "06-case-studies-global-saastr",
@@ -3526,7 +3526,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/saastr.md"
+   "href": "pages/06-case-studies/global/saastr.html"
   },
   {
    "id": "06-case-studies-global-simba-sleep",
@@ -3552,7 +3552,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/simba-sleep.md"
+   "href": "pages/06-case-studies/global/simba-sleep.html"
   },
   {
    "id": "06-case-studies-global-suitor",
@@ -3578,7 +3578,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/suitor.md"
+   "href": "pages/06-case-studies/global/suitor.html"
   },
   {
    "id": "06-case-studies-global-truelayer",
@@ -3604,7 +3604,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/global/truelayer.md"
+   "href": "pages/06-case-studies/global/truelayer.html"
   },
   {
    "id": "06-case-studies-illustrative-scenarios",
@@ -3625,7 +3625,7 @@
    ],
    "ev": "documented",
    "nature": "illustrative",
-   "href": "read.html?p=06-case-studies/illustrative-scenarios.md"
+   "href": "pages/06-case-studies/illustrative-scenarios.html"
   },
   {
    "id": "06-case-studies-ventures-aqar",
@@ -3649,7 +3649,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/aqar.md"
+   "href": "pages/06-case-studies/ventures/aqar.html"
   },
   {
    "id": "06-case-studies-ventures-careem",
@@ -3673,7 +3673,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/careem.md"
+   "href": "pages/06-case-studies/ventures/careem.html"
   },
   {
    "id": "06-case-studies-ventures-deep-sa",
@@ -3697,7 +3697,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/deep-sa.md"
+   "href": "pages/06-case-studies/ventures/deep-sa.html"
   },
   {
    "id": "06-case-studies-ventures-eleven-x",
@@ -3721,7 +3721,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/eleven-x.md"
+   "href": "pages/06-case-studies/ventures/eleven-x.html"
   },
   {
    "id": "06-case-studies-ventures-foodics",
@@ -3745,7 +3745,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/foodics.md"
+   "href": "pages/06-case-studies/ventures/foodics.html"
   },
   {
    "id": "06-case-studies-ventures-gaia",
@@ -3769,7 +3769,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/gaia.md"
+   "href": "pages/06-case-studies/ventures/gaia.html"
   },
   {
    "id": "06-case-studies-ventures-harvey",
@@ -3793,7 +3793,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/harvey.md"
+   "href": "pages/06-case-studies/ventures/harvey.html"
   },
   {
    "id": "06-case-studies-ventures-lucidya",
@@ -3817,7 +3817,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/lucidya.md"
+   "href": "pages/06-case-studies/ventures/lucidya.html"
   },
   {
    "id": "06-case-studies-ventures-mozn",
@@ -3841,7 +3841,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/mozn.md"
+   "href": "pages/06-case-studies/ventures/mozn.html"
   },
   {
    "id": "06-case-studies-ventures-rime",
@@ -3865,7 +3865,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/rime.md"
+   "href": "pages/06-case-studies/ventures/rime.html"
   },
   {
    "id": "06-case-studies-ventures-rocketlane",
@@ -3889,7 +3889,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/rocketlane.md"
+   "href": "pages/06-case-studies/ventures/rocketlane.html"
   },
   {
    "id": "06-case-studies-ventures-shaffra",
@@ -3913,7 +3913,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/shaffra.md"
+   "href": "pages/06-case-studies/ventures/shaffra.html"
   },
   {
    "id": "06-case-studies-ventures-sierra",
@@ -3937,7 +3937,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/sierra.md"
+   "href": "pages/06-case-studies/ventures/sierra.html"
   },
   {
    "id": "06-case-studies-ventures-tabby",
@@ -3961,7 +3961,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/tabby.md"
+   "href": "pages/06-case-studies/ventures/tabby.html"
   },
   {
    "id": "06-case-studies-ventures-tabsense",
@@ -3985,7 +3985,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/tabsense.md"
+   "href": "pages/06-case-studies/ventures/tabsense.html"
   },
   {
    "id": "06-case-studies-ventures-tamara",
@@ -4009,7 +4009,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/tamara.md"
+   "href": "pages/06-case-studies/ventures/tamara.html"
   },
   {
    "id": "06-case-studies-ventures-tarjama",
@@ -4033,7 +4033,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/tarjama.md"
+   "href": "pages/06-case-studies/ventures/tarjama.html"
   },
   {
    "id": "06-case-studies-ventures-think",
@@ -4057,7 +4057,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/think.md"
+   "href": "pages/06-case-studies/ventures/think.html"
   },
   {
    "id": "06-case-studies-ventures-velents",
@@ -4081,7 +4081,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/velents.md"
+   "href": "pages/06-case-studies/ventures/velents.html"
   },
   {
    "id": "06-case-studies-ventures-wittify",
@@ -4105,7 +4105,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/wittify.md"
+   "href": "pages/06-case-studies/ventures/wittify.html"
   },
   {
    "id": "06-case-studies-ventures-wonderful",
@@ -4129,7 +4129,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/wonderful.md"
+   "href": "pages/06-case-studies/ventures/wonderful.html"
   },
   {
    "id": "06-case-studies-ventures-zid",
@@ -4153,7 +4153,7 @@
    ],
    "ev": "documented",
    "nature": "published",
-   "href": "read.html?p=06-case-studies/ventures/zid.md"
+   "href": "pages/06-case-studies/ventures/zid.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-1-from-chatbots-to-agents",
@@ -4180,7 +4180,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-1-from-chatbots-to-agents.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-1-from-chatbots-to-agents.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-2-agent-native-business",
@@ -4207,7 +4207,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-2-agent-native-business.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-2-agent-native-business.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-3-where-to-look",
@@ -4234,7 +4234,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-3-where-to-look.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-3-where-to-look.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-4-workflow-shadowing",
@@ -4261,7 +4261,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-4-workflow-shadowing.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-5-customer-discovery",
@@ -4288,7 +4288,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-5-customer-discovery.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-5-customer-discovery.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-6-scoring-and-economics",
@@ -4315,7 +4315,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-6-scoring-and-economics.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-6-scoring-and-economics.html"
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-7-writing-the-thesis",
@@ -4342,7 +4342,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/lessons/1-7-writing-the-thesis.md"
+   "href": "pages/03-courses/01-opportunity/lessons/1-7-writing-the-thesis.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-1-agent-anatomy",
@@ -4368,7 +4368,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-1-agent-anatomy.md"
+   "href": "pages/03-courses/02-build/lessons/2-1-agent-anatomy.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-2-context-engineering-in-arabic",
@@ -4395,7 +4395,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md"
+   "href": "pages/03-courses/02-build/lessons/2-2-context-engineering-in-arabic.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-3-tools-and-integrations",
@@ -4422,7 +4422,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-3-tools-and-integrations.md"
+   "href": "pages/03-courses/02-build/lessons/2-3-tools-and-integrations.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-4-choosing-a-model",
@@ -4449,7 +4449,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-4-choosing-a-model.md"
+   "href": "pages/03-courses/02-build/lessons/2-4-choosing-a-model.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-5-evaluation",
@@ -4475,7 +4475,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-5-evaluation.md"
+   "href": "pages/03-courses/02-build/lessons/2-5-evaluation.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-6-guardrails-and-human-approval",
@@ -4502,7 +4502,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-6-guardrails-and-human-approval.md"
+   "href": "pages/03-courses/02-build/lessons/2-6-guardrails-and-human-approval.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-7-from-one-agent-to-several",
@@ -4529,7 +4529,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-7-from-one-agent-to-several.md"
+   "href": "pages/03-courses/02-build/lessons/2-7-from-one-agent-to-several.html"
   },
   {
    "id": "03-courses-02-build-lessons-2-8-failure-analysis-and-iteration",
@@ -4556,7 +4556,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/lessons/2-8-failure-analysis-and-iteration.md"
+   "href": "pages/03-courses/02-build/lessons/2-8-failure-analysis-and-iteration.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-1-from-prototype-to-mvp",
@@ -4582,7 +4582,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-1-from-prototype-to-mvp.md"
+   "href": "pages/03-courses/03-launch/lessons/3-1-from-prototype-to-mvp.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-2-business-models-for-agentic-ventures",
@@ -4608,7 +4608,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.md"
+   "href": "pages/03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-3-unit-economics",
@@ -4634,7 +4634,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-3-unit-economics.md"
+   "href": "pages/03-courses/03-launch/lessons/3-3-unit-economics.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-4-compliance-readiness",
@@ -4661,7 +4661,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-4-compliance-readiness.md"
+   "href": "pages/03-courses/03-launch/lessons/3-4-compliance-readiness.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-5-going-to-market-in-the-kingdom",
@@ -4687,7 +4687,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md"
+   "href": "pages/03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-6-pilots-and-letters-of-intent",
@@ -4713,7 +4713,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md"
+   "href": "pages/03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.html"
   },
   {
    "id": "03-courses-03-launch-lessons-3-7-setting-up-the-business",
@@ -4739,7 +4739,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/lessons/3-7-setting-up-the-business.md"
+   "href": "pages/03-courses/03-launch/lessons/3-7-setting-up-the-business.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-1-the-agent-operated-company",
@@ -4766,7 +4766,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-1-the-agent-operated-company.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-1-the-agent-operated-company.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-2-monitoring-quality-and-cost",
@@ -4793,7 +4793,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-3-governance-and-risk",
@@ -4821,7 +4821,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-4-security-for-agentic-systems",
@@ -4849,7 +4849,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-5-growth-paths-and-funding",
@@ -4876,7 +4876,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-6-pitch-and-demo-day",
@@ -4903,7 +4903,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/lessons/4-6-pitch-and-demo-day.md"
+   "href": "pages/03-courses/04-scale-and-govern/lessons/4-6-pitch-and-demo-day.html"
   },
   {
    "id": "09-methodology-library-cards-design-thinking",
@@ -4928,7 +4928,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/design-thinking.md"
+   "href": "pages/09-methodology-library/cards/design-thinking.html"
   },
   {
    "id": "09-methodology-library-cards-jobs-to-be-done",
@@ -4953,7 +4953,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/jobs-to-be-done.md"
+   "href": "pages/09-methodology-library/cards/jobs-to-be-done.html"
   },
   {
    "id": "09-methodology-library-cards-value-proposition-canvas",
@@ -4979,7 +4979,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/value-proposition-canvas.md"
+   "href": "pages/09-methodology-library/cards/value-proposition-canvas.html"
   },
   {
    "id": "09-methodology-library-cards-business-model-canvas",
@@ -5003,7 +5003,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/business-model-canvas.md"
+   "href": "pages/09-methodology-library/cards/business-model-canvas.html"
   },
   {
    "id": "09-methodology-library-cards-lean-startup",
@@ -5029,7 +5029,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/lean-startup.md"
+   "href": "pages/09-methodology-library/cards/lean-startup.html"
   },
   {
    "id": "09-methodology-library-cards-minimum-viable-product",
@@ -5053,7 +5053,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/minimum-viable-product.md"
+   "href": "pages/09-methodology-library/cards/minimum-viable-product.html"
   },
   {
    "id": "09-methodology-library-cards-customer-journey-map",
@@ -5079,7 +5079,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/customer-journey-map.md"
+   "href": "pages/09-methodology-library/cards/customer-journey-map.html"
   },
   {
    "id": "09-methodology-library-cards-kanban",
@@ -5106,7 +5106,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/kanban.md"
+   "href": "pages/09-methodology-library/cards/kanban.html"
   },
   {
    "id": "09-methodology-library-cards-agent-architecture",
@@ -5130,7 +5130,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-architecture.md"
+   "href": "pages/09-methodology-library/cards/agent-architecture.html"
   },
   {
    "id": "09-methodology-library-cards-agent-workflow",
@@ -5156,7 +5156,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-workflow.md"
+   "href": "pages/09-methodology-library/cards/agent-workflow.html"
   },
   {
    "id": "09-methodology-library-cards-human-in-the-loop",
@@ -5184,7 +5184,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/human-in-the-loop.md"
+   "href": "pages/09-methodology-library/cards/human-in-the-loop.html"
   },
   {
    "id": "09-methodology-library-cards-agent-evaluation",
@@ -5210,7 +5210,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-evaluation.md"
+   "href": "pages/09-methodology-library/cards/agent-evaluation.html"
   },
   {
    "id": "09-methodology-library-cards-unit-economics",
@@ -5236,7 +5236,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/unit-economics.md"
+   "href": "pages/09-methodology-library/cards/unit-economics.html"
   },
   {
    "id": "09-methodology-library-cards-go-to-market",
@@ -5262,7 +5262,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/go-to-market.md"
+   "href": "pages/09-methodology-library/cards/go-to-market.html"
   },
   {
    "id": "09-methodology-library-cards-agent-opportunity-assessment",
@@ -5287,7 +5287,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-opportunity-assessment.md"
+   "href": "pages/09-methodology-library/cards/agent-opportunity-assessment.html"
   },
   {
    "id": "09-methodology-library-cards-agent-business-model-canvas",
@@ -5311,7 +5311,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-business-model-canvas.md"
+   "href": "pages/09-methodology-library/cards/agent-business-model-canvas.html"
   },
   {
    "id": "09-methodology-library-cards-agent-capability-matrix",
@@ -5335,7 +5335,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-capability-matrix.md"
+   "href": "pages/09-methodology-library/cards/agent-capability-matrix.html"
   },
   {
    "id": "09-methodology-library-cards-agent-tool-access-matrix",
@@ -5361,7 +5361,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-tool-access-matrix.md"
+   "href": "pages/09-methodology-library/cards/agent-tool-access-matrix.html"
   },
   {
    "id": "09-methodology-library-cards-agent-risk-register",
@@ -5386,7 +5386,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-risk-register.md"
+   "href": "pages/09-methodology-library/cards/agent-risk-register.html"
   },
   {
    "id": "09-methodology-library-cards-buyer-return",
@@ -5410,7 +5410,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/buyer-return.md"
+   "href": "pages/09-methodology-library/cards/buyer-return.html"
   },
   {
    "id": "09-methodology-library-cards-agent-readiness-assessment",
@@ -5436,7 +5436,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agent-readiness-assessment.md"
+   "href": "pages/09-methodology-library/cards/agent-readiness-assessment.html"
   },
   {
    "id": "09-methodology-library-cards-shadow-mode",
@@ -5460,7 +5460,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/shadow-mode.md"
+   "href": "pages/09-methodology-library/cards/shadow-mode.html"
   },
   {
    "id": "09-methodology-library-cards-uml-class-diagram",
@@ -5484,7 +5484,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/uml-class-diagram.md"
+   "href": "pages/09-methodology-library/cards/uml-class-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-sequence-diagram",
@@ -5508,7 +5508,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/sequence-diagram.md"
+   "href": "pages/09-methodology-library/cards/sequence-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-entity-relationship-diagram",
@@ -5532,7 +5532,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/entity-relationship-diagram.md"
+   "href": "pages/09-methodology-library/cards/entity-relationship-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-data-flow-diagram",
@@ -5559,7 +5559,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/data-flow-diagram.md"
+   "href": "pages/09-methodology-library/cards/data-flow-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-swimlane-diagram",
@@ -5584,7 +5584,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/swimlane-diagram.md"
+   "href": "pages/09-methodology-library/cards/swimlane-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-retrieval-augmented-generation",
@@ -5608,7 +5608,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/retrieval-augmented-generation.md"
+   "href": "pages/09-methodology-library/cards/retrieval-augmented-generation.html"
   },
   {
    "id": "09-methodology-library-cards-model-context-protocol",
@@ -5632,7 +5632,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/model-context-protocol.md"
+   "href": "pages/09-methodology-library/cards/model-context-protocol.html"
   },
   {
    "id": "09-methodology-library-cards-multi-agent-orchestration",
@@ -5658,7 +5658,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/multi-agent-orchestration.md"
+   "href": "pages/09-methodology-library/cards/multi-agent-orchestration.html"
   },
   {
    "id": "09-methodology-library-cards-spec-driven-development",
@@ -5682,7 +5682,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/spec-driven-development.md"
+   "href": "pages/09-methodology-library/cards/spec-driven-development.html"
   },
   {
    "id": "09-methodology-library-cards-technical-debt",
@@ -5708,7 +5708,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/technical-debt.md"
+   "href": "pages/09-methodology-library/cards/technical-debt.html"
   },
   {
    "id": "09-methodology-library-cards-ci-cd",
@@ -5734,7 +5734,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/ci-cd.md"
+   "href": "pages/09-methodology-library/cards/ci-cd.html"
   },
   {
    "id": "09-methodology-library-cards-llm-evaluation",
@@ -5760,7 +5760,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/llm-evaluation.md"
+   "href": "pages/09-methodology-library/cards/llm-evaluation.html"
   },
   {
    "id": "09-methodology-library-cards-threat-modeling",
@@ -5785,7 +5785,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/threat-modeling.md"
+   "href": "pages/09-methodology-library/cards/threat-modeling.html"
   },
   {
    "id": "09-methodology-library-cards-empathy-map",
@@ -5810,7 +5810,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/empathy-map.md"
+   "href": "pages/09-methodology-library/cards/empathy-map.html"
   },
   {
    "id": "09-methodology-library-cards-the-mom-test",
@@ -5835,7 +5835,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/the-mom-test.md"
+   "href": "pages/09-methodology-library/cards/the-mom-test.html"
   },
   {
    "id": "09-methodology-library-cards-assumption-mapping",
@@ -5861,7 +5861,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/assumption-mapping.md"
+   "href": "pages/09-methodology-library/cards/assumption-mapping.html"
   },
   {
    "id": "09-methodology-library-cards-tam-sam-som",
@@ -5888,7 +5888,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/tam-sam-som.md"
+   "href": "pages/09-methodology-library/cards/tam-sam-som.html"
   },
   {
    "id": "09-methodology-library-cards-pestel-analysis",
@@ -5915,7 +5915,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/pestel-analysis.md"
+   "href": "pages/09-methodology-library/cards/pestel-analysis.html"
   },
   {
    "id": "09-methodology-library-cards-porters-five-forces",
@@ -5942,7 +5942,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/porters-five-forces.md"
+   "href": "pages/09-methodology-library/cards/porters-five-forces.html"
   },
   {
    "id": "09-methodology-library-cards-swot-analysis",
@@ -5969,7 +5969,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/swot-analysis.md"
+   "href": "pages/09-methodology-library/cards/swot-analysis.html"
   },
   {
    "id": "09-methodology-library-cards-value-stream-mapping",
@@ -5994,7 +5994,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/value-stream-mapping.md"
+   "href": "pages/09-methodology-library/cards/value-stream-mapping.html"
   },
   {
    "id": "09-methodology-library-cards-five-whys-and-fishbone",
@@ -6020,7 +6020,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/five-whys-and-fishbone.md"
+   "href": "pages/09-methodology-library/cards/five-whys-and-fishbone.html"
   },
   {
    "id": "09-methodology-library-cards-service-blueprint",
@@ -6046,7 +6046,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/service-blueprint.md"
+   "href": "pages/09-methodology-library/cards/service-blueprint.html"
   },
   {
    "id": "09-methodology-library-cards-lean-canvas",
@@ -6072,7 +6072,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/lean-canvas.md"
+   "href": "pages/09-methodology-library/cards/lean-canvas.html"
   },
   {
    "id": "09-methodology-library-cards-pricing-and-revenue-models",
@@ -6096,7 +6096,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/pricing-and-revenue-models.md"
+   "href": "pages/09-methodology-library/cards/pricing-and-revenue-models.html"
   },
   {
    "id": "09-methodology-library-cards-product-market-fit",
@@ -6122,7 +6122,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/product-market-fit.md"
+   "href": "pages/09-methodology-library/cards/product-market-fit.html"
   },
   {
    "id": "09-methodology-library-cards-kano-model",
@@ -6146,7 +6146,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/kano-model.md"
+   "href": "pages/09-methodology-library/cards/kano-model.html"
   },
   {
    "id": "09-methodology-library-cards-blue-ocean-strategy",
@@ -6173,7 +6173,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/blue-ocean-strategy.md"
+   "href": "pages/09-methodology-library/cards/blue-ocean-strategy.html"
   },
   {
    "id": "09-methodology-library-cards-disciplined-entrepreneurship",
@@ -6201,7 +6201,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/disciplined-entrepreneurship.md"
+   "href": "pages/09-methodology-library/cards/disciplined-entrepreneurship.html"
   },
   {
    "id": "09-methodology-library-cards-customer-development",
@@ -6226,7 +6226,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/customer-development.md"
+   "href": "pages/09-methodology-library/cards/customer-development.html"
   },
   {
    "id": "09-methodology-library-cards-effectuation",
@@ -6252,7 +6252,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/effectuation.md"
+   "href": "pages/09-methodology-library/cards/effectuation.html"
   },
   {
    "id": "09-methodology-library-cards-okrs",
@@ -6277,7 +6277,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/okrs.md"
+   "href": "pages/09-methodology-library/cards/okrs.html"
   },
   {
    "id": "09-methodology-library-cards-balanced-scorecard",
@@ -6302,7 +6302,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/balanced-scorecard.md"
+   "href": "pages/09-methodology-library/cards/balanced-scorecard.html"
   },
   {
    "id": "09-methodology-library-cards-pre-mortem",
@@ -6328,7 +6328,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/pre-mortem.md"
+   "href": "pages/09-methodology-library/cards/pre-mortem.html"
   },
   {
    "id": "09-methodology-library-cards-north-star-metric",
@@ -6354,7 +6354,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/north-star-metric.md"
+   "href": "pages/09-methodology-library/cards/north-star-metric.html"
   },
   {
    "id": "09-methodology-library-cards-scrum",
@@ -6379,7 +6379,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/scrum.md"
+   "href": "pages/09-methodology-library/cards/scrum.html"
   },
   {
    "id": "09-methodology-library-cards-work-breakdown-structure",
@@ -6404,7 +6404,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/work-breakdown-structure.md"
+   "href": "pages/09-methodology-library/cards/work-breakdown-structure.html"
   },
   {
    "id": "09-methodology-library-cards-product-roadmap",
@@ -6430,7 +6430,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/product-roadmap.md"
+   "href": "pages/09-methodology-library/cards/product-roadmap.html"
   },
   {
    "id": "09-methodology-library-cards-user-stories-and-acceptance-criteria",
@@ -6454,7 +6454,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/user-stories-and-acceptance-criteria.md"
+   "href": "pages/09-methodology-library/cards/user-stories-and-acceptance-criteria.html"
   },
   {
    "id": "09-methodology-library-cards-raci-matrix",
@@ -6480,7 +6480,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/raci-matrix.md"
+   "href": "pages/09-methodology-library/cards/raci-matrix.html"
   },
   {
    "id": "09-methodology-library-cards-moscow-prioritization",
@@ -6504,7 +6504,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/moscow-prioritization.md"
+   "href": "pages/09-methodology-library/cards/moscow-prioritization.html"
   },
   {
    "id": "09-methodology-library-cards-rice-scoring",
@@ -6529,7 +6529,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/rice-scoring.md"
+   "href": "pages/09-methodology-library/cards/rice-scoring.html"
   },
   {
    "id": "09-methodology-library-cards-critical-path-method",
@@ -6553,7 +6553,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/critical-path-method.md"
+   "href": "pages/09-methodology-library/cards/critical-path-method.html"
   },
   {
    "id": "09-methodology-library-cards-bpmn",
@@ -6578,7 +6578,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/bpmn.md"
+   "href": "pages/09-methodology-library/cards/bpmn.html"
   },
   {
    "id": "09-methodology-library-cards-use-case-diagram",
@@ -6602,7 +6602,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/use-case-diagram.md"
+   "href": "pages/09-methodology-library/cards/use-case-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-activity-diagram",
@@ -6628,7 +6628,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/activity-diagram.md"
+   "href": "pages/09-methodology-library/cards/activity-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-state-machine-diagram",
@@ -6652,7 +6652,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/state-machine-diagram.md"
+   "href": "pages/09-methodology-library/cards/state-machine-diagram.html"
   },
   {
    "id": "09-methodology-library-cards-component-and-deployment-diagrams",
@@ -6678,7 +6678,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/component-and-deployment-diagrams.md"
+   "href": "pages/09-methodology-library/cards/component-and-deployment-diagrams.html"
   },
   {
    "id": "09-methodology-library-cards-c4-model",
@@ -6704,7 +6704,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/c4-model.md"
+   "href": "pages/09-methodology-library/cards/c4-model.html"
   },
   {
    "id": "09-methodology-library-cards-software-requirements-specification",
@@ -6729,7 +6729,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/software-requirements-specification.md"
+   "href": "pages/09-methodology-library/cards/software-requirements-specification.html"
   },
   {
    "id": "09-methodology-library-cards-architecture-decision-records",
@@ -6753,7 +6753,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/architecture-decision-records.md"
+   "href": "pages/09-methodology-library/cards/architecture-decision-records.html"
   },
   {
    "id": "09-methodology-library-cards-dimensional-modeling",
@@ -6778,7 +6778,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/dimensional-modeling.md"
+   "href": "pages/09-methodology-library/cards/dimensional-modeling.html"
   },
   {
    "id": "09-methodology-library-cards-data-governance-framework",
@@ -6804,7 +6804,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/data-governance-framework.md"
+   "href": "pages/09-methodology-library/cards/data-governance-framework.html"
   },
   {
    "id": "09-methodology-library-cards-data-classification",
@@ -6829,7 +6829,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/data-classification.md"
+   "href": "pages/09-methodology-library/cards/data-classification.html"
   },
   {
    "id": "09-methodology-library-cards-data-protection-impact-assessment",
@@ -6855,7 +6855,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/data-protection-impact-assessment.md"
+   "href": "pages/09-methodology-library/cards/data-protection-impact-assessment.html"
   },
   {
    "id": "09-methodology-library-cards-test-driven-development",
@@ -6879,7 +6879,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/test-driven-development.md"
+   "href": "pages/09-methodology-library/cards/test-driven-development.html"
   },
   {
    "id": "09-methodology-library-cards-agentic-coding",
@@ -6904,7 +6904,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/agentic-coding.md"
+   "href": "pages/09-methodology-library/cards/agentic-coding.html"
   },
   {
    "id": "09-methodology-library-cards-prompt-engineering",
@@ -6928,7 +6928,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/prompt-engineering.md"
+   "href": "pages/09-methodology-library/cards/prompt-engineering.html"
   },
   {
    "id": "09-methodology-library-cards-code-review",
@@ -6954,7 +6954,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/code-review.md"
+   "href": "pages/09-methodology-library/cards/code-review.html"
   },
   {
    "id": "09-methodology-library-cards-semantic-versioning",
@@ -6980,7 +6980,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/semantic-versioning.md"
+   "href": "pages/09-methodology-library/cards/semantic-versioning.html"
   },
   {
    "id": "09-methodology-library-cards-observability",
@@ -7005,7 +7005,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/observability.md"
+   "href": "pages/09-methodology-library/cards/observability.html"
   },
   {
    "id": "09-methodology-library-cards-site-reliability-engineering",
@@ -7030,7 +7030,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/site-reliability-engineering.md"
+   "href": "pages/09-methodology-library/cards/site-reliability-engineering.html"
   },
   {
    "id": "09-methodology-library-cards-mlops-llmops",
@@ -7056,7 +7056,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/mlops-llmops.md"
+   "href": "pages/09-methodology-library/cards/mlops-llmops.html"
   },
   {
    "id": "09-methodology-library-cards-data-lifecycle",
@@ -7082,7 +7082,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=09-methodology-library/cards/data-lifecycle.md"
+   "href": "pages/09-methodology-library/cards/data-lifecycle.html"
   },
   {
    "id": "journey-readme",
@@ -7105,7 +7105,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=journey/README.md"
+   "href": "pages/journey/README.html"
   },
   {
    "id": "journey-gates",
@@ -7127,7 +7127,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=journey/gates.md"
+   "href": "pages/journey/gates.html"
   },
   {
    "id": "journey-session-plan",
@@ -7148,7 +7148,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=journey/session-plan.md"
+   "href": "pages/journey/session-plan.html"
   },
   {
    "id": "01-academy-learning-pathways",
@@ -7168,7 +7168,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=01-academy/learning-pathways.md"
+   "href": "pages/01-academy/learning-pathways.html"
   },
   {
    "id": "01-academy-competency-framework",
@@ -7187,7 +7187,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=01-academy/competency-framework.md"
+   "href": "pages/01-academy/competency-framework.html"
   },
   {
    "id": "01-academy-instructor-kit-readme",
@@ -7205,7 +7205,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=01-academy/instructor-kit/README.md"
+   "href": "pages/01-academy/instructor-kit/README.html"
   },
   {
    "id": "03-courses-trainer-guide",
@@ -7224,7 +7224,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/TRAINER-GUIDE.md"
+   "href": "pages/03-courses/TRAINER-GUIDE.html"
   },
   {
    "id": "03-courses-learner-guide",
@@ -7242,7 +7242,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/LEARNER-GUIDE.md"
+   "href": "pages/03-courses/LEARNER-GUIDE.html"
   },
   {
    "id": "03-courses-founder-planning-guide",
@@ -7263,7 +7263,7 @@
    ],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/founder-planning-guide.md"
+   "href": "pages/03-courses/founder-planning-guide.html"
   },
   {
    "id": "03-courses-assessment-standard",
@@ -7281,7 +7281,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/assessment-standard.md"
+   "href": "pages/03-courses/assessment-standard.html"
   },
   {
    "id": "03-courses-01-opportunity-syllabus",
@@ -7305,7 +7305,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/01-opportunity/syllabus.md"
+   "href": "pages/03-courses/01-opportunity/syllabus.html"
   },
   {
    "id": "03-courses-02-build-syllabus",
@@ -7328,7 +7328,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/02-build/syllabus.md"
+   "href": "pages/03-courses/02-build/syllabus.html"
   },
   {
    "id": "03-courses-03-launch-syllabus",
@@ -7351,7 +7351,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/03-launch/syllabus.md"
+   "href": "pages/03-courses/03-launch/syllabus.html"
   },
   {
    "id": "03-courses-04-scale-and-govern-syllabus",
@@ -7375,7 +7375,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=03-courses/04-scale-and-govern/syllabus.md"
+   "href": "pages/03-courses/04-scale-and-govern/syllabus.html"
   },
   {
    "id": "opportunities-readme",
@@ -7396,7 +7396,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=opportunities/README.md"
+   "href": "pages/opportunities/README.html"
   },
   {
    "id": "challenge-readme",
@@ -7416,7 +7416,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=challenge/README.md"
+   "href": "pages/challenge/README.html"
   },
   {
    "id": "impact-readme",
@@ -7436,7 +7436,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=impact/README.md"
+   "href": "pages/impact/README.html"
   },
   {
    "id": "08-community-readme",
@@ -7455,7 +7455,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=08-community/README.md"
+   "href": "pages/08-community/README.html"
   },
   {
    "id": "contributing",
@@ -7476,7 +7476,7 @@
    "tasks": [],
    "ev": "documented",
    "nature": "",
-   "href": "read.html?p=CONTRIBUTING.md"
+   "href": "pages/CONTRIBUTING.html"
   }
  ]
 }

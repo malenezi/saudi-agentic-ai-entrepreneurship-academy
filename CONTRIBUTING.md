@@ -55,7 +55,8 @@
 - **جرّبت مقرراً مع متعلمين؟** [بروتوكول التجربة](03-courses/validation/pilot-protocol.md) يحدد ما يُجمع وكيف يُرسل. التقرير يُنشر كما كُتب.
 - **تعدّل شيفرة المختبرات أو الأدوات؟** المكتبة القياسية وحدها، و Python 3.9 فأحدث، واختبار لكل سلوك جديد. لا مفتاح ولا بيانات حقيقية في أي ملف. شغّل `make check` قبل طلب الدمج.
 - **تعدّل عرضاً؟** عدّل المقطع في `slides/src/` ثم `python3 tools/build_slides.py`. شريحة لكل فكرة، والتفصيل في ملاحظات المتحدث.
-- **أضفت صفحة أو غيّرت عنواناً فيها؟** شغّل `python3 tools/build_site.py` ليتحدّث فهرس البحث في الموقع (`site-index.json`). إن لم تستطع فأرسل طلب الدمج كما هو واذكر ذلك، وسنحدّثه نحن.
+- **أضفت صفحة أو غيّرت عنواناً فيها؟** شغّل `python3 tools/build_site.py` ليتحدّث فهرس البحث في الموقع (`site-index.json`).
+- **عدّلت أي ملف Markdown؟** شغّل `python3 tools/build_pages.py` لتتحدّث صفحته الثابتة في `pages/` (يحتاج Node 18 فأحدث). إن لم تستطع تشغيل أي منهما فأرسل طلب الدمج كما هو واذكر ذلك، وسنحدّثه نحن.
 - **تعدّل معيار الإتمام أو سلّماً؟** غيّر رقم إصدار المعيار، وحدّث `tools/score_submission.py` واختباراته معه.
 
 ## قبل فتح طلب الدمج
@@ -63,7 +64,7 @@
 `make check` يفحص الروابط الداخلية والمراسي والجداول ويشغّل الاختبارات. ما بعد البند 5 لا يفحصه برنامج، فافحصه أنت. وإن تعذّر عليك بند فأرسل طلبك واذكره، ونكمله معك.
 
 1. `make check` ينتهي بلا مشكلة، وكل الاختبارات ناجحة.
-2. `python3 tools/build_site.py` بعد أي صفحة جديدة أو عنوان تغيّر، و`site-index.json` ضمن التغيير.
+2. `python3 tools/build_site.py` بعد أي صفحة جديدة أو عنوان تغيّر، و`python3 tools/build_pages.py` بعد أي تعديل في ملف Markdown، والملفات المولَّدة ضمن التغيير.
 3. الملفات المبنية لا تُعدَّل باليد: `index.html`، `index.en.html`، ملفات `.n8n.json`، العروض المبنية، وما يبنيه `tools/dataset_pack.py`. عدّل المصدر ثم ابنِ.
 4. إن غيّرت القوالب القابلة للتشغيل: `python3 tools/build_n8n_workflows.py`، وأي رقم تغيّر (خط أساس المحاكي، عدد الحالات) يُحدَّث حيث يُذكر.
 5. إن غيّرت دليل التمويل: `python3 tools/check_funding_directory.py`.
@@ -146,7 +147,8 @@ These are not barriers. If you cannot meet one, send your contribution anyway an
 - **Ran a course with learners?** The [pilot protocol](03-courses/validation/pilot-protocol.md) says what to collect and how to send it. A pilot report is published as written.
 - **Changing lab or tool code?** Standard library only, Python 3.9 or newer, and a test for every new behaviour. No key and no real data in any file. Run `make check` before a pull request.
 - **Changing a deck?** Edit the fragment in `slides/src/`, then `python3 tools/build_slides.py`. One idea per slide; detail goes in the speaker notes.
-- **Added a page or changed a heading?** Run `python3 tools/build_site.py` so the site's search index (`site-index.json`) is updated. If you cannot, send the pull request as it is and say so; a maintainer will update it.
+- **Added a page or changed a heading?** Run `python3 tools/build_site.py` so the site's search index (`site-index.json`) is updated.
+- **Changed any Markdown file?** Run `python3 tools/build_pages.py` so its static page in `pages/` is updated (needs Node 18 or newer). If you cannot run either, send the pull request as it is and say so; a maintainer will update it.
 - **Changing the completion standard or a rubric?** Bump the standard's version, and update `tools/score_submission.py` and its tests with it.
 - Third-party components and their terms are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
@@ -155,7 +157,7 @@ These are not barriers. If you cannot meet one, send your contribution anyway an
 `make check` covers internal links, anchors, tables and the tests. Nothing after item 5 is checked by a program. If you cannot meet an item, send the pull request anyway and say which.
 
 1. `make check` ends with no problem and every test passing.
-2. `python3 tools/build_site.py` after any new page or changed heading; `site-index.json` is part of the change.
+2. `python3 tools/build_site.py` after any new page or changed heading, and `python3 tools/build_pages.py` after any Markdown change; the generated files are part of the change.
 3. Built files are not edited by hand: `index.html`, `index.en.html`, the `.n8n.json` files, the built decks and what `tools/dataset_pack.py` builds. Edit the source, then build.
 4. If the runnable templates changed: `python3 tools/build_n8n_workflows.py`, and any figure that moved (simulator baseline, case counts) is updated wherever it is quoted.
 5. If the funding directory changed: `python3 tools/check_funding_directory.py`.

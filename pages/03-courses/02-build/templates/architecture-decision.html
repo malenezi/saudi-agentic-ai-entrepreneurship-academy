@@ -1,0 +1,173 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 03-courses/02-build/templates/architecture-decision.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سجل القرار المعماري · Architecture decision record · SAAEA</title>
+<meta name="description" content="Used twice: in Module 2.1 (does this job need an agent?) and in Module 2.7 (one agent or several?). It extends section 4 of the AI MVP Blueprint. Default to the simplest option that does the job,…">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/02-build/templates/architecture-decision.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="سجل القرار المعماري · Architecture decision record">
+<meta property="og:description" content="Used twice: in Module 2.1 (does this job need an agent?) and in Module 2.7 (one agent or several?). It extends section 4 of the AI MVP Blueprint. Default to the simplest option that does the job,…">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/02-build/templates/architecture-decision.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "سجل القرار المعماري · Architecture decision record", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/02-build/templates/architecture-decision.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "03-courses", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/README.html"}, {"@type": "ListItem", "position": 3, "name": "سجل القرار المعماري · Architecture decision record", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/02-build/templates/architecture-decision.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../../index.html">الرئيسية</a>
+      <a href="../../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../../explore.html">استكشف الموارد</a>
+      <a href="../../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../../library.html">المنهجيات</a>
+      <a href="../../../../pages/03-courses/README.html" aria-current="true">المقررات</a>
+      <a href="../../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/03-courses/README.html" dir="ltr">03-courses</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">02-build</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">templates</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">architecture-decision.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/03-courses/02-build/templates/architecture-decision.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="سجل-القرار-المعماري--architecture-decision-record" dir="auto">سجل القرار المعماري · Architecture decision record</h1>
+<p dir="auto">Used twice: in <a href="../../../../pages/03-courses/02-build/lessons/2-1-agent-anatomy.html">Module 2.1</a> (does this job need an agent?) and in <a href="../../../../pages/03-courses/02-build/lessons/2-7-from-one-agent-to-several.html">Module 2.7</a> (one agent or several?). It extends section 4 of the <a href="../../../../pages/04-entrepreneur-toolkit/07-ai-mvp-blueprint.html">AI MVP Blueprint</a>. Default to the simplest option that does the job, and record why the simpler one was rejected.</p>
+<div dir="rtl">
+
+<h2 id="القرار-1-هل-تحتاج-المهمة-وكيلاً-الوحدة-21" dir="auto">القرار 1: هل تحتاج المهمة وكيلاً؟ (الوحدة 2.1)</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">السؤال</th>
+<th dir="auto">الإجابة</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">ما الخطوات التي تحتاج فهماً لغوياً أو قراراً يتغير بحسب الحالة؟</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">ما الخطوات التي تكفيها قواعد؟</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><strong>القرار:</strong> أتمتة عادية / سير عمل بخطوة نموذج / وكيل واحد</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">لماذا رفضت الخيار الأبسط؟</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">مستوى الاستقلالية على سلّم المقرر 1 (0 إلى 5)</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">معيار قبول العميل</td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<h2 id="القرار-2-وكيل-واحد-أم-أكثر-الوحدة-27" dir="auto">القرار 2: وكيل واحد أم أكثر؟ (الوحدة 2.7)</h2>
+<h3 id="المعمارية-الحالية" dir="auto">المعمارية الحالية</h3>
+<p dir="auto">(ارسم أو صف: النموذج، الأدوات، البوابات، أين تُحفظ الحالة)</p>
+<h3 id="البديل-متعدد-الوكلاء" dir="auto">البديل متعدد الوكلاء</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">الوكيل</th>
+<th dir="auto">الدور</th>
+<th dir="auto">الأدوات</th>
+<th dir="auto">يستلم</th>
+<th dir="auto">يسلّم</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<h3 id="المقارنة" dir="auto">المقارنة</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto"></th>
+<th dir="auto">وكيل واحد</th>
+<th dir="auto">عدة وكلاء</th>
+<th dir="auto">مقاس أم متوقع؟</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">نسبة النجاح على مجموعة التقييم</td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">التكلفة للمهمة</td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">الزمن</td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">سهولة التتبع</td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">المخاطر والصلاحيات</td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<h3 id="الأسئلة-الستة" dir="auto">الأسئلة الستة</h3>
+<ul>
+<li dir="auto"><input disabled="" type="checkbox"> المهام الفرعية مستقلة</li>
+<li dir="auto"><input disabled="" type="checkbox"> الصلاحيات مختلفة</li>
+<li dir="auto"><input disabled="" type="checkbox"> لكل جزء مدخلات ومخرجات واضحة</li>
+<li dir="auto"><input disabled="" type="checkbox"> الأداء يتحسن بقياس</li>
+<li dir="auto"><input disabled="" type="checkbox"> سير عمل حتمي لا يكفي للتنسيق</li>
+<li dir="auto"><input disabled="" type="checkbox"> قيمة التحسن أكبر من تكلفته</li>
+</ul>
+<p dir="auto"><strong>القرار:</strong> …</p>
+<p dir="auto"><strong>الأسباب:</strong> …</p>
+<p dir="auto"><strong>ما الذي سيجعلني أعيد النظر:</strong> …</p>
+</div>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../../assets/site/page.js" defer></script>
+</body>
+</html>

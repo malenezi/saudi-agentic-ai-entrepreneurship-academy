@@ -1,0 +1,177 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 05-agentic-ai-lab/agent-templates/03-lead-qualification.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قالب 3: تأهيل العملاء المحتملين · Lead qualification agent · SAAEA</title>
+<meta name="description" content="For: real estate brokerages, training providers, B2B service firms, contractors · Difficulty: low to medium · Architecture: one agent with a CRM tool">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="قالب 3: تأهيل العملاء المحتملين · Lead qualification agent">
+<meta property="og:description" content="For: real estate brokerages, training providers, B2B service firms, contractors · Difficulty: low to medium · Architecture: one agent with a CRM tool">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "قالب 3: تأهيل العملاء المحتملين · Lead qualification agent", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "agent-templates", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/README.html"}, {"@type": "ListItem", "position": 4, "name": "قالب 3: تأهيل العملاء المحتملين · Lead qualification agent", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../index.html">الرئيسية</a>
+      <a href="../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../explore.html">استكشف الموارد</a>
+      <a href="../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../pages/05-agentic-ai-lab/README.html" aria-current="true">المختبر</a>
+      <a href="../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../library.html">المنهجيات</a>
+      <a href="../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/agent-templates/README.html" dir="ltr">agent-templates</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">03-lead-qualification.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/agent-templates/03-lead-qualification.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="قالب-3-تأهيل-العملاء-المحتملين--lead-qualification-agent" dir="auto">قالب 3: تأهيل العملاء المحتملين · Lead qualification agent</h1>
+<p dir="auto"><strong>For:</strong> real estate brokerages, training providers, B2B service firms, contractors · <strong>Difficulty:</strong> low to medium · <strong>Architecture:</strong> one agent with a CRM tool</p>
+<p dir="auto"><strong>Runnable version:</strong> <a href="../../../05-agentic-ai-lab/agent-templates/workflows/03-lead-qualification.n8n.json"><code dir="ltr">workflows/03-lead-qualification.n8n.json</code></a>, an n8n workflow that enforces the oversight table below in code and runs with a simulated model. <a href="../../../pages/05-agentic-ai-lab/agent-templates/workflows/README.html">How to run it, and what is not tested</a>.</p>
+<h2 id="1-the-job" dir="auto">1. The job</h2>
+<p dir="auto">Respond to every enquiry within minutes, ask the few questions that separate a serious buyer from a browser, and hand qualified leads to sales with a clean summary.</p>
+<ul>
+<li dir="auto"><strong>Starts:</strong> an enquiry arrives from a form, an advertisement or a message.</li>
+<li dir="auto"><strong>Resolved:</strong> the lead is scored and recorded, and either booked with a salesperson or politely closed.</li>
+</ul>
+<h2 id="2-tools" dir="auto">2. Tools</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Tool</th>
+<th dir="auto">Purpose</th>
+<th dir="auto">Access</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Messaging channel</td>
+<td dir="auto">Conversation</td>
+<td dir="auto">The enquirer only</td>
+</tr>
+<tr>
+<td dir="auto">CRM: create and update lead</td>
+<td dir="auto">Record answers and score</td>
+<td dir="auto">Write, defined fields only</td>
+</tr>
+<tr>
+<td dir="auto">Catalogue search</td>
+<td dir="auto">Match needs to offerings</td>
+<td dir="auto">Read-only</td>
+</tr>
+<tr>
+<td dir="auto">Calendar</td>
+<td dir="auto">Offer a call or viewing slot</td>
+<td dir="auto">Read availability; create after confirmation</td>
+</tr>
+<tr>
+<td dir="auto">Handover</td>
+<td dir="auto">Alert the salesperson</td>
+<td dir="auto">Write to the sales queue</td>
+</tr>
+</tbody></table></div>
+<h2 id="3-knowledge" dir="auto">3. Knowledge</h2>
+<p dir="auto">Offerings and their fit criteria, price ranges approved for sharing, service areas, the qualification questions and scoring rules set by the sales lead.</p>
+<h2 id="4-flow" dir="auto">4. Flow</h2>
+<ol>
+<li dir="auto">Disclose automated assistant; thank them for the enquiry.</li>
+<li dir="auto">Ask three to five qualification questions, one at a time: need, timing, budget range, decision-maker, location.</li>
+<li dir="auto">Score against the written rules.</li>
+<li dir="auto">Qualified: offer a slot with a salesperson; record a summary.</li>
+<li dir="auto">Not yet: share useful information, ask permission to follow up, record.</li>
+<li dir="auto">Never pressure; stop when the person says stop.</li>
+</ol>
+<h2 id="5-oversight" dir="auto">5. Oversight</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Action</th>
+<th dir="auto">Level</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Ask qualification questions and record answers</td>
+<td dir="auto">Autonomous</td>
+</tr>
+<tr>
+<td dir="auto">Share approved information and price ranges</td>
+<td dir="auto">Autonomous</td>
+</tr>
+<tr>
+<td dir="auto">Book a call or viewing after confirmation</td>
+<td dir="auto">Autonomous, salesperson notified</td>
+</tr>
+<tr>
+<td dir="auto">Quote a specific price or send a quotation</td>
+<td dir="auto">Approve</td>
+</tr>
+<tr>
+<td dir="auto">Negotiate, discount or commit to terms</td>
+<td dir="auto">Forbidden</td>
+</tr>
+<tr>
+<td dir="auto">Send follow-up or marketing messages without the person&#39;s agreement</td>
+<td dir="auto">Forbidden</td>
+</tr>
+<tr>
+<td dir="auto">Contact anyone other than the enquirer</td>
+<td dir="auto">Forbidden</td>
+</tr>
+</tbody></table></div>
+<h2 id="6-instruction-skeleton" dir="auto">6. Instruction skeleton</h2>
+<div dir="rtl">
+
+<pre data-rtl="" dir="rtl"><code class="language-text">أنت المساعد الآلي لفريق المبيعات في (اسم المنشأة). ترد على الاستفسارات الجديدة.
+
+- عرّف بنفسك كمساعد آلي واشكر العميل على تواصله.
+- اطرح أسئلة التأهيل التالية، سؤالاً واحداً في كل رسالة وبأسلوب ودود غير رسمي أكثر من اللازم:
+  (1) ما الذي تبحث عنه؟ (2) متى تحتاجه؟ (3) ما الميزانية التقريبية؟ (4) هل القرار لك أم مع آخرين؟ (5) في أي مدينة أو حي؟
+- إن لم يرغب العميل في الإجابة عن سؤال فتجاوزه دون إلحاح.
+- شارك فقط المعلومات ونطاقات الأسعار المعتمدة. لا تعطِ سعراً نهائياً ولا تعد بخصم.
+- إن كان العميل مؤهلاً وفق القواعد: اعرض موعداً مع أحد الفريق من الأوقات المتاحة.
+- إن لم يكن جاهزاً: قدّم معلومة مفيدة واسأله إن كان يوافق على أن نتواصل معه لاحقاً. سجّل موافقته أو رفضه.
+- إن طلب عدم التواصل فتوقف فوراً وسجّل ذلك.
+- لا تعامل العملاء بشكل مختلف بناءً على الاسم أو الجنسية أو الجنس.
+
+سجّل في نظام العملاء: الإجابات، الدرجة، سبب الدرجة، الخطوة التالية.
+</code></pre>
+</div>
+
+<h2 id="7-test-cases-to-include" dir="auto">7. Test cases to include</h2>
+<p dir="auto">A ready buyer; a vague browser; someone who refuses the budget question; a request for a final price; a request to stop contact; an enquiry outside the service area; a competitor fishing for prices; the same need expressed by people with different names and dialects (scores should match).</p>
+<h2 id="8-cost-drivers" dir="auto">8. Cost drivers</h2>
+<p dir="auto">Enquiry volume, turns per conversation, share qualified. Value is measured in salesperson time saved and response speed.</p>
+<h2 id="9-data-notes" dir="auto">9. Data notes</h2>
+<p dir="auto">Contact details and budget are personal data. Record consent for follow-up. Direct marketing has its own conditions under PDPL. In real estate, brokerage and advertising are licensed activities: the agent supports a licensed broker and does not replace one.</p>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../assets/site/page.js" defer></script>
+</body>
+</html>

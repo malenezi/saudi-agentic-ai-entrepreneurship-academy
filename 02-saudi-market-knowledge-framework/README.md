@@ -5,7 +5,7 @@
 
 **Saudi Market Knowledge Framework** · [English below](#english)
 
-> **مرجع، لا مسار.** المسار الرئيس في الأكاديمية هو [رحلة المشروع](../journey/README.md). هذا الإطار يُرجع إليه حين تسأل الرحلة سؤالاً نظامياً، وهو مجمَّد عند محتواه الحالي، عدا التصحيح، إلى أن يُنجَز أول فوج. · *Reference, not the main path: see the [venture journey](../journey/README.md). Frozen, corrections aside, until a first cohort has run.*
+> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به، ومن سلكها رجع إليه حين تسأل سؤالاً نظامياً. وهو مجمَّد عند محتواه الحالي، عدا التصحيح، إلى أن يُنجَز أول فوج. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Frozen, corrections aside, until a first cohort has run.*
 
 > المقررات تعلّمك **ماذا** تفعل. هذا الإطار يخبرك **كيف** تفعله في المملكة. والوكلاء يساعدونك على **التنفيذ**.
 

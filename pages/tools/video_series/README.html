@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from tools/video_series/README.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video series builder · SAAEA</title>
+<meta name="description" content="Builds the four videos in assets/videos/ from text: narration and on-screen content in content.py, one page template in base.html.">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/tools/video_series/README.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="Video series builder">
+<meta property="og:description" content="Builds the four videos in assets/videos/ from text: narration and on-screen content in content.py, one page template in base.html.">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/tools/video_series/README.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Video series builder", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/tools/video_series/README.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "Video series builder", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/tools/video_series/README.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../index.html">الرئيسية</a>
+      <a href="../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../explore.html">استكشف الموارد</a>
+      <a href="../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../../library.html">المنهجيات</a>
+      <a href="../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">tools</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">video_series</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/video_series/README.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="video-series-builder" dir="auto">Video series builder</h1>
+<p dir="auto">Builds the four videos in <a href="../../../pages/assets/videos/README.html"><code dir="ltr">assets/videos/</code></a> from text: narration and on-screen content in <code dir="ltr">content.py</code>, one page template in <code dir="ltr">base.html</code>.</p>
+<p dir="auto">Unlike everything else in <code dir="ltr">tools/</code>, this folder needs packages and programs that are not in the standard library. It is not run by <code dir="ltr">make check</code> or by CI, and nothing else in the repository depends on it.</p>
+<h2 id="what-it-needs" dir="auto">What it needs</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Need</th>
+<th dir="auto">Used for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Python packages <code dir="ltr">piper-tts</code>, <code dir="ltr">numpy</code>, <code dir="ltr">soundfile</code>, <code dir="ltr">pillow</code>, <code dir="ltr">playwright</code></td>
+<td dir="auto">Voice, sound, logo cut-out, filming</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">ffmpeg</code> and Google Chrome (<code dir="ltr">SAAEA_CHROME</code> if it is not at <code dir="ltr">/usr/bin/google-chrome</code>)</td>
+<td dir="auto">Encoding and filming</td>
+</tr>
+<tr>
+<td dir="auto">A Piper Arabic voice (<code dir="ltr">.onnx</code> with its <code dir="ltr">.onnx.json</code>), path in <code dir="ltr">SAAEA_VOICE</code></td>
+<td dir="auto">The published videos used <code dir="ltr">ar_JO-kareem-medium</code></td>
+</tr>
+<tr>
+<td dir="auto">IBM Plex Sans Arabic and IBM Plex Sans <code dir="ltr">.woff2</code> files, folder in <code dir="ltr">SAAEA_FONTS</code></td>
+<td dir="auto">From the <code dir="ltr">@fontsource</code> npm packages; SIL Open Font License</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">None of these is stored in the repository.</p>
+<h2 id="steps" dir="auto">Steps</h2>
+<pre dir="ltr"><code class="language-bash">cd tools/video_series
+SAAEA_FONTS=/path/to/fonts python3 prepare.py          # logo, fonts and music into build/
+SAAEA_VOICE=/path/voice.onnx python3 audio.py v1       # voice track and cue timeline
+python3 render.py stills v1                            # key frames and an overflow check: look at them first
+python3 render.py film v1                              # one file per scene, about 150 ms a frame
+python3 render.py mux v1                               # join, add voice and music: build/v1_final.mp4
+</code></pre>
+<p dir="auto"><code dir="ltr">v1</code> to <code dir="ltr">v4</code> are the four videos. Everything is written to <code dir="ltr">build/</code>, which Git ignores.</p>
+<h2 id="how-a-video-is-described" dir="auto">How a video is described</h2>
+<p dir="auto">Each video in <code dir="ltr">content.py</code> is a list of scenes. A scene has the sentences to be spoken (<code dir="ltr">units</code>) and its HTML. The spoken text is fully vowelled, because the voice reads unvowelled Arabic badly, and English terms are spelled in Arabic letters. A marker such as <code dir="ltr">[a]</code> inside a sentence names the moment that word is spoken; an element with <code dir="ltr">data-at=&quot;a&quot;</code> appears then. <code dir="ltr">u0</code>, <code dir="ltr">u1</code> and so on name the start of each sentence, and a plain number is seconds from the start of the scene.</p>
+<p dir="auto">The picture is timed from the voice, and speech synthesis does not give the same length twice. After any run of <code dir="ltr">audio.py</code>, film that video again.</p>
+<h2 id="limits" dir="auto">Limits</h2>
+<ul>
+<li dir="auto">Cue times inside a sentence are estimated from letter counts, not measured, so an element can lead or trail its word by a fraction of a second.</li>
+<li dir="auto">The voice&#39;s pronunciation was checked by machine transcription only. Change a sentence, and listen to it.</li>
+<li dir="auto">Tried on Linux with Chrome 1920 × 1080. Not tried on Windows or macOS.</li>
+</ul>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../assets/site/page.js" defer></script>
+</body>
+</html>

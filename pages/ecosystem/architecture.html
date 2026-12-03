@@ -1,0 +1,391 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from ecosystem/architecture.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معمارية المحتوى · Content architecture · SAAEA</title>
+<meta name="description" content="Status: Written 3 December 2026, against main at d4bc5c8 (after #86) · Complete inventory of tracked files · No file moved, renamed or deleted">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/architecture.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="معمارية المحتوى · Content architecture">
+<meta property="og:description" content="Status: Written 3 December 2026, against main at d4bc5c8 (after #86) · Complete inventory of tracked files · No file moved, renamed or deleted">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/architecture.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "معمارية المحتوى · Content architecture", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/architecture.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "ecosystem", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/README.html"}, {"@type": "ListItem", "position": 3, "name": "معمارية المحتوى · Content architecture", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/architecture.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../index.html">الرئيسية</a>
+      <a href="../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../explore.html">استكشف الموارد</a>
+      <a href="../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../../library.html">المنهجيات</a>
+      <a href="../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../pages/ecosystem/README.html" dir="ltr">ecosystem</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">architecture.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/ecosystem/architecture.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="معمارية-المحتوى--content-architecture" dir="auto">معمارية المحتوى · Content architecture</h1>
+<p dir="auto"><strong>Status:</strong> Written 3 December 2026, against <code dir="ltr">main</code> at <code dir="ltr">d4bc5c8</code> (after #86) · Complete inventory of tracked files · No file moved, renamed or deleted</p>
+<div dir="rtl">
+
+<p dir="auto">كل أصل في المستودع، وموضعه من المحاور الثمانية. <strong>لم يُنقل شيء:</strong> المحور طبقة تنظيم فوق المجلدات القائمة، تُبنى في <a href="../../explore.html">دليل الموارد</a> و<a href="../../pages/guides/README.html">أدلة الأسئلة</a>، لا مجلداً جديداً يُنقل إليه المحتوى. السبب في <a href="../../pages/ecosystem/migration.html">سجل الترحيل</a>.</p>
+</div>
+
+<h2 id="inventory-at-the-start-3-december-2026" dir="auto">Inventory at the start (3 December 2026)</h2>
+<p dir="auto">826 tracked files: 489 Markdown, 106 JSON, 90 Python, 66 HTML (29 slide decks and their 29 sources), 19 JavaScript, 15 SVG, 12 CSV, 5 JSONL, 5 JPG, 4 MP4 and configuration. 362 automated tests passed; the link, anchor and table checker passed on 482 Markdown files.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Folder</th>
+<th dir="auto">Files</th>
+<th dir="auto">What it holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><code dir="ltr">03-courses/</code></td>
+<td dir="auto">249</td>
+<td dir="auto">4 courses, 28 lessons, 29 decks (one per lesson and the planning guide), 28 quizzes, 9 labs (8 Course 2 labs and the n8n lab), the reference order agent, practice interviews, sector briefs, trainer and learner guides, validation and pilot protocols</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">05-agentic-ai-lab/</code></td>
+<td dir="auto">160</td>
+<td dir="auto">5 agent templates with n8n workflows, shadow mode, audit logs, real-model runs, the online-store recipe, 17 exercises, the evaluation template, the invented store dataset, the founder agents runner, skills</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">09-methodology-library/</code></td>
+<td dir="auto">109</td>
+<td dir="auto">86 cards, card template, diagrams, templates, <code dir="ltr">library.json</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">06-case-studies/</code></td>
+<td dir="auto">91</td>
+<td dir="auto">8 Saudi and 7 global operating cases, 22 company paths, illustrative scenarios, the reference venture (code, data, evaluation, business, pilot, capstone)</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">02-saudi-market-knowledge-framework/</code></td>
+<td dir="auto">78</td>
+<td dir="auto">12 domains, regulatory register, official directory, funding directory (JSON and page), 5 compliance tools, compliance checklist, 12 founder agents with recorded runs</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">tools/</code></td>
+<td dir="auto">28</td>
+<td dir="auto">Site, library, slide, diagram and workflow builders; checkers; run harnesses</td>
+</tr>
+<tr>
+<td dir="auto">root</td>
+<td dir="auto">23</td>
+<td dir="auto">README (Arabic, English), START-HERE, ROADMAP, CHANGELOG, RELEASE-READINESS, SOURCES, licences, CITATION.cff, SECURITY, CONTRIBUTING, landing pages, reader, library page, site index</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">04-entrepreneur-toolkit/</code></td>
+<td dir="auto">19</td>
+<td dir="auto">14 templates, 4 calculators</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">tests/</code></td>
+<td dir="auto">18</td>
+<td dir="auto">362 tests</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">assets/</code></td>
+<td dir="auto">13</td>
+<td dir="auto">Banner, 4 videos with posters and transcripts, vendored <code dir="ltr">marked</code></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">.github/</code></td>
+<td dir="auto">12</td>
+<td dir="auto">CI, weekly link check, issue forms, PR template, Dependabot</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">journey/</code></td>
+<td dir="auto">7</td>
+<td dir="auto">The 12-week journey, 4 stages, 3 gates, session plan</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">01-academy/</code></td>
+<td dir="auto">7</td>
+<td dir="auto">Vision, learning framework, pathways, competency framework, 15-week instructor kit</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">opportunities/</code>, <code dir="ltr">challenge/</code>, <code dir="ltr">impact/</code></td>
+<td dir="auto">8</td>
+<td dir="auto">Opportunity Exchange (empty registry, validator), Venture Challenge (not open), impact ledger (zeros)</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">07-resources/</code>, <code dir="ltr">08-community/</code>, <code dir="ltr">workbook/</code></td>
+<td dir="auto">4</td>
+<td dir="auto">Companion repositories, community page, project workbook</td>
+</tr>
+</tbody></table></div>
+<h2 id="asset-to-pillar-map" dir="auto">Asset to pillar map</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">#</th>
+<th dir="auto">Asset (from the brief&#39;s preservation list)</th>
+<th dir="auto">Location, unchanged</th>
+<th dir="auto">Pillar</th>
+<th dir="auto">Catalogued as</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1</td>
+<td dir="auto">Four courses</td>
+<td dir="auto"><code dir="ltr">03-courses/0*/syllabus.md</code></td>
+<td dir="auto">7 Academy</td>
+<td dir="auto">course</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">28 lessons</td>
+<td dir="auto"><code dir="ltr">03-courses/0*/lessons/</code></td>
+<td dir="auto">1 Knowledge base (by topic), 7 Academy (in sequence)</td>
+<td dir="auto">lesson</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">76 instructional hours</td>
+<td dir="auto">Course syllabi (16/24/20/16)</td>
+<td dir="auto">7</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td dir="auto">Presentations and quizzes</td>
+<td dir="auto"><code dir="ltr">03-courses/*/slides/</code>, <code dir="ltr">*/quizzes/</code></td>
+<td dir="auto">7</td>
+<td dir="auto">listed on the landing pages</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td dir="auto">Low-code and developer tracks</td>
+<td dir="auto">Syllabi, <code dir="ltr">labs/lab-n8n-low-code.md</code></td>
+<td dir="auto">4, 7</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td dir="auto">12 Saudi domains</td>
+<td dir="auto"><code dir="ltr">02-saudi-market-knowledge-framework/01-</code> to <code dir="ltr">12-</code></td>
+<td dir="auto">2 Saudi framework</td>
+<td dir="auto">domain, Saudi guide</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td dir="auto">Regulatory and source registers</td>
+<td dir="auto"><code dir="ltr">regulatory-register.md</code>, <code dir="ltr">official-directory.md</code>, <code dir="ltr">SOURCES.md</code></td>
+<td dir="auto">2</td>
+<td dir="auto">register</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td dir="auto">14 business templates</td>
+<td dir="auto"><code dir="ltr">04-entrepreneur-toolkit/01-</code> to <code dir="ltr">14-</code></td>
+<td dir="auto">3 Toolkit</td>
+<td dir="auto">template</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td dir="auto">4 calculators</td>
+<td dir="auto"><code dir="ltr">04-entrepreneur-toolkit/*.py</code></td>
+<td dir="auto">3</td>
+<td dir="auto">calculator</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td dir="auto">12 founder agents</td>
+<td dir="auto"><code dir="ltr">02-saudi-market-knowledge-framework/founder-agents/</code></td>
+<td dir="auto">3 (and 2)</td>
+<td dir="auto">agent</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td dir="auto">5 agent workflow templates</td>
+<td dir="auto"><code dir="ltr">05-agentic-ai-lab/agent-templates/</code></td>
+<td dir="auto">4 Lab</td>
+<td dir="auto">runnable agent template</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td dir="auto">8 practical labs</td>
+<td dir="auto"><code dir="ltr">03-courses/02-build/labs/lab-2-*.md</code></td>
+<td dir="auto">4</td>
+<td dir="auto">lab</td>
+</tr>
+<tr>
+<td dir="auto">13</td>
+<td dir="auto">17 exercises</td>
+<td dir="auto"><code dir="ltr">05-agentic-ai-lab/exercises/</code></td>
+<td dir="auto">4</td>
+<td dir="auto">exercise</td>
+</tr>
+<tr>
+<td dir="auto">14</td>
+<td dir="auto">15 case studies</td>
+<td dir="auto"><code dir="ltr">06-case-studies/saudi/</code>, <code dir="ltr">global/</code></td>
+<td dir="auto">5 Cases</td>
+<td dir="auto">case</td>
+</tr>
+<tr>
+<td dir="auto">15</td>
+<td dir="auto">Company references</td>
+<td dir="auto"><code dir="ltr">06-case-studies/ventures/</code></td>
+<td dir="auto">5</td>
+<td dir="auto">company reference</td>
+</tr>
+<tr>
+<td dir="auto">16</td>
+<td dir="auto">Methodology library</td>
+<td dir="auto"><code dir="ltr">09-methodology-library/</code>, <code dir="ltr">library.html</code></td>
+<td dir="auto">6 Methods</td>
+<td dir="auto">method card</td>
+</tr>
+<tr>
+<td dir="auto">17</td>
+<td dir="auto">Reference venture</td>
+<td dir="auto"><code dir="ltr">06-case-studies/reference-ventures/saudi-sme-order-operations/</code></td>
+<td dir="auto">4 (and 5)</td>
+<td dir="auto">reference venture</td>
+</tr>
+<tr>
+<td dir="auto">18</td>
+<td dir="auto">Learning pathways</td>
+<td dir="auto"><code dir="ltr">01-academy/learning-pathways.md</code></td>
+<td dir="auto">7</td>
+<td dir="auto">pathway</td>
+</tr>
+<tr>
+<td dir="auto">19</td>
+<td dir="auto">Instructor package</td>
+<td dir="auto"><code dir="ltr">01-academy/instructor-kit/</code>, <code dir="ltr">03-courses/TRAINER-GUIDE.md</code></td>
+<td dir="auto">7</td>
+<td dir="auto">pathway</td>
+</tr>
+<tr>
+<td dir="auto">20</td>
+<td dir="auto">Assessment framework</td>
+<td dir="auto"><code dir="ltr">03-courses/assessment-standard.md</code>, rubrics</td>
+<td dir="auto">7</td>
+<td dir="auto">pathway</td>
+</tr>
+<tr>
+<td dir="auto">21</td>
+<td dir="auto">Opportunity platform</td>
+<td dir="auto"><code dir="ltr">opportunities/</code></td>
+<td dir="auto">8 Community</td>
+<td dir="auto">programme</td>
+</tr>
+<tr>
+<td dir="auto">22</td>
+<td dir="auto">Entrepreneurship challenge</td>
+<td dir="auto"><code dir="ltr">challenge/</code></td>
+<td dir="auto">8</td>
+<td dir="auto">programme</td>
+</tr>
+<tr>
+<td dir="auto">23</td>
+<td dir="auto">Impact register</td>
+<td dir="auto"><code dir="ltr">impact/</code></td>
+<td dir="auto">8</td>
+<td dir="auto">programme</td>
+</tr>
+<tr>
+<td dir="auto">24</td>
+<td dir="auto">Community contribution framework</td>
+<td dir="auto"><code dir="ltr">CONTRIBUTING.md</code>, <code dir="ltr">08-community/</code>, <code dir="ltr">.github/ISSUE_TEMPLATE/</code></td>
+<td dir="auto">8</td>
+<td dir="auto">programme</td>
+</tr>
+<tr>
+<td dir="auto">25</td>
+<td dir="auto">Riyada and Bayan integrations</td>
+<td dir="auto"><code dir="ltr">07-resources/companion-repositories.md</code>, exercises R and B</td>
+<td dir="auto">4, ecosystem</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">26</td>
+<td dir="auto">Sources and citations</td>
+<td dir="auto"><code dir="ltr">SOURCES.md</code></td>
+<td dir="auto">2</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">27</td>
+<td dir="auto">Readiness and quality reports</td>
+<td dir="auto"><code dir="ltr">RELEASE-READINESS.md</code>, <code dir="ltr">03-courses/QA-REPORT.md</code></td>
+<td dir="auto">governance</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">28</td>
+<td dir="auto">Licensing and security</td>
+<td dir="auto"><code dir="ltr">LICENSE</code>, <code dir="ltr">LICENSE-CONTENT.md</code>, <code dir="ltr">THIRD-PARTY.md</code>, <code dir="ltr">CITATION.cff</code>, <code dir="ltr">SECURITY.md</code></td>
+<td dir="auto">governance</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">29</td>
+<td dir="auto">Video assets and scripts</td>
+<td dir="auto"><code dir="ltr">assets/videos/</code>, <code dir="ltr">tools/video_series/</code></td>
+<td dir="auto">landing page</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">30</td>
+<td dir="auto">Tests and build tools</td>
+<td dir="auto"><code dir="ltr">tests/</code>, <code dir="ltr">tools/</code>, <code dir="ltr">.github/workflows/</code></td>
+<td dir="auto">governance</td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<p dir="auto">Also preserved and catalogued, though not on the brief&#39;s list: the 12-week journey and gates (<code dir="ltr">journey/</code>), the founder planning guide, practice interviews and sector briefs, the compliance toolkit, the evaluation template, the Arabic model guide, the invented store dataset, shadow mode, the online-store recipe, the founder agents runner, the project workbook, the validation and pilot-zero protocols, and the not-adopted records.</p>
+<h2 id="how-a-visitor-reaches-an-asset-now" dir="auto">How a visitor reaches an asset now</h2>
+<p dir="auto">Four routes into the same files, none of which moves them:</p>
+<ol>
+<li dir="auto"><strong>By question:</strong> <a href="../../pages/guides/README.html"><code dir="ltr">guides/</code></a>, ten guides that route to existing pages.</li>
+<li dir="auto"><strong>By role or filter:</strong> <a href="../../explore.html"><code dir="ltr">explore.html</code></a>, generated from <a href="../../catalog/catalog.json"><code dir="ltr">catalog/catalog.json</code></a>, filters by question, role, pillar, type, stage and evidence level. Every audience entry point is a filter on this one page (<code dir="ltr">explore.html?aud=sme</code>), so the ten audiences do not become ten sites.</li>
+<li dir="auto"><strong>By topic:</strong> <a href="../../pages/knowledge/README.html"><code dir="ltr">knowledge/</code></a>, the 28 lessons regrouped under nine topics.</li>
+<li dir="auto"><strong>By sequence:</strong> the courses and the journey, unchanged.</li>
+</ol>
+<p dir="auto">The reader&#39;s search box (<code dir="ltr">read.html</code>) still searches the titles and headings of every Markdown page.</p>
+<h2 id="catalog-rules" dir="auto">Catalog rules</h2>
+<ul>
+<li dir="auto"><code dir="ltr">tools/build_catalog.py</code> finds resources on disk by rule, so a new template, lesson, case or card appears without editing the builder. Descriptions of tools and the vocabulary (pillars, audiences, questions, stages, evidence levels, topics) live in <code dir="ltr">tools/catalog_data.py</code>.</li>
+<li dir="auto"><code dir="ltr">tests/test_catalog.py</code> fails if a counted asset goes missing (28 lessons, 14 templates, 4 calculators, 12 agents, 5 workflows, 8 labs, 17 exercises, 15 cases, 12 domains, every library card), if an item claims an evidence level nothing has reached, or if the generated pages are stale.</li>
+<li dir="auto">Where a framework page has a fuller Arabic twin (<code dir="ltr">*.ar.md</code>), the Arabic directory opens the twin and the English directory opens the main page.</li>
+</ul>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../assets/site/page.js" defer></script>
+</body>
+</html>

@@ -1,10 +1,10 @@
 # قابلية الاكتشاف · Search and discoverability
 
-**Status:** 3 December 2026 · What this change does, and what remains for Horizon 2
+**Status:** 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item)
 
 <div dir="rtl">
 
-يجب أن يجد الموقعَ من يبحث عن إجابة عملية، لا من يعرف اسمه فقط. والعائق الأكبر اليوم تقني: معظم الصفحات تُعرض في المتصفح من ملفات Markdown عبر `read.html`، فلا ترى محركات البحث نصها كاملاً.
+يجب أن يجد الموقعَ من يبحث عن إجابة عملية، لا من يعرف اسمه فقط. كانت معظم الصفحات تُعرض في المتصفح من ملفات Markdown عبر `read.html`، فلا ترى محركات البحث نصها كاملاً. ومنذ 3 ديسمبر 2026 صار لكل ملف صفحة ثابتة بعنوانها في `pages/`.
 
 </div>
 
@@ -15,7 +15,7 @@
 | Landing pages that answer "what can I do here" in their first screen, in Arabic and English, with the questions as headings | `index.html`, `index.en.html` |
 | A static, crawlable directory listing every major resource with titles and descriptions in both languages, embedded in the HTML | `explore.html`, `explore.en.html` |
 | Canonical URLs, `hreflang` pairs, Open Graph and JSON-LD (`WebSite`, plus `ItemList` of the question guides) | Landing pages, directory |
-| A sitemap of the landing pages, the directory, the library, the workbook and every Markdown page through the reader | `sitemap.xml`, built by `tools/build_site.py` |
+| A sitemap of the landing pages, the directory, the library, the workbook and the static page of every Markdown file | `sitemap.xml`, built by `tools/build_site.py` |
 | Ten question pages whose titles are the questions people type | `guides/` |
 | Topic clusters linking lessons, framework pages, tools and cards around one question | `guides/`, `knowledge/` |
 | Breadcrumbs (already in the reader) and related-resource links at the end of every guide | `read.html`, `guides/` |
@@ -40,8 +40,15 @@
 
 No page was written for a keyword alone. Each hub routes to material that already existed.
 
-## Horizon 2: the main remaining task
+## Static pages (done, 3 December 2026)
 
-**Pre-render the Markdown pages to static HTML.** A build step (standard library, like the other builders) that writes `pages/<path>.html` for every Markdown file, with its own title, description, canonical URL and breadcrumb JSON-LD, would make every lesson, framework page and guide indexable by its own address. `read.html?p=` links would keep working and could point to the static copy. This is the single change most likely to bring search traffic; it is not done here because it changes how every page is served and deserves its own review.
+Every Markdown file now has its own static page, `pages/<path>.html`, built by `tools/build_pages.py`. It renders with the same parser the reader uses (`marked`, vendored), run under Node through `tools/render_markdown.js`. Each page has its own title, a description taken from its first paragraph, a canonical URL, `Article` and `BreadcrumbList` structured data, breadcrumbs, the site's top bar and the title search box. Links between pages point at the static pages; code and data files open on GitHub.
 
-Other Horizon 2 items: show verification dates in the directory and filter by them; add `Article` metadata to pre-rendered pages; measure which questions bring visitors (once level 1 measurement exists).
+- The landing pages, the directory and the sitemap link to the static pages directly.
+- `read.html?p=<path>` forwards to the static page, so every link shared before 3 December still works. `&live=1` renders from the repository in the browser as before.
+- `tests/test_pages.py` fails if a page is missing, stale or orphaned, or if any link or anchor in the 499 pages does not resolve. CI runs `tools/build_pages.py --check` with the runner's Node.
+- The pages are marked `linguist-generated`, so GitHub's language bar still counts only hand-written files.
+
+## Still to do
+
+Show verification dates in the directory and filter by them; measure which questions bring visitors (once level 1 measurement exists); submit `sitemap.xml` to Google Search Console and Bing Webmaster Tools, which needs the owner's accounts.

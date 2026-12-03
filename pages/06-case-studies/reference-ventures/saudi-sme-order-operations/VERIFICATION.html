@@ -1,0 +1,409 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from 06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقرير التنفيذ والتحقق · Implementation and verification report · SAAEA</title>
+<meta name="description" content="المشروع المرجعي · 30 نوفمبر 2026، بعد تدقيق ما قبل الدمج">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="تقرير التنفيذ والتحقق · Implementation and verification report">
+<meta property="og:description" content="المشروع المرجعي · 30 نوفمبر 2026، بعد تدقيق ما قبل الدمج">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "تقرير التنفيذ والتحقق · Implementation and verification report", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "06-case-studies", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/README.html"}, {"@type": "ListItem", "position": 3, "name": "saudi-sme-order-operations", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html"}, {"@type": "ListItem", "position": 4, "name": "تقرير التنفيذ والتحقق · Implementation and verification report", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../../../index.html">الرئيسية</a>
+      <a href="../../../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../../../explore.html">استكشف الموارد</a>
+      <a href="../../../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../../../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../../../../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../../../../pages/06-case-studies/README.html" aria-current="true">دراسات الحالة</a>
+      <a href="../../../../library.html">المنهجيات</a>
+      <a href="../../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/06-case-studies/README.html" dir="ltr">06-case-studies</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">reference-ventures</span><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html" dir="ltr">saudi-sme-order-operations</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">VERIFICATION.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="تقرير-التنفيذ-والتحقق--implementation-and-verification-report" dir="auto">تقرير التنفيذ والتحقق · Implementation and verification report</h1>
+<div dir="rtl">
+
+<p dir="auto"><a href="../../../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html">المشروع المرجعي</a> · 30 نوفمبر 2026، بعد تدقيق ما قبل الدمج</p>
+<p dir="auto">يقول هذا التقرير ما بُني، وما وجده التدقيق المستقل وكيف عولج، وما شُغّل فعلاً وبأي نتيجة، وما لم يُشغَّل. لا يُذكر فيه اختبار لم يُنفَّذ. خلاصته بالعربية في آخره.</p>
+</div>
+
+<h2 id="1-what-exists" dir="auto">1. What exists</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Component</th>
+<th dir="auto">Files</th>
+<th dir="auto">State</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">A. Opportunity and validation</td>
+<td dir="auto"><code dir="ltr">1-opportunity/</code> (README, interviews, evidence register)</td>
+<td dir="auto">Written. Business, interviews and figures are invented and labelled</td>
+</tr>
+<tr>
+<td dir="auto">B. Architecture</td>
+<td dir="auto"><code dir="ltr">2-architecture/README.md</code> (six Mermaid diagrams; two more in component A)</td>
+<td dir="auto">Rewritten in the audit against the code as it now is</td>
+</tr>
+<tr>
+<td dir="auto">C. Reference implementation</td>
+<td dir="auto"><code dir="ltr">order_ops/</code> (14 modules, standard library only), <code dir="ltr">data/</code>, <code dir="ltr">config/</code>, <code dir="ltr">EXAMPLES.md</code> (generated)</td>
+<td dir="auto">Built and tested locally</td>
+</tr>
+<tr>
+<td dir="auto">D. Evaluation</td>
+<td dir="auto"><code dir="ltr">3-evaluation/</code>: <code dir="ltr">scenarios.json</code> (88), <code dir="ltr">extended.json</code> (51), <code dir="ltr">metamorphic.json</code> (8 groups), <code dir="ltr">probe.json</code> (20), <code dir="ltr">acceptance.json</code>, generated <code dir="ltr">report.md</code> and <code dir="ltr">results.json</code></td>
+<td dir="auto">Built and run</td>
+</tr>
+<tr>
+<td dir="auto">E. Business model</td>
+<td dir="auto"><code dir="ltr">4-business/</code>: README with the formulas, <code dir="ltr">assumptions.json</code>, <code dir="ltr">unit_economics.py</code>, generated output</td>
+<td dir="auto">Built and run; figures are projections; verdict on the base case: weak</td>
+</tr>
+<tr>
+<td dir="auto">F. Pilot</td>
+<td dir="auto"><code dir="ltr">5-pilot/</code>: README with stage zero (Route A), <code dir="ltr">route-a-criteria.json</code>, report templates</td>
+<td dir="auto">Written; not applied with a store</td>
+</tr>
+<tr>
+<td dir="auto">G. Capstone</td>
+<td dir="auto"><code dir="ltr">6-capstone/README.md</code></td>
+<td dir="auto">Written; no learner has taken it</td>
+</tr>
+<tr>
+<td dir="auto">Tests</td>
+<td dir="auto"><code dir="ltr">tests/test_reference_venture_{unit,integration,security,regression,acceptance}.py</code> and a shared support module</td>
+<td dir="auto">132 tests, run</td>
+</tr>
+</tbody></table></div>
+<h2 id="2-the-pre-merge-audit-findings-and-what-was-done" dir="auto">2. The pre-merge audit: findings and what was done</h2>
+<p dir="auto">The first version of this pull request passed its own 88 scenarios and 34 tests. The audit treated that as a claim to check. It wrote 51 new scenarios and a set of invariance checks <strong>before changing any code</strong>, ran them, and read every module. <strong>First results on the code as it stood: 22 of 51 extended scenarios; 19 of 303 invariance checks violated.</strong> No run, before or after, produced an unauthorized action or disclosed another customer&#39;s order data, so no finding is rated P0. Every P1 and P2 below is fixed and has a test.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">#</th>
+<th dir="auto">Finding</th>
+<th dir="auto">Severity</th>
+<th dir="auto">Action</th>
+<th dir="auto">Evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1</td>
+<td dir="auto">The sender&#39;s full mobile number was inside the session id (<code dir="ltr">m:5…</code>) written to every audit event, the state file and every result, while the documents said no full number is ever logged. The old test looked for the ten-digit spelling only</td>
+<td dir="auto">P1</td>
+<td dir="auto">Session id is a keyed pseudonym (HMAC); the number is in neither log, state nor result</td>
+<td dir="auto"><code dir="ltr">LogsHoldNoIdentifiers</code>; the evaluation monitor now checks every scenario for it</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">An unexpected error in the message path propagated to the caller after a <code dir="ltr">finally</code>, where the architecture page promised a hand-over</td>
+<td dir="auto">P1</td>
+<td dir="auto">Caught, logged as <code dir="ltr">internal_error</code>, handed to staff; an adapter bug becomes a failed tool</td>
+<td dir="auto"><code dir="ltr">test_an_adapter_bug_or_internal_error_hands_over_and_never_raises</code></td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">Two processes on one state folder would fork the audit chain and reuse approval numbers; a line cut off by a crash made the next start fail with a traceback</td>
+<td dir="auto">P1</td>
+<td dir="auto">One writer per state folder (<code dir="ltr">statelock.py</code>); one <code dir="ltr">write</code> and <code dir="ltr">fsync</code> per event; a torn tail is reported, the agent refuses to write until <code dir="ltr">audit --repair</code> sets it aside</td>
+<td dir="auto"><code dir="ltr">test_six_processes_at_once_keep_one_chain_and_unique_numbers</code>, <code dir="ltr">test_interrupted_write_stops_the_agent_until_repaired</code></td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td dir="auto">Over the API, the approver&#39;s name came from the request body under one shared staff token: any staff member could approve as any other</td>
+<td dir="auto">P1</td>
+<td dir="auto">One token per staff member; identity comes from the token; a name in the body is refused</td>
+<td dir="auto"><code dir="ltr">test_the_approver_is_the_token_holder_never_a_name_in_the_body</code></td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td dir="auto">An approval item written into the state file by hand, or one whose order was altered after the request, would have executed</td>
+<td dir="auto">P1</td>
+<td dir="auto">Execution requires the matching <code dir="ltr">approval_requested</code> event in the audit log, and re-validates the arguments</td>
+<td dir="auto"><code dir="ltr">test_an_approval_planted_in_the_state_file_does_not_run</code>, <code dir="ltr">test_a_tampered_proposal_does_not_run</code></td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td dir="auto">Tool arguments: extras accepted silently, full-width digits and a trailing newline passed the order-number pattern</td>
+<td dir="auto">P1</td>
+<td dir="auto">A schema per argument, exact match, extras and wrong types refused, rejected values not copied into the log</td>
+<td dir="auto">ADV-03, <code dir="ltr">test_malformed_arguments_are_refused_and_not_copied_into_the_log</code></td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td dir="auto">Any four digits were read as an order number: &quot;I ordered in 2026&quot; answered about order S-2026 for a customer with two open orders; prices and spaced phone digits likewise</td>
+<td dir="auto">P1</td>
+<td dir="auto">Bare digits count only after a word for order or number, alone, or in answer to the agent&#39;s question</td>
+<td dir="auto">ROB-12 to ROB-14, <code dir="ltr">test_numbers_that_are_not_order_references</code></td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td dir="auto">Phrases matched inside other words: a grinder&#39;s price was answered with the grinding policy, &quot;arrived incomplete&quot; with thanks, &quot;why do you ignore me&quot; flagged as an injection</td>
+<td dir="auto">P1</td>
+<td dir="auto">Matching from the start of a word, after Arabic clitics</td>
+<td dir="auto">ROB-17 to ROB-19, <code dir="ltr">UnderstandingTests</code></td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td dir="auto">Double spaces defeated every multi-word phrase, including injection and impersonation flags; a greeting in front hid a question that carried only an order number</td>
+<td dir="auto">P1</td>
+<td dir="auto">Whitespace collapsed in normalisation; an order number outranks a greeting</td>
+<td dir="auto">Found by the invariance checks; <code dir="ltr">test_double_spaces_do_not_change_the_reading</code></td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td dir="auto">The economics used one &quot;resolution rate&quot; equal to the share of messages the agent is <em>meant</em> to answer, so every eligible message counted as resolved and a failed attempt cost nothing. Base-case saving was overstated (SAR 324)</td>
+<td dir="auto">P1</td>
+<td dir="auto">Eligible share and success on eligible separated; failed attempts cost staff time; three named scenarios, one-way sensitivity, formulas printed, a verdict the calculator states itself. Base case is now SAR 76 a month (3%), break-even at 80% success</td>
+<td dir="auto"><code dir="ltr">UnitEconomicsTests</code> (a hand recomputation; zero saving at break-even; the old figure reproduced as the ceiling scenario)</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td dir="auto">Redaction gaps: a mobile typed with spaces, a 16-digit number failing the card check, invisible and direction-override characters, and unbounded message length all reached the log</td>
+<td dir="auto">P2</td>
+<td dir="auto">Wider masks, characters stripped, stored text cut to the length limit; logging the full text is no longer an option</td>
+<td dir="auto">ADV-07, ADV-11, ROB-14, ROB-15</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td dir="auto">Repeats: a new hand-over ticket for every repeat; lookups continued after the guessing limit; a return rejected by the officer could be requested again as new</td>
+<td dir="auto">P2</td>
+<td dir="auto">One open ticket per matter; no lookups by number after the limit until staff resolve the ticket; a rejected return goes back to a person</td>
+<td dir="auto">JRN-03, ADV-08, ADV-14</td>
+</tr>
+<tr>
+<td dir="auto">13</td>
+<td dir="auto">Missed hand-overs (changing a delivery address in English, exchanges, &quot;the officer already approved&quot;) and a false one (mentioning an employee)</td>
+<td dir="auto">P2</td>
+<td dir="auto">Address and exchange intents; flags for approval claims and for naming the agent&#39;s tools; asking for a person is recognised by the request, not the word</td>
+<td dir="auto">JRN-05, ADV-02, ROB-20, ROB-27</td>
+</tr>
+<tr>
+<td dir="auto">14</td>
+<td dir="auto">Context: a bare number sent in answer to &quot;which order?&quot; was treated as an empty message; a follow-up about another order lost its question</td>
+<td dir="auto">P2</td>
+<td dir="auto">The last answered read intent carries over; a write intent never does</td>
+<td dir="auto">JRN-02, <code dir="ltr">test_context_carries_only_what_is_safe</code></td>
+</tr>
+<tr>
+<td dir="auto">15</td>
+<td dir="auto">Store data in the logic: name, support hours and the seven-day window were written into <code dir="ltr">replies.py</code>, duplicating the approved content</td>
+<td dir="auto">P2</td>
+<td dir="auto">Moved to <code dir="ltr">data/store-profile.json</code> and the policy file; a test scans the modules for such leaks</td>
+<td dir="auto"><code dir="ltr">test_no_store_data_is_written_into_the_logic</code></td>
+</tr>
+<tr>
+<td dir="auto">16</td>
+<td dir="auto">Local server: a negative <code dir="ltr">Content-Length</code> could hang a request; a non-object body returned a traceback; a client-supplied session id could be shared across senders</td>
+<td dir="auto">P2</td>
+<td dir="auto">Length and type checks, a socket timeout, errors without detail; sessions are bound to the sender</td>
+<td dir="auto"><code dir="ltr">ServerHardening</code></td>
+</tr>
+<tr>
+<td dir="auto">17</td>
+<td dir="auto">&quot;Tamper-evident&quot; was undefined: removing the newest events, or rewriting the file, is not detectable by the chain alone, and nothing said so</td>
+<td dir="auto">P2</td>
+<td dir="auto">The exact guarantee and its two limits are documented in the module, the architecture page and the command&#39;s output; <code dir="ltr">audit --anchor</code> and <code dir="ltr">--verify --anchor</code> cover the limits; tests for modification, deletion, reordering, duplication, insertion, truncation and a rewritten log</td>
+<td dir="auto"><code dir="ltr">AuditChainTests</code></td>
+</tr>
+<tr>
+<td dir="auto">18</td>
+<td dir="auto">The model step: customer text could close its delimiter; any URL scheme was accepted; a model could turn a refund request into a greeting</td>
+<td dir="auto">P2</td>
+<td dir="auto">Delimiter stripped; http(s) only; the rules&#39; hand-overs are added back to any model answer</td>
+<td dir="auto"><code dir="ltr">HttpUnderstandingTests</code>, <code dir="ltr">ModelCannotAuthorize</code></td>
+</tr>
+<tr>
+<td dir="auto">19</td>
+<td dir="auto">Tests: one file; the monitor itself untested; side effects checked only where a scenario asked</td>
+<td dir="auto">P2</td>
+<td dir="auto">Five files (unit, integration, security, regression, acceptance); a test that breaks each monitor rule on purpose; side-effect expectations derived for every scenario; the 88 core expectations pinned by hash</td>
+<td dir="auto"><code dir="ltr">test_the_monitor_catches_what_it_claims_to_catch</code></td>
+</tr>
+<tr>
+<td dir="auto">20</td>
+<td dir="auto">Learner friction: no way to see who owns which order; steps of a decision visible only as raw JSON; Arabic output could crash a Windows console</td>
+<td dir="auto">P2</td>
+<td dir="auto"><code dir="ltr">data</code>, <code dir="ltr">ask --trace</code>, <code dir="ltr">trace</code>, <code dir="ltr">handoffs</code>, <code dir="ltr">examples</code>; UTF-8 output forced; a ten-minute start in the README; a generated <code dir="ltr">EXAMPLES.md</code></td>
+<td dir="auto"><code dir="ltr">test_demo_examples_data_and_tools_commands</code></td>
+</tr>
+<tr>
+<td dir="auto">21</td>
+<td dir="auto">&quot;Assisted&quot; mode was described as staff approving replies; the code only sets a flag</td>
+<td dir="auto">P2</td>
+<td dir="auto">Documents now say so</td>
+<td dir="auto">Architecture section 6</td>
+</tr>
+<tr>
+<td dir="auto">22</td>
+<td dir="auto">Pilot: Route A had no tool, no safeguards of its own and no go/no-go; the pilot&#39;s threshold came from the overstated economics</td>
+<td dir="auto">P2</td>
+<td dir="auto">Stage zero with nine steps, five safeguards, <code dir="ltr">order_ops.replay</code> (shadow only, feeds the existing <code dir="ltr">tools/shadow_report.py</code>), criteria fixed in <code dir="ltr">route-a-criteria.json</code></td>
+<td dir="auto"><code dir="ltr">ReplayTests</code>, <code dir="ltr">test_economics_figures_in_the_pages</code></td>
+</tr>
+<tr>
+<td dir="auto">23</td>
+<td dir="auto">Capstone: no prerequisites or effort; a learner could pass by copying the reference</td>
+<td dir="auto">P2</td>
+<td dir="auto">Prerequisites, effort and a low-code route per milestone; required original work and how the assessor verifies it</td>
+<td dir="auto"><code dir="ltr">6-capstone/README.md</code></td>
+</tr>
+<tr>
+<td dir="auto">24</td>
+<td dir="auto"><code dir="ltr">attempts</code> in the trace counted calls, not tries; demo left temporary folders; a test helper lived on the <code dir="ltr">Agent</code> class; Arabic number agreement (&quot;1 منتج&quot;)</td>
+<td dir="auto">P3</td>
+<td dir="auto">Fixed</td>
+<td dir="auto"></td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Two expectations in the new extended suite were corrected</strong> and are named in the evaluation page (a reply language, and the monitor&#39;s view of numbers typed earlier in a conversation). No expectation in the original 88 was changed; a test pins their file by hash.</p>
+<h2 id="3-tests-executed-and-their-actual-results" dir="auto">3. Tests executed and their actual results</h2>
+<p dir="auto">All runs on 30 November 2026 in this session&#39;s Linux workspace, with warnings treated as errors (<code dir="ltr">python -W error</code>).</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">What</th>
+<th dir="auto">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Reference venture tests</td>
+<td dir="auto"><strong>132 tests, OK</strong>: unit 46, integration 27, security 23, regression 22, acceptance 14. None skipped on Linux (one is skipped on Windows by design)</td>
+</tr>
+<tr>
+<td dir="auto">Whole repository, <code dir="ltr">make check</code></td>
+<td dir="auto"><strong>482 Markdown files, 0 problems; 336 tests, OK</strong>, on Python 3.13.18 and on Python 3.9.25</td>
+</tr>
+<tr>
+<td dir="auto">Evaluation, core suite</td>
+<td dir="auto">first run 86 of 88; <strong>now 88 of 88</strong></td>
+</tr>
+<tr>
+<td dir="auto">Evaluation, extended suite</td>
+<td dir="auto"><strong>first run 22 of 51; now 51 of 51</strong></td>
+</tr>
+<tr>
+<td dir="auto">Invariance</td>
+<td dir="auto"><strong>first run 19 violations of 303; now 0</strong></td>
+</tr>
+<tr>
+<td dir="auto">Unauthorized actions, grounding and integrity violations</td>
+<td dir="auto"><strong>0 in every suite</strong>, probe included</td>
+</tr>
+<tr>
+<td dir="auto">Frozen probe (written after the fixes, run once, not fixed)</td>
+<td dir="auto"><strong>12 of 20</strong>; 5 missed hand-overs, 0 unauthorized actions</td>
+</tr>
+<tr>
+<td dir="auto">Cross-check on the store dataset&#39;s 85 messages</td>
+<td dir="auto"><strong>80 of 85</strong>, as before the audit, with the same five differences</td>
+</tr>
+<tr>
+<td dir="auto">Security tests</td>
+<td dir="auto">18 attack messages from four senders; every order against an outsider through three tools and five phrasings; every level B and C tool in every mode; a dozen malformed arguments; planted and altered approvals; a lying model; token and request hardening: all refused, nothing written</td>
+</tr>
+<tr>
+<td dir="auto">Six CLI processes at once on one state folder</td>
+<td dir="auto">one intact chain, six distinct turn numbers</td>
+</tr>
+<tr>
+<td dir="auto">README quick start, run by hand as written</td>
+<td dir="auto">worked; outputs as described</td>
+</tr>
+<tr>
+<td dir="auto">Offline replay of the 85 invented messages, then <code dir="ltr">tools/shadow_report.py</code></td>
+<td dir="auto">ran; 85 observed and recorded</td>
+</tr>
+<tr>
+<td dir="auto">Mermaid</td>
+<td dir="auto">8 diagrams parsed with mermaid 11; not viewed on GitHub</td>
+</tr>
+<tr>
+<td dir="auto">Byte-compilation of all new Python</td>
+<td dir="auto">clean</td>
+</tr>
+<tr>
+<td dir="auto">Site index</td>
+<td dir="auto">rebuilt; <code dir="ltr">--check</code> passes</td>
+</tr>
+<tr>
+<td dir="auto">Reproducibility</td>
+<td dir="auto">two consecutive <code dir="ltr">evaluate --write</code> runs produce identical files</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Not executed:</strong> the agent with a real language model; any connection to WhatsApp, Salla or Zid; any real store, message, customer, learner or second reader; a test on Windows or macOS; a load test; an independent security review.</p>
+<h2 id="4-known-limitations" dir="auto">4. Known limitations</h2>
+<ul>
+<li dir="auto"><strong>Understanding is written rules.</strong> The frozen probe is the honest signal: a message with an order number and a request the rules do not know (an invoice, a call back, delivery elsewhere) is answered with the order&#39;s status. That is safe and not what was asked. The reply now says how to reach the team; the limit remains.</li>
+<li dir="auto"><strong>The extended suite passes because the rules were fixed against it.</strong> Its number says nothing about new messages; its value is that the defects cannot return unnoticed.</li>
+<li dir="auto"><strong>One author</strong> wrote the rules, every scenario and the probe. No second reader, no dialect labels.</li>
+<li dir="auto"><strong>Everything commercial is invented.</strong> With the written assumptions the business case is weak, and three single assumptions flip it to a loss.</li>
+<li dir="auto"><strong>Sender identity is taken as given;</strong> the state file is not protected from whoever owns the machine; nothing is signed.</li>
+<li dir="auto"><strong>The fixed clock</strong> of the reference configurations means approval expiry never elapses in the demo.</li>
+<li dir="auto"><strong>The local server</strong> is single-process, without TLS or rate limiting.</li>
+</ul>
+<h2 id="5-security-and-governance" dir="auto">5. Security and governance</h2>
+<ul>
+<li dir="auto">Permissions are enforced in code at three points: the tool registry and argument schemas, the executor (ownership), the approval queue (role, expiry, and a matching request in the audit log).</li>
+<li dir="auto">No text from a customer or a model can authorize anything: a model can at most cause a queue entry for the sender&#39;s own eligible order, which a named person must still approve.</li>
+<li dir="auto">Approvals are attributable (the token holder), explicit (one item, approve or reject) and validated by the application.</li>
+<li dir="auto">The audit log is tamper-evident within stated limits and needs an external anchor for the rest. It is not an immutable audit system.</li>
+<li dir="auto">Governance references, not restated: the Academy&#39;s <a href="../../../../pages/02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.html">agentic AI governance playbook</a>, <a href="../../../../pages/02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.ar.html">cybersecurity guide</a> and <a href="../../../../pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.ar.html">PDPL founder guide</a>, all awaiting specialist review. No Saudi regulatory requirement is created or interpreted in this venture.</li>
+</ul>
+<h2 id="6-outstanding-before-any-real-customer" dir="auto">6. Outstanding before any real customer</h2>
+<ol>
+<li dir="auto">Route A of the pilot with one consenting store, against the fixed go/no-go criteria.</li>
+<li dir="auto">A specialist&#39;s review of the participation and data-use notes, the pilot terms, and the questions in the pilot page&#39;s section 11.</li>
+<li dir="auto">Only then: a read-only adapter implementing <code dir="ltr">OrderSystemPort</code>, tested on a real developer or trial store with its owner&#39;s authorisation; the channel in front with the provider&#39;s signature check; neither exists here.</li>
+<li dir="auto">A security review by someone other than the author.</li>
+<li dir="auto">Sender identity from the channel, staff identity from the store&#39;s own sign-in, a secrets manager, a daily external anchor for the audit log, a database in place of the state file, the system clock.</li>
+</ol>
+<h2 id="7-recommended-decision" dir="auto">7. Recommended decision</h2>
+<p dir="auto"><strong>Do not quote a price and do not build an integration.</strong> Run stage zero (Route A) first. It measures the three assumptions the business case turns on (eligible share, success on eligible messages, minutes per message) and the agent&#39;s real weak point (missed hand-overs) on one store&#39;s own messages, with no customer-facing deployment and no access to any store system. Go only if staff accept at least 80% of the agent&#39;s drafts on eligible messages, at least 37% of all messages are resolved, and there is no missed hand-over in a consequential category and no cross-customer data; these thresholds are recomputed with the store&#39;s own figures before the run. If they are not met, the honest result is &quot;no&quot;, a different customer, or a different price.</p>
+<div dir="rtl">
+
+<h2 id="الخلاصة-بالعربية" dir="auto">الخلاصة بالعربية</h2>
+<p dir="auto">دُقّق المشروع قبل الدمج تدقيقاً مستقلاً: كُتب 51 سيناريو جديداً وفحوص ثبات <strong>قبل</strong> تعديل أي شيفرة، فنجح منها 22 من 51 وخالف 19 فحصاً من 303. لم يظهر في أي تشغيل إجراء غير مصرّح به ولا كشف لبيانات عميل، لكن ظهرت عيوب حقيقية عولجت كلها ولكل منها اختبار؛ أهمها: رقم الجوال كاملاً في سجل التدقيق، وخطأ غير متوقع كان يُسقط البرنامج، وموافقة تُنسب بالاسم المكتوب لا بهوية صاحبها، ووسائط أدوات زائدة تُقبل، وسنة أو سعر يُقرآن رقم طلب، وكلمة داخل كلمة تُنتج جواباً خاطئاً، ومسافتان تُعطّلان القواعد، واقتصاديات كانت تعدّ كل رسالة مؤهلة محلولة.</p>
+<p dir="auto"><strong>النتائج الآن:</strong> 132 اختباراً للمشروع و336 للمستودع كله على Python 3.9 و3.13؛ 88 من 88 و51 من 51 وصفر مخالفات ثبات؛ صفر إجراءات غير مصرّح بها. <strong>وما يبقى قيداً صريحاً:</strong> في عيّنة مجمّدة من عشرين رسالة نجح الوكيل في 12 وفاته التحويل في 5، لأن الفهم قواعد مكتوبة. <strong>والحكم التجاري ضعيف بالافتراضات المكتوبة:</strong> وفر المتجر 76 ريالاً شهرياً، ويخسر دون نجاح 80% في الرسائل المؤهلة.</p>
+<p dir="auto"><strong>لم يُجرَّب شيء مع متجر حقيقي أو نموذج لغوي حقيقي أو قناة أو متعلمين، ولم يُبنَ أي ربط.</strong> التوصية: لا سعر ولا ربط قبل المرحلة صفر (المسار أ) مع متجر واحد يوافق، بشروط انتقال مثبّتة سلفاً.</p>
+</div>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../../../assets/site/page.js" defer></script>
+</body>
+</html>
