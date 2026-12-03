@@ -4,6 +4,14 @@
 
 Content is frozen: see the [roadmap](ROADMAP.md#content-freeze-26-november-2026).
 
+### Credibility round: twins reconciled and guarded, check dates shown and filterable (3 December 2026)
+
+- **The 13 framework pages with an Arabic twin were compared** on source references, table rows, every figure row by row, links and the review date. They agreed except in one page: the Arabic [startup ecosystem directory](02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.ar.md) still carried the 16 November review date and an older NTDP row. Its header now gives 20 November 2026 and the verified-only rule with its link to what was removed, and the NTDP row matches the English (fifteen support products, a link to the funding directory). Three rows of the Arabic [regulatory register](02-saudi-market-knowledge-framework/regulatory-register.ar.md) now write their figures as digits (the 13th edition, the 15-day rule, the SAR 500,000 and 1,000,000 fines), with the same meaning.
+- **New: [`tools/check_twins.py`](tools/check_twins.py)** fails if a pair stops agreeing on any of those five points; it runs in CI and `make check`. It cannot see a sentence reworded in one language only.
+- **Check dates reach the reader.** Every framework and lab page that states when its sources were last checked in full now shows that date on its readiness line ("آخر تحقق شامل من المصادر"). The directory shows it on each resource and filters by it: has a date, checked within 90 days, older than 90 days; the age is worked out in the browser, so the page does not go stale. 
+- **`tests/test_twins_and_dates.py` (5 tests).**
+- **Limits.** The comparison is mechanical; no bilingual specialist has read the pairs side by side. A date is the page's own statement of when it was checked, not a new check.
+
 ### Useful on the first visit: browser tools, "Start today", readiness and feedback on every page (3 December 2026)
 
 - **New: [`tools.html`](tools.html), five tools that run in the browser** with no sign-up or install: the AI opportunity assessment (toolkit template 2, with its stop checks and the "is it an agent at all?" step), cost per resolved task, the customer's return, the first-customers funnel and dilution across rounds. The arithmetic is in `assets/site/tools-core.js`, a port of the four Python calculators; nothing typed is sent or stored. Results can be copied or printed. The catalogue now opens each calculator in the browser instead of a `.py` file on GitHub, and the directory lists the page as a new type, "browser tool".

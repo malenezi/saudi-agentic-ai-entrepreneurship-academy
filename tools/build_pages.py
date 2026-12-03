@@ -96,6 +96,7 @@ LEVEL = {"documented": ("موثّق", "منشور ومكتوب، ولم يُخت
 NATURE = {"simulated": "مخرجاته محاكاة، لا تشغيل لدى منشأة", "illustrative": "مثاله مختلق لأغراض التعلّم، ومُعلَن ذلك",
           "published": "مبني على مصادر منشورة، لا على مقابلات"}
 ISSUES = REPO + "/issues/new?template="
+AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 
 
 def levels():
@@ -119,8 +120,11 @@ def ready_strip(md, it, up):
         if it.get("nature") in NATURE:
             parts.append(NATURE[it["nature"]])
     parts.append('<span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span>')
+    if it and it.get("checked"):
+        y, mth, d = it["checked"].split("-")
+        parts.append("آخر تحقق شامل من المصادر: %d %s %s" % (int(d), AR_MONTHS[int(mth) - 1], y))
     if md.startswith("02-saudi-market-knowledge-framework/"):
-        parts.append("معلومة نظامية: راجع مصدرها وتاريخ التحقق منها، وليست استشارة")
+        parts.append("معلومة نظامية: راجع مصدرها قبل أن تعمل بها، وليست استشارة")
     return ('    <p class="ready" role="note">%s · <a href="%spages/ecosystem/governance.html">ما تعنيه المستويات</a></p>'
             % (" · ".join(parts), up))
 

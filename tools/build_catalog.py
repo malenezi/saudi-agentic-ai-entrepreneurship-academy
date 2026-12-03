@@ -233,6 +233,25 @@ BROWSER = {"04-entrepreneur-toolkit/cost_per_resolved_task.py": "tools.html#cost
            "04-entrepreneur-toolkit/first_customers_funnel.py": "tools.html#funnel", "04-entrepreneur-toolkit/round_dilution.py": "tools.html#dilution"}
 
 
+MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                                      "October", "November", "December"], 1)}
+MONTHS.update({m: i for i, m in enumerate(["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر",
+                                           "أكتوبر", "نوفمبر", "ديسمبر"], 1)})
+CHECKED = re.compile(r"(?:Last (?:full )?review(?:ed)?|Last checked|آخر مراجعة(?: كاملة)?|آخر تحقق)[^0-9\n]{0,12}(\d{1,2}) (\S+) (20\d\d)")
+
+
+def checked(rel):
+    """The date a page says its sources were last checked, from its first lines, as YYYY-MM-DD, or ''."""
+    path = ROOT / rel
+    if not rel.startswith(("02-", "05-")) or not rel.endswith(".md") or not path.exists():  # source-checked pages only
+        return ""
+    head = "\n".join(path.read_text(encoding="utf-8").splitlines()[:12]).replace("**", "")
+    m = CHECKED.search(head)
+    if not m or m.group(2) not in MONTHS:
+        return ""
+    return "%s-%02d-%02d" % (m.group(3), MONTHS[m.group(2)], int(m.group(1)))
+
+
 def href(it):
     p = it["p"]
     if p.endswith(".md"):
@@ -257,6 +276,8 @@ def catalog():
     }
     for it in data["items"]:
         it["href"] = href(it)
+        if checked(it["p"]):
+            it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""
         if twin and (ROOT / twin).exists():
             it["href_ar"] = "pages/" + twin[:-3] + ".html"  # the fuller Arabic version, opened from the Arabic directory
@@ -289,7 +310,9 @@ UI = {
            "home": "الرئيسية", "other": "English", "other_href": "explore.en.html", "home_href": "index.html", "guides": "أدلة الأسئلة",
            "guides_href": "pages/guides/README.html", "note": "مستوى الدليل يصف أعلى ما بلغه المورد: «موثّق» أو «مختبَر تقنياً» على بيانات مختلقة. لم يبلغ أي مورد بعد مراجعة مختص ولا تجربة مع مستخدمين ولا تشغيلاً في منشأة حقيقية.",
            "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "ما تعنيه المستويات",
-           "illustrative": "مختلق للتعليم", "simulated": "تشغيل محاكى", "published": "من مصادر منشورة", "skip": "انتقل إلى النتائج"},
+           "illustrative": "مختلق للتعليم", "simulated": "تشغيل محاكى", "published": "من مصادر منشورة", "skip": "انتقل إلى النتائج",
+           "checked": "تاريخ التحقق", "dated": "له تاريخ تحقق", "recent": "تحقق خلال 90 يوماً", "old": "مضى على التحقق أكثر من 90 يوماً",
+           "checked_on": "آخر تحقق شامل:"},
     "en": {"lang": "en", "dir": "ltr", "title": "Explore the resources · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
            "h1": "Explore the resources", "lead": "Every resource here works on its own, with no registration and no cohort to wait for. Filter by what you want to do or by your role, or search by name. Most pages are written in Arabic, with English terms.",
@@ -298,7 +321,9 @@ UI = {
            "home": "Home", "other": "العربية", "other_href": "explore.html", "home_href": "index.en.html", "guides": "Question guides",
            "guides_href": "pages/guides/README.html", "note": "The evidence level is the highest a resource has reached: documented, or technically tested on invented data. No resource has yet been reviewed by a specialist, tried with users or deployed in a real business.",
            "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "What the levels mean",
-           "illustrative": "invented for teaching", "simulated": "simulated run", "published": "published sources", "skip": "Skip to results"},
+           "illustrative": "invented for teaching", "simulated": "simulated run", "published": "published sources", "skip": "Skip to results",
+           "checked": "Sources checked", "dated": "Has a check date", "recent": "Checked within 90 days", "old": "Checked more than 90 days ago",
+           "checked_on": "Last full check:"},
 }
 
 EXPLORE = r'''<!doctype html>
@@ -384,6 +409,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     <label>{type}<select id="type"></select></label>
     <label>{stage}<select id="stage"></select></label>
     <label>{ev}<select id="ev"></select></label>
+    <label>{checked}<select id="checked"></select></label>
   </form>
   <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="reset">{reset}</button></div>
   <p class="note">{note} <a href="{evidence_href}">{evidence_link}</a></p>
@@ -405,6 +431,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     stage: data.stages.map(function (s) { return { id: s.id, label: s[L] }; }),
     ev: data.evidence.map(function (e) { return { id: e.id, label: e[L] }; })
   };
+  fields.checked = [{ id: "dated", label: T.dated }, { id: "recent", label: T.recent }, { id: "old", label: T.old }];
   Object.keys(fields).forEach(function (key) {
     var sel = document.getElementById(key);
     sel.appendChild(new Option(T.any, ""));
@@ -418,6 +445,11 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     if (key === "task") return it.tasks.indexOf(value) !== -1;
     if (key === "aud") return it.aud.indexOf(value) !== -1 || it.type === "question";
     if (key === "stage") return it.stages.indexOf(value) !== -1;
+    if (key === "checked") {
+      if (!it.checked) return false;
+      var days = (Date.now() - Date.parse(it.checked)) / 86400000;  // age today, so the page never goes stale
+      return value === "dated" || (value === "recent" ? days <= 90 : days > 90);
+    }
     return it[key] === value;
   }
   function render() {
@@ -442,6 +474,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
       if (it.pillar) tag(name(data.pillars, it.pillar), "nat");
       if (it.type !== "question") tag(name(data.evidence, it.ev), "ev " + it.ev);
       if (it.nature) tag(T[it.nature], "nat");
+      if (it.checked) tag(T.checked_on + " " + new Date(it.checked + "T00:00:00").toLocaleDateString(L === "ar" ? "ar-SA-u-ca-gregory-nu-latn" : "en-GB", { day: "numeric", month: "long", year: "numeric" }), "nat");
       var a = document.createElement("a"); a.className = "t"; a.href = (L === "ar" && it.href_ar) ? it.href_ar : it.href; a.textContent = L === "ar" ? it.t_ar : it.t_en;
       li.appendChild(meta); li.appendChild(a);
       var alt = L === "ar" ? it.t_en : it.t_ar;
@@ -453,7 +486,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     document.getElementById("count").textContent = shown + " " + T.count;
     if (!shown) { var e = document.createElement("li"); e.className = "empty"; e.style.border = "0"; e.style.background = "none"; e.textContent = T.none; list.appendChild(e); }
   }
-  ["q", "task", "aud", "pillar", "type", "stage", "ev"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
   document.getElementById("reset").addEventListener("click", function () { q.value = ""; Object.keys(fields).forEach(function (k) { document.getElementById(k).value = ""; }); render(); });
   render();
 })();
@@ -467,7 +500,8 @@ def explore(data, lang):
     ui = UI[lang]
     page = EXPLORE
     js_ui = json.dumps({"any": ui["any"], "count": ui["count"], "none": ui["none"], "illustrative": ui["illustrative"],
-                        "simulated": ui["simulated"], "published": ui["published"]}, ensure_ascii=False)
+                        "simulated": ui["simulated"], "published": ui["published"], "dated": ui["dated"], "recent": ui["recent"],
+                        "old": ui["old"], "checked_on": ui["checked_on"]}, ensure_ascii=False)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     values = dict(ui)
     values.update({"site": SITE, "canonical": SITE + ("explore.html" if lang == "ar" else "explore.en.html"),
