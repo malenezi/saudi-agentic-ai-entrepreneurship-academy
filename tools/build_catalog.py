@@ -134,6 +134,13 @@ def collect():
                       stages=["discover", "validate", "build", "commercialise", "operate"],
                       aud=["founder", "startup", "sme", "consultant", "incubator", "student", "trainer"],
                       tasks=["opportunity", "sme", "first-agent", "regulations", "economics", "company", "evaluate", "integrate", "sell"], ev="tested"))
+    items.append(item("hub.html", "saudi", "register", "مركز موارد المؤسس السعودي: موارد خارجية موثّقة",
+                      "Saudi Founder Resource Hub: verified external resources",
+                      "اثنان وسبعون مورداً من خارج المرجع (جهات التأسيس، والتمويل، والأنظمة، والعملاء، والذكاء الاصطناعي)، لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، مع ثماني رحلات بحسب حاجة المؤسس.",
+                      "Seventy-two external resources (establishment, funding, regulation, customers, AI), each with the problem it solves, how to use it and when it was checked, plus eight journeys by founder need.",
+                      stages=["discover", "validate", "build", "commercialise", "operate", "scale"],
+                      aud=["founder", "startup", "sme", "consultant", "incubator", "student"],
+                      tasks=["opportunity", "sme", "first-agent", "regulations", "economics", "company", "integrate", "sell"]))
     items.append(item("tools.html", "toolkit", "tool", "أدوات تعمل في متصفحك: تقييم الفرص والحاسبات الأربع",
                       "Browser tools: the opportunity assessment and the four calculators",
                       "قيّم فرصتك، واحسب تكلفة المهمة المنجزة ووفر عميلك وقمع عملائك وتخفيف ملكيتك، دون تسجيل ودون تثبيت. لا يُرسل أي رقم تدخله.",
@@ -285,6 +292,8 @@ def catalog():
         it["href"] = href(it)
         if it["p"] == "diagnostic.html":
             it["href"], it["href_ar"] = "diagnostic.en.html", "diagnostic.html"  # the English directory opens the English page
+        if it["p"] == "hub.html":
+            it["href"], it["href_ar"] = "hub.en.html", "hub.html"
         if checked(it["p"]):
             it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""

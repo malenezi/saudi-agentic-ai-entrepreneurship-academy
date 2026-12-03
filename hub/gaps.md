@@ -1,0 +1,39 @@
+# الثغرات · Resource gaps needing further research
+
+**3 December 2026** · What the [Resource Hub](README.md) v1.0 does not yet cover well, in rough order of value to a founder. Each needs research from official or primary sources before anything is published.
+
+<div dir="rtl">
+
+أكبر ما ينقص المركز ليس عدد الموارد بل نوعها: **موارد التحقق من الفكرة الخاصة بالسوق السعودي، والإرشاد، وقوائم المزوّدين المعتمدين** شبه غائبة، لأننا لم نجد لها مصدراً رسمياً نتحقق منه بعد.
+
+</div>
+
+## To research first
+
+| Gap | Why it matters | Where to start |
+|---|---|---|
+| **Saudi-specific validation resources** | Only three validation records, all international | University entrepreneurship centres, Monsha'at business support centres, chambers' SME programmes |
+| **Mentorship networks** | No mentor network is listed beyond accelerator programmes | Monsha'at, chambers, university alumni and angel networks, with their own pages |
+| **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | The CMA and SAMA lists of licensed or permitted companies, read from the regulators' pages |
+| **ZATCA-qualified e-invoicing solution providers** | Every new business must invoice electronically | ZATCA's published list of qualified providers |
+| **Badir, Biban, Jadarat, SABER** | Important national programmes whose pages did not load on 3 Dec 2026 | Re-open in a browser; record the correct addresses |
+| **SAMA regulatory sandbox and the SDAIA AI ethics documents** | Pages returned errors | Re-open; the [regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) already records the instruments |
+| **Monsha'at business support centres by region** | Founders outside Riyadh need a physical place | Monsha'at's own pages |
+
+## Also missing
+
+- **Angel networks and venture studios** beyond Falak and the university and corporate arms listed.
+- **Programmes for women founders and for founders outside the main cities**, with their own pages.
+- **Arabic AI resources:** access to Arabic language models offered in the Kingdom, Arabic evaluation sets and benchmarks, and in-Kingdom cloud regions, each from the provider's page.
+- **Contract templates** from an official or professional body (employment, services, NDA). None verified; the hub points to the arbitration centre's model clauses only.
+- **Market reports with free access** (venture market, sector studies) from SVC, MCIT or GASTAT publications, record by record rather than whole sites.
+- **Sector regulators' founder guidance** (health, real estate, transport, insurance): the regulators are in the [official directory](../02-saudi-market-knowledge-framework/official-directory.md), but no founder-facing guide from them is in the hub.
+- **Export details:** Saudi EXIM's SME products and conditions; the Export Authority's market guides by country.
+- **Talent:** national internship and graduate programmes, read from their own pages.
+
+## Records to re-open soon
+
+- The 19 records carried from the funding directory (checked 18 to 20 November 2026): due by mid-February 2027 at the latest.
+- SFH-107 (The Garage): needs recheck now.
+- SFH-033 (Estrdad): its stated registration window ends with 2026.
+- SFH-102 (Sanabil): the batch shown ends on 9 December 2026; look for the next one.

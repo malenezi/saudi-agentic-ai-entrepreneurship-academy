@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Saudi Founder Resource Hub (3 December 2026)
+
+- **New: [`hub.html`](hub.html) (Arabic, right-to-left) and [`hub.en.html`](hub.en.html).** 72 external resources a founder in Saudi Arabia can act on, in nine categories (establishment; market intelligence; validation; funding; accelerators and support; operations; AI; IP, contracts, security and data; talent), 60 Saudi and 12 international. Each card gives the problem it solves, how to use it, eligibility, cost, prerequisites and language as the provider states them, the date and method of the last check, the related SAAEA resources, and a priority score. Search and filters by category, stage, audience, cost, scope, freshness and priority; filters can be shared as a link; every card is in the HTML, so the page reads without JavaScript.
+- **Eight founder journeys** (start a company, validate an idea, find funding, understand Saudi regulation, find first customers, build an AI product, find an accelerator or mentor, expand a business), each ordering the resources with a reason and linking the SAAEA guides, templates, agents and calculators to use with them.
+- **Verified at source.** 53 records were opened on 3 December 2026 (33 in a browser, because most government sites refuse automated reading, and 20 by automated fetch); 19 are carried from the funding directory with its own dates, and the build fails if the two drift. 68 verified, 3 partly verified, 1 needing recheck. **No record says a programme is taking applications**: the field defaults to "not stated" and only accepts "open" with the date someone saw it.
+- **[Evaluation framework](hub/README.md):** seven criteria (credibility, usefulness, relevance, accessibility, freshness, ease, impact), 1 to 3 each with published anchors; 17 records make the shortlist (19 of 21 or more).
+- **Also in [`hub/`](hub/README.md):** the records ([`resources.json`](hub/resources.json)) and journeys, a generated one-page [catalogue](hub/catalogue.md), the [research inventory](hub/research-inventory.md) with the 13 candidates not published and why, the [verification report](hub/qa-report.md), the [maintenance policy](hub/maintenance.md) and the [gaps](hub/gaps.md).
+- **`tools/build_hub.py`** validates every record and journey and builds the pages; `--due` lists records due for review. CI and `make check` run `--check`; the weekly link workflow now covers every hub address and prints the due list. **`tests/test_hub.py` (11 tests).**
+- **Linked from** both landing pages, the static pages' top bar, both READMEs, START-HERE, the guides index, the resource directory and the sitemap.
+- **Limits.** One person chose the resources and set the scores. No founder has used the hub and no provider has confirmed its record. Most records were read in one language only.
+
 ### Usage fields for the founder agents and the runnable templates (3 December 2026)
 
 - **[Founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own):** a table giving, for each of the twelve agents, what to bring, what you leave with, and a planning estimate of the first session, taken from each definition's own steps.

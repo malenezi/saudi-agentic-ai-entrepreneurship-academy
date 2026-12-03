@@ -1,0 +1,55 @@
+# تقرير التحقق · Verification report
+
+**3 December 2026** · Scope: the 72 records and 8 journeys of the [Resource Hub](README.md) v1.0 · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+
+<div dir="rtl">
+
+## الخلاصة
+
+كل سجل مأخوذ من صفحة الجهة نفسها، بتاريخ وطريقة مذكورين. فُتح 53 سجلاً في 3 ديسمبر 2026، ونُقل 19 من دليل التمويل الموثّق بتواريخه (18 إلى 20 نوفمبر 2026). 68 موثّقة، و3 موثّقة جزئياً، وواحد يحتاج إعادة تحقق. **لا سجل يقول إن برنامجاً يستقبل طلبات.** والتقييم حكم محرري معلن لم يراجعه أحد غير كاتبه.
+
+</div>
+
+## How records were checked
+
+| Method | Records | Why this method |
+|---|---|---|
+| Opened in a browser (Chrome), page text read | 33 | Most Saudi government sites refused automated reading ("robots.txt could not be read") or render with JavaScript |
+| Read by automated fetch | 20 | International sites and the Saudi sites that allow it |
+| Carried from the funding directory | 19 | Verified there on 18 to 20 November 2026; within the 90-day freshness window |
+
+| Status | Records |
+|---|---|
+| Verified | 68 |
+| Partly verified | 3: SFH-022 (GV Sprint: cost of materials not stated), SFH-065 (Microsoft for Startups: eligibility not stated), SFH-066 (SDAIA: home page opened, the AI ethics page refused) |
+| Needs recheck | 1: SFH-107 (The Garage: its site returned an error on 3 December 2026) |
+
+## What a check confirms, and what it does not
+
+**Confirms:** the address opens; who runs it, where the page says so; and every service, amount, condition or date written in the record, as the page stated it that day. Where the page did not state something, the record says "not stated" instead of filling it in.
+
+**Does not confirm:** that a service works as described; that a founder qualifies; that a programme is taking applications; that the Arabic and English versions of a provider's page agree (only one was read for most records, and the `language` field lists only the versions seen).
+
+## Facts found during the checks
+
+- **Addresses that moved:** business.sa now opens scbc.gov.sa; freelance.sa opens freelance.qiwa.sa; etimad.sa redirects to a login error page (portal.etimad.sa works); lcgpa.gov.sa/en returns a 404 while the root opens the English site; GOSI moved to beta.gosi.gov.sa during the visit. All are recorded in the [research inventory](research-inventory.md).
+- **Figures read today, beyond the funding directory:** the Social Development Bank's entrepreneur loan states a 90-working-day service level; the SME Bank's revenue thresholds (micro to SAR 3 million, small 3 to 40, medium 40 to 200); MVPLAB's grant of up to SAR 150,000; TAQADAM's USD 40,000 for accepted teams; AWS, Google and Microsoft credit ceilings with their stated conditions. Each is quoted only in its record.
+- **Dated items that will age:** Estrdad's registration window is stated as ending with 2026 (SFH-033); the Sanabil batch shown ran 27 September to 9 December 2026 (SFH-102); Doroob's MLOps session is on 7 December 2026 (SFH-082). Each record says so.
+- **Not found open:** RDIA states no open call; Misk and TAQADAM do not say applications are open (TAQADAM offers registration of interest only).
+
+## Automated checks (run on every change)
+
+`tools/build_hub.py --check` fails if any record: misses a required field; reuses an ID or repeats a resource; has a non-https address; uses an unknown category, stage, audience, cost type, source type or verification method; has a malformed date; marks applications as anything but `not-stated`, `closed` or `open-verified:DATE`; says in Arabic that applications are open; lacks the seven scores, each 1 to 3; links to a SAAEA file that does not exist; or mirrors a funding directory entry that is missing, on a different site, or carried with a different date. It also fails if a journey names an unknown record or a missing SAAEA file, or if the generated pages are stale. `tests/test_hub.py` runs these rules, the tier thresholds and the page wiring, and checks that the hub's script makes no network call and uses no storage.
+
+The weekly external-link workflow now covers every hub address through the generated [catalogue](catalogue.md), and lists records due for review with `--due`.
+
+## Page checks
+
+Opened in Chromium (Playwright) at 1280 px and 390 px, Arabic and English: no script errors; no horizontal overflow at 390 px; 72 cards shown; the category "funding" with the stage "idea" leaves 3; a search for "قوى" or "qiwa" leaves 1; each card shows its freshness ("within 90 days"), worked out in the browser. Every card and filter is in the HTML, so the page reads without JavaScript.
+
+## Limits
+
+- One person chose the resources and set the scores. The scores are judgements with published anchors, not measurements.
+- 19 records were not re-opened in this round, and the funding directory's own dates apply to them.
+- No resource was tried by a founder, and no provider was asked to confirm its record.
+- Most English-only records were read on the provider's English page; the Arabic version was not compared.

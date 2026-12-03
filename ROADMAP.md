@@ -51,7 +51,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 | | |
 |---|---|
-| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 287 resources by role, question, pillar and evidence level; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
+| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 72 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
 | **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fourteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
 | **Evidence** | Technically tested where code can be tested (413 tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
 | **Content policy** | The freeze is lifted; new content is admitted under the [policy below](#content-policy-from-v015) |
@@ -67,7 +67,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 **Objective.** Every resource easy to use on its own and findable from a search engine.
 
-**Done (3 December 2026):** static pages; usage fields for the fourteen toolkit templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review programme](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) as the main entry point (#90 to #92). Google Search Console set up by the owner, with the sitemap submitted.
+**Done (3 December 2026):** static pages; usage fields for the fourteen toolkit templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review programme](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) as the main entry point (#90 to #92). Google Search Console set up by the owner, with the sitemap submitted. Usage fields for the founder agents and runnable templates (#94). The [Founder Resource Hub](hub/README.md): 72 external resources verified at their sources, with an evaluation framework, eight journeys, a verification report, an update policy and a gap list.
 
 **Next, in order:**
 
@@ -155,11 +155,12 @@ On 26 November 2026, after eleven days of building, the Academy had four written
 2. **Specialist review** of the eight priority pages in the [review programme](ecosystem/expert-review.md): a lawyer, a data-protection specialist, a tax adviser, a security specialist.
 3. **Restoring what was removed** from the [knowledge framework](02-saudi-market-knowledge-framework/not-adopted.md) as unverified, each item from its official source ([SOURCES.md](SOURCES.md), C52).
 4. **An online store** willing to run one template in [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff (pilot zero).
-5. **Anonymised real customer messages** in Saudi dialect, with the owner's permission, for a shared evaluation set; and native speakers to review the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s messages and label their dialects.
-6. **Practitioner-written guides** for tax, IP, employment and procurement, and **real Saudi cases** written by their owners.
-7. **Entries for the funding directory** from programme operators, with the amounts and eligibility their public pages leave out.
-8. **More recorded runs of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md)**, with the assistant and the date; the [runner](05-agentic-ai-lab/founder-agents/README.md) writes the record from any chat-completions endpoint.
-9. **Host businesses, reviewers and a delivering organisation** for a first cohort, if one is to run after Eid al-Fitr 2027.
+5. **Re-opening the hub's carried and failed records**, and researching its [gaps](hub/gaps.md): licensed crowdfunding platforms, qualified e-invoicing providers, mentor networks, Saudi validation resources.
+6. **Anonymised real customer messages** in Saudi dialect, with the owner's permission, for a shared evaluation set; and native speakers to review the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s messages and label their dialects.
+7. **Practitioner-written guides** for tax, IP, employment and procurement, and **real Saudi cases** written by their owners.
+8. **Entries for the funding directory** from programme operators, with the amounts and eligibility their public pages leave out.
+9. **More recorded runs of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md)**, with the assistant and the date; the [runner](05-agentic-ai-lab/founder-agents/README.md) writes the record from any chat-completions endpoint.
+10. **Host businesses, reviewers and a delivering organisation** for a first cohort, if one is to run after Eid al-Fitr 2027.
 
 ## Release history
 

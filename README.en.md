@@ -15,7 +15,8 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 | **1** | [**Diagnose your venture's readiness**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | Thirty questions about the evidence you hold, across six dimensions, then the critical gaps for your stage and a 30-day plan linked to the reference's resources. About twenty minutes; nothing you type is sent anywhere |
 | **2** | [**Browser tools**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | Score an agent opportunity and work out cost per resolved task, the customer's return, the first-customers funnel and dilution, with nothing to install |
 | **3** | [**Ten question guides**](guides/README.md) | Each opens with **Start today**: three steps for one sitting that end in something concrete |
-| **4** | [**Resource directory**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | All 287 resources, filtered by role, question, pillar and evidence level |
+| **4** | [**Resource directory**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | All 288 SAAEA resources, filtered by role, question, pillar and evidence level |
+| **5** | [**Saudi Founder Resource Hub**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) | 72 external resources: where to register, who funds what, which platforms handle hiring, tax and tenders; each with the problem it solves, how to use it and the date it was checked, in eight journeys by need |
 
 **Or start from what you need:**
 
@@ -252,6 +253,7 @@ Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code o
 |---|---|
 | `diagnostic.html`, [`diagnostic/`](diagnostic/README.md) | The readiness diagnostic: the page, its question model and methodology |
 | `tools.html` | The five browser tools |
+| `hub.html`, [`hub/`](hub/README.md) | The Founder Resource Hub: the page, its records and journeys, method, verification report, update policy and gaps |
 | [`guides/`](guides/README.md) | Ten question guides: from a practical question to the resources that answer it |
 | [`knowledge/`](knowledge/README.md) | Knowledge base: the 28 lessons by topic (generated) |
 | [`ecosystem/`](ecosystem/README.md) | Identity, content architecture, migration record, governance, impact model, four horizons |

@@ -27,7 +27,7 @@ SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
 SKIP = {".git", ".github", "node_modules", "__pycache__", "pages"}
 
 # The top bar: (label, target). A target ending in .md opens its static page.
-NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("تشخيص الجاهزية", "diagnostic.html"), ("أدوات المتصفح", "tools.html"), ("استكشف الموارد", "explore.html"),
+NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("تشخيص الجاهزية", "diagnostic.html"), ("أدوات المتصفح", "tools.html"), ("موارد المؤسس", "hub.html"), ("استكشف الموارد", "explore.html"),
        ("إطار السوق السعودي", "02-saudi-market-knowledge-framework/README.md"), ("حقيبة المؤسس", "04-entrepreneur-toolkit/README.md"),
        ("المختبر", "05-agentic-ai-lab/README.md"), ("دراسات الحالة", "06-case-studies/README.md"), ("المنهجيات", "library.html"),
        ("المقررات", "03-courses/README.md"), ("المجتمع", "08-community/README.md")]

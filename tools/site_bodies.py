@@ -19,6 +19,7 @@ BODY_AR = r'''<body>
       <div class="actions">
         <a class="btn" href="diagnostic.html">شخّص جاهزية مشروعك</a>
         <a class="btn ghost" href="#h-today">اخرج بنتيجة اليوم</a>
+        <a class="btn ghost" href="hub.html">مركز موارد المؤسس</a>
         <a class="btn ghost" href="tools.html">أدوات في متصفحك</a>
         <a class="btn ghost" href="explore.html">استكشف الموارد</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">إطار السوق السعودي</a>
@@ -66,6 +67,7 @@ BODY_AR = r'''<body>
       <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">تبني</span><span class="t">شغّل أول وكيل على جهازك</span><span class="d">تخرج بوكيل يعمل دون مفتاح <bdi dir="ltr" lang="en">API</bdi>، وملاحظات أول اختبار، وورقة تصميم لوكيلك.</span></a></li>
       <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">تسأل عن الأنظمة</span><span class="t">اعرف ما يلزمك نظامياً في المملكة</span><span class="d">تخرج بمذكرة موضع تنظيمي مبدئية، ومصدر كل ما يلزمك وتاريخ التحقق منه، وأسئلة جاهزة لمحاميك.</span></a></li>
       <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">تبيع</span><span class="t">ابدأ الوصول إلى أول عملائك</span><span class="d">تخرج بعشرة أسماء محددة، وثلاث رسائل مرسلة، وأضعف خطوة في قمعك.</span></a></li>
+      <li><a href="hub.html"><span class="meta">تبحث عن جهة أو برنامج</span><span class="t">مركز موارد المؤسس السعودي</span><span class="d">اثنان وسبعون مورداً خارجياً موثّقاً بتاريخ: أين تؤسس، ومن يموّل، وأي منصة للتوظيف والضريبة والمنافسات، بثماني رحلات بحسب حاجتك.</span></a></li>
       <li><a href="tools.html"><span class="meta">تحسب</span><span class="t">أدوات تعمل في متصفحك</span><span class="d">تقييم الفرص، وتكلفة المهمة المنجزة، والعائد عند العميل، وقمع العملاء، وتخفيف الملكية. لا يُرسل أي رقم تدخله.</span></a></li>
     </ul>
     <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه الرحلات لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
@@ -272,6 +274,7 @@ BODY_EN = r'''<body>
       <div class="actions">
         <a class="btn" href="diagnostic.en.html">Diagnose your readiness</a>
         <a class="btn ghost" href="#h-today">Get a result today</a>
+        <a class="btn ghost" href="hub.en.html">Founder Resource Hub</a>
         <a class="btn ghost" href="tools.html">Browser tools</a>
         <a class="btn ghost" href="explore.en.html">Explore the resources</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">Saudi market framework</a>
@@ -319,6 +322,7 @@ BODY_EN = r'''<body>
       <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">You build</span><span class="t">Run a first agent on your machine</span><span class="d">A working agent with no API key, notes from a first test, and a design sheet for your own agent.</span></a></li>
       <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">You ask about rules</span><span class="t">Know what Saudi regulation asks of you</span><span class="d">A first regulatory position note, the source and verification date of each obligation, and questions for your lawyer.</span></a></li>
       <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">You sell</span><span class="t">Start reaching your first customers</span><span class="d">Ten named prospects, three messages sent, and the weakest step in your funnel.</span></a></li>
+      <li><a href="hub.en.html"><span class="meta">Looking for an authority or programme</span><span class="t">Saudi Founder Resource Hub</span><span class="d">Seventy-two verified, dated external resources: where to register, who funds what, which platforms handle hiring, tax and tenders, with eight journeys by need.</span></a></li>
       <li><a href="tools.html"><span class="meta">You calculate</span><span class="t">Tools that run in your browser</span><span class="d">Opportunity assessment, cost per resolved task, the customer's return, the customer funnel and dilution. Nothing you type is sent.</span></a></li>
     </ul>
     <p class="src">Used one? <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">Tell us what happened</a>, even if it did not help. These journeys have not been tried with users yet.</p>

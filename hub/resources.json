@@ -1,0 +1,4334 @@
+{
+ "about": "SAAEA Founder Resource Hub: external resources a founder in Saudi Arabia can act on. One record per resource; facts come only from the provider's own page on the date in 'verification'. Edit here, then run tools/build_hub.py. Method and rules: hub/README.md; upkeep: hub/maintenance.md.",
+ "version": "1.0",
+ "resources": [
+  {
+   "id": "SFH-001",
+   "category": "establish",
+   "subcategory": "single window",
+   "name_ar": "المركز السعودي للتنافسية والأعمال",
+   "name_en": "Saudi Center for Competitiveness and Business",
+   "provider_ar": "المركز السعودي للتنافسية والأعمال",
+   "provider_en": "Saudi Center for Competitiveness and Business",
+   "url": "https://scbc.gov.sa/",
+   "desc_ar": "يصف نفسه بأنه «وجهة واحدة لبدء ومُمارسة وإنهاء أعمالك»: خدمات إلكترونية، وأدلة إرشادية، ودليل أعمال، وفرع افتراضي. عنوان business.sa ينقلك إليه.",
+   "desc_en": "Describes itself as one destination to start, run and close a business: e-services, guidance, a business guide and a virtual branch. The business.sa address now opens it.",
+   "problem_ar": "لا تعرف من أين تبدأ إجراءات التأسيس ولا أي جهة تخدمك.",
+   "problem_en": "You do not know where establishment starts or which authority serves you.",
+   "use_ar": "ابدأ من «دليل الأعمال» والأدلة الإرشادية لتعرف ترتيب الإجراءات، ثم انتقل إلى الخدمة الإلكترونية المحددة.",
+   "use_en": "Start with the business guide and the guidance pages to see the order of steps, then go to the specific e-service.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme",
+    "freelancer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Opened business.sa; it redirected to scbc.gov.sa. Arabic home page read; an English link is shown."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
+    "guides/06-start-an-ai-native-company.md",
+    "02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-002",
+   "category": "establish",
+   "subcategory": "commercial registration",
+   "name_ar": "الخدمات الإلكترونية لوزارة التجارة",
+   "name_en": "Ministry of Commerce e-services",
+   "provider_ar": "وزارة التجارة",
+   "provider_en": "Ministry of Commerce",
+   "url": "https://mc.gov.sa/en",
+   "desc_ar": "حجز الاسم التجاري، والاستعلام عن بيانات السجل التجاري، والتأكيد السنوي لبيانات السجل الرئيسي للشركات، والتحقق من الوثائق، وتقديم بلاغ تجاري.",
+   "desc_en": "Trade name reservation, commercial registration data queries, the annual confirmation of a company's main registration, document verification and commercial complaints.",
+   "problem_ar": "تريد حجز اسم تجاري أو الاطلاع على سجل أو تحديث بيانات شركتك.",
+   "problem_en": "You need to reserve a trade name, look up a registration or keep your company's data current.",
+   "use_ar": "احجز الاسم التجاري قبل أن تطبع أي هوية لمشروعك، ودوّن موعد التأكيد السنوي لبيانات السجل.",
+   "use_en": "Reserve the trade name before printing any branding, and diary the annual registration confirmation.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "English page read; fees are not stated on it."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
+    "02-saudi-market-knowledge-framework/founder-compliance-checklist.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-003",
+   "category": "establish",
+   "subcategory": "foreign investment",
+   "name_ar": "وزارة الاستثمار: التسجيل الاستثماري",
+   "name_en": "Ministry of Investment: investor registration",
+   "provider_ar": "وزارة الاستثمار",
+   "provider_en": "Ministry of Investment (MISA)",
+   "url": "https://misa.gov.sa/en/",
+   "desc_ar": "طلب التسجيل الاستثماري والتحقق من تسجيل قائم، وتأشيرة المستثمر الزائر، والمقرات الإقليمية، ودليل المستثمر، ونظام الاستثمار المحدّث.",
+   "desc_en": "Apply for investment registration or check an existing one; the visiting investor visa; regional headquarters; an investor guide; the updated investment law.",
+   "problem_ar": "بين المؤسسين أو المستثمرين شريك غير سعودي، ولا تعرف ما يلزم قبل السجل التجاري.",
+   "problem_en": "A founder or investor is not Saudi and you do not know what is needed before commercial registration.",
+   "use_ar": "اقرأ دليل المستثمر أولاً، ثم اسأل مستشار التأسيس عن ترتيب التسجيل الاستثماري والسجل التجاري.",
+   "use_en": "Read the investor guide first, then ask the startup advisor agent about the order of investment registration and commercial registration.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "investor"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكر الصفحة الرئيسية شروطاً؛ تُقرأ في دليل المستثمر وصفحات الخدمات.",
+   "eligibility_en": "The home page states none; they are in the investor guide and the service pages.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Home page read; the service pages and guide were not opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/README.md",
+    "02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-004",
+   "category": "establish",
+   "subcategory": "municipal licences",
+   "name_ar": "منصة بلدي",
+   "name_en": "Balady",
+   "provider_ar": "منصة بلدي (الخدمات البلدية)",
+   "provider_en": "Balady municipal services platform",
+   "url": "https://balady.gov.sa",
+   "desc_ar": "الخدمات البلدية الإلكترونية للأفراد والأعمال، ومنها إصدار الرخص التجارية وتجديدها، و«الدليل الذكي» الذي يرتّب متطلبات تراخيص مشروعك.",
+   "desc_en": "Municipal e-services for individuals and businesses, including commercial licences and their renewal, and a 'smart guide' that lists the licence requirements for your project.",
+   "problem_ar": "مشروعك يحتاج موقعاً أو رخصة بلدية، ولا تعرف متطلباتها.",
+   "problem_en": "Your business needs premises or a municipal licence and you do not know the requirements.",
+   "use_ar": "شغّل «الدليل الذكي» بنشاطك قبل أن تستأجر موقعاً؛ فبعض الأنشطة تشترط مواصفات في المكان.",
+   "use_en": "Run the smart guide for your activity before you lease premises; some activities set conditions on the site.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "خدمة تجديد الرخصة التجارية مدوّن عليها «يوجد رسوم».",
+   "cost_en": "The commercial licence renewal service is marked as carrying fees.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Arabic home page read; an English link is shown."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-005",
+   "category": "establish",
+   "subcategory": "national address",
+   "name_ar": "العنوان الوطني",
+   "name_en": "National Address",
+   "provider_ar": "سُبل (البريد السعودي)",
+   "provider_en": "SPL (Saudi Post)",
+   "url": "https://splonline.com.sa/en/national-address-1/",
+   "desc_ar": "تسجيل العنوان الوطني للأفراد والمنشآت والجهات الحكومية، والعنوان المختصر من أربعة أحرف وأربعة أرقام.",
+   "desc_en": "Register a national address for individuals, businesses or government; the short address of four letters and four numbers.",
+   "problem_ar": "تُطلب منك في التسجيلات عنوان وطني للمنشأة.",
+   "problem_en": "Registrations ask for your business's national address.",
+   "use_ar": "سجّل عنوان المنشأة مبكراً واحفظ العنوان المختصر؛ ستطلبه جهات كثيرة.",
+   "use_en": "Register the business address early and keep the short address; many forms ask for it.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme",
+    "freelancer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en",
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 1
+   }
+  },
+  {
+   "id": "SFH-006",
+   "category": "establish",
+   "subcategory": "chambers",
+   "name_ar": "اتحاد الغرف السعودية",
+   "name_en": "Federation of Saudi Chambers",
+   "provider_ar": "اتحاد الغرف السعودية",
+   "provider_en": "Federation of Saudi Chambers",
+   "url": "https://fsc.org.sa/",
+   "desc_ar": "المظلة الوطنية لقطاع الأعمال: يمثّل 26 غرفة تجارية وأكثر من مليون منشأة بحسب صفحته، مع دليل للغرف في المناطق ومجالس أعمال مشتركة وخدمات إلكترونية.",
+   "desc_en": "The national umbrella for business: by its own page it represents 26 chambers and over a million establishments, with a directory of regional chambers, joint business councils and e-services.",
+   "problem_ar": "تحتاج إلى غرفتك التجارية أو إلى شبكة أعمال في منطقتك أو في سوق خارجي.",
+   "problem_en": "You need your regional chamber, or a business network at home or in a foreign market.",
+   "use_ar": "ابحث في دليل الغرف عن غرفة منطقتك وما تقدّمه للمنشآت الصغيرة من فعاليات ولجان.",
+   "use_en": "Find your region's chamber in the directory and what it offers small businesses in events and committees.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "semi-government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-010",
+   "category": "market",
+   "subcategory": "official statistics",
+   "name_ar": "الهيئة العامة للإحصاء",
+   "name_en": "General Authority for Statistics (GASTAT)",
+   "provider_ar": "الهيئة العامة للإحصاء",
+   "provider_en": "GASTAT",
+   "url": "https://www.stats.gov.sa/en/",
+   "desc_ar": "تقديرات السكان، وإحصاءات الأعمال وديموغرافيا المنشآت، ومسوح استخدام تقنية المعلومات، وقاعدة البيانات الإحصائية للتنزيل.",
+   "desc_en": "Population estimates, business statistics and business demography, ICT usage surveys, and a statistical database for downloads.",
+   "problem_ar": "تحتاج إلى أرقام رسمية لتقدير السوق بدل أرقام تقارير تسويقية.",
+   "problem_en": "You need official figures to size a market instead of marketing-report numbers.",
+   "use_ar": "قدّر السوق من الأسفل بأرقام المنشآت في قطاعك من قاعدة البيانات، ودوّن سنة القياس وتاريخ التنزيل؛ وراجع تقويم الإصدارات لأن بعض الإصدارات مجدولة.",
+   "use_en": "Size the market bottom-up from establishment counts in your sector, noting the reference year and download date; check the release calendar, as some releases are scheduled.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder",
+    "researcher",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "English home page read. It notes the 2025 business and 2026 ICT releases as scheduled."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md",
+    "09-methodology-library/cards/tam-sam-som.md",
+    "02-saudi-market-knowledge-framework/founder-agents/05-saudi-market-researcher.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-011",
+   "category": "market",
+   "subcategory": "open data",
+   "name_ar": "منصة البيانات المفتوحة",
+   "name_en": "Saudi Open Data Platform",
+   "provider_ar": "منصة البيانات المفتوحة الوطنية",
+   "provider_en": "National Open Data Platform",
+   "url": "https://open.data.gov.sa/en/home",
+   "desc_ar": "مجموعات بيانات حكومية بصيغ مجانية قابلة لإعادة الاستخدام، مع واجهات برمجية، ودليل للجهات الناشرة، وإمكانية طلب مجموعة بيانات.",
+   "desc_en": "Government datasets in free, reusable formats, with APIs, a list of publishing organizations, and a form to request a dataset.",
+   "problem_ar": "تبني منتجاً أو تحليلاً يحتاج بيانات رسمية مفتوحة.",
+   "problem_en": "You are building a product or an analysis that needs official open data.",
+   "use_ar": "ابحث بالجهة الناشرة في قطاعك، واقرأ ترخيص كل مجموعة وتاريخ آخر تحديث قبل أن تبني عليها.",
+   "use_en": "Search by the publishing organization in your sector, and read each dataset's licence and last update before building on it.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "researcher",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en",
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/11-market-intelligence/README.md",
+    "05-agentic-ai-lab/exercises/r5-market-intelligence.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-012",
+   "category": "market",
+   "subcategory": "investment opportunities",
+   "name_ar": "الفرص الاستثمارية: استثمر في السعودية",
+   "name_en": "Invest Saudi investment opportunities",
+   "provider_ar": "وزارة الاستثمار",
+   "provider_en": "Ministry of Investment",
+   "url": "https://investsaudi.sa/en",
+   "desc_ar": "بوابة وزارة الاستثمار للفرص الاستثمارية في قطاعات منها التقنية والصحة والسياحة والخدمات المالية واللوجستيات.",
+   "desc_en": "The Ministry of Investment's portal for investment opportunities in sectors including technology, healthcare, tourism, financial services and logistics.",
+   "problem_ar": "تبحث عن قطاعات تعدّها الدولة أولوية وعن فرص معلنة فيها.",
+   "problem_en": "You want to see which sectors the state treats as priorities and the opportunities it lists.",
+   "use_ar": "اقرأ صفحة قطاعك لتفهم أين تتجه الدولة، ولا تعدّ الفرصة المعلنة طلباً من عميل.",
+   "use_en": "Read your sector's page to see where the state is heading; do not treat a listed opportunity as a customer's demand.",
+   "stages": [
+    "idea",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "investor"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "English page read; the number of opportunities did not load."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-013",
+   "category": "market",
+   "subcategory": "SME data",
+   "name_ar": "بنك المنشآت الصغيرة والمتوسطة: التعريف ونشرة «آفاق»",
+   "name_en": "SME Bank: definitions and the Afaq bulletin",
+   "provider_ar": "بنك المنشآت الصغيرة والمتوسطة",
+   "provider_en": "SME Bank",
+   "url": "https://www.smebank.gov.sa/ar",
+   "desc_ar": "تعريف حجم المنشأة بالإيراد السنوي (متناهية الصغر حتى 3 ملايين ريال، صغيرة 3 إلى 40 مليوناً، متوسطة 40 إلى 200 مليون)، ونشرة «آفاق» لمؤشرات تمويل المنشآت الصغيرة والمتوسطة.",
+   "desc_en": "Business size by annual revenue (micro up to SAR 3 million, small 3 to 40 million, medium 40 to 200 million), and the Afaq bulletin of SME financing indicators.",
+   "problem_ar": "تحتاج إلى تصنيف حجم منشأتك أو منشآت عملائك، فكثير من البرامج تربط أهليتها به.",
+   "problem_en": "You need to classify your own or your customers' size, since many programmes tie eligibility to it.",
+   "use_ar": "صنّف منشأتك بالإيراد قبل أن تقرأ شروط أي برنامج دعم.",
+   "use_en": "Classify your business by revenue before reading any programme's conditions.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "tools.html#funnel"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-014",
+   "category": "market",
+   "subcategory": "venture market",
+   "name_ar": "الشركة السعودية للاستثمار الجريء",
+   "name_en": "Saudi Venture Capital Company (SVC)",
+   "provider_ar": "الشركة السعودية للاستثمار الجريء",
+   "provider_en": "SVC",
+   "url": "https://svc.com.sa/en/",
+   "desc_ar": "تستثمر في الصناديق لا في الشركات مباشرة: 65 صندوقاً لرأس المال الخاص بحسب صفحتها، استثمرت في أكثر من ألف شركة ناشئة ومنشأة صغيرة ومتوسطة. وتنشر تقارير.",
+   "desc_en": "Invests through funds, not in startups directly: 65 private capital funds by its own page, which have invested in over 1,000 startups and SMEs. It publishes reports.",
+   "problem_ar": "تريد أن تعرف من يستثمر في المرحلة التي أنت فيها، وكيف يتحرك سوق الاستثمار الجريء.",
+   "problem_en": "You want to know who invests at your stage and how the venture market is moving.",
+   "use_ar": "لا تتقدم إليها بطلب تمويل؛ استعمل قائمة الصناديق التي تستثمر فيها وتقاريرها لتعرف المستثمرين المناسبين.",
+   "use_en": "Do not pitch it for funding; use the funds it backs and its reports to find the right investors.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "investor"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "semi-government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "English home page read; no individual report was opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
+    "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-020",
+   "category": "validate",
+   "subcategory": "founder education",
+   "name_ar": "مدرسة الشركات الناشئة من Y Combinator",
+   "name_en": "Y Combinator Startup School",
+   "provider_ar": "Y Combinator",
+   "provider_en": "Y Combinator",
+   "url": "https://www.startupschool.org/",
+   "desc_ar": "برنامج مجاني عبر الإنترنت بالسرعة التي تختارها، نحو سبعة أسابيع بساعة أو ساعتين أسبوعياً: نصائح شركاء Y Combinator، ومتابعة أسبوعية للتقدم، ومطابقة الشركاء المؤسسين.",
+   "desc_en": "Free, online and self-paced, about seven weeks at one to two hours a week: advice from YC partners, weekly progress accountability and co-founder matching.",
+   "problem_ar": "تحتاج إلى إيقاع أسبوعي يدفعك من الفكرة إلى أول عملاء، أو إلى شريك مؤسس.",
+   "problem_en": "You need a weekly rhythm from idea to first customers, or a co-founder.",
+   "use_ar": "خذه مع قالب اكتشاف العملاء، واجعل مقابلاتك في السوق السعودي هي ما تقيس به تقدمك الأسبوعي.",
+   "use_en": "Pair it with the customer discovery template, and measure your weekly progress by interviews in the Saudi market.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder",
+    "student"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/03-customer-discovery.md",
+    "guides/01-discover-and-validate-an-opportunity.md",
+    "09-methodology-library/cards/the-mom-test.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-021",
+   "category": "validate",
+   "subcategory": "business model",
+   "name_ar": "لوحة نموذج العمل من Strategyzer",
+   "name_en": "Strategyzer Business Model Canvas",
+   "provider_ar": "Strategyzer",
+   "provider_en": "Strategyzer",
+   "url": "https://www.strategyzer.com/library/the-business-model-canvas",
+   "desc_ar": "نسخة PDF مجانية عالية الدقة من لوحة نموذج العمل للطباعة والمشاركة مع الفريق. وتروّج الصفحة لاشتراك مدفوع منفصل.",
+   "desc_en": "A free high-resolution PDF of the Business Model Canvas to print and share with your team. The page also promotes a separate paid subscription.",
+   "problem_ar": "تريد أن ترى نموذج عملك كله في صفحة قبل أن تختبر أجزاءه.",
+   "problem_en": "You want your whole business model on one page before testing its parts.",
+   "use_ar": "اطبع اللوحة الأصلية، ثم انتقل إلى نسخة الأكاديمية للمشاريع الوكيلية التي تضيف خانات تكلفة النموذج والإشراف البشري.",
+   "use_en": "Print the original canvas, then move to the academy's agentic version, which adds model cost and human oversight boxes.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder",
+    "student"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "اللوحة مجانية للتنزيل؛ الاشتراك اختياري ومدفوع.",
+   "cost_en": "The canvas is free to download; the subscription is optional and paid.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "No licence is named on the page; it is copyright Strategyzer AG."
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/05-ai-business-model-canvas.md",
+    "09-methodology-library/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-022",
+   "category": "validate",
+   "subcategory": "design sprint",
+   "name_ar": "السباق التصميمي من GV",
+   "name_en": "GV Design Sprint",
+   "provider_ar": "GV",
+   "provider_en": "GV",
+   "url": "https://www.gv.com/sprint/",
+   "desc_ar": "عملية من خمسة أيام لاختبار فكرة مع عملاء حقيقيين، مع دليل للتطبيق الذاتي وقوائم يومية ومقاطع فيديو. والكتاب يُباع منفصلاً.",
+   "desc_en": "A five-day process for testing an idea with real customers, with a do-it-yourself guide, daily checklists and videos. The book is sold separately.",
+   "problem_ar": "تريد اختبار حل مع خمسة عملاء في أسبوع بدل أشهر من البناء.",
+   "problem_en": "You want to test a solution with five customers in a week instead of months of building.",
+   "use_ar": "استعمل يوم الاختبار مع منشآت حقيقية، ودوّن ما تسمعه في سجل الأدلة من قالب اكتشاف العملاء.",
+   "use_en": "Use the test day with real businesses, and log what you hear in the evidence log of the customer discovery template.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder",
+    "developer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "varies",
+   "cost_ar": "لا تقول الصفحة إن المواد مجانية؛ الكتاب مدفوع.",
+   "cost_en": "The page does not say the materials are free; the book is paid.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Process and materials confirmed; cost of the materials not stated."
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/03-customer-discovery.md",
+    "03-courses/03-launch/lessons/3-1-from-prototype-to-mvp.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-030",
+   "category": "funding",
+   "subcategory": "loan",
+   "name_ar": "تمويل رواد الأعمال",
+   "name_en": "Entrepreneurs Financing",
+   "provider_ar": "بنك التنمية الاجتماعية",
+   "provider_en": "Social Development Bank",
+   "url": "https://www.sdb.gov.sa/ar/enterprise-financing/entrepreneur-financing",
+   "desc_ar": "قرض من 50 ألفاً إلى 500 ألف ريال، لمدة تصل إلى تسع سنوات بأقساط شهرية وفترة سماح تصل إلى 12 شهراً. يُصرف على دفعتين (70% ثم 30%).",
+   "desc_en": "A loan of SAR 50,000 to 500,000 over up to nine years, monthly instalments, a grace period of up to 12 months, disbursed in two tranches (70% then 30%).",
+   "problem_ar": "تحتاج رأس مال لبدء مشروع جديد أو لمشروع بدأ التشغيل حديثاً.",
+   "problem_en": "You need capital to start, or for a business that has just started operating.",
+   "use_ar": "احسب أثر الرسوم على التكلفة الكلية قبل التقديم، وجهّز ما تطلبه صفحة «الشروط» و«المتطلبات».",
+   "use_en": "Work out what the fees add to the total cost before applying, and prepare what the 'conditions' and 'requirements' tabs ask for.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "الفئة المستهدفة: الأعمال ورواد الأعمال والمواطنون والشباب. ثلاث حالات: جديد (فكرة أو سجل حتى ستة أشهر)، وتحت التأسيس، وبدء التشغيل (سجل من 6 إلى 12 شهراً). بقية الشروط في الصفحة.",
+   "eligibility_en": "Target: businesses, entrepreneurs, citizens and young people. Three cases: new (an idea or a registration up to six months old), under establishment, and started (registration 6 to 12 months old). Other conditions are on the page.",
+   "cost": "loan",
+   "cost_ar": "رسوم إدارية 9% ورسوم خدمة سنوية 2% كما في صفحة المنتج.",
+   "cost_en": "An administrative fee of 9% and an annual service fee of 2%, as stated on the product page.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Product page read; service level agreement stated as 90 working days."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "Entrepreneurs Financing"
+  },
+  {
+   "id": "SFH-031",
+   "category": "funding",
+   "subcategory": "guarantee",
+   "name_ar": "كفالة: ضمان التمويل عبر بنك المنشآت",
+   "name_en": "Kafalah financing guarantee (SME Bank)",
+   "provider_ar": "بنك المنشآت الصغيرة والمتوسطة",
+   "provider_en": "SME Bank",
+   "url": "https://www.smebank.gov.sa/ar",
+   "desc_ar": "ضمان يُقدَّم لجهة التمويل وليس قرضاً، يُطلب عبر جهة تمويل شريكة (بنك، أو شركة تمويل، أو منصة تمويل جماعي بالدَّين)؛ وللبنك برامج إقراض غير مباشر.",
+   "desc_en": "A guarantee given to the lender, not a loan, requested through a partner lender (a bank, finance company or debt crowdfunding platform); the bank also runs indirect lending programmes.",
+   "problem_ar": "لديك إيراد لكن جهة التمويل تطلب ضماناً لا تملكه.",
+   "problem_en": "You have revenue but the lender asks for collateral you do not have.",
+   "use_ar": "اسأل جهة تمويلك عن الضمان قبل أن تتقدم بطلب القرض، واحمل تصنيف حجم منشأتك.",
+   "use_en": "Ask your lender about the guarantee before applying for the loan, and bring your size classification.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "منشأة لها إيراد أو مسار سداد واضح، وفق تصنيف الإيراد في الصفحة.",
+   "eligibility_en": "A business with revenue or a clear repayment path, by the revenue classification on the page.",
+   "cost": "varies",
+   "cost_ar": "تتحدد مع جهة التمويل؛ لا تذكر الصفحة نسب الضمان.",
+   "cost_en": "Set with the lender; the page states no guarantee rates.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Bank home page read today; guarantee details as recorded in the funding directory (18 Nov 2026)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "Kafalah financing guarantee / SME Bank"
+  },
+  {
+   "id": "SFH-032",
+   "category": "funding",
+   "subcategory": "grant",
+   "name_ar": "MVPLAB: منحة واحتضان",
+   "name_en": "MVPLAB grant and incubation",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/mvplab",
+   "desc_ar": "لرواد أعمال أتمّوا مرحلة المنتج الأولي أو لديهم دراسة جدوى: منحة تصل إلى 150 ألف ريال، ومساحة عمل وإرشاد وتدريب وورش ويوم عروض.",
+   "desc_en": "For founders who have completed an MVP or hold a feasibility study: a grant of up to SAR 150,000, plus workspace, mentorship, training, workshops and a demo day.",
+   "problem_ar": "لديك منتج أولي يعمل وتحتاج تمويلاً غير مسترد للخطوة التالية.",
+   "problem_en": "You have a working MVP and need non-repayable funding for the next step.",
+   "use_ar": "جهّز ورقة تصميم الوكيل ونتائج تقييمه قبل التقديم؛ فالبرنامج يبدأ بعد المنتج الأولي لا قبله.",
+   "use_en": "Prepare your agent design sheet and evaluation results before applying; the programme starts after the MVP, not before it.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "أتمّ مرحلة المنتج الأولي أو لديه دراسة جدوى.",
+   "eligibility_en": "Completed the MVP stage or holds a feasibility study.",
+   "cost": "grant",
+   "cost_ar": "منحة تصل إلى 150 ألف ريال.",
+   "cost_en": "A grant of up to SAR 150,000.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/07-ai-mvp-blueprint.md",
+    "03-courses/02-build/labs/lab-2-1-design-sheet.md",
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "MVPLAB"
+  },
+  {
+   "id": "SFH-033",
+   "category": "funding",
+   "subcategory": "fee refund",
+   "name_ar": "استرداد (النسخة الثانية)",
+   "name_en": "Estrdad (second edition)",
+   "provider_ar": "منشآت",
+   "provider_en": "Monsha'at",
+   "url": "https://monshaat.gov.sa/en/node/360739",
+   "desc_ar": "استرداد رسوم حكومية دفعتها المنشأة في سنواتها الأولى (السجل التجاري، والغرفة، والرخص البلدية، وعلامة تجارية واحدة، وجزء من المقابل المالي للعمالة الوافدة)، لا تمويل مسبق.",
+   "desc_en": "A refund of government fees a new business has paid (commercial registration, chamber, municipal licences, one trademark, part of the expatriate levy); not upfront funding.",
+   "problem_ar": "دفعت رسوم التأسيس والتشغيل الأولى وتريد استرداد ما يجوز استرداده.",
+   "problem_en": "You paid establishment and early operating fees and want back what can be refunded.",
+   "use_ar": "احفظ إيصالات كل رسم حكومي منذ اليوم الأول؛ فالاسترداد بالإيصال. وتحقق من موعد التسجيل في صفحة المبادرة.",
+   "use_en": "Keep every government fee receipt from day one; refunds go by receipt. Check the registration deadline on the initiative page.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "بحسب سجل التمويل (18 نوفمبر 2026): منشأة لم يمضِ على نشاطها أكثر من ثلاث سنوات ولم يبدأ قبل 1 يناير 2024، بسجل ساري وشهادة حجم المنشأة. التسجيل حتى نهاية 2026 كما ورد.",
+   "eligibility_en": "As recorded on 18 Nov 2026: a business no more than three years into operation that did not start before 1 January 2024, with a valid registration and a size certificate. Registration until the end of 2026, as stated.",
+   "cost": "refund",
+   "cost_ar": "يسترد رسوماً دُفعت؛ لا يكلّف.",
+   "cost_en": "Refunds fees already paid; costs nothing.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-18",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened today. The stated registration window ends with 2026: recheck before relying on it."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Estrdad (second edition)"
+  },
+  {
+   "id": "SFH-034",
+   "category": "funding",
+   "subcategory": "catalogue",
+   "name_ar": "دليل برامج وخدمات الدعم لدى منشآت",
+   "name_en": "Monsha'at support programmes and services guide",
+   "provider_ar": "منشآت",
+   "provider_en": "Monsha'at",
+   "url": "https://monshaat.gov.sa/en/catalyst-listing?page=0",
+   "desc_ar": "فهرس منشآت لبرامج الدعم وخدماته، مرتّب بحسب مرحلة المشروع والفئة، ومنها خدمات الأعمال الداعمة.",
+   "desc_en": "Monsha'at's index of support programmes and services, browsable by project phase and category, including business support services.",
+   "problem_ar": "تريد أن ترى برامج الدعم الحكومية للمنشآت الصغيرة في مكان واحد.",
+   "problem_en": "You want to see government SME support programmes in one place.",
+   "use_ar": "صفِّ الفهرس بمرحلتك، ثم اقرأ صفحة كل برنامج لأن الشروط والجهة المقدِّمة تختلف من بند لآخر.",
+   "use_en": "Filter by your phase, then read each programme's own page, since conditions and the delivering body differ.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Page title confirmed today; listing verified in the funding directory on 18 Nov 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "Monsha'at support programmes catalogue"
+  },
+  {
+   "id": "SFH-035",
+   "category": "funding",
+   "subcategory": "industrial finance",
+   "name_ar": "صندوق التنمية الصناعية السعودي",
+   "name_en": "Saudi Industrial Development Fund (SIDF)",
+   "provider_ar": "صندوق التنمية الصناعية السعودي",
+   "provider_en": "SIDF",
+   "url": "https://www.sidf.gov.sa/en",
+   "desc_ar": "تمويل قصير ومتوسط وطويل الأجل لمشاريع الصناعة والتعدين والطاقة المتجددة واللوجستيات: رأس مال عامل، وسلاسل إمداد، ومشاريع، واستحواذ؛ مع خدمات استشارية للمنشآت الصغيرة والمتوسطة.",
+   "desc_en": "Short-, medium- and long-term finance for industrial, mining, renewable energy and logistics projects: working capital, supply chain, project and acquisition finance, with advisory services for SMEs.",
+   "problem_ar": "مشروعك صناعي أو لوجستي، أو وكيلك يخدم مصانع وتحتاج تمويلاً بحجمها.",
+   "problem_en": "Your venture is industrial or logistics, or your agent serves factories and needs finance at that scale.",
+   "use_ar": "إن كنت تبيع لمصنع، فاعرف تمويل الصندوق لعميلك؛ فقد يمكّنه من شراء حلك.",
+   "use_en": "If you sell to factories, know what the fund finances for your customer; it may let them buy your solution.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "industry",
+    "mining",
+    "energy",
+    "logistics"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "loan",
+   "cost_ar": "لا تذكر الصفحة الرسوم ولا نسب التكلفة.",
+   "cost_en": "The page states no fees or rates.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Says 72% of its loans go to SMEs."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-036",
+   "category": "funding",
+   "subcategory": "export finance",
+   "name_ar": "بنك التصدير والاستيراد السعودي",
+   "name_en": "Saudi EXIM Bank",
+   "provider_ar": "بنك التصدير والاستيراد السعودي",
+   "provider_en": "Saudi EXIM Bank",
+   "url": "https://saudiexim.gov.sa/ar/Pages/default.aspx",
+   "desc_ar": "منتجات تمويل وتأمين للصادرات غير النفطية، لفئات منها المصدّر المحلي والمنشآت الصغيرة والمتوسطة، مع خدمات غير مالية عبر «مركز الأعمال».",
+   "desc_en": "Finance and insurance for non-oil exports, for segments including local exporters and SMEs, with non-financial services through its business centre.",
+   "problem_ar": "تبيع أو ستبيع خارج المملكة وتحتاج تمويلاً للتصدير أو تأميناً على مستحقاتك.",
+   "problem_en": "You sell, or will sell, outside the Kingdom and need export finance or insurance on receivables.",
+   "use_ar": "ابدأ بقسم المنشآت الصغيرة والمتوسطة، واقرأه مع أدلة هيئة الصادرات للسوق المستهدف.",
+   "use_en": "Start with the SME section and read it with the Export Authority's guides for your target market.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-037",
+   "category": "funding",
+   "subcategory": "innovation grants",
+   "name_ar": "هيئة البحث والتطوير والابتكار: منح الابتكار",
+   "name_en": "RDIA Saudi Innovation Grants",
+   "provider_ar": "هيئة تنمية البحث والتطوير والابتكار",
+   "provider_en": "Research, Development and Innovation Authority (RDIA)",
+   "url": "https://rdia.gov.sa/en",
+   "desc_ar": "برنامج منح الابتكار السعودي ومنح الباحثين، وبرامج بنية تحتية منها مناطق الابتكار والمركز الوطني لأشباه الموصلات.",
+   "desc_en": "The Saudi Innovation Grants Program and researcher grants, plus infrastructure programmes including innovation districts and the National Semiconductor Hub.",
+   "problem_ar": "عملك بحث وتطوير حقيقي يحتاج منحة لا يغطيها التمويل التجاري.",
+   "problem_en": "Your work is genuine R&D that commercial finance will not cover.",
+   "use_ar": "تحقق من وجود دعوة مفتوحة قبل أن تكتب طلباً؛ الصفحة لا تذكر دعوة مفتوحة اليوم.",
+   "use_en": "Check that a call is open before writing an application; none is stated open on the page today.",
+   "stages": [
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "منح؛ لا تذكر الصفحة مبالغ.",
+   "cost_en": "Grants; no amounts stated.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "No call stated open; news items mention concluded programmes."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-038",
+   "category": "funding",
+   "subcategory": "fund of funds",
+   "name_ar": "جدا: صندوق الصناديق",
+   "name_en": "JADA Fund of Funds",
+   "provider_ar": "شركة جدا لصندوق الصناديق (مملوكة لصندوق الاستثمارات العامة)",
+   "provider_en": "JADA Fund of Funds (PIF-owned)",
+   "url": "https://jada.com.sa/en/",
+   "desc_ar": "يستثمر في صناديق رأس المال الجريء والملكية الخاصة والدين الخاص، لا في الشركات مباشرة. ويعرض صفحة بصناديق محفظته (47 صندوقاً بحسب صفحته).",
+   "desc_en": "Invests in venture capital, private equity and private debt funds, not in companies directly. Lists its portfolio funds (47 by its own page).",
+   "problem_ar": "تبحث عن صناديق نشطة تستثمر في السوق السعودي.",
+   "problem_en": "You are looking for active funds investing in the Saudi market.",
+   "use_ar": "استعمل صفحة المحفظة قائمةً بالصناديق، ثم ابحث عن مرحلة كل صندوق وقطاعه قبل أن تراسله.",
+   "use_en": "Use the portfolio page as a list of funds, then check each fund's stage and sector before contacting it.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "investor"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "semi-government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
+    "04-entrepreneur-toolkit/08-pitch-deck-outline.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-039",
+   "category": "funding",
+   "subcategory": "regulatory sandbox",
+   "name_ar": "مختبر التقنية المالية لدى هيئة السوق المالية",
+   "name_en": "CMA FinTech Lab",
+   "provider_ar": "هيئة السوق المالية",
+   "provider_en": "Capital Market Authority (CMA)",
+   "url": "https://cma.gov.sa/en/Market/fintech/Pages/default.aspx",
+   "desc_ar": "بيئة تجريبية تنظيمية منذ 2018 تختبر فيها منتجات التقنية المالية في سوق المال نماذجها ضمن معايير ومدد ومتطلبات محددة، تحت إشراف الهيئة.",
+   "desc_en": "A regulatory test environment, running since 2018, where capital-market fintech products test their models within set standards, timelines and requirements under CMA supervision.",
+   "problem_ar": "وكيلك يمس الاستثمار أو الأوراق المالية، ولا تعرف هل يحتاج ترخيصاً.",
+   "problem_en": "Your agent touches investment or securities and you do not know whether it needs a licence.",
+   "use_ar": "أجب أولاً عن «هل نشاطي منظَّم؟» في إطار المعرفة، ثم اقرأ متطلبات المختبر.",
+   "use_en": "First answer 'am I regulated?' in the knowledge framework, then read the lab's requirements.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder",
+    "developer"
+   ],
+   "sectors": [
+    "finance"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-040",
+   "category": "support",
+   "subcategory": "zero-equity accelerator",
+   "name_ar": "مسرّعة مسك",
+   "name_en": "Misk Accelerator",
+   "provider_ar": "مؤسسة مسك",
+   "provider_en": "Misk Foundation",
+   "url": "https://misk.org.sa/en/programs/misk-accelerator/",
+   "desc_ar": "برنامج مدته ثلاثة أشهر لشركات التقنية في مرحلة التمويل الأولي، بلا حصة.",
+   "desc_en": "A three-month programme for seed-stage tech startups; zero equity.",
+   "problem_ar": "لديك شركة تقنية في بدايتها وتحتاج تسريعاً لا يأخذ حصة.",
+   "problem_en": "You have an early tech startup and want acceleration without giving up equity.",
+   "use_ar": "تابع صفحة البرنامج لموعد الدفعة التالية؛ الصفحة لا تذكر شروطاً ولا تقول إن التقديم مفتوح.",
+   "use_en": "Watch the programme page for the next cohort; it states no conditions and does not say applications are open.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "بلا حصة.",
+   "cost_en": "Zero equity.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "nonprofit",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "04-entrepreneur-toolkit/08-pitch-deck-outline.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Misk Accelerator"
+  },
+  {
+   "id": "SFH-041",
+   "category": "support",
+   "subcategory": "accelerator with funding",
+   "name_ar": "مسرّعة «تقدّم» من كاوست",
+   "name_en": "KAUST TAQADAM accelerator",
+   "provider_ar": "جامعة الملك عبدالله للعلوم والتقنية (كاوست)",
+   "provider_en": "KAUST",
+   "url": "https://taqadam.kaust.edu.sa/",
+   "desc_ar": "برنامج مدته ستة أشهر بإرشاد وورش وتمويل ومجتمع. تذكر الصفحة 40 ألف دولار للفرق المقبولة، وتمويلاً يصل إلى 140 ألف دولار.",
+   "desc_en": "A six-month programme with mentorship, workshops, funding and community. The page states USD 40,000 for accepted teams and funding of up to USD 140,000.",
+   "problem_ar": "لديك فريق وتقدم ملموس، وتحتاج تمويلاً أولياً مع إرشاد.",
+   "problem_en": "You have a team and real progress and need early funding with mentorship.",
+   "use_ar": "سجّل اهتمامك من الصفحة، واجمع دليل التقدم الذي تطلبه قبل الدفعة.",
+   "use_en": "Register interest on the page and gather the evidence of progress it asks for before the cohort.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "مؤسسان على الأقل، ودليل على تقدم المشروع، والتفرغ للبرنامج، وعدم الالتحاق بمسرّعة أخرى. وللشركات الدولية خطة للتوسع إلى المملكة خلال عام.",
+   "eligibility_en": "At least two founders, evidence of progress, full commitment and no other accelerator. International startups need a plan to expand to Saudi Arabia within a year.",
+   "cost": "grant",
+   "cost_ar": "تمويل للفرق المقبولة كما في الصفحة.",
+   "cost_en": "Funding for accepted teams, as stated.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "university",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Only registering interest is offered; applications are not stated open."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "TAQADAM accelerator"
+  },
+  {
+   "id": "SFH-042",
+   "category": "support",
+   "subcategory": "corporate venturing",
+   "name_ar": "واعد من أرامكو",
+   "name_en": "Wa'ed Ventures (Aramco)",
+   "provider_ar": "أرامكو السعودية",
+   "provider_en": "Saudi Aramco",
+   "url": "https://waed.net/",
+   "desc_ar": "ذراع أرامكو لريادة الأعمال: قروض بلا ضمان، واستثمار جريء بحصص أقلية، وتمويل أولي غير مسترد للشركات المحتضنة في حاضنة StartUp Lab.",
+   "desc_en": "Aramco's entrepreneurship arm: collateral-free loans, minority-equity venture capital, and non-repayable seed funding for startups incubated in its StartUp Lab.",
+   "problem_ar": "تحتاج تمويلاً بالدين أو بالحصة مع احتضان.",
+   "problem_en": "You need debt or equity funding with incubation.",
+   "use_ar": "حدّد أي المسارات يناسبك (قرض، أو حصة، أو احتضان) قبل أن تتواصل.",
+   "use_en": "Decide which track suits you (loan, equity or incubation) before getting in touch.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "varies",
+   "cost_ar": "قرض أو حصة أو منحة أولية بحسب المسار.",
+   "cost_en": "A loan, equity or a seed grant, depending on the track.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "Wa'ed"
+  },
+  {
+   "id": "SFH-043",
+   "category": "support",
+   "subcategory": "accelerator and angels",
+   "name_ar": "فلك",
+   "name_en": "Falak Investment Hub",
+   "provider_ar": "فلك",
+   "provider_en": "Falak",
+   "url": "https://falak.sa/",
+   "desc_ar": "برنامج تسريع رئيس، وشبكة Falak Angels يعرض عليها المؤسسون مشاريعهم، ومساحات مكتبية ومساحات عمل مشتركة.",
+   "desc_en": "A flagship acceleration programme, the Falak Angels network for pitching to angel investors, and office and coworking space.",
+   "problem_ar": "تبحث عن مستثمرين ملائكيين أو مسرّعة في الرياض.",
+   "problem_en": "You are looking for angel investors or an accelerator in Riyadh.",
+   "use_ar": "جهّز عرضك بقالب العرض الاستثماري قبل أن تتقدم للعرض على الشبكة.",
+   "use_en": "Prepare your pitch with the pitch deck template before applying to the network.",
+   "stages": [
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Eligibility is not stated; links to application pages."
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/08-pitch-deck-outline.md",
+    "02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Falak Investment Hub"
+  },
+  {
+   "id": "SFH-044",
+   "category": "support",
+   "subcategory": "digital entrepreneurship centre",
+   "name_ar": "مركز ريادة الأعمال الرقمية «كود»",
+   "name_en": "CODE digital entrepreneurship centre",
+   "provider_ar": "وزارة الاتصالات وتقنية المعلومات",
+   "provider_en": "Ministry of Communications and IT",
+   "url": "https://mcit.gov.sa/code",
+   "desc_ar": "مساحات عمل وخدمات أعمال وبرامج احتضان وتسريع، منها Code AI Catalyst لرواد الأعمال في الذكاء الاصطناعي (دعم تقني وورش وإرشاد وتشبيك).",
+   "desc_en": "Workspace, business services and incubation and acceleration, including Code AI Catalyst for AI founders (technical support, workshops, mentoring, networking).",
+   "problem_ar": "تبني في الذكاء الاصطناعي وتحتاج مجتمعاً وإرشاداً تقنياً.",
+   "problem_en": "You are building in AI and need a community and technical mentoring.",
+   "use_ar": "اقرأ صفحة البرنامج الذي يناسبك، وجهّز وصف مشروعك وما بنيته حتى الآن.",
+   "use_en": "Read the programme page that fits you and prepare a description of your venture and what you have built.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder",
+    "developer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Page live; programme details as recorded in the funding directory (18 and 20 Nov 2026)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "guides/03-build-your-first-agent.md",
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "CODE digital entrepreneurship centre"
+  },
+  {
+   "id": "SFH-050",
+   "category": "operations",
+   "subcategory": "tax and zakat",
+   "name_ar": "هيئة الزكاة والضريبة والجمارك",
+   "name_en": "Zakat, Tax and Customs Authority (ZATCA)",
+   "provider_ar": "هيئة الزكاة والضريبة والجمارك",
+   "provider_en": "ZATCA",
+   "url": "https://zatca.gov.sa/en/",
+   "desc_ar": "الخدمات الإلكترونية للزكاة وضريبة القيمة المضافة والضرائب والجمارك والإقرارات، مع تطبيقات للجوال ومساعد بحث.",
+   "desc_en": "E-services for zakat, VAT, tax, customs and returns, with mobile apps and a search assistant.",
+   "problem_ar": "تحتاج إلى التسجيل الضريبي أو تقديم إقرار أو معرفة التزاماتك.",
+   "problem_en": "You need to register for tax, file a return or understand your obligations.",
+   "use_ar": "اقرأ أساسيات الضريبة والزكاة في إطار المعرفة أولاً، ثم ابحث في الهيئة عن الخدمة بعينها؛ واعرض أي حالة غير واضحة على مستشار مرخّص.",
+   "use_en": "Read the tax and zakat basics in the knowledge framework first, then find the specific service; take any unclear case to a licensed adviser.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme",
+    "freelancer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Home page read; registration and e-invoicing pages not opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md",
+    "02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md",
+    "02-saudi-market-knowledge-framework/founder-agents/07-financial-advisor.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-051",
+   "category": "operations",
+   "subcategory": "labour services",
+   "name_ar": "منصة قوى",
+   "name_en": "Qiwa",
+   "provider_ar": "منصة قوى (وزارة الموارد البشرية)",
+   "provider_en": "Qiwa (Ministry of Human Resources)",
+   "url": "https://www.qiwa.sa/en",
+   "desc_ar": "المنصة الموحدة لسوق العمل: أكثر من 180 خدمة لأصحاب المنشآت والأفراد، ومركز معرفة يشرح الخدمات.",
+   "desc_en": "The unified labour market platform: more than 180 services for business owners and individuals, with a knowledge hub that explains them.",
+   "problem_ar": "ستوظف أول موظف أو تدير عقود العمل ونسب التوطين.",
+   "problem_en": "You are about to hire, or manage contracts and Saudization ratios.",
+   "use_ar": "اقرأ «التوظيف الأول» في إطار المعرفة، ثم مركز المعرفة في قوى للخدمة التي تحتاجها.",
+   "use_en": "Read 'the first hire' in the knowledge framework, then Qiwa's knowledge hub for the service you need.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en",
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-052",
+   "category": "operations",
+   "subcategory": "social insurance",
+   "name_ar": "التأمينات الاجتماعية",
+   "name_en": "GOSI",
+   "provider_ar": "المؤسسة العامة للتأمينات الاجتماعية",
+   "provider_en": "General Organization for Social Insurance",
+   "url": "https://www.gosi.gov.sa/en",
+   "desc_ar": "خدمات المنشآت وأصحابها: الاستعلام عن المستحقات وحالة التوظيف، وبوابة الأعمال، وتطبيق للجوال.",
+   "desc_en": "Services for establishments and owners: contribution dues, employment status, a business portal and a mobile app.",
+   "problem_ar": "وظّفت أو ستوظف، وتحتاج إلى تسجيل الموظفين وسداد الاشتراكات.",
+   "problem_en": "You have hired or will hire and need to register employees and pay contributions.",
+   "use_ar": "سجّل المنشأة وموظفيها قبل أول راتب، وراجع المستحقات شهرياً.",
+   "use_en": "Register the business and staff before the first payroll, and check dues monthly.",
+   "stages": [
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "English page read; it moved to beta.gosi.gov.sa during the visit."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-053",
+   "category": "operations",
+   "subcategory": "government procurement",
+   "name_ar": "منصة اعتماد",
+   "name_en": "Etimad",
+   "provider_ar": "منصة اعتماد (وزارة المالية)",
+   "provider_en": "Etimad platform",
+   "url": "https://portal.etimad.sa/",
+   "desc_ar": "منصة المشتريات الحكومية: دليل الخدمات، والبوابة الإرشادية، والمساعد الذكي «اعتمد»، والمزادات الحكومية.",
+   "desc_en": "The government procurement platform: a services guide, a guidance portal, the 'Etimad' smart assistant and government auctions.",
+   "problem_ar": "تريد أن تبيع لجهة حكومية وتحتاج إلى المنافسات وطريقة التسجيل مورّداً.",
+   "problem_en": "You want to sell to government and need the tenders and supplier registration.",
+   "use_ar": "اقرأ «البيع للجهات الحكومية» في إطار المعرفة، ثم شغّل مساعد المنافسات على أول كراسة.",
+   "use_en": "Read 'selling to government' in the knowledge framework, then run the tender assistant agent on your first tender document.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "etimad.sa redirects to a login error page; portal.etimad.sa opened. A maintenance notice for 5 Dec 2026 was shown."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md",
+    "02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-054",
+   "category": "operations",
+   "subcategory": "local content",
+   "name_ar": "هيئة المحتوى المحلي والمشتريات الحكومية",
+   "name_en": "Local Content and Government Procurement Authority (LCGPA)",
+   "provider_ar": "هيئة المحتوى المحلي والمشتريات الحكومية",
+   "provider_en": "LCGPA",
+   "url": "https://lcgpa.gov.sa/p/en_US/Home",
+   "desc_ar": "شهادة المحتوى المحلي التي تعزز فرص المنشأة في المنافسات الحكومية، وعلامة «صُنع في السعودية»، ومنصة تعلّم إلكتروني.",
+   "desc_en": "The local content certificate, which improves a business's chances in government tenders; the Saudi Made label; and an e-learning platform.",
+   "problem_ar": "تتقدم لمنافسات حكومية وتُسأل عن المحتوى المحلي.",
+   "problem_en": "You bid for government tenders and are asked about local content.",
+   "use_ar": "تعلّم متطلبات المحتوى المحلي من منصة الهيئة قبل أن تسعّر أول منافسة.",
+   "use_en": "Learn the local content requirements on its platform before pricing your first tender.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "The /en address returned a 404; the root opened the English home page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-055",
+   "category": "operations",
+   "subcategory": "export",
+   "name_ar": "هيئة تنمية الصادرات السعودية",
+   "name_en": "Saudi Exports Development Authority",
+   "provider_ar": "هيئة تنمية الصادرات السعودية",
+   "provider_en": "Saudi Exports Development Authority",
+   "url": "https://www.saudiexports.gov.sa/en/Pages/default.aspx",
+   "desc_ar": "أدلة التصدير والوصول إلى الأسواق، وحقيبة أدوات للتصدير، والمنتجات المحظورة والمقيّدة، والاتفاقيات التجارية، وبرنامج «صُنع في السعودية».",
+   "desc_en": "Export and market access guides, an export toolkit, prohibited and restricted products, trade agreements, and the Saudi Made programme.",
+   "problem_ar": "تفكر في البيع خارج المملكة ولا تعرف متطلبات السوق المستهدف.",
+   "problem_en": "You are considering selling abroad and do not know the target market's requirements.",
+   "use_ar": "ابدأ بدليل السوق المستهدف وقائمة المنتجات المقيّدة قبل أي عرض لعميل خارجي.",
+   "use_en": "Start with the target market guide and the restricted products list before any offer to a foreign customer.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-056",
+   "category": "operations",
+   "subcategory": "freelance",
+   "name_ar": "وثيقة العمل الحر",
+   "name_en": "Freelance document",
+   "provider_ar": "وزارة الموارد البشرية والتنمية الاجتماعية",
+   "provider_en": "Ministry of Human Resources and Social Development",
+   "url": "https://freelance.qiwa.sa/ar/home",
+   "desc_ar": "مبادرة لتنظيم العمل الحر للمواطنين: إصدار وثيقة العمل الحر، وبرامج لمهن محددة، وحساب بنكي مرتبط بالنشاط. عنوان freelance.sa ينقلك إليها.",
+   "desc_en": "An initiative that organizes freelance work for citizens: the freelance document, programmes for specific occupations, and a bank account tied to the activity. The freelance.sa address opens it.",
+   "problem_ar": "تريد أن تبدأ مستقلاً قبل تأسيس شركة.",
+   "problem_en": "You want to start as a freelancer before forming a company.",
+   "use_ar": "قارن الوثيقة بالسجل التجاري في دليل التأسيس، واختر ما يناسب عملاءك الأوائل.",
+   "use_en": "Compare the document with a commercial registration in the establishment walkthrough and choose what suits your first customers.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "freelancer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "للمواطنين والمواطنات، بحسب صفحة المبادرة.",
+   "eligibility_en": "For Saudi citizens, by the initiative's page.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
+    "02-saudi-market-knowledge-framework/09-employment-hr/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-060",
+   "category": "ai",
+   "subcategory": "agent design",
+   "name_ar": "بناء وكلاء فعّالين",
+   "name_en": "Building effective agents",
+   "provider_ar": "Anthropic",
+   "provider_en": "Anthropic",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "desc_ar": "مقالة عملية (19 ديسمبر 2024) تفرّق بين سير العمل المحدد والوكلاء المستقلين، وتعرض أنماطاً قابلة للتركيب وتصميم الأدوات، وتنصح بالبدء البسيط.",
+   "desc_en": "A practical article (19 December 2024) that separates fixed workflows from autonomous agents, sets out composable patterns and tool design, and advises starting simple.",
+   "problem_ar": "لا تعرف هل تحتاج وكيلاً أم سير عمل محدداً يكفي.",
+   "problem_en": "You do not know whether you need an agent or a fixed workflow is enough.",
+   "use_ar": "اقرأها قبل ورقة تصميم الوكيل، ثم أجب في مقيّم الفرص عن سؤال «هل هو وكيل أصلاً؟».",
+   "use_en": "Read it before the agent design sheet, then answer 'is it an agent at all?' in the opportunity scorer.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/02-build/lessons/2-1-agent-anatomy.md",
+    "03-courses/02-build/lessons/2-7-from-one-agent-to-several.md",
+    "tools.html#opportunity"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 2,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-061",
+   "category": "ai",
+   "subcategory": "course",
+   "name_ar": "دورة الوكلاء من Hugging Face",
+   "name_en": "Hugging Face AI Agents Course",
+   "provider_ar": "Hugging Face",
+   "provider_en": "Hugging Face",
+   "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+   "desc_ar": "دورة مجانية في نظرية الوكلاء وتصميمها وتطبيقها بمكتبات منها smolagents وLlamaIndex وLangGraph، بشهادتين مجانيتين.",
+   "desc_en": "A free course on agent theory, design and practice with libraries including smolagents, LlamaIndex and LangGraph, with two free certificates.",
+   "problem_ar": "تريد أن تتعلم بناء الوكلاء بالبرمجة بمنهج متدرج.",
+   "problem_en": "You want a structured path to building agents in code.",
+   "use_ar": "خذها مع مختبرات المقرر 2، وطبّق ما تتعلمه على رسائل عربية من بيانات المتجر المختلق.",
+   "use_en": "Take it alongside the Course 2 labs and apply it to Arabic messages from the invented store dataset.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "developer",
+    "student"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "أساسيات Python ومعرفة أساسية بالنماذج اللغوية، وحساب مجاني في Hugging Face.",
+   "prerequisites_en": "Basic Python and basic LLM knowledge, and a free Hugging Face account.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/02-build/labs/README.md",
+    "05-agentic-ai-lab/datasets/ecommerce-store/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-062",
+   "category": "ai",
+   "subcategory": "integration standard",
+   "name_ar": "بروتوكول سياق النموذج (MCP)",
+   "name_en": "Model Context Protocol (MCP)",
+   "provider_ar": "مشروع MCP مفتوح المصدر",
+   "provider_en": "MCP open-source project",
+   "url": "https://modelcontextprotocol.io/",
+   "desc_ar": "معيار مفتوح المصدر لربط تطبيقات الذكاء الاصطناعي بالأنظمة الخارجية (بيانات، وأدوات، وسير عمل)، مع أدلة لبناء الخوادم والعملاء وأفضل ممارسات الأمن.",
+   "desc_en": "An open-source standard for connecting AI applications to external systems (data, tools, workflows), with guides to building servers and clients and security best practices.",
+   "problem_ar": "وكيلك يحتاج إلى الوصول إلى نظام عميلك بطريقة قياسية.",
+   "problem_en": "Your agent needs standard access to a customer's systems.",
+   "use_ar": "اقرأ قسم الأمن قبل أن تعطي الوكيل أي أداة، وحدّد الصلاحيات في مصفوفة الإشراف.",
+   "use_en": "Read the security section before giving the agent any tool, and set permissions in the oversight matrix.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "nonprofit",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/02-build/lessons/2-3-tools-and-integrations.md",
+    "02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md",
+    "09-methodology-library/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-063",
+   "category": "ai",
+   "subcategory": "cloud credits",
+   "name_ar": "AWS Activate: أرصدة سحابية للشركات الناشئة",
+   "name_en": "AWS Activate credits",
+   "provider_ar": "Amazon Web Services",
+   "provider_en": "Amazon Web Services",
+   "url": "https://aws.amazon.com/startups/credits",
+   "desc_ar": "أرصدة ترويجية بثلاث فئات: Founders للشركات الممولة ذاتياً حتى 5 آلاف دولار، وPortfolio حتى 200 ألف دولار عبر جهة شريكة، وأكثر لشركات الذكاء الاصطناعي بدعوة.",
+   "desc_en": "Promotional credits in three tiers: Founders, for self-funded startups, up to USD 5,000; Portfolio, up to USD 200,000 through a partner; more for AI startups by invitation.",
+   "problem_ar": "تكلفة النماذج والاستضافة تأكل هامشك قبل أول عميل.",
+   "problem_en": "Model and hosting costs eat your margin before the first customer.",
+   "use_ar": "ضع الأرصدة في حاسبة تكلفة المهمة بوصفها خصماً مؤقتاً، لا تكلفة دائمة.",
+   "use_en": "Enter credits in the cost-per-task calculator as a temporary discount, not your lasting cost.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "قبل جولة Series B، وتأسست خلال عشر سنوات، وحساب AWS بخطة مدفوعة، ولم تحصل على الأرصدة من قبل أو تطلب أكثر مما حصلت عليه.",
+   "eligibility_en": "Pre-Series B, founded within ten years, an AWS account on a paid plan, and new to Activate credits or requesting more than before.",
+   "cost": "free",
+   "cost_ar": "أرصدة مجانية بشروط.",
+   "cost_en": "Free credits, with conditions.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "tools.html#cost",
+    "04-entrepreneur-toolkit/06-unit-economics.md",
+    "02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-064",
+   "category": "ai",
+   "subcategory": "cloud credits",
+   "name_ar": "برنامج Google for Startups السحابي",
+   "name_en": "Google for Startups Cloud Program",
+   "provider_ar": "Google",
+   "provider_en": "Google",
+   "url": "https://cloud.google.com/startup",
+   "desc_ar": "أرصدة Google Cloud تصل إلى 350 ألف دولار على سنتين لشركات الذكاء الاصطناعي، و100% حتى 100 ألف دولار في السنة الأولى لغيرها، مع أرصدة Gemini ومزايا أخرى.",
+   "desc_en": "Google Cloud credits of up to USD 350,000 over two years for AI startups, and 100% up to USD 100,000 in year one for others, plus Gemini credits and other perks.",
+   "problem_ar": "تحتاج بنية سحابية ونماذج لمرحلة التجربة دون أن تستنزف تمويلك.",
+   "problem_en": "You need cloud and models for the pilot stage without draining your funding.",
+   "use_ar": "تحقق من شرط التمويل الجريء قبل التقديم، واحسب تكلفتك بعد انتهاء الأرصدة.",
+   "use_en": "Check the venture funding condition before applying, and work out your cost after the credits end.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "تمويل جريء من مرحلة ما قبل البذرة إلى Series A، وتأسيس خلال 3 إلى 5 سنوات، وموقع نشط، وبريد عمل مطابق. تُستثنى الجهات غير الربحية والحكومية.",
+   "eligibility_en": "Pre-seed to Series A venture funding, founded within 3 to 5 years, an active website and a matching business email. Non-profits and government entities are excluded.",
+   "cost": "free",
+   "cost_ar": "أرصدة مجانية بشروط.",
+   "cost_en": "Free credits, with conditions.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "tools.html#cost",
+    "02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-065",
+   "category": "ai",
+   "subcategory": "cloud credits",
+   "name_ar": "Microsoft for Startups",
+   "name_en": "Microsoft for Startups",
+   "provider_ar": "Microsoft",
+   "provider_en": "Microsoft",
+   "url": "https://www.microsoft.com/en-us/startups",
+   "desc_ar": "أرصدة تصل إلى 150 ألف دولار لخدمات Azure المؤهلة، مع الوصول إلى نماذج وأدوات تطوير.",
+   "desc_en": "Credits of up to USD 150,000 for eligible Azure services, with access to models and developer tools.",
+   "problem_ar": "تحتاج بنية سحابية ونماذج لمرحلة التجربة.",
+   "problem_en": "You need cloud and models for the pilot stage.",
+   "use_ar": "اقرأ شروط الأهلية في صفحة التسجيل؛ فالصفحة الرئيسية لا تذكرها.",
+   "use_en": "Read the eligibility terms on the sign-up page; the main page does not state them.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "أرصدة مجانية بشروط.",
+   "cost_en": "Free credits, with conditions.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Credits confirmed; eligibility not stated on the page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "tools.html#cost"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-066",
+   "category": "ai",
+   "subcategory": "Saudi AI authority",
+   "name_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)",
+   "name_en": "Saudi Data and AI Authority (SDAIA)",
+   "provider_ar": "سدايا",
+   "provider_en": "SDAIA",
+   "url": "https://sdaia.gov.sa/en/",
+   "desc_ar": "الجهة الوطنية للبيانات والذكاء الاصطناعي: خدمات إلكترونية وطنية وقطاعات وأبحاث. ومنها تصدر وثائق أخلاقيات الذكاء الاصطناعي ونظام حماية البيانات.",
+   "desc_en": "The national data and AI authority: national e-services, sectors and research. AI ethics documents and the data protection law come from it.",
+   "problem_ar": "تحتاج إلى الوثائق الرسمية للذكاء الاصطناعي في المملكة.",
+   "problem_en": "You need the Kingdom's official AI documents.",
+   "use_ar": "ابدأ من ملخص أخلاقيات الذكاء الاصطناعي وحوكمته في إطار المعرفة، فهو يحيل إلى الوثائق بأسمائها وتواريخها.",
+   "use_en": "Start with the AI ethics and governance summary in the knowledge framework, which cites the documents by name and date.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "developer",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en",
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Home page opened. The AI ethics page itself returned 'Request Rejected' to an automated fetch and was not reopened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.md",
+    "02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.md",
+    "02-saudi-market-knowledge-framework/founder-agents/04-ai-governance-advisor.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-070",
+   "category": "legal",
+   "subcategory": "personal data",
+   "name_ar": "منصة حوكمة البيانات الوطنية",
+   "name_en": "National Data Governance Platform",
+   "provider_ar": "سدايا",
+   "provider_en": "SDAIA",
+   "url": "https://dgp.sdaia.gov.sa",
+   "desc_ar": "تسجيل الجهات الخاضعة لنظام حماية البيانات الشخصية، والاستعلام عن السجل، وأداة تقييم ذاتي، والإبلاغ عن التسرب، وتقييمات الأثر، ومركز معرفة.",
+   "desc_en": "Registration for entities under the Personal Data Protection Law, a register lookup, a self-assessment tool, breach notification, impact assessments and a knowledge centre.",
+   "problem_ar": "وكيلك يعالج بيانات شخصية لعملاء، ولا تعرف التزاماتك.",
+   "problem_en": "Your agent processes customers' personal data and you do not know your obligations.",
+   "use_ar": "اعمل التقييم الذاتي في الحقيبة أولاً، ثم أداة المنصة، واعرض ما بقي غامضاً على محامٍ.",
+   "use_en": "Do the self-assessment in the toolkit first, then the platform's tool, and take what remains unclear to a lawyer.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "developer",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md",
+    "02-saudi-market-knowledge-framework/compliance-toolkit/pdpl-self-assessment.md",
+    "02-saudi-market-knowledge-framework/founder-agents/03-pdpl-compliance-assistant.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-071",
+   "category": "legal",
+   "subcategory": "cybersecurity",
+   "name_ar": "الهيئة الوطنية للأمن السيبراني: الضوابط والأدلة",
+   "name_en": "National Cybersecurity Authority: controls and guidelines",
+   "provider_ar": "الهيئة الوطنية للأمن السيبراني",
+   "provider_en": "NCA",
+   "url": "https://nca.gov.sa/en/",
+   "desc_ar": "الضوابط الأساسية للأمن السيبراني وضوابط السحابة والبيانات، وحقائب أدوات، وإرشادات للتجارة الإلكترونية، وأدلة تطبيق.",
+   "desc_en": "The Essential Cybersecurity Controls, cloud and data controls, toolkits, e-commerce guidelines and implementation guides.",
+   "problem_ar": "عميل كبير أو جهة حكومية تسألك عن ضوابطك الأمنية.",
+   "problem_en": "A large customer or government body asks about your security controls.",
+   "use_ar": "طابق ما يفعله وكيلك مع تقييم أمن الوكيل في الحقيبة، ثم اقرأ الضابط الذي يحيل إليه عميلك.",
+   "use_en": "Map your agent against the agent security assessment in the toolkit, then read the control your customer cites.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "developer",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "No SME-specific guidance is listed on the page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.md",
+    "02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-072",
+   "category": "legal",
+   "subcategory": "intellectual property",
+   "name_ar": "الهيئة السعودية للملكية الفكرية",
+   "name_en": "Saudi Authority for Intellectual Property (SAIP)",
+   "provider_ar": "الهيئة السعودية للملكية الفكرية",
+   "provider_en": "SAIP",
+   "url": "https://www.saip.gov.sa/en/",
+   "desc_ar": "براءات الاختراع والعلامات التجارية وحق المؤلف والتصاميم، مع أكاديمية للملكية الفكرية ودليل بوكلاء الملكية الفكرية المرخّصين.",
+   "desc_en": "Patents, trademarks, copyright and designs, with an IP academy and a directory of licensed IP agents.",
+   "problem_ar": "تريد حماية اسم منتجك أو شعاره قبل الإطلاق.",
+   "problem_en": "You want to protect your product's name or logo before launch.",
+   "use_ar": "ابحث عن العلامة قبل حجز الاسم التجاري، واستعن بوكيل مرخّص من دليل الهيئة إن احتجت.",
+   "use_en": "Search the trademark before reserving the trade name, and use a licensed agent from the authority's directory if needed.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-073",
+   "category": "legal",
+   "subcategory": "dispute resolution",
+   "name_ar": "المركز السعودي للتحكيم التجاري",
+   "name_en": "Saudi Center for Commercial Arbitration (SCCA)",
+   "provider_ar": "المركز السعودي للتحكيم التجاري",
+   "provider_en": "SCCA",
+   "url": "https://www.sadr.org/?lang=en",
+   "desc_ar": "قواعد التحكيم، وشروط نموذجية تضعها في عقودك، وحاسبة لرسوم التحكيم، وتسجيل القضايا، وأكاديمية.",
+   "desc_en": "Arbitration rules, model clauses for your contracts, an arbitration fee calculator, case registration and an academy.",
+   "problem_ar": "توقّع أول عقد تجربة مدفوعة ولا تعرف كيف تُحسم الخلافات.",
+   "problem_en": "You are signing a first paid pilot and do not know how disputes would be settled.",
+   "use_ar": "اعرض الشرط النموذجي على محاميك وأنت تجهّز ورقة شروط التجربة المدفوعة.",
+   "use_en": "Show the model clause to your lawyer while preparing the paid pilot terms sheet.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "للتحكيم رسوم تحسبها حاسبة المركز.",
+   "cost_en": "Arbitration carries fees, worked out by the centre's calculator.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "nonprofit",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md",
+    "04-entrepreneur-toolkit/09-pilot-and-loi-outline.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-074",
+   "category": "legal",
+   "subcategory": "judicial services",
+   "name_ar": "منصة ناجز",
+   "name_en": "Najiz",
+   "provider_ar": "وزارة العدل",
+   "provider_en": "Ministry of Justice",
+   "url": "https://najiz.sa/",
+   "desc_ar": "المنصة الموحدة للخدمات العدلية الإلكترونية، بحساب أعمال لملاك المنشآت: الوكالات والإقرارات، والتنفيذ، والتبليغ، ودليل المرخصين، وخدمات التحقق.",
+   "desc_en": "The unified judicial e-services platform, with a business account for owners: powers of attorney and acknowledgements, enforcement, notification, a directory of licensees and verification.",
+   "problem_ar": "تحتاج وكالة لشريك أو تحقق من وثيقة أو محامٍ مرخّص.",
+   "problem_en": "You need a power of attorney for a partner, to verify a document, or a licensed lawyer.",
+   "use_ar": "فعّل حساب الأعمال للمنشأة، واستعمل دليل المرخصين عند اختيار محامٍ.",
+   "use_en": "Activate the business account, and use the licensee directory when choosing a lawyer.",
+   "stages": [
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "fees",
+   "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
+   "cost_en": "Some services carry fees, shown by the provider at request.",
+   "language": [
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/README.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-075",
+   "category": "legal",
+   "subcategory": "AI security",
+   "name_ar": "قائمة OWASP لأخطر عشرة مخاطر في تطبيقات النماذج اللغوية",
+   "name_en": "OWASP Top 10 for LLM Applications",
+   "provider_ar": "مؤسسة OWASP",
+   "provider_en": "OWASP Foundation",
+   "url": "https://genai.owasp.org/llm-top-10/",
+   "desc_ar": "قائمة بأبرز المخاطر الأمنية في تطبيقات النماذج اللغوية والذكاء الاصطناعي التوليدي وطرق الحد منها؛ أحدث إصدار في الصفحة 2025. المحتوى برخصة CC BY-SA 4.0.",
+   "desc_en": "The main security risks of LLM and generative AI applications and their mitigations; the latest edition shown is 2025. Content is CC BY-SA 4.0.",
+   "problem_ar": "تريد أن تعرف كيف يُهاجَم وكيلك قبل أن يصل إلى عميل.",
+   "problem_en": "You want to know how your agent could be attacked before it reaches a customer.",
+   "use_ar": "حوّل كل خطر إلى حالة اختبار في تمرين اختبار حدود الوكيل.",
+   "use_en": "Turn each risk into a test case in the red-teaming exercise.",
+   "stages": [
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "developer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "nonprofit",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/exercises/r7-agent-red-teaming.md",
+    "03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-076",
+   "category": "legal",
+   "subcategory": "AI risk",
+   "name_ar": "إطار NIST لإدارة مخاطر الذكاء الاصطناعي",
+   "name_en": "NIST AI Risk Management Framework",
+   "provider_ar": "المعهد الوطني الأمريكي للمعايير والتقنية (NIST)",
+   "provider_en": "US National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "desc_ar": "إطار طوعي لإدارة مخاطر الذكاء الاصطناعي (الإصدار 1.0، 26 يناير 2023، وهو قيد المراجعة)، مع دليل تطبيقي وملف للذكاء الاصطناعي التوليدي (NIST AI 600-1، يوليو 2024).",
+   "desc_en": "A voluntary framework for AI risk (version 1.0, 26 January 2023, under revision), with a playbook and a generative AI profile (NIST AI 600-1, July 2024).",
+   "problem_ar": "مشترٍ كبير يطلب منك منهجية مكتوبة لإدارة مخاطر وكيلك.",
+   "problem_en": "A large buyer asks for a written method for managing your agent's risks.",
+   "use_ar": "استعمله مرجعاً عالمياً إلى جانب الوثائق السعودية، لا بديلاً عنها؛ وابدأ بسجل المخاطر في الحقيبة.",
+   "use_en": "Use it as an international reference beside the Saudi documents, not instead of them; start with the risk register in the toolkit.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "developer",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/compliance-toolkit/ai-risk-register.md",
+    "03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-077",
+   "category": "legal",
+   "subcategory": "IP for SMEs",
+   "name_ar": "الويبو: الملكية الفكرية للمنشآت الصغيرة",
+   "name_en": "WIPO IP for business",
+   "provider_ar": "المنظمة العالمية للملكية الفكرية",
+   "provider_en": "World Intellectual Property Organization",
+   "url": "https://www.wipo.int/sme/en/",
+   "desc_ar": "أدلة الملكية الفكرية للأعمال، وأداة تشخيص تحصي أصولك الفكرية وتُخرج تقريراً، وقائمة لاستراتيجية الملكية الفكرية للمنشآت الصغيرة والمتوسطة.",
+   "desc_en": "IP for business guides, an IP diagnostic tool that lists your IP assets and produces a report, and an IP strategy checklist for SMEs.",
+   "problem_ar": "لا تعرف ما الذي يُعدّ ملكية فكرية في مشروعك (تعليمات، بيانات، شيفرة، اسم).",
+   "problem_en": "You do not know what counts as IP in your venture (prompts, data, code, a name).",
+   "use_ar": "شغّل أداة التشخيص، ثم قارن ما تُخرجه بدليل الملكية الفكرية للمؤسس الوكيلي.",
+   "use_en": "Run the diagnostic tool, then compare its output with the IP guide for agentic founders.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "international",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "Languages and cost not stated on the page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-080",
+   "category": "talent",
+   "subcategory": "employer support",
+   "name_ar": "صندوق تنمية الموارد البشرية «هدف»",
+   "name_en": "Human Resources Development Fund (Hadaf)",
+   "provider_ar": "صندوق تنمية الموارد البشرية",
+   "provider_en": "HRDF",
+   "url": "https://www.hrdf.org.sa/en/",
+   "desc_ar": "برامج للمنشآت منها دعم التوظيف، ومنصة «دروب» للتدريب الإلكتروني، ودليل للمنتجات والخدمات.",
+   "desc_en": "Programmes for employers including employment support, the Doroob e-training platform, and a products and services guide.",
+   "problem_ar": "ستوظف سعوديين وتريد معرفة الدعم المتاح لرواتبهم وتدريبهم.",
+   "problem_en": "You will hire Saudis and want to know the support for their wages and training.",
+   "use_ar": "اقرأ دليل المنتجات والخدمات لمعرفة الشروط، ثم قارنه ببرامج الرواتب لدى البرنامج الوطني لتنمية تقنية المعلومات إن كنت شركة تقنية.",
+   "use_en": "Read the products and services guide for conditions, then compare with NTDP's salary programmes if you are a tech company.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
+   "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "fetch",
+    "note": "No eligibility details on the home page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md",
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-081",
+   "category": "talent",
+   "subcategory": "tech training",
+   "name_ar": "أكاديمية طويق",
+   "name_en": "Tuwaiq Academy",
+   "provider_ar": "أكاديمية طويق",
+   "provider_en": "Tuwaiq Academy",
+   "url": "https://tuwaiq.edu.sa/",
+   "desc_ar": "معسكرات من شهر إلى تسعة أشهر تنتهي بالتوظيف للمتميزين، وبرامج من أسبوع إلى ثلاثة أسابيع، ومسار للقيادات، بالشراكة مع جهات عالمية.",
+   "desc_en": "Bootcamps of one to nine months that end in hiring for top performers, one-to-three-week programmes, and an executive track, with global partners.",
+   "problem_ar": "تحتاج إلى مطوّرين أو تريد أن تطوّر مهاراتك التقنية.",
+   "problem_en": "You need developers, or want to build your own technical skills.",
+   "use_ar": "تابع معسكرات الذكاء الاصطناعي وعلوم البيانات لاستقطاب خريجيها، أو للتعلم بنفسك.",
+   "use_en": "Follow the AI and data bootcamps to recruit their graduates, or to learn yourself.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "student",
+    "developer",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "nonprofit",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": "Arabic home page read; cost not stated."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-082",
+   "category": "talent",
+   "subcategory": "e-training",
+   "name_ar": "منصة دروب",
+   "name_en": "Doroob",
+   "provider_ar": "صندوق تنمية الموارد البشرية",
+   "provider_en": "HRDF",
+   "url": "https://doroob.sa/ar/",
+   "desc_ar": "المنصة الوطنية للتدريب الإلكتروني، بجلسات مباشرة منها جلسة عن عمليات تعلم الآلة (MLOps) في 7 ديسمبر 2026.",
+   "desc_en": "The national e-training platform, with live sessions, among them one on MLOps on 7 December 2026.",
+   "problem_ar": "تريد تدريباً مجانياً أو منخفض التكلفة لك أو لفريقك.",
+   "problem_en": "You want free or low-cost training for yourself or your team.",
+   "use_ar": "ابحث في الدورات بالموضوع، واجعلها جزءاً من خطة تأهيل أول موظف.",
+   "use_en": "Search courses by topic and make them part of your first hire's onboarding plan.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "student",
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "ar"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-03",
+    "method": "browser",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 1
+   }
+  },
+  {
+   "id": "SFH-090",
+   "category": "funding",
+   "subcategory": "salary subsidy",
+   "name_ar": "Tech Crew: دعم رواتب التقنيين",
+   "name_en": "Tech Crew salary support",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/techcrew",
+   "desc_ar": "50% من الراتب الأساسي لموظفين سعوديين تقنيين لمدة 18 شهراً: 3 موظفين لمتناهية الصغر، و5 للصغيرة، و10 للمتوسطة.",
+   "desc_en": "50% of the basic salary of Saudi technical staff for 18 months: 3 staff for a micro company, 5 for small, 10 for medium.",
+   "problem_ar": "تريد توظيف تقنيين سعوديين وتكلفة الرواتب تؤخرك.",
+   "problem_en": "You want to hire Saudi technical staff and salaries hold you back.",
+   "use_ar": "اقرأ شروط المرشح والمنشأة في الصفحة قبل عرض الوظيفة.",
+   "use_en": "Read the candidate and company conditions on the page before advertising the role.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "دعم رواتب.",
+   "cost_en": "Salary support.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-19",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Tech Crew"
+  },
+  {
+   "id": "SFH-091",
+   "category": "funding",
+   "subcategory": "founder stipend",
+   "name_ar": "Boost: مكافأة المؤسسين",
+   "name_en": "Boost founder stipend",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/boost",
+   "desc_ar": "دعم المؤسسين عبر احتضان مع شركاء، وتغطية رواتبهم حتى 25 ألف ريال شهرياً لمدة تصل إلى 12 شهراً، بثلاثة مسارات.",
+   "desc_en": "Supports founders through incubation with partners, covering their salaries up to SAR 25,000 a month for up to 12 months, on three tracks.",
+   "problem_ar": "تريد التفرغ لمشروعك التقني ولا دخل لك.",
+   "problem_en": "You want to work full time on your tech venture and have no income.",
+   "use_ar": "اختر المسار المناسب لمرحلتك، واقرأ شروطه في الصفحة.",
+   "use_en": "Pick the track for your stage and read its conditions on the page.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "مكافأة شهرية للمؤسسين.",
+   "cost_en": "A monthly founder stipend.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-19",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Boost"
+  },
+  {
+   "id": "SFH-092",
+   "category": "funding",
+   "subcategory": "cloud and GPU subsidy",
+   "name_ar": "+Transform: دعم تكاليف السحابة والمعالجات الرسومية",
+   "name_en": "+Transform cloud and GPU subsidy",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/transform",
+   "desc_ar": "تغطية جزء من تكاليف الانتقال إلى السحابة أو استخدام المعالجات الرسومية لسنة: 70% حتى 300 ألف ريال لمتناهية الصغر، و60% حتى 500 ألف للصغيرة، و50% حتى 800 ألف للمتوسطة والكبيرة.",
+   "desc_en": "Covers part of cloud migration or GPU costs for a year: 70% up to SAR 300,000 for micro, 60% up to 500,000 for small, 50% up to 800,000 for medium and large.",
+   "problem_ar": "تكلفة الحوسبة والنماذج عالية في مرحلة التشغيل.",
+   "problem_en": "Compute and model costs are high once you operate.",
+   "use_ar": "احسب تكلفة المهمة المنجزة بالدعم وبدونه قبل أن تبني تسعيرك عليه.",
+   "use_en": "Work out cost per resolved task with and without the subsidy before basing your price on it.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme",
+    "developer"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "دعم جزئي للتكاليف.",
+   "cost_en": "Partial cost subsidy.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-19",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "+Transform"
+  },
+  {
+   "id": "SFH-093",
+   "category": "funding",
+   "subcategory": "loan",
+   "name_ar": "Lendtech: تمويل شركات التقنية",
+   "name_en": "Lendtech financing",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/lendtech",
+   "desc_ar": "تمويل لشركات التقنية عبر بنك التنمية الاجتماعية: حتى 2 مليون ريال لمتناهية الصغر، و5 ملايين للصغيرة، و8.5 مليون للمتوسطة، لمدة تصل إلى خمس سنوات.",
+   "desc_en": "Financing for tech companies through the Social Development Bank: up to SAR 2 million for micro, 5 million for small, 8.5 million for medium, over up to five years.",
+   "problem_ar": "شركتك التقنية تعمل وتحتاج تمويلاً بالدين للنمو.",
+   "problem_en": "Your tech company operates and needs debt financing to grow.",
+   "use_ar": "جهّز اقتصاديات الوحدة وتوقعاً للتدفق النقدي قبل التقديم.",
+   "use_en": "Prepare unit economics and a cash-flow forecast before applying.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "loan",
+   "cost_ar": "قرض.",
+   "cost_en": "A loan.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-19",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Lendtech"
+  },
+  {
+   "id": "SFH-094",
+   "category": "funding",
+   "subcategory": "guarantee",
+   "name_ar": "ضمان القروض لشركات التقنية",
+   "name_en": "NTDP Loan Guarantee",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/loan-guarantee",
+   "desc_ar": "ضمان حتى 90% من قيمة التمويل المطلوب، بسقف 2.5 مليون ريال لمتناهية الصغر، و5 ملايين للصغيرة، و15 مليوناً للمتوسطة.",
+   "desc_en": "A guarantee of up to 90% of the financing requested, capped at SAR 2.5 million for micro, 5 million for small and 15 million for medium tech companies.",
+   "problem_ar": "جهة التمويل تطلب ضماناً لشركتك التقنية.",
+   "problem_en": "A lender asks for collateral for your tech company.",
+   "use_ar": "قارنه بضمان كفالة واسأل جهة تمويلك أيهما تقبل.",
+   "use_en": "Compare it with the Kafalah guarantee and ask your lender which it accepts.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "varies",
+   "cost_ar": "ضمان؛ التكلفة مع جهة التمويل.",
+   "cost_en": "A guarantee; cost set with the lender.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Loan Guarantee"
+  },
+  {
+   "id": "SFH-095",
+   "category": "funding",
+   "subcategory": "R&D grant",
+   "name_ar": "Nextera: منح البحث والتطوير",
+   "name_en": "Nextera R&D grants",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/nextera",
+   "desc_ar": "منح حتى 5 ملايين ريال لشركات تقنية تعمل في البحث والتطوير في التقنيات الناشئة والعميقة، لتحويل البحث إلى منتج.",
+   "desc_en": "Grants of up to SAR 5 million for tech companies doing R&D in emerging and deep technologies, to turn research into a product.",
+   "problem_ar": "لديك بحث تقني تريد تحويله إلى منتج.",
+   "problem_en": "You have technical research to turn into a product.",
+   "use_ar": "وثّق نتائج تقييمك التقني قبل التقديم.",
+   "use_en": "Document your technical evaluation results before applying.",
+   "stages": [
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "researcher"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "منحة.",
+   "cost_en": "A grant.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Nextera"
+  },
+  {
+   "id": "SFH-096",
+   "category": "funding",
+   "subcategory": "qualification grant",
+   "name_ar": "Connect: منحة التأهيل للمشاريع الكبرى",
+   "name_en": "Connect qualification grant",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/connect",
+   "desc_ar": "تأهيل شركات التقنية للمنافسة على مشاريع تقنية كبرى في القطاعين العام والخاص، بمنح حتى 740 ألف ريال لإثبات جدوى التنفيذ.",
+   "desc_en": "Prepares tech companies to compete for large public and private technology projects, with grants of up to SAR 740,000 for a proof of concept.",
+   "problem_ar": "عميل كبير يطلب إثبات جدوى قبل التعاقد.",
+   "problem_en": "A large customer asks for a proof of concept before contracting.",
+   "use_ar": "اربطه بتجربتك المدفوعة: قد يغطي إثبات الجدوى الذي يطلبه العميل.",
+   "use_en": "Tie it to your paid pilot: it may cover the proof of concept the customer asks for.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "منحة.",
+   "cost_en": "A grant.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 3
+   },
+   "funding_directory": "Connect"
+  },
+  {
+   "id": "SFH-097",
+   "category": "funding",
+   "subcategory": "talent retention",
+   "name_ar": "تمكين: استبقاء الكفاءات التقنية",
+   "name_en": "Tamkeen talent retention",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/tamkeen",
+   "desc_ar": "حوافز مالية لاستبقاء الكفاءات التقنية: موظفان لمتناهية الصغر، وثلاثة للصغيرة، وخمسة للمتوسطة، حتى 86 ألف ريال للموظف ولمدة تصل إلى 18 شهراً.",
+   "desc_en": "Financial incentives to retain technical talent: 2 staff for micro, 3 for small, 5 for medium, up to SAR 86,000 per employee for up to 18 months.",
+   "problem_ar": "تخشى خسارة مطوّر رئيس.",
+   "problem_en": "You risk losing a key developer.",
+   "use_ar": "اقرأ الشروط في الصفحة واحسبها في ميزانية الرواتب.",
+   "use_en": "Read the conditions and factor them into your payroll budget.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "حوافز رواتب.",
+   "cost_en": "Salary incentives.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Tamkeen"
+  },
+  {
+   "id": "SFH-098",
+   "category": "funding",
+   "subcategory": "international expansion",
+   "name_ar": "Bridge: دعم التوسع الخارجي",
+   "name_en": "Bridge international expansion support",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/bridge",
+   "desc_ar": "لشركات تقنية عالية النمو تتوسع عالمياً: إعانات حتى 5 ملايين ريال (خبراء، وحضور تجاري، وتسويق، وملكية فكرية، واندماج واستحواذ).",
+   "desc_en": "For fast-growing tech companies expanding abroad: subsidies of up to SAR 5 million (experts, commercial presence, marketing, IP, M&A).",
+   "problem_ar": "نجحت محلياً وتريد سوقاً خارجياً.",
+   "problem_en": "You succeeded at home and want a foreign market.",
+   "use_ar": "اقرأه مع أدلة هيئة الصادرات للسوق المستهدف.",
+   "use_en": "Read it with the Export Authority's guides for the target market.",
+   "stages": [
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "grant",
+   "cost_ar": "إعانات.",
+   "cost_en": "Subsidies.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Bridge"
+  },
+  {
+   "id": "SFH-099",
+   "category": "funding",
+   "subcategory": "growth support",
+   "name_ar": "Saudi Unicorns: دعم النمو",
+   "name_en": "Saudi Unicorns growth support",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/saudi-unicorn",
+   "desc_ar": "لشركات تقنية سريعة النمو: ربط بمستثمري المراحل المتأخرة، وإرشاد، وشراكات، ودعم في المواهب والتوسع الدولي. لا تذكر الصفحة مبلغاً.",
+   "desc_en": "For fast-growing tech companies: introductions to late-stage investors, mentoring, partnerships, and help with talent and international expansion. No amount stated.",
+   "problem_ar": "تجاوزت مرحلة البدايات وتبحث عن جولات كبيرة.",
+   "problem_en": "You are past the early stage and looking for large rounds.",
+   "use_ar": "جهّز ملف الفحص التقني قبل أي حديث مع مستثمر مرحلة متأخرة.",
+   "use_en": "Prepare the technical due diligence pack before talking to a late-stage investor.",
+   "stages": [
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "دعم غير مالي؛ لا مبلغ مذكور.",
+   "cost_en": "Non-financial support; no amount stated.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Saudi Unicorns"
+  },
+  {
+   "id": "SFH-100",
+   "category": "talent",
+   "subcategory": "leadership training",
+   "name_ar": "Lead It: تأهيل القيادات التقنية",
+   "name_en": "Lead It technical leadership training",
+   "provider_ar": "البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "National Technology Development Program (NTDP)",
+   "url": "https://ntdp.mcit.gov.sa/leadit",
+   "desc_ar": "برامج تدريبية تؤهل الكفاءات التقنية متوسطة الخبرة في المنشآت الصغيرة والمتوسطة لمناصب قيادية.",
+   "desc_en": "Training that prepares mid-level technical staff in SMEs for leadership roles.",
+   "problem_ar": "أول موظف تقني لديك يحتاج أن يصير قائداً لفريق.",
+   "problem_en": "Your first technical hire needs to grow into a team lead.",
+   "use_ar": "رشّح موظفاً بعد أن يثبت في دوره، واقرأ الشروط في الصفحة.",
+   "use_en": "Nominate staff once settled in their role, and read the conditions on the page.",
+   "stages": [
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "sme"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 1
+   },
+   "funding_directory": "Lead It"
+  },
+  {
+   "id": "SFH-101",
+   "category": "support",
+   "subcategory": "AI incubator",
+   "name_ar": "Code AI Catalyst",
+   "name_en": "Code AI Catalyst",
+   "provider_ar": "مركز «كود»، وزارة الاتصالات وتقنية المعلومات",
+   "provider_en": "CODE centre, MCIT",
+   "url": "https://mcit.gov.sa/code",
+   "desc_ar": "احتضان لرواد الأعمال في الذكاء الاصطناعي: دعم فني وتقني، وورش، وإرشاد، وتواصل مع خبراء ومستثمرين، في سبعة مراكز «كود».",
+   "desc_en": "Incubation for AI founders: technical support, workshops, mentoring, and access to experts and investors, in seven CODE centres.",
+   "problem_ar": "تبني منتجاً بالذكاء الاصطناعي وتحتاج احتضاناً متخصصاً.",
+   "problem_en": "You are building an AI product and need specialist incubation.",
+   "use_ar": "جهّز ورقة تصميم الوكيل وعرضاً قصيراً لما بنيته.",
+   "use_en": "Prepare your agent design sheet and a short demo of what you built.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder",
+    "developer"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Code AI Catalyst"
+  },
+  {
+   "id": "SFH-102",
+   "category": "support",
+   "subcategory": "accelerator",
+   "name_ar": "مسرّعة سنابل (500 Global)",
+   "name_en": "Sanabil Accelerator (500 Global)",
+   "provider_ar": "500 Global",
+   "provider_en": "500 Global",
+   "url": "https://mena.aplica.500.co/",
+   "desc_ar": "لشركات تقنية ناشئة لها بدايات إقبال في الشرق الأوسط وشمال أفريقيا. صفحة التقديم عرضت الدفعة 12 ببرنامج من 27 سبتمبر إلى 9 ديسمبر 2026.",
+   "desc_en": "For tech startups with early traction in the Middle East and North Africa. The application page showed batch 12, running 27 September to 9 December 2026.",
+   "problem_ar": "لديك بدايات إقبال وتبحث عن مسرّعة باستثمار.",
+   "problem_en": "You have early traction and want an accelerator that invests.",
+   "use_ar": "انتظر إعلان الدفعة التالية؛ الدفعة المعروضة أغلق تقديمها في أغسطس 2026.",
+   "use_en": "Wait for the next batch; applications for the batch shown closed in August 2026.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "equity",
+   "cost_ar": "تسريع باستثمار؛ لا تذكر الصفحة المبلغ ولا الحصة.",
+   "cost_en": "Acceleration with investment; the page states neither the amount nor the equity.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Sanabil Accelerator (500 Global)"
+  },
+  {
+   "id": "SFH-103",
+   "category": "support",
+   "subcategory": "AI incubator",
+   "name_ar": "حاضنة الذكاء الاصطناعي من منشآت",
+   "name_en": "Monsha'at AI Incubator",
+   "provider_ar": "منشآت بشراكة مع البرنامج الوطني لتنمية تقنية المعلومات",
+   "provider_en": "Monsha'at with NTDP",
+   "url": "https://monshaat.gov.sa/en/node/485041",
+   "desc_ar": "احتضان لشركات الذكاء الاصطناعي. خبر بتاريخ 23 يونيو 2026: تخرّجت 33 شركة من الدفعة الأولى في مركز دعم المنشآت بالرياض.",
+   "desc_en": "Incubation for AI companies. A news item of 23 June 2026: 33 companies graduated from the first cohort at the Riyadh business support centre.",
+   "problem_ar": "تبني شركة ذكاء اصطناعي وتبحث عن احتضان حكومي.",
+   "problem_en": "You are building an AI company and want government incubation.",
+   "use_ar": "لا يُعرف هل تُفتح دفعة ثانية؛ تابع أخبار منشآت.",
+   "use_en": "Whether a second cohort will open is unknown; follow Monsha'at's news.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 1,
+    "freshness": 2,
+    "ease": 1,
+    "impact": 2
+   },
+   "funding_directory": "AI Incubator"
+  },
+  {
+   "id": "SFH-104",
+   "category": "support",
+   "subcategory": "university venture arm",
+   "name_ar": "شركة وادي الرياض",
+   "name_en": "Riyadh Valley Company",
+   "provider_ar": "جامعة الملك سعود",
+   "provider_en": "King Saud University",
+   "url": "https://www.rvc.com.sa/",
+   "desc_ar": "الذراع الاستثمارية لجامعة الملك سعود: استثمارات جريئة واستراتيجية، وبرامج منها برنامج المستثمرين الملائكيين.",
+   "desc_en": "King Saud University's investment arm: venture and strategic investments, and programmes including an angel investor programme.",
+   "problem_ar": "تبحث عن مستثمر مرتبط بمنظومة جامعية.",
+   "problem_en": "You want an investor linked to a university ecosystem.",
+   "use_ar": "اقرأ مراحل الاستثمار في موقعها قبل التواصل.",
+   "use_en": "Read the investment stages on its site before getting in touch.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "equity",
+   "cost_ar": "استثمار مقابل حصة.",
+   "cost_en": "Investment for equity.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "university",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "Riyadh Valley Company"
+  },
+  {
+   "id": "SFH-105",
+   "category": "operations",
+   "subcategory": "SME platforms",
+   "name_ar": "تسعة أعشار",
+   "name_en": "9/10ths",
+   "provider_ar": "صندوق تنمية الموارد البشرية",
+   "provider_en": "HRDF",
+   "url": "https://www.910ths.sa/",
+   "desc_ar": "منصات خدمات لا تمويل: «فرصة» تربط المنشآت الصغيرة بفرص شراء لدى جهات كبرى، و«زاد» تقارير وبيانات، ومنصات لرواد الأعمال والمستقلين.",
+   "desc_en": "Service platforms, not funding: Forsah links small businesses to purchasing opportunities at large organizations, Zad offers reports and data, plus platforms for entrepreneurs and freelancers.",
+   "problem_ar": "تبحث عن أول عميل كبير أو بيانات سوق.",
+   "problem_en": "You are looking for a first large customer or market data.",
+   "use_ar": "ابدأ بمنصة «فرصة» إن كنت تبيع لجهات كبيرة.",
+   "use_en": "Start with Forsah if you sell to large organizations.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder",
+    "freelancer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "منصات خدمات.",
+   "cost_en": "Service platforms.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "9/10ths"
+  },
+  {
+   "id": "SFH-106",
+   "category": "legal",
+   "subcategory": "regulatory sandbox",
+   "name_ar": "البيئة التنظيمية التجريبية لهيئة الاتصالات والفضاء والتقنية",
+   "name_en": "CST regulatory sandbox",
+   "provider_ar": "هيئة الاتصالات والفضاء والتقنية",
+   "provider_en": "Communications, Space and Technology Commission",
+   "url": "https://www.cst.gov.sa/en/about/program-and-initiatives/Communications-Space-Technology-Regulatory-Sandbox",
+   "desc_ar": "بيئة تجريبية تنظيمية لمنتجات الاتصالات والفضاء والتقنية؛ ليست تمويلاً.",
+   "desc_en": "A regulatory sandbox for communications, space and technology products; not funding.",
+   "problem_ar": "منتجك جديد ولا ينطبق عليه ترخيص قائم.",
+   "problem_en": "Your product is new and no existing licence fits it.",
+   "use_ar": "أجب عن «هل نشاطي منظَّم؟» أولاً.",
+   "use_en": "Answer 'am I regulated?' first.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder",
+    "developer"
+   ],
+   "sectors": [
+    "technology"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Carried from the funding directory; not reopened on 3 December 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 2,
+    "ease": 1,
+    "impact": 2
+   },
+   "funding_directory": "CST regulatory sandbox"
+  },
+  {
+   "id": "SFH-107",
+   "category": "support",
+   "subcategory": "incubator",
+   "name_ar": "الكراج",
+   "name_en": "The Garage",
+   "provider_ar": "لا تسمّي الصفحة الجهة المشغّلة",
+   "provider_en": "Operator not named on its page",
+   "url": "https://thegarage.sa/",
+   "desc_ar": "حاضنة للأفكار في مرحلتها الأولى، وبرنامج «الجسر» من 16 أسبوعاً بين الحاضنات والمسرّعات.",
+   "desc_en": "An incubator for early ideas, and The Bridge, a 16-week programme between incubation and acceleration.",
+   "problem_ar": "تبحث عن مساحة واحتضان في الرياض.",
+   "problem_en": "You are looking for space and incubation in Riyadh.",
+   "use_ar": "تحقق من الموقع بنفسك: لم يفتح في 3 ديسمبر 2026.",
+   "use_en": "Check the site yourself: it did not open on 3 December 2026.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة.",
+   "cost_en": "The page states no cost.",
+   "language": [
+    "en"
+   ],
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "needs-recheck",
+    "date": "2026-11-20",
+    "method": "directory",
+    "note": "Verified in the funding directory on 20 Nov 2026; the site returned an error to an automated fetch on 3 Dec 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 1,
+    "ease": 2,
+    "impact": 2
+   },
+   "funding_directory": "The Garage"
+  }
+ ]
+}
