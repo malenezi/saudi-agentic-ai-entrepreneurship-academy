@@ -126,7 +126,13 @@ def collect():
         items = [x for x in items if x["p"] != rel]
         items.append(item(rel, "saudi", "register", d_ar=d_ar, d_en=d_en, aud=EVERYONE_SAUDI + ["investor"], tasks=tasks))
 
-    # Pillar 3: the toolkit.
+    # Pillar 3: the toolkit. The browser tools come first: they need nothing installed.
+    items.append(item("tools.html", "toolkit", "tool", "أدوات تعمل في متصفحك: تقييم الفرص والحاسبات الأربع",
+                      "Browser tools: the opportunity assessment and the four calculators",
+                      "قيّم فرصتك، واحسب تكلفة المهمة المنجزة ووفر عميلك وقمع عملائك وتخفيف ملكيتك، دون تسجيل ودون تثبيت. لا يُرسل أي رقم تدخله.",
+                      "Score your opportunity and work out cost per resolved task, the customer's saving, your funnel and dilution, with no sign-up or install. Nothing you type is sent.",
+                      stages=["discover", "validate", "commercialise", "scale"], aud=["founder", "startup", "sme", "consultant", "incubator", "student"],
+                      tasks=["opportunity", "sme", "economics", "sell", "company"], ev="tested"))
     for rel, (d_ar, d_en, stages, tasks, aud) in D.TOOLS.items():
         if rel.startswith("05-"):
             continue
@@ -211,7 +217,7 @@ def collect():
                      ("CONTRIBUTING.md", ["researcher", "consultant", "developer", "trainer"])]:
         items.append(item(rel, "community", "programme", aud=aud))
 
-    order = ["question", "template", "calculator", "compliance", "agent", "workflow", "venture", "guide-sa", "register", "domain",
+    order = ["question", "tool", "template", "calculator", "compliance", "agent", "workflow", "venture", "guide-sa", "register", "domain",
              "lab", "exercise", "case", "company", "lesson", "method", "pathway", "course", "programme"]
     items.sort(key=lambda it: order.index(it["type"]))  # stable: within a type, the order found on disk
     seen, unique = set(), []
@@ -222,11 +228,18 @@ def collect():
     return unique
 
 
+# Each toolkit calculator also runs in the browser (tools.html), tested against the script.
+BROWSER = {"04-entrepreneur-toolkit/cost_per_resolved_task.py": "tools.html#cost", "04-entrepreneur-toolkit/buyer_return.py": "tools.html#return",
+           "04-entrepreneur-toolkit/first_customers_funnel.py": "tools.html#funnel", "04-entrepreneur-toolkit/round_dilution.py": "tools.html#dilution"}
+
+
 def href(it):
     p = it["p"]
     if p.endswith(".md"):
         return "pages/" + p[:-3] + ".html"  # the static page built by tools/build_pages.py
     if p.endswith(".py"):
+        if p in BROWSER:
+            return BROWSER[p]  # the same arithmetic in the browser, so a reader needs nothing installed
         return REPO + "/blob/main/" + p
     return p
 

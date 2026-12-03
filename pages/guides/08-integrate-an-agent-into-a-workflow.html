@@ -28,6 +28,7 @@
     <nav aria-label="أقسام الأكاديمية">
       <a href="../../index.html">الرئيسية</a>
       <a href="../../pages/guides/README.html" aria-current="true">أدلة الأسئلة</a>
+      <a href="../../tools.html">أدوات المتصفح</a>
       <a href="../../explore.html">استكشف الموارد</a>
       <a href="../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
       <a href="../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
@@ -47,6 +48,7 @@
 <div class="wrap">
   <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../pages/guides/README.html" dir="ltr">guides</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">08-integrate-an-agent-into-a-workflow.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/guides/08-integrate-an-agent-into-a-workflow.md" rel="noopener">الملف على GitHub</a></nav>
   <main>
+    <p class="ready" role="note"><span class="lvl documented">موثّق</span> منشور ومكتوب، ولم يُختبر آلياً · <span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="كيف-أُدخل-وكيلاً-في-سير-عمل-قائم--how-do-i-put-an-agent-into-an-existing-workflow" dir="auto">كيف أُدخل وكيلاً في سير عمل قائم؟ · How do I put an agent into an existing workflow?</h1>
 <p dir="auto"><strong>الحالة:</strong> دليل توجيهي يربط موارد موجودة، ولا يضيف محتوى تعليمياً جديداً · آخر مراجعة: 3 ديسمبر 2026 · لم يُجرَّب في منشأة حقيقية</p>
@@ -55,6 +57,14 @@
 <p dir="auto"><a href="../../pages/guides/README.html">أدلة الأسئلة</a></p>
 <p dir="auto"><strong>لمن:</strong> مطوّر أو مستشار يدخل وكيلاً في منشأة تعمل، وصاحب منشأة يريد أن يعرف ما سيتغير في يوم موظفيه.
 <strong>ما تخرج به:</strong> خريطة لسير العمل قبل الوكيل وبعده، ومصفوفة تحدد من يقرر ماذا، وخطة تشغيل تبدأ بالظل وتنتهي بشروط تجربة موقّعة.</p>
+<h2 id="ابدأ-اليوم-نحو-ساعة" dir="auto">ابدأ اليوم: نحو ساعة</h2>
+<p dir="auto">لا تحتاج إلى أن تقرأ كل ما في هذا الدليل لتخرج اليوم بشيء ملموس.</p>
+<ol>
+<li dir="auto"><strong>ارسم سير العمل كما هو اليوم (30 دقيقة).</strong> املأ القسمين الثاني والثالث من <a href="../../pages/03-courses/01-opportunity/templates/workflow-map.html">قالب خريطة سير العمل</a>: الخطوات، ومن ينفذ كلاً منها، وكم تستغرق. اكتب ما رأيته، لا ما يُفترض أن يحدث.</li>
+<li dir="auto"><strong>حدّد مستوى كل خطوة (20 دقيقة).</strong> صنّف كل خطوة بمستويات <a href="../../pages/02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.html">مصفوفة الرقابة البشرية</a> الأربعة، واكتب كيف يُفرض كل حد في الشيفرة، لا في التعليمات.</li>
+<li dir="auto"><strong>اكتب شرط الخروج من وضع الظل (10 دقائق).</strong> متى ينتقل الوكيل من الاقتراح إلى الرد المباشر، ومتى يتوقف. ارجع إلى <a href="../../pages/05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.html">وضع الظل</a>.</li>
+</ol>
+<p dir="auto"><strong>حين تنتهي تملك:</strong> خريطة سير العمل قبل الوكيل، ومصفوفة تحدد من يقرر ماذا، وشرط مكتوب للتشغيل والإيقاف.</p>
 <h2 id="الطريق-المختصر" dir="auto">الطريق المختصر</h2>
 <ol>
 <li dir="auto"><strong>ارسم سير العمل كما هو اليوم</strong>، بأرقام مرصودة لا مقدّرة: <a href="../../pages/03-courses/01-opportunity/lessons/1-4-workflow-shadowing.html">مراقبة سير العمل</a> و<a href="../../pages/03-courses/01-opportunity/templates/workflow-map.html">قالب خريطة سير العمل</a>.</li>
@@ -82,6 +92,7 @@
 <h2 id="in-english" dir="auto">In English</h2>
 <p dir="auto">Map today&#39;s workflow with observed numbers, decide where the agent sits and what it may do alone, connect it to systems through explicit tool contracts (start from the online-store recipe if it fits), check the provider and the data path, run in shadow mode with an audit log, and agree the pilot in writing with the paid pilot terms sheet. Integrations with WhatsApp and store platforms are described but not yet validated with the providers. <a href="../../explore.en.html?task=integrate">Filtered resources</a>.</p>
     </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=guides/08-integrate-an-agent-into-a-workflow.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20guides/08-integrate-an-agent-into-a-workflow.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20guides/08-integrate-an-agent-into-a-workflow.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
 </div>
 

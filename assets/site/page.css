@@ -61,8 +61,18 @@ main { padding-block: 8px 72px; min-block-size: 60vh; }
 .state { padding-block: 60px; color: var(--muted); text-align: center; }
 .state a { font-weight: 600; }
 
+/* Readiness line above each page and feedback links under it (tools/build_pages.py). */
+.ready { font-size: 14.5px; line-height: 1.9; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 14px; margin: 14px 0 0; }
+.lvl { display: inline-block; font-size: 13px; font-weight: 600; line-height: 1.6; padding: 1px 10px; border-radius: 999px; border: 1px solid #cbd5e1; color: var(--ink); background: #f1f5f9; }
+.lvl.tested { border-color: #86efac; background: #f0fdf4; color: #166534; }
+.lvl.documented { border-color: #cbd5e1; }
+.lvl.none { border-style: dashed; color: var(--muted); background: transparent; font-weight: 500; }
+.tell { margin: 8px 0 0; padding: 14px 18px; background: var(--accent-soft); border-radius: 12px; font-size: 15px; line-height: 1.8; }
+.tell-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-block-start: 6px; }
+.tell-links a { font-weight: 600; }
+
 footer { border-block-start: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 14.5px; padding-block: 22px; }
 @media (max-width: 720px) { .top { position: static; } html { scroll-padding-block-start: 12px; } body { font-size: 17px; } }
-@media print { .top, .crumbs, footer { display: none; } body { background: #fff; } }
+@media print { .top, .crumbs, footer, .tell { display: none; } body { background: #fff; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 

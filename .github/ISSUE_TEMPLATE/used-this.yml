@@ -1,0 +1,78 @@
+name: I used this · استخدمت هذا المورد
+description: You used a guide, template, tool or page on a real problem. Tell us what happened, even if it did not help. · استخدمت دليلاً أو قالباً أو أداة على مشكلة حقيقية؛ أخبرنا بما حدث ولو لم يفد
+title: "استخدمت: "
+labels: ["used-this"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **هذا البلاغ علني.** لا تكتب اسم عميل ولا اسم منشأة لم تأذن، ولا أرقاماً مالية دقيقة، ولا بيانات شخصية. يكفي نوع النشاط وحجمه التقريبي.
+        **This issue is public.** No customer or business names without permission, no exact money figures, no personal data.
+
+        كل بلاغ يُقرأ، ويُسجَّل في [سجل الاستخدام](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/impact/README.md) على أنه «مُدَّعى» ما لم يرَ مراجع دليلاً عليه. لا يُنشر اسمك في أي مكان آخر دون إذنك.
+  - type: input
+    id: resource
+    attributes:
+      label: ما الذي استخدمته؟ · What did you use?
+      description: اسم الصفحة أو الملف أو الأداة، أو رابطها · Page, file or tool name, or its link
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: أنت · You are
+      options:
+        - رائد أعمال في بدايته · Early-stage founder
+        - مؤسس شركة ناشئة · Startup founder
+        - صاحب منشأة صغيرة أو متوسطة أو موظف فيها · SME owner or staff
+        - مطوّر · Developer
+        - طالب · Student
+        - مدرّب أو حاضنة أو جهة تعليمية · Trainer, incubator or institution
+        - باحث أو مستشار · Researcher or consultant
+        - غير ذلك · Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: ما المشكلة التي جئت بها؟ · What problem did you bring?
+      description: جملة أو جملتان، دون أسماء · One or two sentences, no names
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: ماذا خرجت به؟ · What came of it?
+      options:
+        - قرار (المضي أو التوقف أو تغيير الاتجاه) · A decision (go, stop or change direction)
+        - مخرج مكتوب (أطروحة، تقييم، خطة، عرض) · A written output (thesis, assessment, plan, offer)
+        - مقابلات أو بيانات من الميدان · Interviews or field data
+        - وكيل أو سير عمل يعمل · A working agent or workflow
+        - تجربة مع منشأة أو عميل · A trial with a business or customer
+        - عميل دفع أو وفر مَقيس · A paying customer or a measured saving
+        - لم يفدني · It did not help
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: ما الذي حدث بالتفصيل؟ وما الذي كان ينقصك؟ · What happened, and what was missing?
+    validations:
+      required: false
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: هل تستطيع أن تُطلع مراجعاً على دليل، دون نشره؟ · Could you show evidence to a reviewer, privately?
+      options:
+        - نعم · Yes
+        - لا · No
+        - ربما · Maybe
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: النشر · Publishing
+      options:
+        - label: أتأكد أنني لم أكتب اسم عميل ولا بيانات شخصية ولا أرقاماً مالية دقيقة · I confirm I wrote no customer names, personal data or exact money figures
+          required: true

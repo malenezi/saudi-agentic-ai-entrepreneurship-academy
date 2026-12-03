@@ -9,6 +9,16 @@
 **لمن:** مؤسس تجاوز الفكرة، وحاضنة أو مسرّعة تدعم مؤسسين، ومستثمر يريد أن يعرف ما ينبغي أن يجده.
 **ما تخرج به:** خطة تأسيس واقعية، وطريقة تشغيل يعمل فيها الوكلاء إلى جانب فريق صغير، وملف جاهز لحديث مع ممول.
 
+## ابدأ اليوم: نحو ساعة
+
+لا تحتاج إلى أن تقرأ كل ما في هذا الدليل لتخرج اليوم بشيء ملموس.
+
+1. **اختر مسار التأسيس (20 دقيقة).** اقرأ [من الفكرة إلى سجل تجاري](../02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md) واختر مسارك (مؤسس سعودي أو غير سعودي)، واكتب الخطوات التي تخصك وما تحتاجه لكل منها.
+2. **اختر برنامجي تمويل (25 دقيقة).** ابحث في [دليل برامج التمويل والدعم](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) عن برنامجين يناسبان مرحلتك الآن، وافتح صفحة كل منهما الرسمية لتتأكد من شروطه قبل أن تبني عليه.
+3. **جرّب الجولات قبل أن تتفاوض (10 دقائق).** ضع جولتين محتملتين في [حاسبة تخفيف الملكية](../tools.html#dilution) لترى ما يبقى لك.
+
+**حين تنتهي تملك:** مسار تأسيس مكتوب، وبرنامجا تمويل تحققت من شروطهما، وتصور لملكيتك بعد جولتين.
+
 ## الطريق المختصر
 
 1. **قدّم الدليل على السجل التجاري.** من عرف من سيدفع له ولماذا، يعرف أي شكل نظامي يحتاج. ارجع إلى [دليل اكتشاف الفرصة](01-discover-and-validate-an-opportunity.md) إن لم يكن لديك هذا الدليل بعد.
@@ -16,7 +26,7 @@
 3. **صمّم طريقة التشغيل**: [المنشأة التي يشغّلها الوكلاء](../03-courses/04-scale-and-govern/lessons/4-1-the-agent-operated-company.md)، و[التوظيف الأول](../02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md)، و[قالب سياق المؤسس](../04-entrepreneur-toolkit/10-founder-context-template.md) الذي يعمل به وكلاؤك.
 4. **خطّط بلا وهم**: [دليل المؤسس للتخطيط](../03-courses/founder-planning-guide.md) و[ورقة التخطيط الهجين](../04-entrepreneur-toolkit/13-hybrid-planning-sheet.md): ما يُعرف يُخطَّط له، وما لا يُعرف يُجرَّب.
 5. **ابحث عن التمويل المناسب لمرحلتك**: [دليل برامج التمويل والدعم](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) (المدخلات الموثّقة من مصادرها فقط)، و[التمويل والاستثمار](../02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md)، و[منظومة ريادة الأعمال](../02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md)، و[باحث فرص التمويل](../02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md).
-6. **جهّز ما سيفحصه الممول**: [هيكل العرض الاستثماري](../04-entrepreneur-toolkit/08-pitch-deck-outline.md)، و[ملف الفحص التقني لمشروع وكيلي](../04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md)، و[حاسبة تخفيف الملكية](../04-entrepreneur-toolkit/round_dilution.py)، و[مدرب العرض الاستثماري](../02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md).
+6. **جهّز ما سيفحصه الممول**: [هيكل العرض الاستثماري](../04-entrepreneur-toolkit/08-pitch-deck-outline.md)، و[ملف الفحص التقني لمشروع وكيلي](../04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md)، و[حاسبة تخفيف الملكية](../tools.html#dilution)، و[مدرب العرض الاستثماري](../02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md).
 
 ## للتعمق
 

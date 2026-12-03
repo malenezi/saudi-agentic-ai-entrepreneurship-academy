@@ -6,7 +6,9 @@
 
 | كيف | ماذا |
 |---|---|
-| **استخدم وأخبرنا** | افتح Issue بعنوان `feedback` واذكر ما نفعك وما لم ينفعك |
+| **استخدم وأخبرنا** | افتح [نموذج «استخدمت هذا»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) واذكر ما نفعك وما لم ينفعك. والرابط نفسه أسفل كل صفحة |
+| **انشر المرجع** | [حقيبة الانتشار](adoption-kit.md): رسائل جاهزة لمؤسس وصاحب منشأة وحاضنة ومختص، وجلسة من 90 دقيقة لمركز ريادة |
+| **راجع بصفتك مختصاً** | [برنامج المراجعة المتخصصة](../ecosystem/expert-review.md): محامٍ أو مستشار ضريبي أو مختص أمن يراجع صفحة باسمه وتاريخها |
 | **شارك مشروعك** | أضف مشروعك إلى معرض المشاريع أدناه بطلب دمج |
 | **اكتب قصتك** | صفحة واحدة: ماذا بنيت، ماذا تعلمت، ماذا ستفعل بشكل مختلف |
 | **ساهم بدراسة حالة** | راجع [قالب دراسة الحالة](../06-case-studies/README.md) |
@@ -37,7 +39,7 @@
 
 ## English
 
-**Ways to take part:** use the material and open a `feedback` issue; add your project to the showcase by pull request; write a one-page founder story; contribute a case study with the [template](../06-case-studies/README.md); run a cohort at your university, incubator or club and report back; review, proofread and translate.
+**Ways to take part:** use the material and report through the ["I used this" form](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) (linked under every page); spread it with the [adoption kit](adoption-kit.md); review a page as a specialist through the [review programme](../ecosystem/expert-review.md); add your project to the showcase by pull request; write a one-page founder story; contribute a case study with the [template](../06-case-studies/README.md); run a cohort at your university, incubator or club and report back; review, proofread and translate.
 
 **Showcase entry requirement:** a working agent, an evaluation set and customer evidence (a pilot, an LOI or usage). Ideas alone are not listed.
 

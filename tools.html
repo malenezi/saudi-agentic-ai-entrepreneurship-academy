@@ -1,0 +1,130 @@
+<!doctype html>
+<!--
+  SAAEA · browser tools: the opportunity assessment and the four toolkit calculators, usable without installing anything.
+  Hand-written. The arithmetic is in assets/site/tools-core.js (tested against the Python scripts), the forms in assets/site/tools.js.
+  Licence: CC BY 4.0 (text), Apache-2.0 (code).
+-->
+<html lang="ar" dir="rtl" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أدوات تعمل في متصفحك: تقييم الفرص وحاسبات المؤسس · SAAEA</title>
+<meta name="description" content="خمس أدوات مجانية تعمل في المتصفح دون تسجيل ودون تثبيت: تقييم فرص الوكلاء، وتكلفة المهمة المنجزة، والعائد عند العميل، وقمع العملاء الأوائل، وتخفيف الملكية عبر جولات التمويل. لا يُرسل أي رقم تدخله.">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="أدوات تعمل في متصفحك: تقييم الفرص وحاسبات المؤسس">
+<meta property="og:description" content="قيّم فرصتك، واحسب تكلفة المهمة المنجزة ووفر عميلك، في دقائق ودون تسجيل.">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site/page.css">
+<link rel="stylesheet" href="assets/site/tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "أدوات SAAEA في المتصفح", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0"}, "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html", "license": "https://www.apache.org/licenses/LICENSE-2.0"}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="index.html">الرئيسية</a>
+      <a href="pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="tools.html" aria-current="true">أدوات المتصفح</a>
+      <a href="explore.html">استكشف الموارد</a>
+      <a href="pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="library.html">المنهجيات</a>
+      <a href="pages/03-courses/README.html">المقررات</a>
+      <a href="pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <main>
+    <article class="doc" id="doc" tabindex="-1">
+      <h1>أدوات تعمل في متصفحك</h1>
+      <p class="lede">خمس أدوات من <a href="pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>، تستخدمها الآن دون تسجيل ودون تثبيت أي برنامج. كل حساب يجري في متصفحك، ولا يُرسل أي رقم تدخله ولا يُحفظ. أعد تحميل الصفحة تَعُد القيم الافتراضية.</p>
+      <p class="ready"><span class="lvl tested">مختبَر تقنياً</span> حسابات الحاسبات الأربع تطابق سكربتات بايثون في المستودع، وتتحقق من ذلك اختبارات آلية على كل تغيير. <span class="lvl none">لم يُجرَّب مع مستخدمين</span> لم يستخدمها مؤسسون حقيقيون بعد ولم تُوثَّق نتيجة. القيم الافتراضية توضيحية أو مختلقة، فضع أرقامك المرصودة. <a href="pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
+      <p class="lede" lang="en" dir="ltr">Five toolkit tools that run in your browser, with no sign-up and no installation. Nothing you type is sent or stored. The four calculators are tested against the repository's Python scripts; none has been tried with real users yet.</p>
+
+      <nav class="toc" aria-label="الأدوات">
+        <a href="#opportunity"><b>1</b> أي فرصة أبدأ بها؟</a>
+        <a href="#cost"><b>2</b> كم تكلّف المهمة المنجزة؟</a>
+        <a href="#return"><b>3</b> كم يوفّر عميلي فعلاً؟</a>
+        <a href="#funnel"><b>4</b> أين يتعطّل وصولي إلى العملاء؟</a>
+        <a href="#dilution"><b>5</b> كم يبقى لي بعد جولات التمويل؟</a>
+      </nav>
+
+      <form class="tool" id="opportunity" onsubmit="return false">
+        <h2>1. أي فرصة أبدأ بها؟ تقييم فرص الوكلاء</h2>
+        <p>اذكر حتى ثلاثة أعمال مرشحة، كل منها فعل ومفعول («الرد على استفسارات الحجز»)، وقيّم كلاً منها من 1 إلى 5 بصدق. الأداة تجمع الدرجات بالأوزان، وتستبعد ما يوقفه فحص الإيقاف، وتسأل هل العمل يحتاج وكيلاً أصلاً. <b>الوقت:</b> نحو عشرين دقيقة. <b>تخرج بـ:</b> المرشح المختار وما يجب إثباته أولاً.</p>
+        <div class="in"></div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
+        <p class="links">القالب كاملاً: <a href="pages/04-entrepreneur-toolkit/02-ai-opportunity-assessment.html">تقييم فرص الوكلاء</a> · الخطوة التالية: <a href="pages/guides/01-discover-and-validate-an-opportunity.html">تحقّق من الفرصة بالمقابلات</a> · لصاحب المنشأة: <a href="pages/guides/02-agentic-ai-in-your-business.html">أين يفيدني الوكيل؟</a></p>
+      </form>
+
+      <form class="tool" id="cost" onsubmit="return false">
+        <h2>2. كم تكلّف المهمة المنجزة؟ وهل تربح منها؟</h2>
+        <p>تكلفة المحاولة لا تكفي: المحاولات الفاشلة والتصعيد إلى موظف جزء من تكلفة كل مهمة تنجح. ضع أرقامك بعملة واحدة. <b>تخرج بـ:</b> تكلفة المهمة المنجزة، والهامش، وحساسيتهما لنسبة النجاح.</p>
+        <div class="in"></div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
+        <p class="links">الشرح: <a href="pages/04-entrepreneur-toolkit/06-unit-economics.html">اقتصاديات الوحدة</a> · الدليل: <a href="pages/guides/05-price-an-agent-and-estimate-economics.html">كم تكلّف خدمة الوكيل وبكم أبيعها؟</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py" dir="ltr">cost_per_resolved_task.py</a></p>
+      </form>
+
+      <form class="tool" id="return" onsubmit="return false">
+        <h2>3. كم يوفّر عميلي فعلاً؟ العائد عند العميل</h2>
+        <p>هذا سؤال العميل لا سؤالك. الوفر الحقيقي يحسب ما يبقى على موظفيه: المهام التي تعود إليهم، والردود التي يعتمدونها. كل رقم هنا رقم العميل نفسه، مَقيس في سير عمله. <b>تخرج بـ:</b> الوفر الظاهر والحقيقي، ومدة الاسترداد.</p>
+        <div class="in"></div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
+        <p class="links">ما يُكتب مع العميل بعدها: <a href="pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">ورقة شروط التجربة المدفوعة</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/buyer_return.py" dir="ltr">buyer_return.py</a></p>
+      </form>
+
+      <form class="tool" id="funnel" onsubmit="return false">
+        <h2>4. أين يتعطّل وصولي إلى العملاء؟ قمع العملاء الأوائل</h2>
+        <p>ضع أعدادك الفعلية من القسم الخامس في خطة أول عشرة عملاء: من تواصلت معهم، ومن ردّ، ومن قابلت، ومن عرضت عليه تجربة، ومن بدأها، ومن يدفع. <b>تخرج بـ:</b> أضعف خطوة، وكم جهة تحتاج إلى التواصل معها لتبلغ هدفك.</p>
+        <div class="in"></div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
+        <p class="links">القالب: <a href="pages/04-entrepreneur-toolkit/11-first-ten-customers-plan.html">خطة أول عشرة عملاء</a> · الدليل: <a href="pages/guides/10-take-an-agentic-product-to-market.html">كيف أبيع لأول عملائي؟</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/first_customers_funnel.py" dir="ltr">first_customers_funnel.py</a></p>
+      </form>
+
+      <form class="tool" id="dilution" onsubmit="return false">
+        <h2>5. كم يبقى لي بعد جولات التمويل؟ تخفيف الملكية</h2>
+        <p>لكل جولة: مبلغ الاستثمار، والتقييم قبله، ومجمع خيارات الموظفين إن أُنشئ قبلها (وهو يخفّف حصص الملاك الحاليين وحدهم). <b>تخرج بـ:</b> حصة المؤسسين بعد كل جولة.</p>
+        <div class="in"></div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
+        <p class="links">ما يفحصه المستثمر: <a href="pages/04-entrepreneur-toolkit/12-agentic-due-diligence-pack.html">ملف الفحص التقني</a> · الدليل: <a href="pages/guides/06-start-an-ai-native-company.html">تأسيس شركة قائمة على الوكلاء وتمويلها</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/round_dilution.py" dir="ltr">round_dilution.py</a></p>
+      </form>
+
+      <section class="tell" aria-labelledby="h-tell">
+        <h2 id="h-tell">استخدمت أداة؟ أخبرنا بما حدث</h2>
+        <p>لا نعرف هل تفيد هذه الأدوات أحداً حتى يخبرنا من استخدمها. بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.</p>
+        <p class="btns"><a class="btn" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=tools.html" rel="noopener">استخدمتها: هذا ما حدث</a><a class="btn line" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20tools.html" rel="noopener">أوقفني شيء فيها</a></p>
+      </section>
+    </article>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. الأدوات تحسب ما تدخله فقط، وليست استشارة مالية أو نظامية أو ضريبية.</div>
+</footer>
+<script src="assets/site/page.js" defer></script>
+<script src="assets/site/tools-core.js" defer></script>
+<script src="assets/site/tools.js" defer></script>
+</body>
+</html>

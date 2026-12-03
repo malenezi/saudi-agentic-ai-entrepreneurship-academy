@@ -6,6 +6,8 @@
 
 جئت بسؤال، لا لتسجّل في مقرر. كل دليل هنا يبدأ من سؤال عملي، ويأخذك إلى الموارد التي تجيب عنه في المستودع بالترتيب الذي تحتاجه، ويقول بوضوح ما الذي لم يُختبر بعد. لا يُشترط أن تكون مسجلاً في فوج، ولا أن تكون أتممت أي مقرر.
 
+**وكل دليل يبدأ بقسم «ابدأ اليوم»:** ثلاث خطوات تنجزها في جلسة واحدة، نحو ساعة، وتخرج منها بمخرج ملموس. وما يحتاج إلى حساب تجده في [أدوات المتصفح](../tools.html): تقييم الفرص والحاسبات الأربع، دون تسجيل ودون تثبيت.
+
 ## ابدأ من سؤالك
 
 | السؤال | ما تخرج به |
@@ -46,4 +48,4 @@
 
 ## In English
 
-Ten guides, each starting from a practical question and routing to the resources that answer it, in the order you need them, with what has not been tested stated plainly. No cohort, enrolment or completed course is required. The guides are written in Arabic; each ends with an English summary. Questions: (1) discover and validate an opportunity, (2) where an agent helps an existing business, (3) build a first agent, (4) Saudi regulations, (5) agent economics and pricing, (6) found and fund an agent-native company, (7) evaluate an agent before deployment, (8) integrate an agent into a workflow, (9) Saudi cases and companies, (10) sell to the first customers. By role, use the [resource directory](../explore.en.html), which filters by audience.
+Each guide now opens with **Start today**: three steps for one sitting of about an hour, ending in something concrete. Calculations open in the [browser tools](../tools.html). Ten guides, each starting from a practical question and routing to the resources that answer it, in the order you need them, with what has not been tested stated plainly. No cohort, enrolment or completed course is required. The guides are written in Arabic; each ends with an English summary. Questions: (1) discover and validate an opportunity, (2) where an agent helps an existing business, (3) build a first agent, (4) Saudi regulations, (5) agent economics and pricing, (6) found and fund an agent-native company, (7) evaluate an agent before deployment, (8) integrate an agent into a workflow, (9) Saudi cases and companies, (10) sell to the first customers. By role, use the [resource directory](../explore.en.html), which filters by audience.

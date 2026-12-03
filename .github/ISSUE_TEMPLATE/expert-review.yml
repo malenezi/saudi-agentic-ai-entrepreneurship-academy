@@ -1,0 +1,54 @@
+name: Offer a specialist review · عرض مراجعة متخصصة
+description: You are a lawyer, tax adviser, security or data-protection specialist, or an engineer, and can review a page. · أنت محامٍ أو مستشار ضريبي أو مختص أمن أو حماية بيانات أو مهندس، وتستطيع مراجعة صفحة
+title: "مراجعة متخصصة: "
+labels: ["expert-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        المراجعة المتخصصة هي ما ينقل الصفحة من «موثّق» إلى «راجعه مختص». طريقتها في [برنامج المراجعة المتخصصة](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/ecosystem/expert-review.md): نطاق محدد تختاره، وساعتان إلى أربع ساعات عادةً، وتُسجَّل باسمك وتاريخها ونطاقها، ولا تعني أنك تتحمل مسؤولية قانونية عن الصفحة.
+        A specialist review is what moves a page from "documented" to "specialist reviewed". See the [review programme](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/ecosystem/expert-review.md).
+  - type: input
+    id: resource
+    attributes:
+      label: الصفحة أو الملف · Page or file
+      description: من قائمة الأولوية في البرنامج، أو أي صفحة أخرى · From the priority list, or any other page
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: تخصصك · Your field
+      options:
+        - محاماة (أنظمة سعودية) · Law (Saudi)
+        - حماية البيانات الشخصية · Personal data protection
+        - الزكاة والضريبة · Zakat and tax
+        - الأمن السيبراني · Cybersecurity
+        - هندسة الذكاء الاصطناعي والوكلاء · AI and agent engineering
+        - التمويل والاستثمار · Funding and investment
+        - غير ذلك · Other
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: ما الذي ستراجعه تحديداً؟ وما الذي لن تراجعه؟ · What exactly will you review, and what not?
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: كيف تُسجَّل المراجعة؟ · How should the review be recorded?
+      options:
+        - باسمي وصفتي المهنية · With my name and professional title
+        - باسمي فقط · With my name only
+        - دون اسمي (لا ترفع مستوى الدليل، وتُسجَّل ملاحظاتها) · Without my name (findings recorded; the level does not change)
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: ملاحظاتك إن كانت جاهزة · Your findings, if ready
+      description: يمكنك إرسالها لاحقاً في تعليق · You can add them later in a comment
+    validations:
+      required: false

@@ -28,6 +28,7 @@
     <nav aria-label="أقسام الأكاديمية">
       <a href="../../index.html">الرئيسية</a>
       <a href="../../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../../tools.html">أدوات المتصفح</a>
       <a href="../../explore.html">استكشف الموارد</a>
       <a href="../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
       <a href="../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
@@ -47,6 +48,7 @@
 <div class="wrap">
   <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">impact</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/impact/README.md" rel="noopener">الملف على GitHub</a></nav>
   <main>
+    <p class="ready" role="note"><span class="lvl documented">موثّق</span> منشور ومكتوب، ولم يُختبر آلياً · <span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="سجل-الأثر--impact-ledger" dir="auto">سجل الأثر · Impact ledger</h1>
 <div dir="rtl">
@@ -174,6 +176,12 @@
 <td dir="auto">قائد الفوج</td>
 </tr>
 </tbody></table></div>
+<h2 id="خارج-الأفواج-الوصول-والاستخدام" dir="auto">خارج الأفواج: الوصول والاستخدام</h2>
+<p dir="auto">الجدول أعلاه للأفواج. ومن يستخدم المرجع دون فوج يُقاس على مستويات <a href="../../pages/ecosystem/impact-model.html">نموذج الأثر</a>، كل مستوى وحده:</p>
+<ul>
+<li dir="auto"><strong>الوصول (المستوى 1):</strong> زيارات صفحة المستودع على GitHub ونسخه ومصادر الزيارات، في <a href="../../impact/traffic.csv"><code dir="ltr">traffic.csv</code></a> و<a href="../../impact/referrers.csv"><code dir="ltr">referrers.csv</code></a>. يسجّلها <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/record_traffic.py"><code dir="ltr">tools/record_traffic.py</code></a> كل أسبوعين على الأقل، لأن GitHub لا يحفظ إلا آخر 14 يوماً. أول تسجيل في 3 ديسمبر 2026: 295 مشاهدة من 42 زائراً مميزاً خلال 19 نوفمبر إلى 2 ديسمبر، وأكثر مصادرها لينكدإن. <strong>تنبيهان:</strong> الأرقام تشمل زيارات المشرف نفسه، و«المميز» مميز في يومه؛ والنسخ (clones) معظمها آلي من اختبارات المستودع وجلسات العمل، فلا يُقرأ وصولاً. ولا تشمل زيارات الموقع على GitHub Pages، فهي غير مقيسة.</li>
+<li dir="auto"><strong>الاستخدام (المستوى 2):</strong> بلاغات <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues?q=label%3Aused-this">«استخدمت هذا»</a>. <strong>العدد اليوم: 0.</strong> كل بلاغ «مُدَّعى» ما لم يرَ مراجع دليله.</li>
+</ul>
 <h2 id="ما-لم-يعد-مقياساً" dir="auto">ما لم يعد مقياساً</h2>
 <p dir="auto">عدد المقررات والدروس والبطاقات والساعات والإصدارات والإيداعات. يبقى ذلك كله في <a href="../../pages/CHANGELOG.html">سجل التغييرات</a>، ولا يُعرض بوصفه تقدماً.</p>
 </div>
@@ -183,6 +191,7 @@
 <p dir="auto"><strong>The Academy is measured by what participants achieve on the <a href="../../pages/journey/README.html">venture journey</a>, not by its count of courses and lessons.</strong> This ledger is its only headline measure.</p>
 <p dir="auto"><strong>Today (26 November 2026): no cohort has started, and every number is zero.</strong> The table above lists each measure, its kind (learning, bridge, economic impact) and a planning target for a first cohort of twelve: 9 through opportunity validation, 6 solutions running in a real business, 3 signed paid pilots, 2 paying customers at day 180. The targets are hypotheses, set so that failure is visible; they come from no benchmark.</p>
 <p dir="auto"><strong>Rules.</strong> (1) Evidence or nothing: a claim without an artifact the assessor has seen is recorded as &quot;claimed&quot; and left out. (2) Dropouts and no-gos are published. (3) Modest attribution: &quot;participants achieved&quot;, never &quot;the Academy generated&quot;. (4) Privacy first: revenue and price in bands; no business or participant named without written consent; invoices and contracts are seen by the assessor and never enter the repository. (5) One file, <a href="../../impact/ledger.csv"><code dir="ltr">ledger.csv</code></a>: one row per participant per checkpoint, by code, updated at days 0, 30, 60, 90 and 180 from the cohort&#39;s start.</p>
+<p dir="auto"><strong>Outside cohorts.</strong> Reach (level 1 of the <a href="../../pages/ecosystem/impact-model.html">impact model</a>) is recorded in <a href="../../impact/traffic.csv"><code dir="ltr">traffic.csv</code></a> and <a href="../../impact/referrers.csv"><code dir="ltr">referrers.csv</code></a> by <code dir="ltr">tools/record_traffic.py</code>, at least every two weeks since GitHub keeps 14 days. First recording, 3 December 2026: 295 repository page views from 42 daily-unique visitors between 19 November and 2 December, most referred by LinkedIn. The figures include the maintainer&#39;s own visits; clones are mostly automated (CI and work sessions) and are not read as reach; GitHub Pages visits are not measured. Use (level 2) is counted from <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues?q=label%3Aused-this">&quot;I used this&quot; reports</a>: <strong>0 today</strong>, each &quot;claimed&quot; until a reviewer sees evidence.</p>
 <p dir="auto"><strong>No longer a measure:</strong> courses, lessons, cards, hours, releases and commits. They stay in the changelog and are not presented as progress.</p>
 <h3 id="columns-of-ledgercsv" dir="auto">Columns of <code dir="ltr">ledger.csv</code></h3>
 <div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
@@ -242,6 +251,7 @@
 </tr>
 </tbody></table></div>
     </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=impact/README.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20impact/README.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20impact/README.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
 </div>
 

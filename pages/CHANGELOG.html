@@ -28,6 +28,7 @@
     <nav aria-label="أقسام الأكاديمية">
       <a href="../index.html">الرئيسية</a>
       <a href="../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../tools.html">أدوات المتصفح</a>
       <a href="../explore.html">استكشف الموارد</a>
       <a href="../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
       <a href="../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
@@ -47,10 +48,25 @@
 <div class="wrap">
   <nav class="crumbs" aria-label="موضع الصفحة"><a href="../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">CHANGELOG.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/CHANGELOG.md" rel="noopener">الملف على GitHub</a></nav>
   <main>
+    <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="changelog" dir="auto">Changelog</h1>
 <h2 id="unreleased" dir="auto">Unreleased</h2>
 <p dir="auto">Content is frozen: see the <a href="../pages/ROADMAP.html#content-freeze-26-november-2026">roadmap</a>.</p>
+<h3 id="useful-on-the-first-visit-browser-tools-start-today-readiness-and-feedback-on-every-page-3-december-2026" dir="auto">Useful on the first visit: browser tools, &quot;Start today&quot;, readiness and feedback on every page (3 December 2026)</h3>
+<ul>
+<li dir="auto"><strong>New: <a href="../tools.html"><code dir="ltr">tools.html</code></a>, five tools that run in the browser</strong> with no sign-up or install: the AI opportunity assessment (toolkit template 2, with its stop checks and the &quot;is it an agent at all?&quot; step), cost per resolved task, the customer&#39;s return, the first-customers funnel and dilution across rounds. The arithmetic is in <code dir="ltr">assets/site/tools-core.js</code>, a port of the four Python calculators; nothing typed is sent or stored. Results can be copied or printed. The catalogue now opens each calculator in the browser instead of a <code dir="ltr">.py</code> file on GitHub, and the directory lists the page as a new type, &quot;browser tool&quot;.</li>
+<li dir="auto"><strong><code dir="ltr">tests/test_browser_tools.py</code> (8 tests):</strong> runs <code dir="ltr">tools-core.js</code> under Node on the same inputs as each script&#39;s <code dir="ltr">compute()</code> and compares every figure, checks the scorer&#39;s weights against the table in template 2, and fails if the tools&#39; code makes a request or uses storage.</li>
+<li dir="auto"><strong>&quot;Start today&quot; in all ten question guides:</strong> three steps for one sitting of about an hour, each ending in a named output (for example, a chosen candidate with its weakest criterion and three interview requests sent). The guides&#39; calculator links now open the browser tools. The landing pages gain a &quot;Get a result today&quot; section with five journeys (validate an idea, find where an agent helps a business, run a first agent, know the Saudi rules that apply, reach first customers) and the tools.</li>
+<li dir="auto"><strong>Every static page now opens with a readiness line</strong> (its evidence level from the catalogue, what that level means, &quot;not reviewed by a specialist&quot; and &quot;not tried with users&quot;, and for framework pages a reminder to check the source and verification date) <strong>and closes with feedback links</strong> that open prefilled GitHub issues: &quot;I used it&quot;, &quot;something stopped me&quot;, &quot;wrong or outdated&quot;, and for framework, toolkit, lab and reference-venture pages &quot;I am a specialist and can review it&quot;. No account on the site, no tracking.</li>
+<li dir="auto"><strong>New issue forms:</strong> <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/.github/ISSUE_TEMPLATE/used-this.yml"><code dir="ltr">used-this.yml</code></a> (level 2 of the impact model, self-reported, with a privacy confirmation) and <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/.github/ISSUE_TEMPLATE/expert-review.yml"><code dir="ltr">expert-review.yml</code></a>.</li>
+<li dir="auto"><strong>New: <a href="../pages/ecosystem/expert-review.html">specialist review programme</a>:</strong> what a reviewer is asked for, what a recorded review does and does not mean, five steps, a priority list of eight pages ordered by the harm an error could do, and an empty register.</li>
+<li dir="auto"><strong>New: <a href="../pages/08-community/adoption-kit.html">adoption kit</a>:</strong> three rules (claim nothing that has not happened, ask for a result, reach named people), who to reach first, ready Arabic messages for a founder, an SME owner, an incubator, a specialist and a public post, a 90-minute session for entrepreneurship centres built only from the guides&#39; &quot;Start today&quot; steps, and how success is counted level by level.</li>
+<li dir="auto"><strong>New: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/tools/record_traffic.py"><code dir="ltr">tools/record_traffic.py</code></a></strong> records GitHub traffic in <a href="../impact/traffic.csv"><code dir="ltr">impact/traffic.csv</code></a> and <a href="../impact/referrers.csv"><code dir="ltr">impact/referrers.csv</code></a>, keeping old days since GitHub holds only 14. <strong>First recording:</strong> 295 repository page views from 42 daily-unique visitors, 19 November to 2 December 2026, including the maintainer&#39;s own; clones are mostly automated and not read as reach. <code dir="ltr">tests/test_traffic.py</code> (3 tests).</li>
+<li dir="auto"><strong>Toolkit README:</strong> a table giving, for each of the fourteen templates, what you need first, what you get, a planning estimate of the time, and its browser tool.</li>
+<li dir="auto"><strong>Freeze:</strong> no lesson, deck, quiz, card, case or framework page; no version number. The guides&#39; new sections route to existing resources.</li>
+<li dir="auto"><strong>Limits.</strong> No user has tried any of this. The time estimates are the designer&#39;s, not measured. The 13 <code dir="ltr">.md</code>/<code dir="ltr">.ar.md</code> framework twins are not yet reconciled, and verification dates are not yet filterable in the directory. No specialist has reviewed anything.</li>
+</ul>
 <h3 id="a-static-page-for-every-markdown-file-3-december-2026" dir="auto">A static page for every Markdown file (3 December 2026)</h3>
 <ul>
 <li dir="auto"><strong>New: <code dir="ltr">pages/</code></strong>, 499 static pages, one per Markdown file, built by <code dir="ltr">tools/build_pages.py</code>. They render with the reader&#39;s own parser (<code dir="ltr">marked</code>, vendored) under Node via <code dir="ltr">tools/render_markdown.js</code>, and are dressed as the reader dresses them: GitHub-style heading anchors, per-block direction, scrollable tables, right-to-left Arabic code blocks. Each page has its own title, description, canonical URL, <code dir="ltr">Article</code> and <code dir="ltr">BreadcrumbList</code> structured data, breadcrumbs, top bar and title search (<code dir="ltr">assets/site/page.css</code>, <code dir="ltr">assets/site/page.js</code>).</li>
@@ -877,6 +893,7 @@
 <li dir="auto">Source register with verification status for every external fact.</li>
 </ul>
     </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=CHANGELOG.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20CHANGELOG.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20CHANGELOG.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
 </div>
 

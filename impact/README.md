@@ -41,6 +41,13 @@
 | اليوم 90 | البوابة 3 | شروط التجربة، وفئة السعر، والفاتورة، وتاريخ التشغيل | مقيِّمان |
 | اليوم 180 | المتابعة | استمرار العميل، وفئة الإيراد، والعميل الثاني، والوفر، وحالة المشروع | قائد الفوج |
 
+## خارج الأفواج: الوصول والاستخدام
+
+الجدول أعلاه للأفواج. ومن يستخدم المرجع دون فوج يُقاس على مستويات [نموذج الأثر](../ecosystem/impact-model.md)، كل مستوى وحده:
+
+- **الوصول (المستوى 1):** زيارات صفحة المستودع على GitHub ونسخه ومصادر الزيارات، في [`traffic.csv`](traffic.csv) و[`referrers.csv`](referrers.csv). يسجّلها [`tools/record_traffic.py`](../tools/record_traffic.py) كل أسبوعين على الأقل، لأن GitHub لا يحفظ إلا آخر 14 يوماً. أول تسجيل في 3 ديسمبر 2026: 295 مشاهدة من 42 زائراً مميزاً خلال 19 نوفمبر إلى 2 ديسمبر، وأكثر مصادرها لينكدإن. **تنبيهان:** الأرقام تشمل زيارات المشرف نفسه، و«المميز» مميز في يومه؛ والنسخ (clones) معظمها آلي من اختبارات المستودع وجلسات العمل، فلا يُقرأ وصولاً. ولا تشمل زيارات الموقع على GitHub Pages، فهي غير مقيسة.
+- **الاستخدام (المستوى 2):** بلاغات [«استخدمت هذا»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues?q=label%3Aused-this). **العدد اليوم: 0.** كل بلاغ «مُدَّعى» ما لم يرَ مراجع دليله.
+
 ## ما لم يعد مقياساً
 
 عدد المقررات والدروس والبطاقات والساعات والإصدارات والإيداعات. يبقى ذلك كله في [سجل التغييرات](../CHANGELOG.md)، ولا يُعرض بوصفه تقدماً.
@@ -56,6 +63,8 @@
 **Today (26 November 2026): no cohort has started, and every number is zero.** The table above lists each measure, its kind (learning, bridge, economic impact) and a planning target for a first cohort of twelve: 9 through opportunity validation, 6 solutions running in a real business, 3 signed paid pilots, 2 paying customers at day 180. The targets are hypotheses, set so that failure is visible; they come from no benchmark.
 
 **Rules.** (1) Evidence or nothing: a claim without an artifact the assessor has seen is recorded as "claimed" and left out. (2) Dropouts and no-gos are published. (3) Modest attribution: "participants achieved", never "the Academy generated". (4) Privacy first: revenue and price in bands; no business or participant named without written consent; invoices and contracts are seen by the assessor and never enter the repository. (5) One file, [`ledger.csv`](ledger.csv): one row per participant per checkpoint, by code, updated at days 0, 30, 60, 90 and 180 from the cohort's start.
+
+**Outside cohorts.** Reach (level 1 of the [impact model](../ecosystem/impact-model.md)) is recorded in [`traffic.csv`](traffic.csv) and [`referrers.csv`](referrers.csv) by `tools/record_traffic.py`, at least every two weeks since GitHub keeps 14 days. First recording, 3 December 2026: 295 repository page views from 42 daily-unique visitors between 19 November and 2 December, most referred by LinkedIn. The figures include the maintainer's own visits; clones are mostly automated (CI and work sessions) and are not read as reach; GitHub Pages visits are not measured. Use (level 2) is counted from ["I used this" reports](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues?q=label%3Aused-this): **0 today**, each "claimed" until a reviewer sees evidence.
 
 **No longer a measure:** courses, lessons, cards, hours, releases and commits. They stay in the changelog and are not presented as progress.
 

@@ -23,7 +23,32 @@
 
 </div>
 
-Fourteen bilingual templates covering the journey from idea to investor pitch, with four small calculators (cost per resolved task, the customer's return, first-customers funnel, dilution across rounds; Python standard library, no installation). Copy, fill in and revisit each time you learn something from customers.
+## استخدم كل قالب وحدك · Use each template on its own
+
+<div dir="rtl">
+
+لا يلزمك مقرر لتستخدم أي قالب. الجدول يقول ما تحتاج إليه قبل أن تبدأ، وما تخرج به، والوقت التقريبي لأول تعبئة، وأي أداة تعمل في متصفحك. الأوقات تقدير للتخطيط، لم تُقَس مع مستخدمين. وكل القوالب **موثّقة** ولم يراجعها مختص؛ الحاسبات **مختبَرة تقنياً**.
+
+| القالب | تحتاج إليه قبل أن تبدأ | تخرج بـ | أول تعبئة | في المتصفح |
+|---|---|---|---|---|
+| [1 لوحة فكرة المشروع](01-startup-idea-canvas.md) | فكرة وقطاع تعرفه | الفكرة في صفحة، والمربعات الفارغة هي مهامك التالية | 30 دقيقة | |
+| [2 تقييم فرص الوكلاء](02-ai-opportunity-assessment.md) | ثلاثة إلى خمسة أعمال مرشحة | المرشح المختار، وفحص الإيقاف، وهل يحتاج وكيلاً أصلاً | 20 دقيقة | [مقيّم الفرص](../tools.html#opportunity) |
+| [3 اكتشاف العملاء](03-customer-discovery.md) | أسماء أشخاص يعيشون المشكلة | أسئلة مقابلة، وسجل أدلة لكل مقابلة، وتجميع بعد خمس | ساعة للتحضير، ثم المقابلات | |
+| [4 مقارنة المنافسين](04-competitor-benchmark.md) | وصف المشكلة والعميل | البدائل ومنها «لا شيء»، وسبب اختيارك، واختبار «الغلاف الرقيق» | ساعة | |
+| [5 نموذج العمل للمشاريع الوكيلية](05-ai-business-model-canvas.md) | مقابلات أولى | النموذج بثلاث عشرة خانة، ونموذج تسعير، وأخطر ثلاثة افتراضات | ساعة | |
+| [6 اقتصاديات الوحدة](06-unit-economics.md) | أسعار النموذج، ونسبة نجاح من اختبار | تكلفة المهمة المنجزة، والهامش، ورافعات تحسينه | 30 دقيقة | [الحاسبة](../tools.html#cost) |
+| [7 مخطط المنتج الأولي](07-ai-mvp-blueprint.md) | مهمة واحدة اخترتها | ورقة تصميم، والمعمارية، وخطة تقييم، وخطة أسبوعين | ساعتان | |
+| [8 هيكل العرض الاستثماري](08-pitch-deck-outline.md) | أدلة من عملاء | اثنتا عشرة شريحة، لكل ادعاء دليله، والأسئلة المتوقعة | نصف يوم | |
+| [9 التجربة وخطاب النوايا](09-pilot-and-loi-outline.md) | عميل أبدى اهتماماً | تصميم التجربة، ورسالة العرض، وبنود خطاب النوايا للنقاش | ساعة | |
+| [10 قالب سياق المؤسس](10-founder-context-template.md) | ما تعرفه عن مشروعك | ملف سياق يعمل به مساعدك الذكي ووكلاؤك | ساعة | |
+| [11 خطة أول عشرة عملاء](11-first-ten-customers-plan.md) | تعريف العميل الأول | عشرون اسماً، ورسالة أولى، وقمع أسبوعي، وقاعدة قرار | 45 دقيقة | [حاسبة القمع](../tools.html#funnel) |
+| [12 ملف الفحص التقني](12-agentic-due-diligence-pack.md) | منتج يعمل | ستة أسئلة يفحصها المستثمر، ودليل كل منها أو «مفتوح» | نصف يوم | [حاسبة التخفيف](../tools.html#dilution) |
+| [13 ورقة التخطيط الهجين](13-hybrid-planning-sheet.md) | اتجاه المشروع | الثابت والمُجرَّب، والبوابات، وإيقاع المراجعة | ساعة | |
+| [14 ورقة شروط التجربة المدفوعة](14-paid-pilot-terms-sheet.md) | موافقة مبدئية من عميل | المراحل، والحدود والإيقاف، والبيانات، والسعر بعد التجربة، لتسلّمها للمحامي | ساعة مع العميل | [حاسبة العائد](../tools.html#return) |
+
+</div>
+
+Fourteen bilingual templates covering the journey from idea to investor pitch, with four small calculators (cost per resolved task, the customer's return, first-customers funnel, dilution across rounds; Python standard library, no installation). The calculators and the opportunity assessment also run in the [browser](../tools.html), tested to give the same figures as the scripts. The table above gives, for each template, what you need first, what you get, and a planning estimate of the time. Copy, fill in and revisit each time you learn something from customers.
 
 **How to use them with an AI assistant.** Fill in template 10 first and give it to your assistant. Then ask it to interview you through any other template, one question at a time, and to challenge weak answers. The [skills](../05-agentic-ai-lab/skills/README.md) do this for you.
 
