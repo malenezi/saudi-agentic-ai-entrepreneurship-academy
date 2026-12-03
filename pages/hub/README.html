@@ -58,6 +58,7 @@
 
 <h2 id="ما-هو" dir="auto">ما هو</h2>
 <p dir="auto">مكان واحد يجد فيه المؤسس في المملكة <strong>موارد من خارج المرجع</strong> يستطيع أن يتصرف بها: جهة تؤسس عندها، وبرنامج يموّلك، وأداة تتحقق بها من فكرتك، ومنصة تتعامل معها في التوظيف أو الضريبة أو المنافسات الحكومية. ليس قائمة روابط: لكل مورد المشكلة التي يحلها، وكيف تستعمله، وأهليته وتكلفته كما تذكرها الجهة، ومتى تحققنا منه وكيف، ومورد من المرجع تستعمله معه.</p>
+<p dir="auto"><strong>يعمل مع <a href="../../diagnostic.html">التشخيص</a>:</strong> التشخيص يحدد فجواتك، والمركز يحدد ما يسدّها. كل توصية في تقرير التشخيص تعرض موارد خارجية من المركز إلى جانب أدوات المرجع، وزر في التقرير يفتح المركز على موارد فجواتك كلها مرتبة بأولويتها. والمطابقة في <a href="../../pages/hub/coverage.html">جدول التغطية</a>.</p>
 <p dir="auto"><strong>كيف يختلف عن غيره في المرجع:</strong></p>
 <div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
 <thead>
@@ -190,7 +191,8 @@
 <li dir="auto">افتح صفحة الجهة الرسمية واقرأ منها وحدها. لا مبالغ ولا شروط من الأخبار أو من الذاكرة.</li>
 <li dir="auto">أضف سجلاً في <a href="../../hub/resources.json"><code dir="ltr">resources.json</code></a> بالحقول كلها (أدناه)، برقم <code dir="ltr">SFH-</code> جديد، وحالة التحقق وتاريخه وطريقته.</li>
 <li dir="auto">اربطه بمورد من المرجع على الأقل في <code dir="ltr">related</code>، وبرحلة في <a href="../../hub/journeys.json"><code dir="ltr">journeys.json</code></a> إن كان يجيب عن حاجة فيها.</li>
-<li dir="auto">شغّل <code dir="ltr">python3 tools/build_hub.py</code> ثم <code dir="ltr">make check</code>. وإن كان المورد برنامج تمويل، فموضعه الأول <a href="../../pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.html">دليل التمويل</a>، ويحيل إليه المركز بالحقل <code dir="ltr">funding_directory</code>.</li>
+<li dir="auto">اكتب في <code dir="ltr">gaps</code> أرقام أسئلة <a href="../../pages/diagnostic/README.html">التشخيص</a> التي يساعد على سدّها، ليعرضه تقرير التشخيص لمن عنده تلك الفجوات.</li>
+<li dir="auto">شغّل <code dir="ltr">python3 tools/build_hub.py</code> ثم <code dir="ltr">python3 tools/build_diagnostic.py</code> ثم <code dir="ltr">make check</code>. وإن كان المورد برنامج تمويل، فموضعه الأول <a href="../../pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.html">دليل التمويل</a>، ويحيل إليه المركز بالحقل <code dir="ltr">funding_directory</code>.</li>
 </ol>
 <p dir="auto">لا تعرف Git؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md">افتح بلاغاً</a> باسم المورد ورابطه ولماذا ينفع المؤسس، ونتولى الباقي.</p>
 </div>
@@ -254,6 +256,10 @@
 <tr>
 <td dir="auto"><code dir="ltr">funding_directory</code></td>
 <td dir="auto">The funding directory entry it mirrors, if any; its site and carried date must match</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">gaps</code></td>
+<td dir="auto">The <a href="../../pages/diagnostic/README.html">readiness diagnostic</a> questions (<code dir="ltr">P1</code> to <code dir="ltr">E5</code>) it helps close; may be empty. The diagnostic&#39;s report offers the record for those gaps, and the <a href="../../pages/hub/coverage.html">coverage table</a> is generated from this field</td>
 </tr>
 </tbody></table></div>
 <p dir="auto"><code dir="ltr">tools/build_hub.py</code> validates every rule above, builds <code dir="ltr">hub.html</code>, <code dir="ltr">hub.en.html</code> and the one-page <a href="../../pages/hub/catalogue.html">catalogue</a>, and <code dir="ltr">--due</code> lists records due for review. The <a href="../../pages/hub/maintenance.html">maintenance policy</a>, <a href="../../pages/hub/qa-report.html">verification report</a>, <a href="../../pages/hub/research-inventory.html">research inventory</a> and <a href="../../pages/hub/gaps.html">known gaps</a> sit beside this page.</p>

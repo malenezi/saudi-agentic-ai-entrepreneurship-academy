@@ -28,7 +28,7 @@
 - **في المركز:** رابط من التقرير يفتح عرض «لفجواتك» مرتباً بأولوية التقرير، ويقول كل مورد أي فجوة يعالج.
 - **القواعد لا تتغير:** يجري كل شيء في المتصفح، ولا يحمل الرابط إلا أرقام الأسئلة، ولا يُرسل شيء. لا يُقال إن برنامجاً يستقبل طلبات، والأسئلة السعودية لا تحيل إلا إلى مصادر رسمية موثّقة أو إلى طريق مختص مرخّص.
 
-وهي الخطوة الأولى في الأفق الثاني، وتفصيلها في القسم الإنجليزي.
+**بُنيت في 3 ديسمبر 2026:** لـ22 من أسئلة التشخيص الثلاثين موارد خارجية، وما بقي مدوّن في [الثغرات](hub/gaps.md)، والمطابقة في [جدول التغطية](hub/coverage.md). وتفصيلها في القسم الإنجليزي.
 
 ### سياسة المحتوى بعد رفع التجميد
 
@@ -70,7 +70,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 ## The founder support loop: the diagnostic and the Resource Hub together
 
-**Part of the strategic positioning, not an extra feature.** The [readiness diagnostic](diagnostic.en.html) identifies a founder's gaps for their stage; the [Founder Resource Hub](hub.en.html) identifies the verified external resources and the SAAEA tools that close them. Working together, they turn one sitting into three answers: where you stand, what closes each gap, and where to start tomorrow. This is what makes SAAEA a founder support ecosystem rather than a library, and it is the first item of Horizon 2.
+**Built on 3 December 2026** (see the [coverage table](hub/coverage.md)). **Part of the strategic positioning, not an extra feature.** The [readiness diagnostic](diagnostic.en.html) identifies a founder's gaps for their stage; the [Founder Resource Hub](hub.en.html) identifies the verified external resources and the SAAEA tools that close them. Working together, they turn one sitting into three answers: where you stand, what closes each gap, and where to start tomorrow. This is what makes SAAEA a founder support ecosystem rather than a library, and it is the first item of Horizon 2.
 
 | | Today | With the loop |
 |---|---|---|
@@ -92,7 +92,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 **Not yet:** saved reports or accounts; recommendations written by an AI service; ranking providers by anything other than the published scores.
 
-**Depends on:** the hub (#95) being merged. **Effort:** one pull request.
+**Status:** built in one pull request after the hub (#95) was merged. 22 of 30 questions have at least one external resource; every critical question has SAAEA tools, and the one critical question without an external resource (T3, evaluating an agent) is listed as research in the hub's [gaps](hub/gaps.md). Not yet used by a founder.
 
 ## The four horizons
 
@@ -108,7 +108,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 **Next, in order:**
 
-1. **Connect the diagnostic and the Resource Hub** into one founder support loop, as set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together): a shared gap vocabulary, external resources in the report, a "for your gaps" view in the hub, and a coverage check in CI.
+1. ~~Connect the diagnostic and the Resource Hub~~ **Done 3 December 2026:** the founder support loop set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together) is built. 22 of the 30 questions have external resources; the eight without one, including the critical T3 (evaluation), are listed in the hub's [gaps](hub/gaps.md).
 2. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
 3. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
 4. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.

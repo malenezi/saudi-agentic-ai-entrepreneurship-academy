@@ -25,6 +25,8 @@ What evidence do you have that the problem is real? · weight 3 · **critical**
 
 **Resources:** [Customer discovery template](../04-entrepreneur-toolkit/03-customer-discovery.md) · [Card: the Mom Test](../09-methodology-library/cards/the-mom-test.md) · [Practice interviews](../03-courses/01-opportunity/practice-interviews/README.md) · [The venture journey's gates](../journey/gates.md) · effort about 5 working day(s)
 
+**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020` · [GV Design Sprint](https://www.gv.com/sprint/) `SFH-022`
+
 ### P2 · هل رأيت سير العمل الذي تريد تحسينه بعينك؟
 
 Have you seen the workflow you want to improve with your own eyes? · weight 2
@@ -41,6 +43,8 @@ Have you seen the workflow you want to improve with your own eyes? · weight 2
 **Action:** Shadow the workflow on site for half a day and record each step, who does it and how long it takes, in the workflow map.
 
 **Resources:** [Lesson: workflow shadowing](../03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md) · [Workflow map template](../03-courses/01-opportunity/templates/workflow-map.md) · [Guide: put an agent into a workflow](../guides/08-integrate-an-agent-into-a-workflow.md) · effort about 2 working day(s)
+
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
 
 ### P3 · هل تعرف كم تتكرر المشكلة وكم تكلّف؟
 
@@ -59,6 +63,8 @@ Do you know how often the problem occurs and what it costs? · weight 2
 
 **Resources:** [Customer return calculator](../tools.html#return) · [Lesson: workflow shadowing](../03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+
 ### P4 · ما مدى معرفتك بالقطاع الذي تستهدفه في المملكة؟
 
 How well do you know your target sector in the Kingdom? · weight 1
@@ -76,6 +82,8 @@ How well do you know your target sector in the Kingdom? · weight 1
 
 **Resources:** [Sectors and opportunities](../02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md) · [Sector briefs](../03-courses/01-opportunity/sector-briefs/README.md) · [Lesson: where to look in the Saudi market](../03-courses/01-opportunity/lessons/1-3-where-to-look.md) · [Exercise R5: market intelligence](../05-agentic-ai-lab/exercises/r5-market-intelligence.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** [General Authority for Statistics (GASTAT)](https://www.stats.gov.sa/en/) `SFH-010` · [Saudi Open Data Platform](https://open.data.gov.sa/en/home) `SFH-011` · [Invest Saudi investment opportunities](https://investsaudi.sa/en) `SFH-012`
+
 ### P5 · هل تأكدت أن المشكلة تحتاج وكيلاً ذكياً أصلاً؟
 
 Have you checked that the problem needs an AI agent at all? · weight 2 · **critical**
@@ -92,6 +100,8 @@ Have you checked that the problem needs an AI agent at all? · weight 2 · **cri
 **Action:** Score the task in the opportunity scorer and answer the stop checks and the 'is it an agent at all?' question. Plain automation is cheaper and faster when it is enough.
 
 **Resources:** [Opportunity scorer (browser)](../tools.html#opportunity) · [AI opportunity assessment](../04-entrepreneur-toolkit/02-ai-opportunity-assessment.md) · [Guide: where an agent helps your business](../guides/02-agentic-ai-in-your-business.md) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) `SFH-060`
 
 ## العميل والقيمة المقدمة · Customer and value proposition
 
@@ -112,6 +122,8 @@ Who is your customer, and who decides to buy? · weight 2
 
 **Resources:** [First ten customers plan](../04-entrepreneur-toolkit/11-first-ten-customers-plan.md) · [Card: jobs to be done](../09-methodology-library/cards/jobs-to-be-done.md) · [Startup idea canvas](../04-entrepreneur-toolkit/01-startup-idea-canvas.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [SME Bank: definitions and the Afaq bulletin](https://www.smebank.gov.sa/ar) `SFH-013` · [Federation of Saudi Chambers](https://fsc.org.sa/) `SFH-006`
+
 ### C2 · هل أبدى أحد استعداداً للدفع؟
 
 Has anyone shown willingness to pay? · weight 3 · **critical**
@@ -128,6 +140,8 @@ Has anyone shown willingness to pay? · weight 3 · **critical**
 **Action:** Ask about price in interviews: 'If this solved it, what would you pay a month?'. Polite interest is not willingness to pay; look for a written commitment.
 
 **Resources:** [Lesson: customer discovery](../03-courses/01-opportunity/lessons/1-5-customer-discovery.md) · [Pilot and LOI outline](../04-entrepreneur-toolkit/09-pilot-and-loi-outline.md) · [Guide: sell to first customers](../guides/10-take-an-agentic-product-to-market.md) · [The venture journey's gates](../journey/gates.md) · effort about 4 working day(s)
+
+**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020` · [GV Design Sprint](https://www.gv.com/sprint/) `SFH-022`
 
 ### C3 · هل تعرف بماذا يقارنك العميل؟
 
@@ -146,6 +160,8 @@ Do you know what the customer compares you with? · weight 1
 
 **Resources:** [Competitor benchmark](../04-entrepreneur-toolkit/04-competitor-benchmark.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+
 ### C4 · هل قيمة حلك مكتوبة ومختبرة؟
 
 Is your value proposition written down and tested? · weight 2
@@ -163,6 +179,8 @@ Is your value proposition written down and tested? · weight 2
 
 **Resources:** [Card: value proposition canvas](../09-methodology-library/cards/value-proposition-canvas.md) · [Startup idea canvas](../04-entrepreneur-toolkit/01-startup-idea-canvas.md) · [Lesson: customer discovery](../03-courses/01-opportunity/lessons/1-5-customer-discovery.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Strategyzer Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) `SFH-021` · [GV Design Sprint](https://www.gv.com/sprint/) `SFH-022`
+
 ### C5 · هل يتعامل حلك مع العميل بلغته ولهجته؟
 
 Does your solution handle customers in their own language and dialect? · weight 1
@@ -179,6 +197,8 @@ Does your solution handle customers in their own language and dialect? · weight
 **Action:** Write the agent's context and glossary in Arabic and test it on messages as customers really write them: dialect, shorthand, two requests in one message.
 
 **Resources:** [Lesson: context engineering in Arabic](../03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md) · [Exercise B1: agent messages in Arabic](../05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md) · [Invented store test data](../05-agentic-ai-lab/datasets/ecommerce-store/README.md) · effort about 2 working day(s)
+
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
 
 ## نموذج العمل · Business model
 
@@ -199,6 +219,8 @@ Is your business model written down? · weight 2
 
 **Resources:** [AI business model canvas](../04-entrepreneur-toolkit/05-ai-business-model-canvas.md) · [Card: assumption mapping](../09-methodology-library/cards/assumption-mapping.md) · [Lesson: business models for agentic ventures](../03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Strategyzer Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas) `SFH-021`
+
 ### B2 · هل تعرف تكلفة المهمة المنجزة الواحدة؟
 
 Do you know the cost of one resolved task? · weight 3
@@ -215,6 +237,8 @@ Do you know the cost of one resolved task? · weight 3
 **Action:** Work out the cost per resolved task, not per attempt: failed attempts and escalations are part of it. Look at the sensitivity table.
 
 **Resources:** [Cost per resolved task calculator](../tools.html#cost) · [Unit economics](../04-entrepreneur-toolkit/06-unit-economics.md) · [Guide: cost and pricing](../guides/05-price-an-agent-and-estimate-economics.md) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** [+Transform cloud and GPU subsidy](https://ntdp.mcit.gov.sa/transform) `SFH-092` · [AWS Activate credits](https://aws.amazon.com/startups/credits) `SFH-063` · [Google for Startups Cloud Program](https://cloud.google.com/startup) `SFH-064`
 
 ### B3 · هل لديك فرضية سعر مختبرة؟
 
@@ -233,6 +257,8 @@ Do you have a tested pricing hypothesis? · weight 2
 
 **Resources:** [Card: pricing and revenue models](../09-methodology-library/cards/pricing-and-revenue-models.md) · [Guide: cost and pricing](../guides/05-price-an-agent-and-estimate-economics.md) · [Customer return calculator](../tools.html#return) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+
 ### B4 · هل تعرف كم يوفّر عميلك فعلاً؟
 
 Do you know what your customer really saves? · weight 2
@@ -250,6 +276,8 @@ Do you know what your customer really saves? · weight 2
 
 **Resources:** [Customer return calculator](../tools.html#return) · [Paid pilot terms sheet](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+
 ### B5 · هل خطة التمويل مناسبة لمرحلتك؟
 
 Does your funding plan fit your stage? · weight 1
@@ -266,6 +294,8 @@ Does your funding plan fit your stage? · weight 1
 **Action:** Pick two programmes from the verified funding directory that fit your stage, and confirm their terms on their official sites before relying on them.
 
 **Resources:** [Funding directory (verified entries only)](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) · [Lesson: growth paths and funding](../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md) · [Dilution calculator](../tools.html#dilution) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** [Monsha'at support programmes and services guide](https://monshaat.gov.sa/en/catalyst-listing?page=0) `SFH-034` · [Entrepreneurs Financing](https://www.sdb.gov.sa/ar/enterprise-financing/entrepreneur-financing) `SFH-030` · [Kafalah financing guarantee (SME Bank)](https://www.smebank.gov.sa/ar) `SFH-031`
 
 ## المنتج والتقنية · Product and technology
 
@@ -286,6 +316,8 @@ Is the scope of your first product defined? · weight 2
 
 **Resources:** [Agent design sheet](../03-courses/02-build/labs/lab-2-1-design-sheet.md) · [AI MVP blueprint](../04-entrepreneur-toolkit/07-ai-mvp-blueprint.md) · [Lesson: from prototype to MVP](../03-courses/03-launch/lessons/3-1-from-prototype-to-mvp.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) `SFH-060`
+
 ### T2 · ما حال النموذج الأولي؟
 
 Where is your prototype? · weight 2
@@ -302,6 +334,8 @@ Where is your prototype? · weight 2
 **Action:** Start from a working agent rather than from scratch (the Course 2 agent or the n8n templates), then adapt it to your job and run it on realistic data.
 
 **Resources:** [Course 2 labs](../03-courses/02-build/labs/README.md) · [Runnable agent templates](../05-agentic-ai-lab/agent-templates/workflows/README.md) · [The reference venture](../06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) · [Guide: build your first agent](../guides/03-build-your-first-agent.md) · effort about 4 working day(s)
+
+**External resources (Resource Hub):** [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) `SFH-061` · [CODE digital entrepreneurship centre](https://mcit.gov.sa/code) `SFH-044` · [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) `SFH-062`
 
 ### T3 · كيف تعرف أن الوكيل يؤدي عمله؟
 
@@ -320,6 +354,8 @@ How do you know the agent does its job? · weight 3 · **critical**
 
 **Resources:** [Evaluation template](../05-agentic-ai-lab/evaluation/eval-template.md) · [Guide: evaluate an agent before deployment](../guides/07-evaluate-an-agent-before-deployment.md) · [Lesson: evaluation](../03-courses/02-build/lessons/2-5-evaluation.md) · [Exercise R6: agent evaluation](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+
 ### T4 · ما الذي يمنع الوكيل من فعل ما لا يجوز له؟
 
 What stops the agent from doing what it must not? · weight 3 · **critical**
@@ -337,6 +373,8 @@ What stops the agent from doing what it must not? · weight 3 · **critical**
 
 **Resources:** [Human oversight matrix](../02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md) · [Lesson: guardrails and human approval](../03-courses/02-build/lessons/2-6-guardrails-and-human-approval.md) · [Exercise R7: red teaming](../05-agentic-ai-lab/exercises/r7-agent-red-teaming.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/) `SFH-075` · [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) `SFH-062` · [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) `SFH-076`
+
 ### T5 · هل تعرف أين تذهب البيانات ومن مزوّدوك؟
 
 Do you know where data goes and who your providers are? · weight 1
@@ -353,6 +391,8 @@ Do you know where data goes and who your providers are? · weight 1
 **Action:** Map the data flow from the customer's message to the model and tools, and assess each provider: where it stores data, whether it transfers it abroad, what it keeps.
 
 **Resources:** [Third-party provider assessment](../02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md) · [Agent security assessment](../02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.md) · [Lesson: security for agentic systems](../03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** [National Data Governance Platform](https://dgp.sdaia.gov.sa) `SFH-070` · [National Cybersecurity Authority: controls and guidelines](https://nca.gov.sa/en/) `SFH-071` · [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) `SFH-062`
 
 ## الجاهزية للسوق السعودي · Saudi market readiness
 
@@ -377,6 +417,8 @@ Have you checked whether your activity is regulated or needs a licence? · weigh
 
 **Resources:** [Am I regulated? The five questions](../02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md) · [Regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) · [Guide: Saudi regulations for your venture](../guides/04-saudi-regulations-for-ai-founders.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Saudi Center for Competitiveness and Business](https://scbc.gov.sa/) `SFH-001` · [Najiz](https://najiz.sa/) `SFH-074` · [Saudi Data and AI Authority (SDAIA)](https://sdaia.gov.sa/en/) `SFH-066`
+
 ### S2 · هل جهزت نفسك لحماية البيانات الشخصية؟
 
 Are you prepared for personal data protection? · weight 3 · **critical** · basis: Verified requirement (متطلب موثّق)
@@ -397,6 +439,8 @@ Are you prepared for personal data protection? · weight 3 · **critical** · ba
 > The Personal Data Protection Law and its Implementing Regulation bind anyone processing personal data of individuals in the Kingdom, small businesses included, as the regulatory register records from its sources; so does the regulation on transfers abroad. How to apply them to your product is guidance no specialist has reviewed.
 
 **Resources:** [PDPL founder guide](../02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md) · [PDPL self-assessment](../02-saudi-market-knowledge-framework/compliance-toolkit/pdpl-self-assessment.md) · [Worked example: a customer service agent and the PDPL](../02-saudi-market-knowledge-framework/03-data-protection-pdpl/worked-example-customer-service-agent.md) · [Regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) · effort about 2 working day(s)
+
+**External resources (Resource Hub):** [National Data Governance Platform](https://dgp.sdaia.gov.sa) `SFH-070`
 
 ### S3 · ما وضعك النظامي للعمل وإصدار الفواتير؟
 
@@ -419,6 +463,8 @@ What is your legal set-up for trading and invoicing? · weight 2 · **critical**
 
 **Resources:** [From idea to commercial registration](../02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md) · [Guide: founding and funding](../guides/06-start-an-ai-native-company.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** [Saudi Center for Competitiveness and Business](https://scbc.gov.sa/) `SFH-001` · [Ministry of Commerce e-services](https://mc.gov.sa/en) `SFH-002` · [Freelance document](https://freelance.qiwa.sa/ar/home) `SFH-056`
+
 ### S4 · هل تعرف موقفك من ضريبة القيمة المضافة والفوترة الإلكترونية؟
 
 Do you know your position on VAT and e-invoicing? · weight 2 · basis: Verified requirement (متطلب موثّق)
@@ -439,6 +485,8 @@ Do you know your position on VAT and e-invoicing? · weight 2 · basis: Verified
 > The VAT Law and the e-invoicing regulations are binding; the reference records, from ZATCA's pages, the mandatory registration threshold of SAR 375,000 and the voluntary one of SAR 187,500. Your own position is for a tax adviser to confirm.
 
 **Resources:** [Tax and zakat basics](../02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md) · [Tax adviser review pack](../02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md) · [Regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** [Zakat, Tax and Customs Authority (ZATCA)](https://zatca.gov.sa/en/) `SFH-050`
 
 ### S5 · هل جمعت ملف الامتثال الذي يطلبه المشتري؟
 
@@ -461,6 +509,8 @@ Have you put together the compliance file buyers ask for? · weight 1 · basis: 
 
 **Resources:** [Founder compliance checklist](../02-saudi-market-knowledge-framework/founder-compliance-checklist.md) · [Selling online with an agent](../02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md) · [Selling to government](../02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md) · [Cybersecurity for agentic startups](../02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** [National Cybersecurity Authority: controls and guidelines](https://nca.gov.sa/en/) `SFH-071` · [Saudi Authority for Intellectual Property (SAIP)](https://www.saip.gov.sa/en/) `SFH-072` · [Local Content and Government Procurement Authority (LCGPA)](https://lcgpa.gov.sa/p/en_US/Home) `SFH-054`
+
 ## التنفيذ والنمو · Execution and growth
 
 ### E1 · كم من الوقت والفريق مخصص للمشروع؟
@@ -480,6 +530,8 @@ How much time and team does the venture have? · weight 2
 
 **Resources:** [Founder planning guide](../03-courses/founder-planning-guide.md) · [The first hire](../02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Qiwa](https://www.qiwa.sa/en) `SFH-051` · [GOSI](https://www.gosi.gov.sa/en) `SFH-052` · [Human Resources Development Fund (Hadaf)](https://www.hrdf.org.sa/en/) `SFH-080`
+
 ### E2 · هل لديك خطة للوصول إلى أول العملاء؟
 
 Do you have a plan to reach your first customers? · weight 2
@@ -496,6 +548,8 @@ Do you have a plan to reach your first customers? · weight 2
 **Action:** Write twenty names to get ten, a first message that names the customer's problem in their words, and track the funnel weekly in the funnel calculator.
 
 **Resources:** [First ten customers plan](../04-entrepreneur-toolkit/11-first-ten-customers-plan.md) · [Funnel calculator](../tools.html#funnel) · [Lesson: going to market in the Kingdom](../03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md) · [Guide: sell to first customers](../guides/10-take-an-agentic-product-to-market.md) · effort about 2 working day(s)
+
+**External resources (Resource Hub):** [Etimad](https://portal.etimad.sa/) `SFH-053` · [Federation of Saudi Chambers](https://fsc.org.sa/) `SFH-006` · [Connect qualification grant](https://ntdp.mcit.gov.sa/connect) `SFH-096`
 
 ### E3 · كيف تُدار التجربة مع العميل؟
 
@@ -514,6 +568,8 @@ How is the trial with a customer run? · weight 2 · **critical**
 
 **Resources:** [Pilot and LOI outline](../04-entrepreneur-toolkit/09-pilot-and-loi-outline.md) · [Paid pilot terms sheet](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) · [Lesson: pilots and letters of intent](../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md) · [Shadow mode](../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) · effort about 2 working day(s)
 
+**External resources (Resource Hub):** [Saudi Center for Commercial Arbitration (SCCA)](https://www.sadr.org/?lang=en) `SFH-073` · [Connect qualification grant](https://ntdp.mcit.gov.sa/connect) `SFH-096`
+
 ### E4 · كيف تخطط وتقرر؟
 
 How do you plan and decide? · weight 1
@@ -531,6 +587,8 @@ How do you plan and decide? · weight 1
 
 **Resources:** [Hybrid planning sheet](../04-entrepreneur-toolkit/13-hybrid-planning-sheet.md) · [Founder planning guide](../03-courses/founder-planning-guide.md) · [The venture journey's gates](../journey/gates.md) · effort about 1 working day(s)
 
+**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020`
+
 ### E5 · هل تتابع أرقام المشروع؟
 
 Do you track the venture's numbers? · weight 1
@@ -547,3 +605,5 @@ Do you track the venture's numbers? · weight 1
 **Action:** Pick three numbers to track each week for your stage (interviews, success rate or paying customers) and keep them in a dashboard.
 
 **Resources:** [Exercise B5: venture dashboard](../05-agentic-ai-lab/exercises/b5-venture-dashboard.md) · [Card: north star metric](../09-methodology-library/cards/north-star-metric.md) · [Lesson: monitoring quality and cost](../03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md) · effort about 1 working day(s)
+
+**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
