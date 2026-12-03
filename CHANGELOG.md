@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Usage fields for the founder agents and the runnable templates (3 December 2026)
+
+- **[Founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own):** a table giving, for each of the twelve agents, what to bring, what you leave with, and a planning estimate of the first session, taken from each definition's own steps.
+- **[Runnable templates](05-agentic-ai-lab/agent-templates/workflows/README.md#استخدم-كل-قالب-وحدك--use-each-template-on-its-own):** what all five need (n8n, Node.js 22.22, the webhook token, no model key), and for each what to bring, what it enforces for you, and a first-run estimate.
+- The Course 2 labs already stated what they need, their time and their result, so they are unchanged. Horizon 2's usage-fields item is done.
+- **Limits.** The times are the designer's estimates, not measured with users. No agent or template has been tried by a founder.
+
 ## v0.15 (2026-12-03)
 
 **SAAEA as an open, Arabic-first reference, and the content freeze lifted.** The repository is repositioned from an academy defined by its cohorts to a reference useful on the first visit. Its entry points are the readiness diagnostic, five browser tools, ten question guides and a directory of 287 resources, with a static, indexable page for every Markdown file. The academy, its four courses and the twelve-week journey are kept whole as an optional guided path. Also in this release: the reference venture, the Opportunity Exchange format and the Venture Challenge documents, the venture journey with its gates and the impact ledger, the online-store recipe and the pilot zero protocol. The plan first set for v0.15, a shadow run in a real store, moved to Horizon 3 because no store has been chosen.

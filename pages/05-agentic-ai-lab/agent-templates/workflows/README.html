@@ -96,6 +96,54 @@
 </tbody></table></div>
 <p dir="auto"><strong>وصفة الربط الأولى:</strong> <a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.html">متجر إلكتروني</a>: كيف يلتقي القالب 1 برسالة واردة من قناة حقيقية وباستعلام عن طلب في منصة المتجر، من وثائق المزوّدين. كُتبت في 26 نوفمبر 2026 ولم تُشغَّل مع أي مزوّد.</p>
 <p dir="auto">ولمقرر 2 مختبر بالبنية نفسها: <a href="../../../../pages/03-courses/02-build/labs/lab-n8n-low-code.html">الوكيل نفسه في n8n</a>.</p>
+<h2 id="استخدم-كل-قالب-وحدك--use-each-template-on-its-own" dir="auto">استخدم كل قالب وحدك · Use each template on its own</h2>
+<div dir="rtl">
+
+<p dir="auto"><strong>يلزم القوالب كلها:</strong> n8n (الإصدار 2.35 يحتاج Node.js 22.22 أو أحدث) وطرفية، ورمز نقطة الاستقبال (<a href="#%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84">التشغيل</a>). لا مفتاح ولا حساب عند مزوّد نموذج، لأن النموذج الافتراضي محاكٍ. الأوقات تقدير للتخطيط لأول تشغيل بعد تثبيت n8n، لم تُقَس مع مستخدمين. وكل القوالب <strong>مختبَرة تقنياً</strong> على بيانات مختلقة، ولم تُربط بقناة ولا منشأة.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">القالب</th>
+<th dir="auto">تحضر قبل أن تبدأ</th>
+<th dir="auto">تخرج بـ</th>
+<th dir="auto">أول تشغيل</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1. خدمة العملاء</td>
+<td dir="auto">لا شيء غير الإعداد؛ ثم محتواك المعتمد وطلباتك مكان المختلقة في Config</td>
+<td dir="auto">وكيل يجيب عن حالة الطلب لصاحبه وحده، ويحيل الاسترجاع والإلغاء والخصم إلى موظف، وتراه في <a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.html">وضع الظل</a> بجانب ردود موظفيك</td>
+<td dir="auto">30 دقيقة</td>
+</tr>
+<tr>
+<td dir="auto">2. مساعد الحجوزات</td>
+<td dir="auto">لا شيء غير الإعداد؛ ثم خدماتك ومواعيدك المنشورة</td>
+<td dir="auto">حجز لا يتم بلا اختيار صريح، وإلغاء متأخر ينتظر موافقة</td>
+<td dir="auto">30 دقيقة</td>
+</tr>
+<tr>
+<td dir="auto">3. تأهيل العملاء المحتملين</td>
+<td dir="auto">أسئلة التأهيل وقواعد الدرجة ونطاقك السعري</td>
+<td dir="auto">درجة لكل عميل مع سببها، وعرض سعر ينتظر موافقة، وإيقاف فوري عند «لا تراسلوني»</td>
+<td dir="auto">30 دقيقة</td>
+</tr>
+<tr>
+<td dir="auto">4. مطابقة الفواتير</td>
+<td dir="auto">نص فاتورة (أو حالة من <code dir="ltr">cases.json</code>)، وقائمة مورّديك وحركاتك البنكية</td>
+<td dir="auto">قيد مسودة بمطابقة محسوبة بالقواعد، لا يُعتمد إلا باسم محاسب عبر نقطة الموافقة</td>
+<td dir="auto">45 دقيقة</td>
+</tr>
+<tr>
+<td dir="auto">5. تلخيص المنافسات</td>
+<td dir="auto">نص كراسة (أو الكراسة المختلقة)، وملف منشأتك</td>
+<td dir="auto">ملخص لا يقبل معلومة بلا نصها في صفحتها، و«غير مذكور» لما عداها، وقرار التقديم للإدارة</td>
+<td dir="auto">45 دقيقة</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>ثم:</strong> شغّل رسائلك عبر HTTP بـ<code dir="ltr">tools/reality_run.py</code> لتحصل على سجل تدقيق (<a href="#%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%B9%D8%A8%D8%B1-http-%D9%85%D8%B9-%D8%B3%D8%AC%D9%84-%D8%AA%D8%AF%D9%82%D9%8A%D9%82">أدناه</a>)، وانتقل إلى نموذج حقيقي حين تريد (<a href="#%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%AD%D9%82%D9%8A%D9%82%D9%8A-%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D9%8A">نموذج حقيقي</a>).</p>
+</div>
+
+<p dir="auto">All five templates need n8n (2.35 needs Node.js 22.22 or newer), a terminal and the webhook token; no model key, since the default model is simulated. The table gives what to bring, what you leave with, and a planning estimate (not measured with users) of the first run after n8n is installed.</p>
 <h2 id="بنية-واحدة-للجميع" dir="auto">بنية واحدة للجميع</h2>
 </div>
 
