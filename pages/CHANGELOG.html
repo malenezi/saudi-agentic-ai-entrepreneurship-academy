@@ -54,6 +54,21 @@
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="changelog" dir="auto">Changelog</h1>
 <h2 id="unreleased" dir="auto">Unreleased</h2>
+<h3 id="the-diagnostic-and-the-resource-hub-as-one-founder-support-loop-3-december-2026" dir="auto">The diagnostic and the Resource Hub as one founder support loop (3 December 2026)</h3>
+<ul>
+<li dir="auto"><strong>In the diagnostic report:</strong> every recommendation now lists up to three external resources from the <a href="../hub.html">Resource Hub</a> beside its SAAEA tools. They come shortlist first, each with its check date, and never one that needs rechecking. For the Saudi questions with a regulatory label, only government sources appear. Each 30-day plan task cites the first one. A button opens the hub on every resource for your gaps, ordered by the report&#39;s priority. The copied and downloaded report includes them too.</li>
+<li dir="auto"><strong>In the hub:</strong> a link such as <code dir="ltr">hub.html#gaps=P1,C2&amp;stage=idea</code> opens a &quot;Resources for your diagnostic gaps&quot; view, ordered by the report&#39;s priority, with the gaps named. Every card says which diagnostic gaps it closes. Each journey names the diagnostic dimensions it serves and links to the diagnostic. A call to take the diagnostic sits at the top.</li>
+<li dir="auto"><strong>One mapping:</strong> each hub record&#39;s new <code dir="ltr">gaps</code> field lists the diagnostic questions it helps close. The diagnostic page embeds an index built from it, so the mapping is kept only in <code dir="ltr">hub/resources.json</code>. A generated <a href="../pages/hub/coverage.html">coverage table</a> shows each question&#39;s SAAEA tools and external resources: 22 of 30 questions are covered.</li>
+<li dir="auto"><strong>Checks:</strong><ul>
+<li dir="auto">The build fails if a record names an unknown question or a journey names an unknown dimension.</li>
+<li dir="auto">It also fails if a critical question has no verified external resource and is not listed in <a href="../pages/hub/gaps.html">gaps</a>. T3, evaluating an agent, is listed there.</li>
+<li dir="auto"><code dir="ltr">tests/test_hub.py</code> gains five tests: the mapping, the report&#39;s selection rules, the coverage rule, the page wiring, and the Markdown report with and without the index.</li>
+<li dir="auto">Checked in Chromium at 1280 and 390 px: the report shows the external resources; its hub link opens the gaps view with 6 resources for the &quot;idea&quot; scenario; clearing it restores all 72; no errors or overflow.</li>
+</ul>
+</li>
+<li dir="auto"><strong>&quot;I used this&quot; form:</strong> a new question asks how you got to the resource: from the diagnostic&#39;s report, from the hub, or elsewhere.</li>
+<li dir="auto"><strong>Limits.</strong> The mapping is one person&#39;s judgement. No founder has used the loop.</li>
+</ul>
 <h3 id="saudi-founder-resource-hub-3-december-2026" dir="auto">Saudi Founder Resource Hub (3 December 2026)</h3>
 <ul>
 <li dir="auto"><strong>New: <a href="../hub.html"><code dir="ltr">hub.html</code></a> (Arabic, right-to-left) and <a href="../hub.en.html"><code dir="ltr">hub.en.html</code></a>.</strong> 72 external resources a founder in Saudi Arabia can act on, in nine categories (establishment; market intelligence; validation; funding; accelerators and support; operations; AI; IP, contracts, security and data; talent), 60 Saudi and 12 international. Each card gives the problem it solves, how to use it, eligibility, cost, prerequisites and language as the provider states them, the date and method of the last check, the related SAAEA resources, and a priority score. Search and filters by category, stage, audience, cost, scope, freshness and priority; filters can be shared as a link; every card is in the HTML, so the page reads without JavaScript.</li>

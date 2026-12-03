@@ -12,6 +12,7 @@
 
 | Gap | Why it matters | Where to start |
 |---|---|---|
+| **Agent evaluation before deployment (diagnostic question T3, critical)** | The diagnostic's critical question on evaluation has SAAEA tools but no verified external resource | Published evaluation guides from model providers and standards bodies, read at source; Arabic evaluation sets |
 | **Saudi-specific validation resources** | Only three validation records, all international | University entrepreneurship centres, Monsha'at business support centres, chambers' SME programmes |
 | **Mentorship networks** | No mentor network is listed beyond accelerator programmes | Monsha'at, chambers, university alumni and angel networks, with their own pages |
 | **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | The CMA and SAMA lists of licensed or permitted companies, read from the regulators' pages |

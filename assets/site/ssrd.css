@@ -67,3 +67,9 @@
 .limits ul { padding-inline-start: 1.3em; }
 @media (max-width: 720px) { .report { padding-inline: 14px; } .q { padding-inline: 12px !important; } .runbar { padding-inline: 0; } }
 @media print { section[aria-labelledby="h-scen"], .ssrd, .method, .btns, .tell, .limits, .ready, .privacy, .lede, h1 { display: none; } .report { border: 0; padding: 0; margin: 0; } .week, .dimcard, .saudi > li { break-inside: avoid; } }
+/* External resources from the Founder Resource Hub, inside each recommendation. */
+.ext { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 4px 12px 6px; margin-block: 6px 2px; }
+.ext .exth { font-weight: 700; font-size: 14px; color: #166534; margin-block: 4px 2px; }
+.ext ul { margin: 0; padding-inline-start: 20px; font-size: 15px; }
+.ext small { color: var(--muted, #475569); }
+.hublink { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }

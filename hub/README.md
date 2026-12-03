@@ -8,6 +8,8 @@
 
 مكان واحد يجد فيه المؤسس في المملكة **موارد من خارج المرجع** يستطيع أن يتصرف بها: جهة تؤسس عندها، وبرنامج يموّلك، وأداة تتحقق بها من فكرتك، ومنصة تتعامل معها في التوظيف أو الضريبة أو المنافسات الحكومية. ليس قائمة روابط: لكل مورد المشكلة التي يحلها، وكيف تستعمله، وأهليته وتكلفته كما تذكرها الجهة، ومتى تحققنا منه وكيف، ومورد من المرجع تستعمله معه.
 
+**يعمل مع [التشخيص](../diagnostic.html):** التشخيص يحدد فجواتك، والمركز يحدد ما يسدّها. كل توصية في تقرير التشخيص تعرض موارد خارجية من المركز إلى جانب أدوات المرجع، وزر في التقرير يفتح المركز على موارد فجواتك كلها مرتبة بأولويتها. والمطابقة في [جدول التغطية](coverage.md).
+
 **كيف يختلف عن غيره في المرجع:**
 
 | الصفحة | ما فيها |
@@ -58,7 +60,8 @@
 1. افتح صفحة الجهة الرسمية واقرأ منها وحدها. لا مبالغ ولا شروط من الأخبار أو من الذاكرة.
 2. أضف سجلاً في [`resources.json`](resources.json) بالحقول كلها (أدناه)، برقم `SFH-` جديد، وحالة التحقق وتاريخه وطريقته.
 3. اربطه بمورد من المرجع على الأقل في `related`، وبرحلة في [`journeys.json`](journeys.json) إن كان يجيب عن حاجة فيها.
-4. شغّل `python3 tools/build_hub.py` ثم `make check`. وإن كان المورد برنامج تمويل، فموضعه الأول [دليل التمويل](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md)، ويحيل إليه المركز بالحقل `funding_directory`.
+4. اكتب في `gaps` أرقام أسئلة [التشخيص](../diagnostic/README.md) التي يساعد على سدّها، ليعرضه تقرير التشخيص لمن عنده تلك الفجوات.
+5. شغّل `python3 tools/build_hub.py` ثم `python3 tools/build_diagnostic.py` ثم `make check`. وإن كان المورد برنامج تمويل، فموضعه الأول [دليل التمويل](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md)، ويحيل إليه المركز بالحقل `funding_directory`.
 
 لا تعرف Git؟ [افتح بلاغاً](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md) باسم المورد ورابطه ولماذا ينفع المؤسس، ونتولى الباقي.
 
@@ -88,5 +91,6 @@ The hub lists **external resources a founder in Saudi Arabia can act on**: where
 | `related` | SAAEA paths to use with it; each must exist |
 | `score` | The seven criteria, 1 to 3 |
 | `funding_directory` | The funding directory entry it mirrors, if any; its site and carried date must match |
+| `gaps` | The [readiness diagnostic](../diagnostic/README.md) questions (`P1` to `E5`) it helps close; may be empty. The diagnostic's report offers the record for those gaps, and the [coverage table](coverage.md) is generated from this field |
 
 `tools/build_hub.py` validates every rule above, builds `hub.html`, `hub.en.html` and the one-page [catalogue](catalogue.md), and `--due` lists records due for review. The [maintenance policy](maintenance.md), [verification report](qa-report.md), [research inventory](research-inventory.md) and [known gaps](gaps.md) sit beside this page.

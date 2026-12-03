@@ -11,7 +11,7 @@
 .count { font-size: 15px; color: var(--muted, #475569); }
 .linkbtn { font: inherit; background: none; border: 0; padding: 0; color: var(--accent-ink, #b45309); text-decoration: underline; cursor: pointer; }
 .none { font-weight: 600; }
-.hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.doc .hub-list, .hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
 .hub-list > li { margin: 0; }
 .hub-list article { background: var(--card, #fff); border: 1px solid var(--line, #e2e8f0); border-radius: 14px; padding: 12px 18px 14px; block-size: 100%; display: flex; flex-direction: column; }
 .hub-list .tier-A article { border-block-start: 4px solid var(--accent, #d97706); }
@@ -42,3 +42,8 @@
 .go { margin-block-start: auto; padding-block-start: 8px; }
 .go .btn { display: inline-block; font-size: 14.5px; padding: 5px 16px; }
 .about { margin-block-start: 36px; }
+.diagcta { font-size: 15.5px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.diagcta .btn { font-size: 14.5px; padding: 5px 16px; }
+.foryou { background: #ecfdf5; border: 1px solid #a7f3d0; border-inline-start: 5px solid #15803d; border-radius: 12px; padding: 4px 16px 8px; margin-block: 10px; }
+.foryou h3 { margin-block: 8px 2px; font-size: 18px; border: 0; }
+.foryou p { margin-block: 4px; font-size: 15px; }

@@ -119,3 +119,82 @@ class Pages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SupportLoop(unittest.TestCase):
+    """The diagnostic and the hub work together: gaps in the report lead to hub resources, and back."""
+
+    def setUp(self):
+        self.res, self.jour = build_hub.load()
+        self.model = build_hub.model()
+        self.q = {q["id"]: q for q in self.model["questions"]}
+
+    def test_every_gap_named_by_a_record_is_a_diagnostic_question_and_journeys_name_dimensions(self):
+        for r in self.res["resources"]:
+            self.assertIsInstance(r["gaps"], list, r["id"])
+            for g in r["gaps"]:
+                self.assertIn(g, self.q, r["id"])
+        for j in self.jour["journeys"]:
+            self.assertTrue(j["dims"], j["id"])
+        broken = copy.deepcopy(self.res)
+        broken["resources"][0]["gaps"] = ["Z9"]
+        self.assertTrue(any("unknown diagnostic question" in p for p in build_hub.validate(broken, self.jour)))
+
+    def test_the_report_never_offers_a_record_that_needs_recheck_or_a_non_official_source_for_regulatory_questions(self):
+        idx = build_hub.diagnostic_index(self.res)
+        rec = {r["id"]: r for r in self.res["resources"]}
+        for qid, stages in idx["byQuestion"].items():
+            for stage, ids in stages.items():
+                self.assertLessEqual(len(ids), build_hub.PER_GAP)
+                for i in ids:
+                    self.assertNotEqual(rec[i]["verification"]["status"], "needs-recheck")
+                    self.assertIn(qid, rec[i]["gaps"])
+                    self.assertTrue(build_hub.applies(rec[i], stage), (qid, stage, i))
+                    if self.q[qid].get("basis") in ("verified", "official", "professional"):
+                        self.assertIn(rec[i]["source_type"], build_hub.OFFICIAL, (qid, i))
+
+    def test_every_critical_question_has_a_saaea_tool_and_an_external_resource_or_is_a_listed_gap(self):
+        gaps_page = read("hub", "gaps.md")
+        for q in self.model["questions"]:
+            if q["critical"]:
+                self.assertTrue(q["res"], q["id"])
+                self.assertTrue(build_hub.for_gap(self.res, q) or q["id"] in gaps_page, q["id"])
+        removed = copy.deepcopy(self.res)
+        for r in removed["resources"]:
+            r["gaps"] = [g for g in r["gaps"] if g != "S2"]
+        self.assertTrue(any("S2" in p for p in build_hub.validate(removed, self.jour)))
+
+    def test_the_diagnostic_page_embeds_the_index_and_the_hub_reads_a_gaps_link(self):
+        for name in ("diagnostic.html", "diagnostic.en.html"):
+            page = read(name)
+            self.assertIn('id="ssrd-hub"', page)
+            self.assertIn("SFH-070", page)
+        for name in ("hub.html", "hub.en.html"):
+            page = read(name)
+            self.assertIn('data-gaps="', page)
+            self.assertIn('id="hub-foryou"', page)
+            self.assertIn("diagnostic", page)
+        js = read("assets", "site", "hub.js")
+        self.assertIn("gaps=", js)
+        self.assertIn("hubHref", read("assets", "site", "ssrd.js"))
+        self.assertIn("questions** have at least one external resource", read("hub", "coverage.md"))
+
+    @unittest.skipUnless(__import__("shutil").which("node"), "Node is needed for the report")
+    def test_the_markdown_report_lists_external_resources_and_a_hub_link_only_when_the_index_is_given(self):
+        core = os.path.join(ROOT, "assets", "site", "ssrd-core.js")
+        scen = {s["id"]: s for s in json.loads(read("diagnostic", "scenarios.json"))["scenarios"]}["idea"]
+        idx = build_hub.diagnostic_index(self.res)
+        program = """
+const S = require(%s), fs = require('fs');
+const model = JSON.parse(fs.readFileSync(%s, 'utf8')), input = JSON.parse(fs.readFileSync(0, 'utf8'));
+const r = S.assess(model, input.stage, input.answers);
+process.stdout.write(JSON.stringify([S.markdown(model, r, 'en', 'https://x/', input.hub), S.markdown(model, r, 'en', 'https://x/')]));
+""" % (json.dumps(core), json.dumps(os.path.join(ROOT, "diagnostic", "model.json")))
+        out = subprocess.run(["node", "-e", program], input=json.dumps({"stage": scen["stage"], "answers": scen["answers"], "hub": idx}),
+                             capture_output=True, text=True, check=True)
+        with_hub, without = json.loads(out.stdout)
+        self.assertIn("External resources: [", with_hub)
+        self.assertIn("https://x/hub.en.html#gaps=", with_hub)
+        self.assertIn("&stage=idea", with_hub)
+        self.assertNotIn("External resources", without)
+        self.assertNotIn("hub.en.html", without)

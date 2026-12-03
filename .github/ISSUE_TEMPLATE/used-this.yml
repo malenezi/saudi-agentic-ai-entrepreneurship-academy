@@ -18,6 +18,18 @@ body:
     validations:
       required: true
   - type: dropdown
+    id: route
+    attributes:
+      label: كيف وصلت إليه؟ · How did you get to it?
+      options:
+        - من تقرير تشخيص الجاهزية · From the readiness diagnostic's report
+        - من مركز موارد المؤسس · From the Founder Resource Hub
+        - من دليل سؤال أو صفحة في المرجع · From a question guide or another page
+        - من بحث أو رابط خارجي · From a search or an outside link
+        - غير ذلك · Other
+    validations:
+      required: false
+  - type: dropdown
     id: who
     attributes:
       label: أنت · You are

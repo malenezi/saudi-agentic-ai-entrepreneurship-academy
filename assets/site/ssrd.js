@@ -7,6 +7,7 @@
   var model = JSON.parse(document.getElementById("ssrd-model").textContent);
   var scenarios = JSON.parse(document.getElementById("ssrd-scenarios").textContent).scenarios;
   var U = JSON.parse(document.getElementById("ssrd-ui").textContent);
+  var hubEl = document.getElementById("ssrd-hub"), HUB = hubEl ? JSON.parse(hubEl.textContent) : null;
   var L = U.lang, ROOT = document.documentElement.getAttribute("data-root") || "";
   var form = document.getElementById("ssrd-form"), out = document.getElementById("ssrd-report");
   var dimName = {}, q = {}, stageName = {};
@@ -145,6 +146,13 @@
     var ol = el("ol", { "class": "recs" });
     r.recommendations.forEach(function (id) { ol.appendChild(recItem(id, r)); });
     out.appendChild(ol);
+    if (HUB && r.recommendations.length) {
+      var hp = el("p", { "class": "hublink" });
+      hp.appendChild(el("a", { "class": "btn line", href: hubHref(r) }, U.hubAll));
+      hp.appendChild(el("small", {}, " " + U.hubAllWhy));
+      out.appendChild(hp);
+      out.appendChild(el("p", { "class": "fine" }, U.hubNote));
+    }
     if (r.moreRecommendations.length) {
       var det = el("details"); det.appendChild(el("summary", {}, U.more.replace("{n}", r.moreRecommendations.length)));
       var ol2 = el("ol", { "class": "recs", start: String(r.recommendations.length + 1) });
@@ -165,6 +173,11 @@
         li.appendChild(el("b", {}, x["levels_" + L][x.expect[r.stage]]));
         li.appendChild(el("small", {}, x[L] + " · " + U.days.replace("{d}", p.days)));
         var a = el("a", { href: href(x.res[0]) }, model.resources[x.res[0]][L]); li.appendChild(a);
+        var ext = external(p.id, r.stage);
+        if (ext.length) {
+          li.appendChild(document.createTextNode(" · "));
+          li.appendChild(el("a", { href: HUB.records[ext[0]].url, rel: "noopener external" }, HUB.records[ext[0]][L]));
+        }
         list.appendChild(li);
       });
       if (!items.length && w < window.SSRD.WEEKS) list.appendChild(el("li", { "class": "free" }, U.freeWeek));
@@ -203,6 +216,14 @@
     out.appendChild(tell);
   }
 
+  function external(id, st) {
+    return HUB && HUB.byQuestion[id] && HUB.byQuestion[id][st] ? HUB.byQuestion[id][st] : [];
+  }
+  function hubHref(r) {
+    var ids = r.recommendations.concat(r.moreRecommendations).filter(function (id) { return external(id, r.stage).length; });
+    return ROOT + U.hubHref + "#gaps=" + ids.join(",") + "&stage=" + r.stage;
+  }
+
   function recItem(id, r) {
     var x = q[id], row = r.rows[model.questions.indexOf(x)], li = el("li");
     var head = el("p", { "class": "rh" });
@@ -215,6 +236,19 @@
     var links = el("p", { "class": "links" });
     x.res.forEach(function (key, i) { if (i) links.appendChild(document.createTextNode(" · ")); links.appendChild(el("a", { href: href(key) }, model.resources[key][L])); });
     li.appendChild(links);
+    var ext = external(id, r.stage);
+    if (ext.length) {
+      var box = el("div", { "class": "ext" });
+      box.appendChild(el("p", { "class": "exth" }, U.external));
+      var ul = el("ul");
+      ext.forEach(function (rid) {
+        var rec = HUB.records[rid], item = el("li");
+        item.appendChild(el("a", { href: rec.url, rel: "noopener external" }, rec[L]));
+        item.appendChild(el("small", {}, " · " + rec["p_" + L] + " · " + U.checked.replace("{d}", rec.date)));
+        ul.appendChild(item);
+      });
+      box.appendChild(ul); li.appendChild(box);
+    }
     return li;
   }
 
@@ -223,9 +257,9 @@
   function link() { return location.href.split("#")[0] + "#" + window.SSRD.encode(model, last.stage, last.answers); }
   function copyLink(btn) { copy(link(), btn); }
   function site() { return location.href.split("#")[0].replace(/[^/]*$/, ""); }
-  function copyReport(btn) { copy(window.SSRD.markdown(model, last.report, L, site()) + "\n" + link() + "\n", btn); }
+  function copyReport(btn) { copy(window.SSRD.markdown(model, last.report, L, site(), HUB) + "\n" + link() + "\n", btn); }
   function download() {
-    var blob = new Blob([window.SSRD.markdown(model, last.report, L, site()) + "\n" + link() + "\n"], { type: "text/markdown;charset=utf-8" });
+    var blob = new Blob([window.SSRD.markdown(model, last.report, L, site(), HUB) + "\n" + link() + "\n"], { type: "text/markdown;charset=utf-8" });
     var a = el("a", { href: URL.createObjectURL(blob), download: U.filename });
     document.body.appendChild(a); a.click(); a.remove();
   }

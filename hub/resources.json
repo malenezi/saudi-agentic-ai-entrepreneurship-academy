@@ -56,6 +56,10 @@
     "guides/06-start-an-ai-native-company.md",
     "02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md"
    ],
+   "gaps": [
+    "S1",
+    "S3"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -116,6 +120,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
     "02-saudi-market-knowledge-framework/founder-compliance-checklist.md"
+   ],
+   "gaps": [
+    "S3"
    ],
    "score": {
     "credibility": 3,
@@ -179,6 +186,9 @@
     "02-saudi-market-knowledge-framework/01-business-establishment/README.md",
     "02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md"
    ],
+   "gaps": [
+    "S3"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -238,6 +248,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md"
+   ],
+   "gaps": [
+    "S3"
    ],
    "score": {
     "credibility": 3,
@@ -301,6 +314,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md"
    ],
+   "gaps": [
+    "S3"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -360,6 +376,10 @@
    "applications": "not-stated",
    "related": [
     "03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md"
+   ],
+   "gaps": [
+    "C1",
+    "E2"
    ],
    "score": {
     "credibility": 3,
@@ -423,6 +443,9 @@
     "09-methodology-library/cards/tam-sam-som.md",
     "02-saudi-market-knowledge-framework/founder-agents/05-saudi-market-researcher.md"
    ],
+   "gaps": [
+    "P4"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -485,6 +508,9 @@
     "02-saudi-market-knowledge-framework/11-market-intelligence/README.md",
     "05-agentic-ai-lab/exercises/r5-market-intelligence.md"
    ],
+   "gaps": [
+    "P4"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -543,6 +569,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md"
+   ],
+   "gaps": [
+    "P4"
    ],
    "score": {
     "credibility": 3,
@@ -607,6 +636,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "tools.html#funnel"
    ],
+   "gaps": [
+    "C1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -665,6 +697,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
     "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -726,6 +761,11 @@
     "guides/01-discover-and-validate-an-opportunity.md",
     "09-methodology-library/cards/the-mom-test.md"
    ],
+   "gaps": [
+    "P1",
+    "C2",
+    "E4"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -785,6 +825,10 @@
     "04-entrepreneur-toolkit/05-ai-business-model-canvas.md",
     "09-methodology-library/README.md"
    ],
+   "gaps": [
+    "C4",
+    "B1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -843,6 +887,11 @@
    "related": [
     "04-entrepreneur-toolkit/03-customer-discovery.md",
     "03-courses/03-launch/lessons/3-1-from-prototype-to-mvp.md"
+   ],
+   "gaps": [
+    "P1",
+    "C2",
+    "C4"
    ],
    "score": {
     "credibility": 2,
@@ -904,6 +953,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
     "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -967,6 +1019,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -1028,6 +1083,9 @@
     "03-courses/02-build/labs/lab-2-1-design-sheet.md",
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -1088,6 +1146,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -1153,6 +1214,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -1216,6 +1280,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1275,6 +1342,7 @@
    "related": [
     "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
    ],
+   "gaps": [],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1333,6 +1401,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -1393,6 +1464,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
     "04-entrepreneur-toolkit/08-pitch-deck-outline.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1452,6 +1526,9 @@
     "02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md",
     "02-saudi-market-knowledge-framework/regulatory-register.md"
    ],
+   "gaps": [
+    "S1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1510,6 +1587,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "04-entrepreneur-toolkit/08-pitch-deck-outline.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1567,6 +1647,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -1629,6 +1712,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -1688,6 +1774,9 @@
    "related": [
     "04-entrepreneur-toolkit/08-pitch-deck-outline.md",
     "02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 2,
@@ -1750,6 +1839,9 @@
    "related": [
     "guides/03-build-your-first-agent.md",
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "T2"
    ],
    "score": {
     "credibility": 3,
@@ -1814,6 +1906,9 @@
     "02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md",
     "02-saudi-market-knowledge-framework/founder-agents/07-financial-advisor.md"
    ],
+   "gaps": [
+    "S4"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -1874,6 +1969,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
    ],
+   "gaps": [
+    "E1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -1930,6 +2028,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/09-employment-hr/README.md"
+   ],
+   "gaps": [
+    "E1"
    ],
    "score": {
     "credibility": 3,
@@ -1992,6 +2093,9 @@
     "02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md",
     "02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.md"
    ],
+   "gaps": [
+    "E2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -2050,6 +2154,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md"
    ],
+   "gaps": [
+    "S5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2107,6 +2214,9 @@
    "applications": "not-stated",
    "related": [
     "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md"
+   ],
+   "gaps": [
+    "E2"
    ],
    "score": {
     "credibility": 3,
@@ -2168,6 +2278,9 @@
     "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
     "02-saudi-market-knowledge-framework/09-employment-hr/README.md"
    ],
+   "gaps": [
+    "S3"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2228,6 +2341,10 @@
     "03-courses/02-build/lessons/2-7-from-one-agent-to-several.md",
     "tools.html#opportunity"
    ],
+   "gaps": [
+    "P5",
+    "T1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -2287,6 +2404,9 @@
     "03-courses/02-build/labs/README.md",
     "05-agentic-ai-lab/datasets/ecommerce-store/README.md"
    ],
+   "gaps": [
+    "T2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -2345,6 +2465,11 @@
     "03-courses/02-build/lessons/2-3-tools-and-integrations.md",
     "02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md",
     "09-methodology-library/README.md"
+   ],
+   "gaps": [
+    "T2",
+    "T4",
+    "T5"
    ],
    "score": {
     "credibility": 3,
@@ -2406,6 +2531,9 @@
     "04-entrepreneur-toolkit/06-unit-economics.md",
     "02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md"
    ],
+   "gaps": [
+    "B2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2465,6 +2593,9 @@
     "tools.html#cost",
     "02-saudi-market-knowledge-framework/compliance-toolkit/third-party-provider-assessment.md"
    ],
+   "gaps": [
+    "B2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2522,6 +2653,9 @@
    "applications": "not-stated",
    "related": [
     "tools.html#cost"
+   ],
+   "gaps": [
+    "B2"
    ],
    "score": {
     "credibility": 3,
@@ -2587,6 +2721,9 @@
     "02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.md",
     "02-saudi-market-knowledge-framework/founder-agents/04-ai-governance-advisor.md"
    ],
+   "gaps": [
+    "S1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2649,6 +2786,10 @@
     "02-saudi-market-knowledge-framework/compliance-toolkit/pdpl-self-assessment.md",
     "02-saudi-market-knowledge-framework/founder-agents/03-pdpl-compliance-assistant.md"
    ],
+   "gaps": [
+    "T5",
+    "S2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -2709,6 +2850,10 @@
     "02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.md",
     "02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.md"
    ],
+   "gaps": [
+    "T5",
+    "S5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2767,6 +2912,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md"
+   ],
+   "gaps": [
+    "S5"
    ],
    "score": {
     "credibility": 3,
@@ -2829,6 +2977,9 @@
     "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md",
     "04-entrepreneur-toolkit/09-pilot-and-loi-outline.md"
    ],
+   "gaps": [
+    "E3"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -2886,6 +3037,10 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/01-business-establishment/README.md"
+   ],
+   "gaps": [
+    "S1",
+    "S3"
    ],
    "score": {
     "credibility": 3,
@@ -2946,6 +3101,9 @@
     "05-agentic-ai-lab/exercises/r7-agent-red-teaming.md",
     "03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md"
    ],
+   "gaps": [
+    "T4"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -3004,6 +3162,10 @@
    "related": [
     "02-saudi-market-knowledge-framework/compliance-toolkit/ai-risk-register.md",
     "03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.md"
+   ],
+   "gaps": [
+    "T4",
+    "S5"
    ],
    "score": {
     "credibility": 3,
@@ -3064,6 +3226,7 @@
    "related": [
     "02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md"
    ],
+   "gaps": [],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3123,6 +3286,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md",
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "E1"
    ],
    "score": {
     "credibility": 3,
@@ -3185,6 +3351,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
    ],
+   "gaps": [
+    "E1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3246,6 +3415,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
    ],
+   "gaps": [
+    "E1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3305,6 +3477,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "E1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3363,6 +3538,10 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "gaps": [
+    "B5",
+    "E1"
    ],
    "score": {
     "credibility": 3,
@@ -3425,6 +3604,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "B2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -3485,6 +3667,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3544,6 +3729,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -3606,6 +3794,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "B5"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3665,6 +3856,10 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "gaps": [
+    "E2",
+    "E3"
    ],
    "score": {
     "credibility": 3,
@@ -3726,6 +3921,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "E1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3784,6 +3982,7 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3842,6 +4041,7 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -3900,6 +4100,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "gaps": [
+    "E1"
    ],
    "score": {
     "credibility": 3,
@@ -3961,6 +4164,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "T2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -4019,6 +4225,9 @@
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -4079,6 +4288,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "T2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -4137,6 +4349,9 @@
    "applications": "not-stated",
    "related": [
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "B5"
    ],
    "score": {
     "credibility": 3,
@@ -4200,6 +4415,10 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "P4",
+    "E2"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 3,
@@ -4260,6 +4479,9 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [
+    "S1"
+   ],
    "score": {
     "credibility": 3,
     "usefulness": 2,
@@ -4319,6 +4541,7 @@
     "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
     "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md"
    ],
+   "gaps": [],
    "score": {
     "credibility": 2,
     "usefulness": 2,

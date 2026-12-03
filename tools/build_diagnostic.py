@@ -6,14 +6,18 @@
     python3 tools/build_diagnostic.py            write diagnostic.html, diagnostic.en.html, diagnostic/questions.md
     python3 tools/build_diagnostic.py --check    exit 1 if the model is invalid or any output is out of date
 
-The model (diagnostic/model.json) and the sample scenarios (diagnostic/scenarios.json) are the only
-sources. The pages embed both, with the interface text below; the scoring runs in the browser
+The model (diagnostic/model.json) and the sample scenarios (diagnostic/scenarios.json) are the sources;
+the external resources offered for each gap come from the Founder Resource Hub (hub/resources.json,
+through tools/build_hub.py), so the mapping lives in one place. The pages embed both, with the interface text below; the scoring runs in the browser
 (assets/site/ssrd-core.js), and the form and report in assets/site/ssrd.js. Standard library only.
 """
 import html
 import json
 import pathlib
 import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import build_hub  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = ROOT / "diagnostic" / "model.json"
@@ -55,6 +59,10 @@ UI = {
         "afterPlan": "بعد الثلاثين يوماً: {list}",
         "saudi": "اعتبارات السوق السعودي", "saudiWhy": "لكل بند وسمٌ يفرّق بين ما هو متطلب موثّق في السجل التنظيمي، وما أُخذ من مصدر رسمي ولم يراجعه مختص، وما هو إرشاد عام، وما لا يحسمه إلا مختص. هل ينطبق عليك؟ هذا ما تحدده أنت أو مختص.",
         "saudiMet": "بلغت المتوقع", "saudiGap": "دون المتوقع",
+        "external": "موارد خارجية من مركز موارد المؤسس", "checked": "تحقق {d}",
+        "hubAll": "افتح موارد فجواتك كلها في مركز موارد المؤسس", "hubAllWhy": "مرتبة بأولوية هذا التقرير. يحمل الرابط أرقام الفجوات ومرحلتك فقط.",
+        "hubNote": "الموارد الخارجية من صفحات جهاتها بتاريخ التحقق المذكور. لا نقول إن برنامجاً يستقبل طلبات: تحقق من صفحة الجهة يوم التقديم.",
+        "hubHref": "hub.html",
         "copyLink": "انسخ رابط إجاباتك", "copyReport": "انسخ التقرير", "download": "نزّل التقرير (Markdown)", "print": "اطبع أو احفظ PDF", "copied": "نُسخ",
         "linkNote": "رابط الإجابات يحمل أرقام إجاباتك فقط، لا اسمك ولا مشروعك. من يفتحه يرى التقرير نفسه.",
         "tell": "استخدمت التشخيص؟ أخبرنا بما حدث، ولو لم يفد. بلاغك علني، فلا تكتب فيه أسماء ولا مبالغ:", "tellLink": "استخدمته: هذا ما حدث",
@@ -100,6 +108,10 @@ UI = {
         "afterPlan": "After the thirty days: {list}",
         "saudi": "Saudi market considerations", "saudiWhy": "Each item is labelled: a requirement verified in the regulatory register, something taken from an official source and not yet reviewed by a specialist, general guidance, or a decision only a professional can make. Whether it applies to you is for you or a specialist to decide.",
         "saudiMet": "at expected level", "saudiGap": "below expected level",
+        "external": "External resources from the Founder Resource Hub", "checked": "checked {d}",
+        "hubAll": "Open every resource for your gaps in the Founder Resource Hub", "hubAllWhy": "Ordered by this report's priority. The link carries only the gap numbers and your stage.",
+        "hubNote": "External resources come from their providers' pages on the stated check date. We never say a programme is taking applications: check the provider's page on the day you apply.",
+        "hubHref": "hub.en.html",
         "copyLink": "Copy a link to your answers", "copyReport": "Copy the report", "download": "Download the report (Markdown)", "print": "Print or save as PDF", "copied": "Copied",
         "linkNote": "The link carries only the numbers of your answers, not your name or venture. Anyone who opens it sees the same report.",
         "tell": "Used the diagnostic? Tell us what happened, even if it did not help. Reports are public, so no names or amounts:", "tellLink": "I used it: here is what happened",
@@ -206,6 +218,7 @@ PAGE = '''<!doctype html>
 <script type="application/json" id="ssrd-model">{model}</script>
 <script type="application/json" id="ssrd-scenarios">{scenarios}</script>
 <script type="application/json" id="ssrd-ui">{ui}</script>
+<script type="application/json" id="ssrd-hub">{hub}</script>
 <script src="assets/site/ssrd-core.js" defer></script>
 <script src="assets/site/ssrd.js" defer></script>
 </body>
@@ -290,11 +303,13 @@ def page(model, scenarios, lang):
         out = out.replace("{%s}" % key, html.escape(value, quote=True))
     out = out.replace("{limits}", "\n".join("          <li>%s</li>" % html.escape(x) for x in ui["limits"]))
     out = out.replace("{ld}", json.dumps(ld, ensure_ascii=False))
-    return out.replace("{model}", blob(model)).replace("{scenarios}", blob(scenarios)).replace("{ui}", blob(ui))
+    hub = build_hub.diagnostic_index(build_hub.load()[0])
+    return out.replace("{model}", blob(model)).replace("{scenarios}", blob(scenarios)).replace("{ui}", blob(ui)).replace("{hub}", blob(hub))
 
 
-def questions_md(model):
+def questions_md(model, hub=None):
     """A readable copy of the whole model, so the scoring can be inspected without reading code."""
+    hub = hub or build_hub.load()[0]
     stages = [s["id"] for s in model["stages"]]
     out = ["# أسئلة التشخيص ومستوياتها · Diagnostic questions and levels", "",
            "<!-- Generated by tools/build_diagnostic.py from diagnostic/model.json. Edit the model, not this file. -->", "",
@@ -318,6 +333,9 @@ def questions_md(model):
                 out += ["> " + q["note_ar"], ">", "> " + q["note_en"], ""]
             out += ["**Resources:** " + " · ".join("[%s](../%s)" % (model["resources"][k]["en"], model["resources"][k]["p"]) for k in q["res"])
                     + " · effort about %d working day(s)" % q["days"], ""]
+            ext = build_hub.for_gap(hub, q)
+            out += ["**External resources (Resource Hub):** " + (" · ".join("[%s](%s) `%s`" % (r["name_en"], r["url"], r["id"]) for r in ext[:build_hub.PER_GAP])
+                    if ext else "none yet; see [gaps](../hub/gaps.md)"), ""]
     return "\n".join(out)
 
 

@@ -53,6 +53,7 @@
 1. **التوصيات** هي الأسئلة التي فيها فجوة، مرتبة بالأولوية، ثم بترتيب الأبعاد، ثم بترتيب الأسئلة. يُعرض أعلى ثمانٍ، والباقي تحتها. لكل توصية: موقعك الآن، والمستوى المستهدف لمرحلتك، والإجراء، والموارد.
 2. **الخطة** تأخذ الفجوات بترتيب الأولوية ما دامت تتسع لأربعة أسابيع من نحو خمسة أيام عمل لكل منها (لكل سؤال تقدير للجهد بالأيام). ثم ترتبها ترتيب عمل: **التحقق** (المشكلة والعميل) أولاً، ثم **النموذج والأنظمة** (نموذج العمل والسوق السعودي)، ثم **البناء والبيع** (المنتج والتنفيذ)، والأعلى أولوية أولاً داخل كل خطوة. ثم تملأ الأسابيع بهذا الترتيب. نهاية كل مهمة هي نص المستوى المستهدف، أي مخرج يمكن أن يُرى. وآخر الأسبوع الرابع دائماً: أعد التشخيص وقارن.
 3. ما لا يتسع للخطة يُذكر تحت «بعد الثلاثين يوماً».
+4. **الموارد الخارجية من [مركز موارد المؤسس](../hub/README.md):** لكل توصية حتى ثلاثة موارد خارجية تساعد على سدّ فجوتها، المختصر أولاً، بتاريخ التحقق من كل منها، ولا يُعرض مورد يحتاج إعادة تحقق. وللأسئلة السعودية ذات الوسم النظامي لا تُعرض إلا مصادر حكومية. وتستشهد كل مهمة في الخطة بأول مورد خارجي إن وُجد، ويفتح زر في التقرير المركز على موارد فجواتك كلها مرتبة بأولوية التقرير؛ لا يحمل رابطه إلا أرقام الأسئلة والمرحلة. المطابقة بين الأسئلة والموارد في حقل `gaps` في سجلات المركز، وجدول [التغطية](../hub/coverage.md) يولَّد منها.
 
 ## الاعتبارات السعودية: أربعة وسوم
 
@@ -100,6 +101,8 @@
 **Scoring.** Gap = max(0, expected − answer). Priority = gap × weight × (2 if critical) + 0.5 if "I don't know". Dimension maturity = Σ(answer × weight) ÷ Σ(3 × weight). Dimension status: "gap" with any critical gap or under half of expectations met; "on the way" from half to under 80%; "ready for your stage" at 80% or more with no critical gap; "not expected yet" with no expectation at the stage. **There is no single overall score, by design.**
 
 **Plan.** Gaps are taken in priority order while they fit four weeks of about five working days; they are then put in working order (validate, then the model and the rules, then build and sell, highest priority first within each step) and filled into the weeks. Each task ends in the target level's text, an output someone could see. Week 4 always ends with re-running the diagnostic.
+
+**External resources.** Each recommendation also lists up to three external resources from the [Founder Resource Hub](../hub/README.md) that help close the gap: shortlist first, each with its check date, never one that needs rechecking, and for the Saudi questions with a regulatory label only government sources. Each plan task cites the first one, and a button opens the hub on all the resources for your gaps, ordered by the report's priority; its link carries only question IDs and the stage. The mapping is the `gaps` field of the hub's records; the [coverage table](../hub/coverage.md) is generated from it.
 
 **Saudi labels.** Verified requirement (a binding instrument confirmed in the regulatory register), official source awaiting professional review, general guidance, needs a professional. Whether a requirement applies to a founder is for the founder or a specialist to decide. The top level of some Saudi questions (a lawyer's review, a tax adviser's confirmation) is deliberately out of a founder's reach alone.
 

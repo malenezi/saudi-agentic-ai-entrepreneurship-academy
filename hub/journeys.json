@@ -7,6 +7,10 @@
    "title_en": "I want to start a company",
    "intro_ar": "الترتيب يوفّر عليك الرسوم المكررة: الاسم، ثم الشكل، ثم السجل، ثم العنوان والرخص، ثم الضريبة.",
    "intro_en": "Order saves repeated fees: the name, then the legal form, then registration, then address and licences, then tax.",
+   "dims": [
+    "S",
+    "E"
+   ],
    "steps": [
     {
      "res": "SFH-001",
@@ -73,6 +77,10 @@
    "title_en": "I need to validate my business idea",
    "intro_ar": "التحقق مقابلات وأرقام قبل البناء، لا رأي الأصدقاء.",
    "intro_en": "Validation is interviews and numbers before building, not friends' opinions.",
+   "dims": [
+    "P",
+    "C"
+   ],
    "steps": [
     {
      "res": "SFH-020",
@@ -134,6 +142,9 @@
    "title_en": "I am looking for funding",
    "intro_ar": "ابدأ بما لا يأخذ حصة ولا يُرد، ثم الدين، ثم الاستثمار. وتأكد من الأهلية والموعد من صفحة الجهة يوم التقديم.",
    "intro_en": "Start with what takes no equity and need not be repaid, then debt, then investment. Confirm eligibility and dates on the provider's page on the day you apply.",
+   "dims": [
+    "B"
+   ],
    "steps": [
     {
      "res": "SFH-034",
@@ -205,6 +216,10 @@
    "title_en": "I need to understand Saudi regulations",
    "intro_ar": "اعرف هل نشاطك منظَّم، ثم البيانات الشخصية، ثم الأمن، ثم الملكية الفكرية. والقرار النهائي لمحامٍ مرخّص.",
    "intro_en": "Find out whether your activity is regulated, then personal data, then security, then IP. The final call belongs to a licensed lawyer.",
+   "dims": [
+    "S",
+    "T"
+   ],
    "steps": [
     {
      "res": "SFH-070",
@@ -271,6 +286,10 @@
    "title_en": "I want to find my first customers",
    "intro_ar": "أول عميل يأتي من قائمة أسماء ورسالة واضحة وتجربة مدفوعة بشروط مكتوبة.",
    "intro_en": "The first customer comes from a list of names, a clear message and a paid pilot on written terms.",
+   "dims": [
+    "C",
+    "E"
+   ],
    "steps": [
     {
      "res": "SFH-105",
@@ -332,6 +351,10 @@
    "title_en": "I want to build an AI-powered product",
    "intro_ar": "ابنِ أبسط ما يؤدي العمل، وقيّمه قبل العميل، واحسب تكلفته بعد انتهاء الأرصدة المجانية.",
    "intro_en": "Build the simplest thing that does the job, evaluate it before a customer sees it, and cost it after the free credits run out.",
+   "dims": [
+    "T",
+    "B"
+   ],
    "steps": [
     {
      "res": "SFH-060",
@@ -403,6 +426,10 @@
    "title_en": "I need an accelerator or mentor",
    "intro_ar": "اختر بحسب مرحلتك وما تتخلى عنه: بلا حصة، أو بحصة، أو بقرض. ولا تفترض أن التقديم مفتوح.",
    "intro_en": "Choose by your stage and what you give up: no equity, equity or a loan. Do not assume applications are open.",
+   "dims": [
+    "E",
+    "B"
+   ],
    "steps": [
     {
      "res": "SFH-040",
@@ -459,6 +486,10 @@
    "title_en": "I want to expand an existing business",
    "intro_ar": "التوسع يعني موظفين، وتمويلاً بحجم أكبر، وأسواقاً جديدة، وضوابط يسأل عنها العملاء الكبار.",
    "intro_en": "Expansion means staff, larger finance, new markets, and the controls large customers ask about.",
+   "dims": [
+    "E",
+    "S"
+   ],
    "steps": [
     {
      "res": "SFH-051",

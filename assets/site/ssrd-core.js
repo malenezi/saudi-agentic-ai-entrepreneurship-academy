@@ -104,7 +104,7 @@
   }
 
   // A plain-text report (Markdown), for copying, downloading or pasting into a founder's notes.
-  function markdown(model, report, lang, site) {
+  function markdown(model, report, lang, site, hub) {
     var L = lang === "en" ? "en" : "ar", q = {}, d = {}, st = {};
     model.questions.forEach(function (x) { q[x.id] = x; });
     model.dimensions.forEach(function (x) { d[x.id] = x; });
@@ -112,12 +112,14 @@
     var T = L === "ar" ? {
       title: "تقرير جاهزية المشروع للسوق السعودي", stage: "المرحلة", met: "توقعات المرحلة المتحققة", dims: "النتيجة بحسب البعد",
       critical: "فجوات حرجة", recs: "التوصيات بحسب الأولوية", plan: "خطة 30 يوماً", week: "الأسبوع", target: "الهدف", res: "الموارد",
+      ext: "موارد خارجية", checked: "تحقق", hubAll: "موارد فجواتك كلها في مركز موارد المؤسس", hubPage: "hub.html",
       none: "لا شيء", saudi: "اعتبارات السوق السعودي", last: "أعد التشخيص في نهاية الأسبوع الرابع وقارن.",
       status: { ready: "جاهز لمرحلتك", progress: "في الطريق", gap: "فجوة", later: "لا يُتوقع في مرحلتك بعد" }, maturity: "النضج",
       note: "هذا التقرير تقدير ذاتي بحسب إجاباتك، وليس قراراً استثمارياً ولا موافقة نظامية ولا ضماناً لنجاح المشروع. ما وُسم «يحتاج إلى مختص» يُعرض على محامٍ أو مستشار مرخّص."
     } : {
       title: "Saudi Startup Readiness Report", stage: "Stage", met: "Stage expectations met", dims: "Results by dimension",
       critical: "Critical gaps", recs: "Recommendations by priority", plan: "30-day plan", week: "Week", target: "Target", res: "Resources",
+      ext: "External resources", checked: "checked", hubAll: "All the resources for your gaps in the Founder Resource Hub", hubPage: "hub.en.html",
       none: "None", saudi: "Saudi market considerations", last: "Run the diagnostic again at the end of week 4 and compare.",
       status: { ready: "Ready for your stage", progress: "On the way", gap: "Gap", later: "Not expected at your stage yet" }, maturity: "maturity",
       note: "This report is a self-assessment based on your answers. It is not an investment decision, a regulatory approval or a guarantee of success. Items marked 'needs a professional' are for a licensed lawyer or adviser."
@@ -138,7 +140,13 @@
       var x = q[id], r = report.rows[x ? model.questions.indexOf(x) : 0];
       out.push((n + 1) + ". **" + x[L] + "** " + x["action_" + L], "   " + T.target + ": " + x["levels_" + L][r.expected],
                "   " + T.res + ": " + x.res.map(link).join(" · "));
+      var ext = hubFor(hub, id, report.stage);
+      if (ext.length) out.push("   " + T.ext + ": " + ext.map(function (rid) {
+        var h = hub.records[rid]; return "[" + h[L] + "](" + h.url + ") (" + T.checked + " " + h.date + ")";
+      }).join(" · "));
     });
+    var withExt = report.recommendations.concat(report.moreRecommendations).filter(function (id) { return hubFor(hub, id, report.stage).length; });
+    if (withExt.length) out.push("", "[" + T.hubAll + "](" + site + T.hubPage + "#gaps=" + withExt.join(",") + "&stage=" + report.stage + ")");
     out.push("", "## " + T.plan, "");
     for (var w = 1; w <= WEEKS; w++) {
       var items = report.plan.filter(function (p) { return p.week === w; });
@@ -153,5 +161,10 @@
     return out.join("\n");
   }
 
-  return { assess: assess, encode: encode, decode: decode, markdown: markdown, WEEKS: WEEKS, WEEK_CAPACITY: WEEK_CAPACITY };
+  // The hub records the page embeds for a question at a stage (built by tools/build_hub.py); none without the index.
+  function hubFor(hub, id, stage) {
+    return hub && hub.byQuestion && hub.byQuestion[id] && hub.byQuestion[id][stage] ? hub.byQuestion[id][stage] : [];
+  }
+
+  return { assess: assess, encode: encode, decode: decode, markdown: markdown, hubFor: hubFor, WEEKS: WEEKS, WEEK_CAPACITY: WEEK_CAPACITY };
 });
