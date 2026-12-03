@@ -18,6 +18,7 @@ import pathlib
 import shutil
 import subprocess
 import sys
+import urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "pages"
@@ -26,7 +27,7 @@ SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
 SKIP = {".git", ".github", "node_modules", "__pycache__", "pages"}
 
 # The top bar: (label, target). A target ending in .md opens its static page.
-NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("استكشف الموارد", "explore.html"),
+NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("أدوات المتصفح", "tools.html"), ("استكشف الموارد", "explore.html"),
        ("إطار السوق السعودي", "02-saudi-market-knowledge-framework/README.md"), ("حقيبة المؤسس", "04-entrepreneur-toolkit/README.md"),
        ("المختبر", "05-agentic-ai-lab/README.md"), ("دراسات الحالة", "06-case-studies/README.md"), ("المنهجيات", "library.html"),
        ("المقررات", "03-courses/README.md"), ("المجتمع", "08-community/README.md")]
@@ -71,9 +72,11 @@ PAGE = '''<!doctype html>
 <div class="wrap">
   <nav class="crumbs" aria-label="موضع الصفحة">{crumbs}</nav>
   <main>
+{ready}
     <article class="doc" id="doc" tabindex="-1"{doc_lang}>
 {body}
     </article>
+{tell}
   </main>
 </div>
 
@@ -84,6 +87,55 @@ PAGE = '''<!doctype html>
 </body>
 </html>
 '''
+
+
+# What each page has reached, from the resource catalogue (tools/build_catalog.py). A page not in the
+# catalogue gets the general line. Nothing in the repository is yet above "technically tested".
+LEVEL = {"documented": ("موثّق", "منشور ومكتوب، ولم يُختبر آلياً"),
+         "tested": ("مختبَر تقنياً", "تشغّله اختبارات آلية أو تشغيلات مسجَّلة، على بيانات مختلقة")}
+NATURE = {"simulated": "مخرجاته محاكاة، لا تشغيل لدى منشأة", "illustrative": "مثاله مختلق لأغراض التعلّم، ومُعلَن ذلك",
+          "published": "مبني على مصادر منشورة، لا على مقابلات"}
+ISSUES = REPO + "/issues/new?template="
+
+
+def levels():
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_catalog  # noqa: E402  (imported here: it reads the repository when called)
+    out = {}
+    for it in build_catalog.catalog()["items"]:
+        out[it["p"]] = it
+    for p in list(out):
+        if p.endswith(".md") and (ROOT / (p[:-3] + ".ar.md")).exists():
+            out[p[:-3] + ".ar.md"] = out[p]  # an Arabic twin has its main page's level
+    return out
+
+
+def ready_strip(md, it, up):
+    """The line above each page: how far it has been tested, and what no page has reached yet."""
+    parts = []
+    if it:
+        name, what = LEVEL[it["ev"]]
+        parts.append('<span class="lvl %s">%s</span> %s' % (it["ev"], name, what))
+        if it.get("nature") in NATURE:
+            parts.append(NATURE[it["nature"]])
+    parts.append('<span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span>')
+    if md.startswith("02-saudi-market-knowledge-framework/"):
+        parts.append("معلومة نظامية: راجع مصدرها وتاريخ التحقق منها، وليست استشارة")
+    return ('    <p class="ready" role="note">%s · <a href="%spages/ecosystem/governance.html">ما تعنيه المستويات</a></p>'
+            % (" · ".join(parts), up))
+
+
+def tell_strip(md):
+    """The feedback links under each page: a prefilled GitHub issue, so no account on this site is needed."""
+    q = urllib.parse.quote
+    links = [(ISSUES + "used-this.yml&resource=" + q(md), "استخدمتها: هذا ما حدث"),
+             (ISSUES + "friction-report.md&title=" + q("عائق: " + md), "أوقفني شيء فيها"),
+             (ISSUES + "resource-update.md&title=" + q("تحديث: " + md), "معلومة خاطئة أو قديمة")]
+    if md.startswith(("02-saudi-market-knowledge-framework/", "04-entrepreneur-toolkit/", "05-agentic-ai-lab/", "06-case-studies/reference-ventures/")):
+        links.append((ISSUES + "expert-review.yml&resource=" + q(md), "أنا مختص وأستطيع مراجعتها"))
+    items = "".join('<a href="%s" rel="noopener">%s</a>' % (esc(u), t) for u, t in links)
+    return ('    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.'
+            '<span class="tell-links">%s</span></aside>' % items)
 
 
 def sources():
@@ -114,7 +166,7 @@ def esc(text):
     return html.escape(text, quote=True)
 
 
-def build_page(md, page, known):
+def build_page(md, page, known, level=None):
     depth = md.count("/") + 1
     up = "../" * depth
 
@@ -145,9 +197,10 @@ def build_page(md, page, known):
     doc_lang = ' lang="en" dir="ltr"' if page["lang"] == "en" else ""
     values = {"src": md, "up": up, "title": esc(page["title"]), "description": esc(page["description"] or page["title"]),
               "canonical": canonical, "site": SITE, "nav": nav, "crumbs": "".join(crumbs), "doc_lang": doc_lang,
-              "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "body": page["html"].rstrip()}
+              "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "body": page["html"].rstrip(),
+              "ready": ready_strip(md, level, up), "tell": tell_strip(md)}
     out = PAGE
-    for key in ("src", "up", "title", "description", "canonical", "site", "nav", "crumbs", "doc_lang", "ld"):
+    for key in ("src", "up", "title", "description", "canonical", "site", "nav", "crumbs", "doc_lang", "ld", "ready", "tell"):
         out = out.replace("{%s}" % key, values[key])
     return out.replace("{body}", values["body"])  # last, so nothing in a page is mistaken for a placeholder
 
@@ -156,7 +209,8 @@ def outputs():
     mds = sources()
     rendered = render(mds)
     known = set(mds)
-    return {target(md): build_page(md, rendered[md], known) for md in mds}
+    lv = levels()
+    return {target(md): build_page(md, rendered[md], known, lv.get(md)) for md in mds}
 
 
 def main(argv):

@@ -1,0 +1,41 @@
+/* SAAEA · style of the browser tools in tools.html, on top of page.css. Licence: Apache-2.0. */
+.lede { font-size: 18.5px; }
+.toc { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 10px; margin-block: 24px 8px; }
+.toc a { display: block; background: var(--card); border: 1px solid var(--line); border-block-start: 4px solid var(--accent); border-radius: 12px; padding: 10px 14px; text-decoration: none; color: var(--ink); font-weight: 600; }
+.toc a:hover { border-color: var(--accent); }
+.toc b { font-family: var(--font-en); color: var(--accent-ink); margin-inline-end: 6px; }
+.tool { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px 18px; margin-block: 28px; }
+.tool h2 { border: 0; margin-block-start: .8em; }
+.fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px 18px; margin-block: 8px 18px; }
+.fields label, .round label { display: grid; gap: 2px; font-size: 15.5px; font-weight: 600; line-height: 1.6; }
+.fields small, .round small { font-weight: 400; color: var(--muted); font-size: 13px; text-align: start; }
+.tool input[type="number"], .tool input[type="text"], .tool select { font: inherit; font-size: 16px; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: var(--ink); inline-size: 100%; }
+.tool input[type="number"] { font-family: var(--font-en); text-align: start; }
+.score th small { display: block; font-weight: 400; color: var(--muted); font-size: 13.5px; white-space: normal; }
+.score th { white-space: normal; }
+.score td.w { font-family: var(--font-en); text-align: center; color: var(--muted); }
+.score select { min-inline-size: 64px; }
+.score thead th input { min-inline-size: 150px; }
+@media (max-width: 720px) { .score thead th input { min-inline-size: 110px; } .tool { padding-inline: 14px; } }
+.score tr.sub th { background: var(--accent-soft); font-size: 15px; }
+.score label.yes { font-size: 15px; white-space: nowrap; }
+.rounds { display: grid; gap: 12px; }
+.round { border: 1px solid var(--line); border-radius: 12px; padding: 8px 14px 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px 16px; }
+.round legend { font-weight: 700; padding-inline: 6px; }
+.out { overflow-x: auto; background: #f8fafc; border: 1px solid var(--line); border-inline-start: 5px solid var(--accent); border-radius: 12px; padding: 12px 18px; margin-block-start: 6px; }
+.out.err { border-inline-start-color: #b91c1c; color: #b91c1c; }
+.out ul { margin-block: .2em .6em; }
+.out p { margin-block: .4em; }
+.res { border-collapse: collapse; inline-size: 100%; font-size: 16px; }
+.res th, .res td { padding: 6px 10px; border-block-end: 1px solid var(--line); text-align: start; white-space: normal; background: none; font-weight: 400; }
+.res tr.key th, .res tr.key td { font-weight: 700; color: var(--accent-ink); }
+.res td { font-family: var(--font-en); }
+.res.small { font-size: 15px; margin-block-end: 6px; }
+.bad { color: #b91c1c; font-weight: 600; }
+.fine { color: var(--muted); font-size: 14.5px; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 14px 4px; }
+.btns button, .btn { font: inherit; font-size: 15.5px; font-weight: 600; padding: 7px 18px; border-radius: 999px; border: 2px solid var(--accent-ink); background: var(--accent-ink); color: #fff; cursor: pointer; text-decoration: none; }
+.btns button + button, .btn.line { background: transparent; color: var(--accent-ink); }
+.links { font-size: 15px; color: var(--muted); margin-block-end: 0; }
+.tell { margin-block-start: 36px; }
+@media print { .toc, .btns, .tell, .links { display: none; } .tool { break-inside: avoid; border: 0; padding: 0; } }

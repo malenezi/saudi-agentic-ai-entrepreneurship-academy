@@ -1,6 +1,6 @@
 # نموذج الأثر · Impact model
 
-**Status:** 3 December 2026 · Extends the [impact ledger](../impact/README.md); it does not replace it · **Nothing at levels 1 to 5 is measured yet**
+**Status:** 3 December 2026 · Extends the [impact ledger](../impact/README.md); it does not replace it · **Level 1 recorded from 3 December 2026; nothing at levels 2 to 5 yet**
 
 <div dir="rtl">
 
@@ -14,11 +14,11 @@
 
 | Level | Question | Indicators | How it could be measured without a backend | Status |
 |---|---|---|---|---|
-| 1. Reach | Do people find it? | Unique and returning visitors; Arabic versus English pages; country; organic search share; repository views and clones | GitHub repository traffic (14-day window, owner only); a privacy-respecting page counter only if adopted deliberately | Not measured. GitHub traffic is not yet recorded anywhere |
-| 2. Use | Do they use a resource? | Guides and lessons read; templates copied; calculators run; agents adopted; labs completed; cases read; pathways started | Self-report (an issue form "I used this"); forks and stars as weak signals; workbook exports shared voluntarily | Not measured |
+| 1. Reach | Do people find it? | Unique and returning visitors; Arabic versus English pages; country; organic search share; repository views and clones | GitHub repository traffic (14-day window, owner only); a privacy-respecting page counter only if adopted deliberately | **Recorded from 3 December 2026** in `impact/traffic.csv` and `impact/referrers.csv` by `tools/record_traffic.py`: 295 repository page views, 42 daily-unique, 19 Nov to 2 Dec, including the maintainer's own. GitHub Pages visits are not measured |
+| 2. Use | Do they use a resource? | Guides and lessons read; templates copied; calculators run; agents adopted; labs completed; cases read; pathways started | Self-report (an issue form "I used this"); forks and stars as weak signals; workbook exports shared voluntarily | Form live from 3 December 2026 (`used-this.yml`, linked under every page and on the browser tools); **0 reports** |
 | 3. Application | Did they apply it to a real problem? | Problems assessed; opportunities validated; prototypes built; agents evaluated; SME workflows assessed; experiments run; reference implementations adapted | Opportunity records; Gate 1 and Gate 2 evidence; contributed write-ups | 0 opportunity records; 0 gates passed |
 | 4. Commercial outcome | Did it create economic value? | Validated customer problems; deployments in real businesses; paid pilots; paying customers; revenue; measured cost or time savings; businesses established | Impact ledger rows with evidence a reviewer has seen | 0 in every column |
-| 5. Ecosystem contribution | Does it grow beyond its author? | Contributors; expert reviews; verified Saudi cases; institutional adopters; external programmes using the materials; framework contributions; joint projects | Git history; review records in pages; adopter statements published with consent | 1 outside contributor (case-study pull request #42); 0 expert reviews; 0 adopters |
+| 5. Ecosystem contribution | Does it grow beyond its author? | Contributors; expert reviews; verified Saudi cases; institutional adopters; external programmes using the materials; framework contributions; joint projects | Git history; review records in pages; adopter statements published with consent | 1 outside contributor (case-study pull request #42); 0 expert reviews ([review programme](expert-review.md) open from 3 December 2026); 0 adopters |
 
 ## Rules
 

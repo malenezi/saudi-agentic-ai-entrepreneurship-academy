@@ -106,6 +106,7 @@ TYPES = {
     "guide-sa": ("دليل سعودي", "Saudi guide"),
     "register": ("سجل مرجعي", "Reference register"),
     "template": ("قالب", "Template"),
+    "tool": ("أداة في المتصفح", "Browser tool"),
     "calculator": ("حاسبة", "Calculator"),
     "agent": ("وكيل للمؤسس", "Founder agent"),
     "compliance": ("أداة امتثال", "Compliance tool"),

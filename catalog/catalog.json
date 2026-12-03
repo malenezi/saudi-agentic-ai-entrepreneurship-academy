@@ -318,6 +318,11 @@
    "en": "Template"
   },
   {
+   "id": "tool",
+   "ar": "أداة في المتصفح",
+   "en": "Browser tool"
+  },
+  {
    "id": "calculator",
    "ar": "حاسبة",
    "en": "Calculator"
@@ -563,6 +568,40 @@
    "ev": "documented",
    "nature": "",
    "href": "pages/guides/10-take-an-agentic-product-to-market.html"
+  },
+  {
+   "id": "tools",
+   "p": "tools.html",
+   "pillar": "toolkit",
+   "type": "tool",
+   "t_ar": "أدوات تعمل في متصفحك: تقييم الفرص والحاسبات الأربع",
+   "t_en": "Browser tools: the opportunity assessment and the four calculators",
+   "d_ar": "قيّم فرصتك، واحسب تكلفة المهمة المنجزة ووفر عميلك وقمع عملائك وتخفيف ملكيتك، دون تسجيل ودون تثبيت. لا يُرسل أي رقم تدخله.",
+   "d_en": "Score your opportunity and work out cost per resolved task, the customer's saving, your funnel and dilution, with no sign-up or install. Nothing you type is sent.",
+   "stages": [
+    "discover",
+    "validate",
+    "commercialise",
+    "scale"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "sme",
+    "consultant",
+    "incubator",
+    "student"
+   ],
+   "tasks": [
+    "opportunity",
+    "sme",
+    "economics",
+    "sell",
+    "company"
+   ],
+   "ev": "tested",
+   "nature": "",
+   "href": "tools.html"
   },
   {
    "id": "04-entrepreneur-toolkit-01-startup-idea-canvas",
@@ -947,7 +986,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py"
+   "href": "tools.html#cost"
   },
   {
    "id": "04-entrepreneur-toolkit-buyer-return",
@@ -973,7 +1012,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/buyer_return.py"
+   "href": "tools.html#return"
   },
   {
    "id": "04-entrepreneur-toolkit-first-customers-funnel",
@@ -996,7 +1035,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/first_customers_funnel.py"
+   "href": "tools.html#funnel"
   },
   {
    "id": "04-entrepreneur-toolkit-round-dilution",
@@ -1020,7 +1059,7 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/round_dilution.py"
+   "href": "tools.html#dilution"
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-compliance-checklist",

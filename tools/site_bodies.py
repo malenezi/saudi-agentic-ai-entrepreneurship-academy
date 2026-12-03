@@ -17,7 +17,8 @@ BODY_AR = r'''<body>
       <p class="lead">مرجع مفتوح، محتواه باللغة العربية أساساً، لكل من يبني مشروعاً بالذكاء الاصطناعي القائم على الوكلاء <bdi dir="ltr" lang="en">(Agentic AI)</bdi> في المملكة أو يدعمه: معرفة موثّقة بأنظمة المملكة وسوقها، وأدوات وقوالب وحاسبات، ومختبرات هندسية، ودراسات حالة، ومقررات منظمة.</p>
       <p>استخدمه الآن، دون تسجيل ودون انتظار فوج. ابدأ من سؤالك، أو من دورك، أو ابحث عن مورد بعينه.</p>
       <div class="actions">
-        <a class="btn" href="#h-do">ابدأ من سؤالك</a>
+        <a class="btn" href="#h-today">اخرج بنتيجة اليوم</a>
+        <a class="btn ghost" href="tools.html">أدوات في متصفحك</a>
         <a class="btn ghost" href="explore.html">استكشف الموارد</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">إطار السوق السعودي</a>
         <a class="btn ghost" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
@@ -37,6 +38,7 @@ BODY_AR = r'''<body>
   </div>
   <nav class="subnav" aria-label="أقسام الصفحة">
     <div class="wrap">
+      <a href="#h-today">ابدأ اليوم</a>
       <a href="#h-do">ماذا تريد أن تنجز؟</a>
       <a href="#h-who">من أنت؟</a>
       <a href="#h-pillars">المحاور</a>
@@ -52,6 +54,20 @@ BODY_AR = r'''<body>
 </header>
 <main class="wrap" id="main">
   <p class="note">مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي. ليست جهة حكومية، ولا تمثل أي جهة، ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+
+  <section aria-labelledby="h-today">
+    <h2 id="h-today">اخرج بنتيجة اليوم، في جلسة واحدة</h2>
+    <p>خمس رحلات لخمس حاجات تتكرر. كل رحلة تبدأ بثلاث خطوات تنجزها في نحو ساعة، وتنتهي بمخرج ملموس تبني عليه غداً. لا تسجيل، ولا فوج، ولا مقرر سابق.</p>
+    <ul class="grid">
+      <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">لديك فكرة</span><span class="t">تحقّق من فكرة مشروع</span><span class="d">تخرج بمرشح مختار بدرجة موزونة، والمعيار الذي تختبره أولاً، وثلاثة طلبات مقابلة مرسلة.</span></a></li>
+      <li><a href="pages/guides/02-agentic-ai-in-your-business.html"><span class="meta">تملك منشأة</span><span class="t">اعرف أين يفيدك الوكيل في منشأتك</span><span class="d">تخرج بعمل مرشح، وتقدير أولي للوفر تعرف ما يلزم لتأكيده، وحدود مكتوبة لما يُسمح للوكيل به.</span></a></li>
+      <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">تبني</span><span class="t">شغّل أول وكيل على جهازك</span><span class="d">تخرج بوكيل يعمل دون مفتاح <bdi dir="ltr" lang="en">API</bdi>، وملاحظات أول اختبار، وورقة تصميم لوكيلك.</span></a></li>
+      <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">تسأل عن الأنظمة</span><span class="t">اعرف ما يلزمك نظامياً في المملكة</span><span class="d">تخرج بمذكرة موضع تنظيمي مبدئية، ومصدر كل ما يلزمك وتاريخ التحقق منه، وأسئلة جاهزة لمحاميك.</span></a></li>
+      <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">تبيع</span><span class="t">ابدأ الوصول إلى أول عملائك</span><span class="d">تخرج بعشرة أسماء محددة، وثلاث رسائل مرسلة، وأضعف خطوة في قمعك.</span></a></li>
+      <li><a href="tools.html"><span class="meta">تحسب</span><span class="t">أدوات تعمل في متصفحك</span><span class="d">تقييم الفرص، وتكلفة المهمة المنجزة، والعائد عند العميل، وقمع العملاء، وتخفيف الملكية. لا يُرسل أي رقم تدخله.</span></a></li>
+    </ul>
+    <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه الرحلات لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
+  </section>
 
   <section class="start" aria-labelledby="h-do">
     <h2 id="h-do">ماذا تريد أن تنجز؟</h2>
@@ -252,7 +268,8 @@ BODY_EN = r'''<body>
       <p>Use it today, with no registration and no cohort to wait for. Start from your question, from your role, or search for a resource.</p>
       <p class="ar" lang="ar" dir="rtl">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</p>
       <div class="actions">
-        <a class="btn" href="#h-do">Start from your question</a>
+        <a class="btn" href="#h-today">Get a result today</a>
+        <a class="btn ghost" href="tools.html">Browser tools</a>
         <a class="btn ghost" href="explore.en.html">Explore the resources</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">Saudi market framework</a>
         <a class="btn ghost" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
@@ -272,6 +289,7 @@ BODY_EN = r'''<body>
   </div>
   <nav class="subnav" aria-label="Sections">
     <div class="wrap">
+      <a href="#h-today">Start today</a>
       <a href="#h-do">What do you want to do?</a>
       <a href="#h-who">Who are you?</a>
       <a href="#h-pillars">Pillars</a>
@@ -287,6 +305,20 @@ BODY_EN = r'''<body>
 </header>
 <main class="wrap" id="main">
   <p class="note">An independent personal initiative, founded and maintained by Prof. Mamdouh Alenezi. It is not a government body and represents none. The content is educational, not legal, tax or financial advice. Most pages are written in Arabic with English terms; syllabi, the trainer guide, the framework's domain pages and the lab code are in English or in both.</p>
+
+  <section aria-labelledby="h-today">
+    <h2 id="h-today">Get a result today, in one sitting</h2>
+    <p>Five journeys for five recurring needs. Each opens with three steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels.</p>
+    <ul class="grid">
+      <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">You have an idea</span><span class="t">Validate a business idea</span><span class="d">A chosen candidate with a weighted score, the criterion to test first, and three interview requests sent.</span></a></li>
+      <li><a href="pages/guides/02-agentic-ai-in-your-business.html"><span class="meta">You run a business</span><span class="t">Find where an agent helps your business</span><span class="d">A candidate task, a first estimate of the saving and what it takes to confirm it, and written limits for the agent.</span></a></li>
+      <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">You build</span><span class="t">Run a first agent on your machine</span><span class="d">A working agent with no API key, notes from a first test, and a design sheet for your own agent.</span></a></li>
+      <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">You ask about rules</span><span class="t">Know what Saudi regulation asks of you</span><span class="d">A first regulatory position note, the source and verification date of each obligation, and questions for your lawyer.</span></a></li>
+      <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">You sell</span><span class="t">Start reaching your first customers</span><span class="d">Ten named prospects, three messages sent, and the weakest step in your funnel.</span></a></li>
+      <li><a href="tools.html"><span class="meta">You calculate</span><span class="t">Tools that run in your browser</span><span class="d">Opportunity assessment, cost per resolved task, the customer's return, the customer funnel and dilution. Nothing you type is sent.</span></a></li>
+    </ul>
+    <p class="src">Used one? <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">Tell us what happened</a>, even if it did not help. These journeys have not been tried with users yet.</p>
+  </section>
 
   <section class="start" aria-labelledby="h-do">
     <h2 id="h-do">What do you want to do?</h2>

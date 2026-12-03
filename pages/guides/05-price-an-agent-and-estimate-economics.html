@@ -28,6 +28,7 @@
     <nav aria-label="أقسام الأكاديمية">
       <a href="../../index.html">الرئيسية</a>
       <a href="../../pages/guides/README.html" aria-current="true">أدلة الأسئلة</a>
+      <a href="../../tools.html">أدوات المتصفح</a>
       <a href="../../explore.html">استكشف الموارد</a>
       <a href="../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
       <a href="../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
@@ -47,6 +48,7 @@
 <div class="wrap">
   <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../pages/guides/README.html" dir="ltr">guides</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">05-price-an-agent-and-estimate-economics.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/guides/05-price-an-agent-and-estimate-economics.md" rel="noopener">الملف على GitHub</a></nav>
   <main>
+    <p class="ready" role="note"><span class="lvl documented">موثّق</span> منشور ومكتوب، ولم يُختبر آلياً · <span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="كم-تكلّف-خدمة-الوكيل-وبكم-أبيعها--what-does-an-agent-cost-to-run-and-what-should-i-charge" dir="auto">كم تكلّف خدمة الوكيل، وبكم أبيعها؟ · What does an agent cost to run, and what should I charge?</h1>
 <p dir="auto"><strong>الحالة:</strong> دليل توجيهي يربط موارد موجودة، ولا يضيف محتوى تعليمياً جديداً · آخر مراجعة: 3 ديسمبر 2026 · لم يُجرَّب مع مستخدمين · ليس استشارة مالية</p>
@@ -56,10 +58,18 @@
 <p dir="auto"><strong>لمن:</strong> مؤسس يسعّر منتجاً وكيلياً، أو مستشار يقيّم جدواه، أو مستثمر يفحص هوامشه.
 <strong>ما تخرج به:</strong> تكلفة المهمة المنجزة، وهامشها، وما يوفّره العميل فعلاً، وفرضية سعر تختبرها مع عميل.
 <strong>الفكرة الأساسية:</strong> في البرمجيات التقليدية تكلفة العميل الإضافي قريبة من الصفر. أما في المشاريع الوكيلية فلكل مهمة تكلفة: استدعاءات النموذج، والأدوات، والمحاولات الفاشلة، ووقت الموظف الذي يراجع.</p>
+<h2 id="ابدأ-اليوم-نحو-45-دقيقة" dir="auto">ابدأ اليوم: نحو 45 دقيقة</h2>
+<p dir="auto">لا تحتاج إلى أن تقرأ كل ما في هذا الدليل لتخرج اليوم بشيء ملموس.</p>
+<ol>
+<li dir="auto"><strong>احسب تكلفتك (15 دقيقة).</strong> ضع أرقامك في <a href="../../tools.html#cost">حاسبة تكلفة المهمة المنجزة</a>: أسعار النموذج من صفحة المزوّد، وعدد الاستدعاءات من تشغيل فعلي إن كان لديك، ونسبة النجاح من اختبارك. انظر إلى جدول الحساسية: كم يتغير هامشك إن نزل النجاح عشر نقاط؟</li>
+<li dir="auto"><strong>احسب وفر عميلك (15 دقيقة).</strong> ضع أرقام عميل محتمل في <a href="../../tools.html#return">حاسبة العائد عند العميل</a>، ومنها ما يبقى على موظفيه.</li>
+<li dir="auto"><strong>اكتب فرضية السعر (10 دقائق).</strong> سعرك يقع بين تكلفة المهمة المنجزة والوفر الحقيقي للعميل. اكتب سطراً: «سأعرض كذا لأن العميل يوفّر كذا وتكلفتي كذا»، واحمله إلى المقابلة القادمة.</li>
+</ol>
+<p dir="auto"><strong>حين تنتهي تملك:</strong> تكلفة المهمة المنجزة وهامشها، ووفر العميل الحقيقي، وفرضية سعر تختبرها مع عميل.</p>
 <h2 id="الطريق-المختصر" dir="auto">الطريق المختصر</h2>
 <ol>
-<li dir="auto"><strong>احسب تكلفتك أنت</strong>: <a href="../../pages/04-entrepreneur-toolkit/06-unit-economics.html">اقتصاديات الوحدة: تكلفة المهمة المنجزة</a>، ثم شغّل <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py">الحاسبة</a> بأرقامك.</li>
-<li dir="auto"><strong>احسب ما يوفّره عميلك</strong> بـ<a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/buyer_return.py">حاسبة العائد عند العميل</a>. السعر الذي يقبله العميل يتحدد بوفره هو، لا بتكلفتك أنت.</li>
+<li dir="auto"><strong>احسب تكلفتك أنت</strong>: <a href="../../pages/04-entrepreneur-toolkit/06-unit-economics.html">اقتصاديات الوحدة: تكلفة المهمة المنجزة</a>، ثم شغّل <a href="../../tools.html#cost">الحاسبة</a> بأرقامك.</li>
+<li dir="auto"><strong>احسب ما يوفّره عميلك</strong> بـ<a href="../../tools.html#return">حاسبة العائد عند العميل</a>. السعر الذي يقبله العميل يتحدد بوفره هو، لا بتكلفتك أنت.</li>
 <li dir="auto"><strong>اختر نموذج التسعير</strong>: بالاشتراك، أو بالمهمة، أو بالنتيجة. اقرأ <a href="../../pages/03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.html">نماذج الأعمال للمشاريع الوكيلية</a> و<a href="../../pages/09-methodology-library/cards/pricing-and-revenue-models.html">بطاقة نماذج التسعير والإيراد</a>، ثم املأ <a href="../../pages/04-entrepreneur-toolkit/05-ai-business-model-canvas.html">نموذج العمل للمشاريع الوكيلية</a>.</li>
 <li dir="auto"><strong>اختبر السعر مع عميل</strong>، لا على الورق: اطرح سؤال السعر في المقابلات (<a href="../../pages/03-courses/01-opportunity/lessons/1-6-scoring-and-economics.html">الوحدة 1.6</a>)، ثم ثبّته في <a href="../../pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">ورقة شروط التجربة المدفوعة</a>.</li>
 <li dir="auto"><strong>حدّث الأرقام من سجل التشغيل</strong> بعد كل فترة، كما في <a href="../../pages/03-courses/03-launch/lessons/3-3-unit-economics.html">اقتصاديات الوحدة</a> و<a href="../../pages/03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.html">مراقبة الجودة والتكلفة</a>.</li>
@@ -84,6 +94,7 @@
 <h2 id="in-english" dir="auto">In English</h2>
 <p dir="auto">Work out your cost per resolved task with the unit-economics template and calculator, then the customer&#39;s real saving with the customer return calculator: the price a customer accepts follows their saving, not your cost. Choose a pricing model, test the price in interviews and a paid pilot, and update the numbers from operating logs. Calculator defaults are invented; use your own measurements. <a href="../../explore.en.html?task=economics">Filtered resources</a>.</p>
     </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=guides/05-price-an-agent-and-estimate-economics.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20guides/05-price-an-agent-and-estimate-economics.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20guides/05-price-an-agent-and-estimate-economics.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
 </div>
 
