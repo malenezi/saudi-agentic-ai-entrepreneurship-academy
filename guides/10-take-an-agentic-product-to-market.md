@@ -1,0 +1,45 @@
+# كيف أبيع منتجي الوكيلي لأول عملائه؟ · How do I sell my agentic product to its first customers?
+
+**الحالة:** دليل توجيهي يربط موارد موجودة، ولا يضيف محتوى تعليمياً جديداً · آخر مراجعة: 3 ديسمبر 2026 · لم يُجرَّب مع مستخدمين
+
+<div dir="rtl">
+
+[أدلة الأسئلة](README.md)
+
+**لمن:** مؤسس لديه وكيل يعمل ويريد أول عميل يدفع، وحاضنة تساعد مؤسسيها على البيع.
+**ما تخرج به:** قائمة بأسماء من ستتواصل معهم، وعرض تجربة مدفوعة، وشروط موقّعة، وأول فاتورة.
+**القاعدة:** التجربة المجانية المفتوحة ليست بيعاً. التجربة الجيدة محدودة المدة، ولها قاعدة قرار متفق عليها، وسعر بعدها.
+
+## الطريق المختصر
+
+1. **اكتب أسماء العملاء العشرة الأوائل** ورسالتك الأولى وقمعك الأسبوعي: [خطة أول عشرة عملاء](../04-entrepreneur-toolkit/11-first-ten-customers-plan.md)، ثم راقب أضعف خطوة بـ[حاسبة القمع](../04-entrepreneur-toolkit/first_customers_funnel.py).
+2. **اعرف بماذا يقارنك العميل**، ومن ذلك ألا يفعل شيئاً: [مقارنة المنافسين](../04-entrepreneur-toolkit/04-competitor-benchmark.md) و[الوصول إلى السوق في المملكة](../03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md).
+3. **اعرض تجربة مدفوعة**: [التجربة وخطاب النوايا](../04-entrepreneur-toolkit/09-pilot-and-loi-outline.md) و[التجارب وخطابات النوايا](../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md).
+4. **أثبت العائد بأرقام العميل نفسه**: [حاسبة العائد عند العميل](../04-entrepreneur-toolkit/buyer_return.py).
+5. **ثبّت الشروط كتابةً** وسلّمها لمحاميك قبل التوقيع: [ورقة شروط التجربة المدفوعة](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md).
+6. **اعرف ما يلزم قبل أول فاتورة**: قسم «ما يحتاج إلى تحقق رسمي قبل أول فاتورة» في [مرحلة البيع من رحلة المشروع](../journey/3-sell.md)، و[أساسيات الضريبة والزكاة](../02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md).
+
+## إن كان عميلك
+
+- **جهة حكومية:** [البيع للجهات الحكومية](../02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md)، و[مساعد المنافسات الحكومية](../02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.md)، و[قالب تلخيص المنافسات](../05-agentic-ai-lab/agent-templates/05-tender-summariser.md).
+- **متجراً إلكترونياً:** [متجر يبيع ووكيل يتكلم باسمه](../02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md) و[مستشار التجارة الإلكترونية](../02-saudi-market-knowledge-framework/founder-agents/10-saudi-ecommerce-advisor.md).
+- **منشأة كبيرة تفحص الأمن والبيانات:** [ملف الفحص التقني لمشروع وكيلي](../04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md) و[دليل حماية البيانات](../02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md)، وفيه قسم عن البيع لعملاء من المنشآت.
+
+## للتعمق
+
+- صفحة هبوط ثنائية اللغة للتجربة: [تمرين B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md).
+- منهجيات: [الوصول إلى السوق](../09-methodology-library/cards/go-to-market.md)، و[رحلة العميل](../09-methodology-library/cards/customer-journey-map.md)، و[مؤشر النجم الشمالي](../09-methodology-library/cards/north-star-metric.md).
+- مسار موجَّه بالكامل: [البوابة 3 في رحلة المشروع](../journey/gates.md)، منشأة دفعت.
+
+## انتبه
+
+- الشروط هنا نقطة بداية للتفاوض، لا عقد. اعرضها على محامٍ.
+- لا تعِد بنتيجة لم تقِسها في وضع الظل.
+
+**أدلة قريبة:** [كم تكلّف خدمة الوكيل، وبكم أبيعها؟](05-price-an-agent-and-estimate-economics.md) · [كيف أُدخل وكيلاً في سير عمل قائم؟](08-integrate-an-agent-into-a-workflow.md) · [استكشف موارد هذا السؤال](../explore.html?task=sell)
+
+</div>
+
+## In English
+
+Name your first ten customers and track a weekly funnel, know what the customer compares you with (including doing nothing), offer a time-boxed paid pilot with an agreed decision rule, show the return in the customer's own numbers, put the terms in writing and show them to a lawyer, and check what is needed before the first invoice. Specific routes for government buyers, online stores and larger businesses are listed above. [Filtered resources](../explore.en.html?task=sell).

@@ -67,6 +67,8 @@ class LandingPage(unittest.TestCase):
             for href in re.findall(r'href="([^"#]+)"', page):
                 if href.startswith("read.html?p="):
                     href = href[len("read.html?p="):]  # the reader shows a Markdown file of the repository
+                else:
+                    href = href.split("?", 1)[0]  # explore.html?aud=sme is a filtered view of explore.html
                 if not href.startswith("http"):
                     self.assertTrue(os.path.exists(os.path.join(ROOT, href)), "%s: %s" % (name, href))
 

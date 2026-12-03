@@ -1,0 +1,57 @@
+# خارطة الآفاق الأربعة · Four horizons
+
+**Status:** 3 December 2026 · A plan, not a promise · No partnership, commitment, user or adoption is assumed · Complements [ROADMAP.md](../ROADMAP.md), whose content freeze still holds
+
+<div dir="rtl">
+
+تنتقل المبادرة من حالها اليوم (محتوى كثير، ودليل استخدام منعدم) إلى مرجع نافع ومعروف، على أربعة آفاق. لكل أفق ما لا يُحاوَل فيه بعد، لأن تجاوز الترتيب هو أسرع طريق إلى ادعاء ما لم يحدث.
+
+</div>
+
+## Horizon 1: Strategic repositioning (this change)
+
+| | |
+|---|---|
+| **Objective** | A visitor understands in one screen that SAAEA is an open resource usable today, and reaches the right resource from their question or role |
+| **Deliverables** | Positioning, mission, vision; new landing pages; resource catalog and directory; ten question guides; knowledge base by topic; migration record; governance and evidence levels; impact model; sitemap |
+| **Dependencies** | None outside the repository |
+| **Effort** | One pull request |
+| **Success indicators** | All checks pass; no file deleted or moved; every counted asset reachable from the directory; every landing-page link resolves |
+| **Risks** | Looking bigger than it is. Mitigated by evidence levels on every resource and the zeros kept visible |
+| **Not yet** | Any claim of users, partners or impact; renaming folders; a backend |
+
+## Horizon 2: Utility and adoption
+
+| | |
+|---|---|
+| **Objective** | Every resource is easy to use alone and findable from a search engine |
+| **Deliverables** | Pre-rendered static pages for every Markdown file; the eight usage fields (problem, user, instructions, inputs and outputs, example, limitations, links) at the top of each toolkit item; verification dates surfaced and filterable; reconciliation of the 13 `.md`/`.ar.md` framework twins; monthly GitHub traffic record; an "I used this" issue form; first community activation (announcing the guides, inviting corrections) |
+| **Dependencies** | Maintainer time; no outside party |
+| **Effort** | Several pull requests over weeks |
+| **Success indicators** | Pages indexed individually; first level-1 and level-2 numbers recorded with their source; at least one outside correction merged |
+| **Risks** | Turning utility work into new curriculum. Usage fields describe existing tools; they are not new lessons |
+| **Not yet** | Expert-review claims; adoption announcements; new courses |
+
+## Horizon 3: Validation and partnerships
+
+| | |
+|---|---|
+| **Objective** | Evidence above "technically tested" for the resources that matter most |
+| **Deliverables** | Specialist review of the regulatory register, PDPL guide and tax basics (named reviewer, date, scope); real founder feedback on the guides and toolkit; the first opportunity records; a pilot with one real business (pilot zero, still unchosen); the first cohort or challenge if hosts and reviewers are secured; real Saudi cases contributed by founders; evidence-based impact reporting |
+| **Dependencies** | A lawyer and a tax adviser; host businesses; reviewers; founders willing to report. **None is secured today** |
+| **Effort** | Months, paced by outside parties |
+| **Success indicators** | First resource at "specialist reviewed"; first at "tested with users"; first ledger row with evidence seen by a reviewer |
+| **Risks** | Legal exposure when matching businesses to builders before review; demand starvation; overclaiming early results |
+| **Not yet** | Institutional adoption claims; sector programmes; scale targets |
+
+## Horizon 4: Ecosystem maturity
+
+| | |
+|---|---|
+| **Objective** | A reference that is maintained by more than its founder and used by institutions |
+| **Deliverables** | Maintained reference pages with review cycles; broader institutional use where it actually happens; growing contributions; more verified commercial cases; sector-specific opportunities; a governance and maintenance model that does not depend on one person |
+| **Dependencies** | Horizon 3 evidence; co-maintainers |
+| **Effort** | Ongoing |
+| **Success indicators** | Contributors and reviewers beyond the founder; external programmes using the materials, by their own statement; commercial cases with evidence |
+| **Risks** | Maintenance debt; stale regulatory pages; fragmentation across repositories |
+| **Not yet** | Anything that needs servers, accounts or paid staff, unless a demonstrated need and a funder exist |
