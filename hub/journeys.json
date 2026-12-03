@@ -1,0 +1,528 @@
+{
+ "about": "Founder journeys for the Resource Hub: a need, the hub resources that answer it in order, and the SAAEA resources to use with them. Built into hub.html by tools/build_hub.py.",
+ "journeys": [
+  {
+   "id": "start",
+   "title_ar": "أريد تأسيس شركة",
+   "title_en": "I want to start a company",
+   "intro_ar": "الترتيب يوفّر عليك الرسوم المكررة: الاسم، ثم الشكل، ثم السجل، ثم العنوان والرخص، ثم الضريبة.",
+   "intro_en": "Order saves repeated fees: the name, then the legal form, then registration, then address and licences, then tax.",
+   "steps": [
+    {
+     "res": "SFH-001",
+     "why_ar": "نقطة البداية الموحدة وأدلة الإجراءات.",
+     "why_en": "The single starting point and step guides."
+    },
+    {
+     "res": "SFH-002",
+     "why_ar": "احجز الاسم التجاري قبل أي هوية.",
+     "why_en": "Reserve the trade name before any branding."
+    },
+    {
+     "res": "SFH-056",
+     "why_ar": "إن كنت ستبدأ مستقلاً قبل الشركة.",
+     "why_en": "If you will start as a freelancer before a company."
+    },
+    {
+     "res": "SFH-003",
+     "why_ar": "إن كان بين المؤسسين أو المستثمرين غير سعودي.",
+     "why_en": "If a founder or investor is not Saudi."
+    },
+    {
+     "res": "SFH-005",
+     "why_ar": "عنوان وطني للمنشأة تطلبه التسجيلات.",
+     "why_en": "A national address registrations ask for."
+    },
+    {
+     "res": "SFH-004",
+     "why_ar": "الرخصة البلدية إن كان لك موقع.",
+     "why_en": "The municipal licence if you have premises."
+    },
+    {
+     "res": "SFH-050",
+     "why_ar": "التسجيل الضريبي والتزاماتك.",
+     "why_en": "Tax registration and your obligations."
+    },
+    {
+     "res": "SFH-033",
+     "why_ar": "احفظ الإيصالات: بعض الرسوم يُسترد.",
+     "why_en": "Keep receipts: some fees are refundable."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
+     "ar": "من الفكرة إلى سجل تجاري",
+     "en": "From idea to commercial registration"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/founder-agents/02-saudi-startup-advisor.md",
+     "ar": "وكيل: مستشار التأسيس",
+     "en": "Agent: startup advisor"
+    },
+    {
+     "p": "guides/06-start-an-ai-native-company.md",
+     "ar": "دليل: التأسيس والتمويل",
+     "en": "Guide: founding and funding"
+    }
+   ]
+  },
+  {
+   "id": "validate",
+   "title_ar": "أريد التحقق من فكرتي",
+   "title_en": "I need to validate my business idea",
+   "intro_ar": "التحقق مقابلات وأرقام قبل البناء، لا رأي الأصدقاء.",
+   "intro_en": "Validation is interviews and numbers before building, not friends' opinions.",
+   "steps": [
+    {
+     "res": "SFH-020",
+     "why_ar": "إيقاع أسبوعي من الفكرة إلى أول عملاء.",
+     "why_en": "A weekly rhythm from idea to first customers."
+    },
+    {
+     "res": "SFH-010",
+     "why_ar": "أرقام رسمية لحجم السوق.",
+     "why_en": "Official figures for market size."
+    },
+    {
+     "res": "SFH-013",
+     "why_ar": "صنّف حجم عملائك المستهدفين.",
+     "why_en": "Classify your target customers by size."
+    },
+    {
+     "res": "SFH-021",
+     "why_ar": "نموذج العمل في صفحة.",
+     "why_en": "The business model on one page."
+    },
+    {
+     "res": "SFH-022",
+     "why_ar": "اختبر الحل مع خمسة عملاء في أسبوع.",
+     "why_en": "Test the solution with five customers in a week."
+    },
+    {
+     "res": "SFH-012",
+     "why_ar": "القطاعات التي تعدّها الدولة أولوية.",
+     "why_en": "The sectors the state treats as priorities."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "diagnostic.html",
+     "ar": "شخّص جاهزيتك",
+     "en": "Diagnose your readiness"
+    },
+    {
+     "p": "04-entrepreneur-toolkit/03-customer-discovery.md",
+     "ar": "قالب اكتشاف العملاء",
+     "en": "Customer discovery template"
+    },
+    {
+     "p": "guides/01-discover-and-validate-an-opportunity.md",
+     "ar": "دليل: اكتشف الفرصة وتحقق منها",
+     "en": "Guide: find and validate the opportunity"
+    },
+    {
+     "p": "tools.html#opportunity",
+     "ar": "مقيّم الفرص",
+     "en": "Opportunity scorer"
+    }
+   ]
+  },
+  {
+   "id": "funding",
+   "title_ar": "أبحث عن تمويل",
+   "title_en": "I am looking for funding",
+   "intro_ar": "ابدأ بما لا يأخذ حصة ولا يُرد، ثم الدين، ثم الاستثمار. وتأكد من الأهلية والموعد من صفحة الجهة يوم التقديم.",
+   "intro_en": "Start with what takes no equity and need not be repaid, then debt, then investment. Confirm eligibility and dates on the provider's page on the day you apply.",
+   "steps": [
+    {
+     "res": "SFH-034",
+     "why_ar": "فهرس برامج الدعم بحسب مرحلتك.",
+     "why_en": "The support programme index by stage."
+    },
+    {
+     "res": "SFH-032",
+     "why_ar": "منحة بعد المنتج الأولي.",
+     "why_en": "A grant after the MVP."
+    },
+    {
+     "res": "SFH-091",
+     "why_ar": "مكافأة للمؤسس المتفرغ في شركة تقنية.",
+     "why_en": "A stipend for a full-time tech founder."
+    },
+    {
+     "res": "SFH-030",
+     "why_ar": "قرض للبدء بشروط معلنة.",
+     "why_en": "A start-up loan on stated terms."
+    },
+    {
+     "res": "SFH-031",
+     "why_ar": "ضمان حين تطلب جهة التمويل ضماناً.",
+     "why_en": "A guarantee when a lender asks for collateral."
+    },
+    {
+     "res": "SFH-041",
+     "why_ar": "مسرّعة بتمويل للفرق المقبولة.",
+     "why_en": "An accelerator that funds accepted teams."
+    },
+    {
+     "res": "SFH-038",
+     "why_ar": "قائمة الصناديق النشطة.",
+     "why_en": "A list of active funds."
+    },
+    {
+     "res": "SFH-014",
+     "why_ar": "من يستثمر في مرحلتك.",
+     "why_en": "Who invests at your stage."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+     "ar": "دليل التمويل الموثّق",
+     "en": "Verified funding directory"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+     "ar": "وكيل: باحث فرص التمويل",
+     "en": "Agent: funding opportunity finder"
+    },
+    {
+     "p": "04-entrepreneur-toolkit/08-pitch-deck-outline.md",
+     "ar": "هيكل العرض الاستثماري",
+     "en": "Pitch deck outline"
+    },
+    {
+     "p": "tools.html#dilution",
+     "ar": "حاسبة تخفيف الملكية",
+     "en": "Dilution calculator"
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "title_ar": "أحتاج إلى فهم الأنظمة السعودية",
+   "title_en": "I need to understand Saudi regulations",
+   "intro_ar": "اعرف هل نشاطك منظَّم، ثم البيانات الشخصية، ثم الأمن، ثم الملكية الفكرية. والقرار النهائي لمحامٍ مرخّص.",
+   "intro_en": "Find out whether your activity is regulated, then personal data, then security, then IP. The final call belongs to a licensed lawyer.",
+   "steps": [
+    {
+     "res": "SFH-070",
+     "why_ar": "التزامات البيانات الشخصية وأداة التقييم الذاتي.",
+     "why_en": "Personal data obligations and the self-assessment tool."
+    },
+    {
+     "res": "SFH-071",
+     "why_ar": "الضوابط التي يسأل عنها العملاء الكبار.",
+     "why_en": "The controls large customers ask about."
+    },
+    {
+     "res": "SFH-066",
+     "why_ar": "جهة الذكاء الاصطناعي ووثائقه.",
+     "why_en": "The AI authority and its documents."
+    },
+    {
+     "res": "SFH-039",
+     "why_ar": "إن كان وكيلك يمس سوق المال.",
+     "why_en": "If your agent touches the capital market."
+    },
+    {
+     "res": "SFH-106",
+     "why_ar": "إن كان منتجك جديداً لا يناسبه ترخيص قائم.",
+     "why_en": "If no existing licence fits your new product."
+    },
+    {
+     "res": "SFH-072",
+     "why_ar": "احمِ اسمك وعلامتك.",
+     "why_en": "Protect your name and mark."
+    },
+    {
+     "res": "SFH-074",
+     "why_ar": "الوكالات والتحقق ودليل المحامين المرخصين.",
+     "why_en": "Powers of attorney, verification and licensed lawyers."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md",
+     "ar": "هل نشاطي منظَّم؟",
+     "en": "Am I regulated?"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/regulatory-register.md",
+     "ar": "السجل التنظيمي",
+     "en": "Regulatory register"
+    },
+    {
+     "p": "guides/04-saudi-regulations-for-ai-founders.md",
+     "ar": "دليل: الأنظمة التي تنطبق عليك",
+     "en": "Guide: the rules that apply to you"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/founder-agents/README.md#reference-agent-saudi-regulatory-navigator",
+     "ar": "وكيل: المرشد التنظيمي",
+     "en": "Agent: regulatory navigator"
+    }
+   ]
+  },
+  {
+   "id": "customers",
+   "title_ar": "أريد أول عملائي",
+   "title_en": "I want to find my first customers",
+   "intro_ar": "أول عميل يأتي من قائمة أسماء ورسالة واضحة وتجربة مدفوعة بشروط مكتوبة.",
+   "intro_en": "The first customer comes from a list of names, a clear message and a paid pilot on written terms.",
+   "steps": [
+    {
+     "res": "SFH-105",
+     "why_ar": "«فرصة» تربطك بمشتريات جهات كبيرة.",
+     "why_en": "Forsah links you to large organizations' purchasing."
+    },
+    {
+     "res": "SFH-053",
+     "why_ar": "المنافسات الحكومية.",
+     "why_en": "Government tenders."
+    },
+    {
+     "res": "SFH-054",
+     "why_ar": "المحتوى المحلي في المنافسات.",
+     "why_en": "Local content in tenders."
+    },
+    {
+     "res": "SFH-096",
+     "why_ar": "منحة لإثبات الجدوى يطلبها عميل كبير.",
+     "why_en": "A grant for a proof of concept a large customer asks for."
+    },
+    {
+     "res": "SFH-073",
+     "why_ar": "شرط تحكيم لعقد التجربة.",
+     "why_en": "An arbitration clause for the pilot contract."
+    },
+    {
+     "res": "SFH-006",
+     "why_ar": "غرفتك التجارية وشبكتها.",
+     "why_en": "Your chamber and its network."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "04-entrepreneur-toolkit/11-first-ten-customers-plan.md",
+     "ar": "خطة أول عشرة عملاء",
+     "en": "First ten customers plan"
+    },
+    {
+     "p": "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md",
+     "ar": "ورقة شروط التجربة المدفوعة",
+     "en": "Paid pilot terms sheet"
+    },
+    {
+     "p": "guides/10-take-an-agentic-product-to-market.md",
+     "ar": "دليل: البيع لأول العملاء",
+     "en": "Guide: sell to first customers"
+    },
+    {
+     "p": "tools.html#funnel",
+     "ar": "حاسبة القمع",
+     "en": "Funnel calculator"
+    }
+   ]
+  },
+  {
+   "id": "build-ai",
+   "title_ar": "أريد بناء منتج بالذكاء الاصطناعي",
+   "title_en": "I want to build an AI-powered product",
+   "intro_ar": "ابنِ أبسط ما يؤدي العمل، وقيّمه قبل العميل، واحسب تكلفته بعد انتهاء الأرصدة المجانية.",
+   "intro_en": "Build the simplest thing that does the job, evaluate it before a customer sees it, and cost it after the free credits run out.",
+   "steps": [
+    {
+     "res": "SFH-060",
+     "why_ar": "هل تحتاج وكيلاً أم سير عمل محدداً؟",
+     "why_en": "Do you need an agent or a fixed workflow?"
+    },
+    {
+     "res": "SFH-061",
+     "why_ar": "تعلّم البناء بالبرمجة بمنهج متدرج.",
+     "why_en": "A structured path to building in code."
+    },
+    {
+     "res": "SFH-062",
+     "why_ar": "ربط الوكيل بأنظمة العميل بمعيار مفتوح.",
+     "why_en": "Connect the agent to customer systems with an open standard."
+    },
+    {
+     "res": "SFH-075",
+     "why_ar": "كيف يُهاجَم الوكيل.",
+     "why_en": "How agents get attacked."
+    },
+    {
+     "res": "SFH-063",
+     "why_ar": "أرصدة سحابية لمرحلة التجربة.",
+     "why_en": "Cloud credits for the pilot stage."
+    },
+    {
+     "res": "SFH-064",
+     "why_ar": "أرصدة سحابية لشركات الذكاء الاصطناعي الممولة.",
+     "why_en": "Cloud credits for funded AI startups."
+    },
+    {
+     "res": "SFH-092",
+     "why_ar": "دعم تكاليف السحابة والمعالجات بعد التشغيل.",
+     "why_en": "Cloud and GPU subsidy once you operate."
+    },
+    {
+     "res": "SFH-044",
+     "why_ar": "مجتمع وإرشاد لرواد الأعمال في الذكاء الاصطناعي.",
+     "why_en": "Community and mentoring for AI founders."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "guides/03-build-your-first-agent.md",
+     "ar": "دليل: ابنِ أول وكيل",
+     "en": "Guide: build your first agent"
+    },
+    {
+     "p": "03-courses/02-build/labs/README.md",
+     "ar": "مختبرات المقرر 2",
+     "en": "Course 2 labs"
+    },
+    {
+     "p": "05-agentic-ai-lab/agent-templates/workflows/README.md",
+     "ar": "قوالب الوكلاء القابلة للتشغيل",
+     "en": "Runnable agent templates"
+    },
+    {
+     "p": "tools.html#cost",
+     "ar": "حاسبة تكلفة المهمة المنجزة",
+     "en": "Cost per resolved task calculator"
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "title_ar": "أحتاج إلى مسرّعة أو مرشد",
+   "title_en": "I need an accelerator or mentor",
+   "intro_ar": "اختر بحسب مرحلتك وما تتخلى عنه: بلا حصة، أو بحصة، أو بقرض. ولا تفترض أن التقديم مفتوح.",
+   "intro_en": "Choose by your stage and what you give up: no equity, equity or a loan. Do not assume applications are open.",
+   "steps": [
+    {
+     "res": "SFH-040",
+     "why_ar": "تسريع بلا حصة لشركات التقنية في البذرة.",
+     "why_en": "Zero-equity acceleration for seed-stage tech."
+    },
+    {
+     "res": "SFH-041",
+     "why_ar": "تسريع بتمويل للفرق.",
+     "why_en": "Acceleration with funding for teams."
+    },
+    {
+     "res": "SFH-042",
+     "why_ar": "احتضان مع قرض أو حصة أو منحة أولية.",
+     "why_en": "Incubation with a loan, equity or a seed grant."
+    },
+    {
+     "res": "SFH-043",
+     "why_ar": "مستثمرون ملائكيون ومسرّعة.",
+     "why_en": "Angel investors and an accelerator."
+    },
+    {
+     "res": "SFH-101",
+     "why_ar": "احتضان متخصص في الذكاء الاصطناعي.",
+     "why_en": "Specialist AI incubation."
+    },
+    {
+     "res": "SFH-102",
+     "why_ar": "مسرّعة باستثمار لمن لديه إقبال.",
+     "why_en": "An investing accelerator for startups with traction."
+    },
+    {
+     "res": "SFH-104",
+     "why_ar": "مستثمر في منظومة جامعية.",
+     "why_en": "An investor in a university ecosystem."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+     "ar": "منظومة الشركات الناشئة",
+     "en": "Startup ecosystem directory"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/founder-agents/09-investor-pitch-coach.md",
+     "ar": "وكيل: مدرب العرض الاستثماري",
+     "en": "Agent: investor pitch coach"
+    }
+   ]
+  },
+  {
+   "id": "expand",
+   "title_ar": "أريد توسيع منشأة قائمة",
+   "title_en": "I want to expand an existing business",
+   "intro_ar": "التوسع يعني موظفين، وتمويلاً بحجم أكبر، وأسواقاً جديدة، وضوابط يسأل عنها العملاء الكبار.",
+   "intro_en": "Expansion means staff, larger finance, new markets, and the controls large customers ask about.",
+   "steps": [
+    {
+     "res": "SFH-051",
+     "why_ar": "التوظيف والعقود والتوطين.",
+     "why_en": "Hiring, contracts and Saudization."
+    },
+    {
+     "res": "SFH-080",
+     "why_ar": "دعم التوظيف والتدريب.",
+     "why_en": "Employment and training support."
+    },
+    {
+     "res": "SFH-090",
+     "why_ar": "دعم رواتب التقنيين.",
+     "why_en": "Salary support for technical staff."
+    },
+    {
+     "res": "SFH-093",
+     "why_ar": "تمويل بالدين لشركات التقنية.",
+     "why_en": "Debt financing for tech companies."
+    },
+    {
+     "res": "SFH-035",
+     "why_ar": "تمويل صناعي ولوجستي.",
+     "why_en": "Industrial and logistics finance."
+    },
+    {
+     "res": "SFH-055",
+     "why_ar": "أدلة التصدير والوصول إلى الأسواق.",
+     "why_en": "Export and market access guides."
+    },
+    {
+     "res": "SFH-036",
+     "why_ar": "تمويل الصادرات وتأمينها.",
+     "why_en": "Export finance and insurance."
+    },
+    {
+     "res": "SFH-098",
+     "why_ar": "دعم التوسع الخارجي لشركات التقنية.",
+     "why_en": "International expansion support for tech companies."
+    },
+    {
+     "res": "SFH-076",
+     "why_ar": "منهجية مكتوبة لمخاطر الذكاء الاصطناعي.",
+     "why_en": "A written method for AI risk."
+    }
+   ],
+   "saaea": [
+    {
+     "p": "03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md",
+     "ar": "درس: مسارات النمو والتمويل",
+     "en": "Lesson: growth paths and funding"
+    },
+    {
+     "p": "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md",
+     "ar": "التوظيف الأول",
+     "en": "The first hire"
+    },
+    {
+     "p": "04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md",
+     "ar": "ملف الفحص التقني",
+     "en": "Agentic due diligence pack"
+    }
+   ]
+  }
+ ]
+}

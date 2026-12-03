@@ -2288,6 +2288,46 @@
    "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.ar.html"
   },
   {
+   "id": "hub",
+   "p": "hub.html",
+   "pillar": "saudi",
+   "type": "register",
+   "t_ar": "مركز موارد المؤسس السعودي: موارد خارجية موثّقة",
+   "t_en": "Saudi Founder Resource Hub: verified external resources",
+   "d_ar": "اثنان وسبعون مورداً من خارج المرجع (جهات التأسيس، والتمويل، والأنظمة، والعملاء، والذكاء الاصطناعي)، لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، مع ثماني رحلات بحسب حاجة المؤسس.",
+   "d_en": "Seventy-two external resources (establishment, funding, regulation, customers, AI), each with the problem it solves, how to use it and when it was checked, plus eight journeys by founder need.",
+   "stages": [
+    "discover",
+    "validate",
+    "build",
+    "commercialise",
+    "operate",
+    "scale"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "sme",
+    "consultant",
+    "incubator",
+    "student"
+   ],
+   "tasks": [
+    "opportunity",
+    "sme",
+    "first-agent",
+    "regulations",
+    "economics",
+    "company",
+    "integrate",
+    "sell"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "hub.en.html",
+   "href_ar": "hub.html"
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-readme",
    "p": "02-saudi-market-knowledge-framework/01-business-establishment/README.md",
    "pillar": "saudi",

@@ -1,0 +1,44 @@
+/* SAAEA · Founder Resource Hub (hub.html), on top of page.css and tools.css. Licence: Apache-2.0. */
+.hub .rule { background: var(--accent-soft, #fef3c7); border-inline-start: 5px solid var(--accent, #d97706); border-radius: 10px; padding: 10px 16px; font-size: 15.5px; }
+.journey { background: var(--card, #fff); border: 1px solid var(--line, #e2e8f0); border-radius: 12px; padding: 4px 18px; margin-block: 10px; }
+.journey summary { cursor: pointer; font-weight: 700; padding-block: 8px; font-size: 17px; }
+.journey ol { margin-block: 4px 10px; padding-inline-start: 22px; }
+.journey li { margin-block: 4px; }
+.journey .with { font-size: 15px; color: var(--muted, #475569); }
+.hubf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 10px 14px; margin-block: 12px 6px; }
+.hubf label { display: grid; gap: 3px; font-size: 14px; font-weight: 600; color: var(--muted, #475569); }
+.hubf input, .hubf select { font: inherit; font-size: 15.5px; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: var(--ink, #1e293b); inline-size: 100%; }
+.count { font-size: 15px; color: var(--muted, #475569); }
+.linkbtn { font: inherit; background: none; border: 0; padding: 0; color: var(--accent-ink, #b45309); text-decoration: underline; cursor: pointer; }
+.none { font-weight: 600; }
+.hub-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.hub-list > li { margin: 0; }
+.hub-list article { background: var(--card, #fff); border: 1px solid var(--line, #e2e8f0); border-radius: 14px; padding: 12px 18px 14px; block-size: 100%; display: flex; flex-direction: column; }
+.hub-list .tier-A article { border-block-start: 4px solid var(--accent, #d97706); }
+.hub-list h3 { margin: 4px 0 0; font-size: 18px; line-height: 1.5; border: 0; }
+.hub-list h3 a { text-decoration: none; color: var(--ink, #1e293b); }
+.hub-list h3 a:hover { text-decoration: underline; }
+.hub-list p { margin-block: 6px; font-size: 15.5px; }
+.hub-list .alt { color: var(--muted, #475569); font-size: 13.5px; margin-block: 0 6px; }
+.hub-list .id { font-family: "IBM Plex Mono", monospace; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.chip { font-size: 12.5px; font-weight: 600; background: #f1f5f9; color: #334155; border-radius: 999px; padding: 1px 10px; }
+.chip.cat { background: #e0f2fe; color: #075985; }
+.chip.star { background: var(--accent-soft, #fef3c7); color: var(--accent-ink, #b45309); }
+.ver { font-size: 14px; color: var(--muted, #475569); }
+.ver .st { font-weight: 700; color: #15803d; }
+.ver.partial .st { color: #a16207; }
+.ver.needs-recheck .st { color: #b91c1c; }
+.fresh { font-weight: 600; }
+.fresh.due { color: #a16207; } .fresh.stale { color: #b91c1c; }
+.hub-list details { margin-block: 4px; font-size: 15px; }
+.hub-list summary { cursor: pointer; color: var(--accent-ink, #b45309); font-weight: 600; }
+.hub-list dl { margin: 6px 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; }
+.hub-list dt { font-weight: 600; color: var(--muted, #475569); }
+.hub-list dd { margin: 0; }
+@media (max-width: 520px) { .hub-list dl { grid-template-columns: 1fr; } .hub-list dd { margin-block-end: 6px; } }
+.scl, ul.rel { margin: 2px 0 6px; padding-inline-start: 20px; font-size: 14px; }
+.sc, .rep, p.rel { margin-block: 6px 2px; }
+.go { margin-block-start: auto; padding-block-start: 8px; }
+.go .btn { display: inline-block; font-size: 14.5px; padding: 5px 16px; }
+.about { margin-block-start: 36px; }

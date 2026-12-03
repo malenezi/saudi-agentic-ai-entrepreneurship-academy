@@ -30,6 +30,7 @@
       <a href="../pages/guides/README.html">أدلة الأسئلة</a>
       <a href="../diagnostic.html">تشخيص الجاهزية</a>
       <a href="../tools.html">أدوات المتصفح</a>
+      <a href="../hub.html">موارد المؤسس</a>
       <a href="../explore.html">استكشف الموارد</a>
       <a href="../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
       <a href="../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
@@ -53,6 +54,21 @@
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="changelog" dir="auto">Changelog</h1>
 <h2 id="unreleased" dir="auto">Unreleased</h2>
+<h3 id="saudi-founder-resource-hub-3-december-2026" dir="auto">Saudi Founder Resource Hub (3 December 2026)</h3>
+<ul>
+<li dir="auto"><strong>New: <a href="../hub.html"><code dir="ltr">hub.html</code></a> (Arabic, right-to-left) and <a href="../hub.en.html"><code dir="ltr">hub.en.html</code></a>.</strong> 72 external resources a founder in Saudi Arabia can act on, in nine categories (establishment; market intelligence; validation; funding; accelerators and support; operations; AI; IP, contracts, security and data; talent), 60 Saudi and 12 international. Each card gives the problem it solves, how to use it, eligibility, cost, prerequisites and language as the provider states them, the date and method of the last check, the related SAAEA resources, and a priority score. Search and filters by category, stage, audience, cost, scope, freshness and priority; filters can be shared as a link; every card is in the HTML, so the page reads without JavaScript.</li>
+<li dir="auto"><strong>Eight founder journeys</strong> (start a company, validate an idea, find funding, understand Saudi regulation, find first customers, build an AI product, find an accelerator or mentor, expand a business), each ordering the resources with a reason and linking the SAAEA guides, templates, agents and calculators to use with them.</li>
+<li dir="auto"><strong>Verified at source.</strong> 53 records were opened on 3 December 2026 (33 in a browser, because most government sites refuse automated reading, and 20 by automated fetch); 19 are carried from the funding directory with its own dates, and the build fails if the two drift. 68 verified, 3 partly verified, 1 needing recheck. <strong>No record says a programme is taking applications</strong>: the field defaults to &quot;not stated&quot; and only accepts &quot;open&quot; with the date someone saw it.</li>
+<li dir="auto"><strong><a href="../pages/hub/README.html">Evaluation framework</a>:</strong> seven criteria (credibility, usefulness, relevance, accessibility, freshness, ease, impact), 1 to 3 each with published anchors; 17 records make the shortlist (19 of 21 or more).</li>
+<li dir="auto"><strong>Also in <a href="../pages/hub/README.html"><code dir="ltr">hub/</code></a>:</strong> the records (<a href="../hub/resources.json"><code dir="ltr">resources.json</code></a>) and journeys, a generated one-page <a href="../pages/hub/catalogue.html">catalogue</a>, the <a href="../pages/hub/research-inventory.html">research inventory</a> with the 13 candidates not published and why, the <a href="../pages/hub/qa-report.html">verification report</a>, the <a href="../pages/hub/maintenance.html">maintenance policy</a> and the <a href="../pages/hub/gaps.html">gaps</a>.</li>
+<li dir="auto"><strong><code dir="ltr">tools/build_hub.py</code></strong> validates every record and journey and builds the pages; <code dir="ltr">--due</code> lists records due for review. CI and <code dir="ltr">make check</code> run <code dir="ltr">--check</code>; the weekly link workflow now covers every hub address and prints the due list. <strong><code dir="ltr">tests/test_hub.py</code> (11 tests).</strong></li>
+<li dir="auto"><strong>Linked from</strong> both landing pages, the static pages&#39; top bar, both READMEs, START-HERE, the guides index, the resource directory and the sitemap.</li>
+<li dir="auto"><strong>Limits.</strong> One person chose the resources and set the scores. No founder has used the hub and no provider has confirmed its record. Most records were read in one language only.</li>
+</ul>
+<h3 id="roadmap-the-diagnostic-and-the-resource-hub-as-one-founder-support-loop-3-december-2026" dir="auto">ROADMAP: the diagnostic and the Resource Hub as one founder support loop (3 December 2026)</h3>
+<ul>
+<li dir="auto">On the owner&#39;s direction, the <a href="../pages/ROADMAP.html#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together">roadmap</a> makes the readiness diagnostic and the Resource Hub work together as part of the strategic positioning: the diagnostic identifies a founder&#39;s gaps, and the hub identifies the external resources and SAAEA tools that address them. The plan: one gap vocabulary (the diagnostic&#39;s 30 question IDs on every hub record), external resources in the report, a &quot;for your gaps&quot; view in the hub, aligned stages, and a coverage check in CI. It is the first item of Horizon 2 and is not built yet.</li>
+</ul>
 <h3 id="usage-fields-for-the-founder-agents-and-the-runnable-templates-3-december-2026" dir="auto">Usage fields for the founder agents and the runnable templates (3 December 2026)</h3>
 <ul>
 <li dir="auto"><strong><a href="../pages/02-saudi-market-knowledge-framework/founder-agents/README.html#%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%83%D9%84-%D9%88%D9%83%D9%8A%D9%84-%D9%88%D8%AD%D8%AF%D9%83--use-each-agent-on-its-own">Founder agents</a>:</strong> a table giving, for each of the twelve agents, what to bring, what you leave with, and a planning estimate of the first session, taken from each definition&#39;s own steps.</li>

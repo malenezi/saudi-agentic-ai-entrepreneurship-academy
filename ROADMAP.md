@@ -15,9 +15,20 @@
 | الأفق | الغاية | الحالة |
 |---|---|---|
 | **1. إعادة التموضع** | أن يفهم الزائر من شاشة واحدة أن المبادرة مرجع يُستخدم اليوم، ويصل إلى المورد المناسب من سؤاله أو دوره | **أُنجز** في 3 ديسمبر 2026 |
-| **2. النفع والتبنّي** | أن يكون كل مورد سهل الاستخدام وحده، وأن يُعثر عليه من محركات البحث | **جارٍ.** أُنجز معظمه؛ ويبقى معايرة التشخيص بتقارير مؤسسين حقيقيين، وإرسال حزمة التبنّي، وأول تصحيح من خارج المشروع |
+| **2. النفع والتبنّي** | أن يكون كل مورد سهل الاستخدام وحده، وأن يُعثر عليه من محركات البحث | **جارٍ.** أُنجز معظمه، ومنه مركز موارد المؤسس؛ والتالي ربط التشخيص بالمركز، ثم معايرة التشخيص بتقارير مؤسسين حقيقيين، وإرسال حزمة التبنّي، وأول تصحيح من خارج المشروع |
 | **3. التحقق والشراكات** | دليل أعلى من «مختبَر تقنياً» للموارد الأهم: مراجعة مختصين، وملاحظات مستخدمين، وتجربة مع منشأة حقيقية | **لم يبدأ.** يتوقف على أطراف من خارج المشروع، ولم يُضمن أي منها بعد |
 | **4. نضج المنظومة** | مرجع يتعهده أكثر من مؤسسه، وتستخدمه جهات بتصريحها | لاحقاً |
+
+### التشخيص ومركز الموارد معاً: منظومة دعم واحدة للمؤسس
+
+**هذا جزء من التموضع الاستراتيجي، لا ميزة إضافية.** [التشخيص](diagnostic.html) يحدد فجوات المؤسس في مرحلته، و[مركز موارد المؤسس](hub.html) يحدد الموارد الخارجية الموثّقة وأدوات المرجع التي تسدّها. وحين يعملان معاً يخرج المؤسس من جلسة واحدة بثلاثة أشياء: أين يقف، وما الذي يسدّ كل فجوة، ومن أين يبدأ غداً.
+
+- **لغة واحدة للفجوات:** أسئلة التشخيص الثلاثون في أبعاده الستة هي المفتاح المشترك. يحمل كل مورد في المركز أرقام الأسئلة التي يساعد على سدّها، ويحمل كل سؤال في التشخيص الموارد الخارجية إلى جانب أدوات المرجع التي يحيل إليها اليوم.
+- **في تقرير التشخيص:** لكل فجوة ذات أولوية أدوات من المرجع وموارد خارجية بتاريخ التحقق منها، وتستشهد بها خطة الثلاثين يوماً.
+- **في المركز:** رابط من التقرير يفتح عرض «لفجواتك» مرتباً بأولوية التقرير، ويقول كل مورد أي فجوة يعالج.
+- **القواعد لا تتغير:** يجري كل شيء في المتصفح، ولا يحمل الرابط إلا أرقام الأسئلة، ولا يُرسل شيء. لا يُقال إن برنامجاً يستقبل طلبات، والأسئلة السعودية لا تحيل إلا إلى مصادر رسمية موثّقة أو إلى طريق مختص مرخّص.
+
+وهي الخطوة الأولى في الأفق الثاني، وتفصيلها في القسم الإنجليزي.
 
 ### سياسة المحتوى بعد رفع التجميد
 
@@ -41,7 +52,7 @@
 
 ## In English
 
-SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**, useful on the first visit with no registration and no cohort to wait for. Its entry points are the [readiness diagnostic](diagnostic.en.html), the [browser tools](tools.html), the ten [question guides](guides/README.md) and the [resource directory](explore.en.html). The academy, its four courses and the twelve-week [venture journey](journey/README.md) are one optional component for those who want a guided path ([identity and ecosystem](ecosystem/README.md)).
+SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**, useful on the first visit with no registration and no cohort to wait for. Its entry points are the [readiness diagnostic](diagnostic.en.html), the [Founder Resource Hub](hub.en.html), the [browser tools](tools.html), the ten [question guides](guides/README.md) and the [resource directory](explore.en.html). The academy, its four courses and the twelve-week [venture journey](journey/README.md) are one optional component for those who want a guided path ([identity and ecosystem](ecosystem/README.md)).
 
 This roadmap is organized by the **four horizons** first set out on 3 December 2026. Each says what is done, what comes next, what it waits on, and what is not attempted yet, because skipping ahead is the fastest way to claim what has not happened. The detailed horizon cards (deliverables, dependencies, effort, risks) are kept in [ecosystem/roadmap.md](ecosystem/roadmap.md).
 
@@ -51,11 +62,37 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 | | |
 |---|---|
-| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 287 resources by role, question, pillar and evidence level; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
+| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 72 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
 | **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fourteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
 | **Evidence** | Technically tested where code can be tested (413 tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
 | **Content policy** | The freeze is lifted; new content is admitted under the [policy below](#content-policy-from-v015) |
 | **Not started** | Opportunity Exchange (empty registry), Venture Challenge (applications not open), pilot zero (no store chosen), first cohort (no date) |
+
+## The founder support loop: the diagnostic and the Resource Hub together
+
+**Part of the strategic positioning, not an extra feature.** The [readiness diagnostic](diagnostic.en.html) identifies a founder's gaps for their stage; the [Founder Resource Hub](hub.en.html) identifies the verified external resources and the SAAEA tools that close them. Working together, they turn one sitting into three answers: where you stand, what closes each gap, and where to start tomorrow. This is what makes SAAEA a founder support ecosystem rather than a library, and it is the first item of Horizon 2.
+
+| | Today | With the loop |
+|---|---|---|
+| **Diagnostic report** | Each gap points to SAAEA resources (guides, templates, tools, lessons) | Each priority gap also lists external resources from the hub, with their check date and freshness; the 30-day plan cites them |
+| **Resource Hub** | Browsed by journey or filters | A link from the report opens a "for your gaps" view, ordered by the report's priority; each card says which diagnostic gaps it addresses |
+| **Journeys** | Eight journeys by founder need | Each journey names the diagnostic dimensions it serves, and links back to the diagnostic |
+
+**How it is built.**
+
+1. **One gap vocabulary.** The diagnostic's 30 questions in six dimensions (P, C, B, T, S, E) are the shared key. Each hub record gains a `gaps` field with the question IDs it helps close; each diagnostic question gains `hub` references beside its existing SAAEA `res` list. One mapping, maintained in the data, not in the pages.
+2. **Stages aligned.** The diagnostic's four stages (idea, MVP, launched, operating SME) map onto the hub's five (the hub adds growth), so a resource is offered only at stages where it applies.
+3. **In the report.** For each recommended gap: the SAAEA tools first, then up to three external resources, shortlist first, never one that needs recheck, each with its date. The Saudi questions link only to verified official sources, or, where the diagnostic says a professional is needed, to the way to find a licensed one (the Ministry of Justice's licensee directory, SAIP's licensed agents).
+4. **In the hub.** `hub.html#gaps=P1,C2,S2&stage=idea` filters to the resources for those gaps and orders them by the report's priority. The report's existing "copy a link" carries only question IDs and the stage.
+5. **Checks.** The build fails if a hub record names a question that does not exist, or a question names a hub record that does not exist. A coverage table, generated on every build, shows each question's SAAEA tools and external resources; every **critical** question must have at least one SAAEA tool, and a critical question with no verified external resource is listed in the hub's [gaps](hub/gaps.md) as research to do.
+
+**Rules that do not change.** Everything runs in the browser; nothing is sent or stored; no account. No resource is described as taking applications. Listing is never paid for and does not depend on the provider. A gap answered by a resource is still the founder's to close: the report suggests, it does not certify.
+
+**Measured by:** every critical question covered by at least one SAAEA tool and, where one exists, one verified external resource; then the first founder reports, through the ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) form (which gains a "came from the diagnostic" option), that a resource the report pointed to helped. No tracking is added to count it.
+
+**Not yet:** saved reports or accounts; recommendations written by an AI service; ranking providers by anything other than the published scores.
+
+**Depends on:** the hub (#95) being merged. **Effort:** one pull request.
 
 ## The four horizons
 
@@ -67,18 +104,19 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 **Objective.** Every resource easy to use on its own and findable from a search engine.
 
-**Done (3 December 2026):** static pages; usage fields for the fourteen toolkit templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review programme](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) as the main entry point (#90 to #92). Google Search Console set up by the owner, with the sitemap submitted.
+**Done (3 December 2026):** static pages; usage fields for the fourteen toolkit templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review programme](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) as the main entry point (#90 to #92). Google Search Console set up by the owner, with the sitemap submitted. Usage fields for the founder agents and runnable templates (#94). The [Founder Resource Hub](hub/README.md): 72 external resources verified at their sources, with an evaluation framework, eight journeys, a verification report, an update policy and a gap list.
 
 **Next, in order:**
 
-1. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
-2. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
-3. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.
-4. ~~Usage fields beyond the toolkit~~ **Done 3 December 2026:** what to bring, what you leave with and a first-session estimate for the twelve [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own) and the five [runnable templates](05-agentic-ai-lab/agent-templates/workflows/README.md#استخدم-كل-قالب-وحدك--use-each-template-on-its-own); the [Course 2 labs](03-courses/02-build/labs/README.md) already state what they need, their time and their result.
-5. **Site checks still open from the v1.0 plan:** Safari and Firefox; a custom domain, if the owner wants one.
-6. **Record traffic every fortnight** with `tools/record_traffic.py`, since GitHub keeps only fourteen days.
+1. **Connect the diagnostic and the Resource Hub** into one founder support loop, as set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together): a shared gap vocabulary, external resources in the report, a "for your gaps" view in the hub, and a coverage check in CI.
+2. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
+3. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
+4. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.
+5. ~~Usage fields beyond the toolkit~~ **Done 3 December 2026:** what to bring, what you leave with and a first-session estimate for the twelve [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own) and the five [runnable templates](05-agentic-ai-lab/agent-templates/workflows/README.md#استخدم-كل-قالب-وحدك--use-each-template-on-its-own); the [Course 2 labs](03-courses/02-build/labs/README.md) already state what they need, their time and their result.
+6. **Site checks still open from the v1.0 plan:** Safari and Firefox; a custom domain, if the owner wants one.
+7. **Record traffic every fortnight** with `tools/record_traffic.py`, since GitHub keeps only fourteen days.
 
-**Success looks like:** pages indexed one by one; the first level-1 and level-2 numbers recorded with their source; at least one outside correction merged.
+**Success looks like:** a founder who takes the diagnostic leaves with a verified resource for each critical gap; pages indexed one by one; the first level-1 and level-2 numbers recorded with their source; at least one outside correction merged.
 
 **Not yet:** claims of specialist review; adoption announcements; new courses.
 
@@ -155,11 +193,12 @@ On 26 November 2026, after eleven days of building, the Academy had four written
 2. **Specialist review** of the eight priority pages in the [review programme](ecosystem/expert-review.md): a lawyer, a data-protection specialist, a tax adviser, a security specialist.
 3. **Restoring what was removed** from the [knowledge framework](02-saudi-market-knowledge-framework/not-adopted.md) as unverified, each item from its official source ([SOURCES.md](SOURCES.md), C52).
 4. **An online store** willing to run one template in [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff (pilot zero).
-5. **Anonymised real customer messages** in Saudi dialect, with the owner's permission, for a shared evaluation set; and native speakers to review the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s messages and label their dialects.
-6. **Practitioner-written guides** for tax, IP, employment and procurement, and **real Saudi cases** written by their owners.
-7. **Entries for the funding directory** from programme operators, with the amounts and eligibility their public pages leave out.
-8. **More recorded runs of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md)**, with the assistant and the date; the [runner](05-agentic-ai-lab/founder-agents/README.md) writes the record from any chat-completions endpoint.
-9. **Host businesses, reviewers and a delivering organisation** for a first cohort, if one is to run after Eid al-Fitr 2027.
+5. **Re-opening the hub's carried and failed records**, and researching its [gaps](hub/gaps.md): licensed crowdfunding platforms, qualified e-invoicing providers, mentor networks, Saudi validation resources.
+6. **Anonymised real customer messages** in Saudi dialect, with the owner's permission, for a shared evaluation set; and native speakers to review the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s messages and label their dialects.
+7. **Practitioner-written guides** for tax, IP, employment and procurement, and **real Saudi cases** written by their owners.
+8. **Entries for the funding directory** from programme operators, with the amounts and eligibility their public pages leave out.
+9. **More recorded runs of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md)**, with the assistant and the date; the [runner](05-agentic-ai-lab/founder-agents/README.md) writes the record from any chat-completions endpoint.
+10. **Host businesses, reviewers and a delivering organisation** for a first cohort, if one is to run after Eid al-Fitr 2027.
 
 ## Release history
 
