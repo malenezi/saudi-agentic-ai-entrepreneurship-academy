@@ -74,7 +74,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 1. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
 2. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
 3. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.
-4. **Usage fields beyond the toolkit** (what you need, what you get, time) for the founder agents, the labs and the runnable templates.
+4. ~~Usage fields beyond the toolkit~~ **Done 3 December 2026:** what to bring, what you leave with and a first-session estimate for the twelve [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own) and the five [runnable templates](05-agentic-ai-lab/agent-templates/workflows/README.md#استخدم-كل-قالب-وحدك--use-each-template-on-its-own); the [Course 2 labs](03-courses/02-build/labs/README.md) already state what they need, their time and their result.
 5. **Site checks still open from the v1.0 plan:** Safari and Firefox; a custom domain, if the owner wants one.
 6. **Record traffic every fortnight** with `tools/record_traffic.py`, since GitHub keeps only fourteen days.
 
