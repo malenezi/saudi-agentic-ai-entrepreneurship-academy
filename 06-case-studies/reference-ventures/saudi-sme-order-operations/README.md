@@ -143,7 +143,7 @@ cd ../../.. && make check
 
 ## موقعه من تجميد المحتوى
 
-المحتوى مجمَّد منذ الإصدار 0.14 إلى أن يُنجَز أول فوج، ويستمر خلال التجميد «ما يحتاجه أول فوج» ([خارطة الطريق](../../../ROADMAP.md#content-freeze-26-november-2026)). أُضيف هذا المشروع تحت هذا البند: هو المشروع الختامي للفوج الأول في قطاعه الأول (عمليات الطلبات في المتاجر الإلكترونية)، ولا يضيف دروساً ولا بطاقات ولا دراسات حالة جديدة. ولا يرتبط به رقم إصدار إلى أن يُراجَع وتجتاز الفحوص.
+أُضيف هذا المشروع في 30 نوفمبر 2026، خلال تجميد المحتوى الذي بدأ مع الإصدار 0.14، تحت بند «ما يحتاجه أول فوج» ([خارطة الطريق](../../../ROADMAP.md#content-freeze-26-november-2026)): هو المشروع الختامي للفوج الأول في قطاعه الأول (عمليات الطلبات في المتاجر الإلكترونية)، ولا يضيف دروساً ولا بطاقات ولا دراسات حالة جديدة. وبعد تدقيقه قبل الدمج صدر ضمن الإصدار 0.15 في 3 ديسمبر 2026، مع رفع التجميد. وهو اليوم مورد قائم بذاته في المرجع، لا يتوقف الانتفاع به على فوج.
 
 </div>
 
@@ -157,4 +157,4 @@ cd ../../.. && make check
 
 **What is real and what is not.** The code runs and is tested on your machine. The business, interviews, orders and measurements are invented; financial figures are projections from editable assumptions, and **the calculator's verdict on the base case is "weak": the store saves SAR 76 a month (3%) and loses money below an 80% success rate on eligible messages.** Evaluation: 88 core and 51 extended scenarios and 303 invariance checks pass with zero unauthorized actions, after first runs of 86 of 88, 22 of 51 and 19 violations; on a frozen probe of twenty later messages the agent passed 12 and missed five hand-overs. Nothing has been tried with a real store, channel, language model or learner, and no WhatsApp, Salla or Zid integration is built. The [evidence register](1-opportunity/evidence-register.md) classifies every claim; the [verification report](VERIFICATION.md) lists what the pre-merge audit found and what was executed.
 
-**To make it yours:** the table "لتجعله لمتجرك" above says which file holds each store-specific thing. **Content freeze:** added under the roadmap's "what a first cohort needs" clause, as the first cohort's capstone; no new lessons, cards or case pages, and no version number until it has been reviewed.
+**To make it yours:** the table "لتجعله لمتجرك" above says which file holds each store-specific thing. **Content freeze:** added on 30 November 2026 under the freeze's "what a first cohort needs" clause, as the first cohort's capstone, with no new lessons, cards or case pages; after its pre-merge audit it shipped in v0.15 (3 December 2026), when the freeze was lifted. It stands on its own and needs no cohort.

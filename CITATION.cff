@@ -7,7 +7,7 @@ authors:
     given-names: Mamdouh
 repository-code: "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
 url: "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
-abstract: "An open-source, Arabic-first curriculum and Saudi market knowledge framework for entrepreneurs building with agentic AI. An independent personal initiative."
+abstract: "An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: a Saudi market knowledge framework, a readiness diagnostic, browser tools, question guides, founder templates and agents, labs, a methodology library, and an optional four-course academy. An independent personal initiative."
 keywords:
   - agentic AI
   - entrepreneurship
@@ -15,5 +15,5 @@ keywords:
   - Arabic
   - open educational resources
 license: CC-BY-4.0
-version: "0.14"
-date-released: "2026-11-26"
+version: "0.15"
+date-released: "2026-12-03"

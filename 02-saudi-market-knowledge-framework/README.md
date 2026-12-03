@@ -5,7 +5,7 @@
 
 **Saudi Market Knowledge Framework** · [English below](#english)
 
-> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به، ومن سلكها رجع إليه حين تسأل سؤالاً نظامياً. وهو مجمَّد عند محتواه الحالي، عدا التصحيح، إلى أن يُنجَز أول فوج. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Frozen, corrections aside, until a first cohort has run.*
+> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به، ومن سلكها رجع إليه حين تسأل سؤالاً نظامياً. ويُستكمل ويُصحَّح وفق [سياسة المحتوى](../ROADMAP.md#content-policy-from-v015)، وأولها توثيق ما حُذف من مصدره الرسمي. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Extended and corrected under the [content policy](../ROADMAP.md#content-policy-from-v015), restoring removed items from their official sources first.*
 
 > المقررات تعلّمك **ماذا** تفعل. هذا الإطار يخبرك **كيف** تفعله في المملكة. والوكلاء يساعدونك على **التنفيذ**.
 
