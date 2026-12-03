@@ -29,7 +29,7 @@
 | 13 | العرض | عرض مفتوح لما جرى فعلاً بأرقام السجل، لا لما يُنوى | بعد البوابة 3 |
 | 14 | التعريف بالمشترين والمستثمرين | لمن اجتاز البوابة 3 وحده، وبموافقته ومنشأته | بعد الخطوة 13 |
 | 15 | متابعة اليوم 180 | تحسم هل المشروع مستمر، بعميل باقٍ أو وفر مَقيس | اليوم 180 |
-| 16 | تقرير الفوج | يُنشر بكل من قُبل، بمن توقف منهم، ويُرفع به تجميد المحتوى | بعد اليوم 90 مع تحديثه عند 180 |
+| 16 | تقرير الفوج | يُنشر بكل من قُبل، بمن توقف منهم، ويُبنى عليه ما يُكتب بعده من محتوى | بعد اليوم 90 مع تحديثه عند 180 |
 
 > الخطوات من 1 إلى 13 من الإطار الذي وُضع للتحدي. الخطوات 14 إلى 16 استكمال لم يرد في النص المتاح، وتُعدَّل عند وصول الأصل.
 
@@ -55,6 +55,6 @@ The Challenge is the first cohort of the [venture journey](../journey/README.md)
 
 **What it does not do:** it promises no funding, equity or investor introductions to anyone who has not passed Gate 3; it charges no fee; it names no winners. Participants leave with a gate passed on evidence, or a documented stop.
 
-**Steps 1 to 13** (announcement, applications, selection, teams, problem selection, customer discovery, opportunity validation, solution architecture, agent development, evaluation and reliability, controlled business trials, commercial validation, demo) are in the table above with the journey week and gate each one sits on. **Steps 14 to 16 are a completion**, written because the source text stopped at step 13: introductions to buyers and investors for Gate 3 passers only, the day-180 follow-up, and a cohort report that includes everyone admitted and lifts the content freeze.
+**Steps 1 to 13** (announcement, applications, selection, teams, problem selection, customer discovery, opportunity validation, solution architecture, agent development, evaluation and reliability, controlled business trials, commercial validation, demo) are in the table above with the journey week and gate each one sits on. **Steps 14 to 16 are a completion**, written because the source text stopped at step 13: introductions to buyers and investors for Gate 3 passers only, the day-180 follow-up, and a cohort report that includes everyone admitted and informs what is written next (the content freeze it was once to lift ended with v0.15).
 
 **Where it stands.** Designed, not open. No lead, reviewers, host businesses or mentors are secured; no store has been chosen for pilot zero; no lawyer has reviewed the data agreement. Day 0 is proposed for about 28 March 2027, after Eid al-Fitr; every 2027 date is an estimate to confirm against the official calendar. Documents here: the [selection rubric](selection-rubric.md), the [application form](../.github/ISSUE_TEMPLATE/challenge-application.md) and the [host agreement sheet](host-agreement-sheet.md).

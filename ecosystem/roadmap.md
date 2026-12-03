@@ -1,6 +1,6 @@
 # خارطة الآفاق الأربعة · Four horizons
 
-**Status:** 3 December 2026 · A plan, not a promise · No partnership, commitment, user or adoption is assumed · Complements [ROADMAP.md](../ROADMAP.md), whose content freeze still holds
+**Status:** set 3 December 2026; statuses updated with v0.15 the same day · A plan, not a promise · No partnership, commitment, user or adoption is assumed · Since v0.15 these horizons are the structure of [ROADMAP.md](../ROADMAP.md), which carries the current status and the next steps; this page keeps the detailed cards. The content freeze was lifted with v0.15
 
 <div dir="rtl">
 
@@ -8,7 +8,7 @@
 
 </div>
 
-## Horizon 1: Strategic repositioning (this change)
+## Horizon 1: Strategic repositioning (done, 3 December 2026)
 
 | | |
 |---|---|
@@ -20,7 +20,7 @@
 | **Risks** | Looking bigger than it is. Mitigated by evidence levels on every resource and the zeros kept visible |
 | **Not yet** | Any claim of users, partners or impact; renaming folders; a backend |
 
-## Horizon 2: Utility and adoption
+## Horizon 2: Utility and adoption (in progress)
 
 | | |
 |---|---|
@@ -32,7 +32,7 @@
 | **Risks** | Turning utility work into new curriculum. Usage fields describe existing tools; they are not new lessons |
 | **Not yet** | Expert-review claims; adoption announcements; new courses |
 
-## Horizon 3: Validation and partnerships
+## Horizon 3: Validation and partnerships (not started)
 
 | | |
 |---|---|

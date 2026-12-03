@@ -4,76 +4,68 @@
 
 **الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي** · [العربية](README.md)
 
-> Think like an entrepreneur, build like an AI engineer, operate like an agent-native company.
+> An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: usable today, with no registration and no cohort to wait for, to find opportunities, design and build agentic AI solutions, and found ventures that can operate and grow in the Saudi market.
 
-Two thirds of Saudi establishments have not started using AI (GASTAT, 2025). Founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**: usable today, with no registration and no cohort to wait for, from a real problem inside a Saudi business to a working agent and a paying customer.
+Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA closes that gap for free: it takes a founder, an SME owner or a developer from a real problem inside a Saudi business to a working agent and a paying customer, and it is there to come back to at every step.
 
-**Not sure where to start?** The [Saudi Startup Readiness Diagnostic](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) asks thirty questions about the evidence you hold and returns the critical gaps for your stage and a 30-day plan linked to the reference's resources. About twenty minutes, no sign-up.
+## Start here
 
-**Start from what you need, not from the curriculum.** Each guide opens with **Start today**, three steps for one sitting that end in something concrete, and the [browser tools](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) score an opportunity and work out cost, the customer's saving, the funnel and dilution with nothing to install. Ten [question guides](guides/README.md) route a practical question to the resources that answer it (finding an opportunity, agents in an existing business, a first agent, Saudi regulations, pricing, founding and funding, evaluation, integration, Saudi cases, first customers). The [resource directory](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) filters everything by role, question, pillar and evidence level; the [knowledge base](knowledge/README.md) regroups the lessons by topic; [identity and ecosystem](ecosystem/README.md) sets out the positioning and the eight pillars.
-
-**For a guided path, the [venture journey](journey/README.md)**, which is optional: twelve weeks in four stages, with progress decided at three gates passed on evidence.
-
-| Stage | You leave with | Gate |
+| | Entry point | What you leave with |
 |---|---|---|
-| [1. Find](journey/1-find.md) | A problem a named business will pay to solve | Problem evidence |
-| [2. Build](journey/2-build.md) | An agent doing the real work beside staff | Agent in shadow mode in a real business |
-| [3. Sell](journey/3-sell.md) | A paid pilot on signed terms | A business has paid |
-| [4. Operate](journey/4-operate.md) | A retained customer or a measured saving | Day-180 follow-up |
+| **1** | [**Diagnose your venture's readiness**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | Thirty questions about the evidence you hold, across six dimensions, then the critical gaps for your stage and a 30-day plan linked to the reference's resources. About twenty minutes; nothing you type is sent anywhere |
+| **2** | [**Browser tools**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | Score an agent opportunity and work out cost per resolved task, the customer's return, the first-customers funnel and dilution, with nothing to install |
+| **3** | [**Ten question guides**](guides/README.md) | Each opens with **Start today**: three steps for one sitting that end in something concrete |
+| **4** | [**Resource directory**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | All 287 resources, filtered by role, question, pillar and evidence level |
 
-**How the initiative is measured:** on [five levels](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort; the top levels are the [impact ledger](impact/README.md): problems participants validated, agents running in real businesses, and paying customers. **Every number is zero today:** no cohort has started, and the first is planned after Eid al-Fitr 2027. Content is [frozen](ROADMAP.md#content-freeze-26-november-2026) until it has run.
+**Or start from what you need:**
 
-**Four components:** the Academy (knowledge, methods, labs); the [Opportunity Exchange](opportunities/README.md), a registry of real problems from Saudi businesses, each written in one format; the [Agentic AI Venture Challenge](challenge/README.md), the first cohort, run on the same journey and gates; and the impact ledger. **The Exchange and the Challenge have not started in practice:** the registry is empty and enrolment is not open.
+| You want to | Start with |
+|---|---|
+| Find an opportunity and validate it | [Guide 1](guides/01-discover-and-validate-an-opportunity.md) |
+| See where an agent helps your business | [Guide 2](guides/02-agentic-ai-in-your-business.md) |
+| Build a first agent | [Guide 3](guides/03-build-your-first-agent.md) |
+| Know the Saudi rules that apply to you | [Guide 4](guides/04-saudi-regulations-for-ai-founders.md) |
+| Cost and price an agent | [Guide 5](guides/05-price-an-agent-and-estimate-economics.md) |
+| Found and fund an agent-native company | [Guide 6](guides/06-start-an-ai-native-company.md) |
+| Evaluate an agent before it goes live | [Guide 7](guides/07-evaluate-an-agent-before-deployment.md) |
+| Fit an agent into an existing workflow | [Guide 8](guides/08-integrate-an-agent-into-a-workflow.md) |
+| Look at Saudi cases and companies | [Guide 9](guides/09-saudi-agentic-ai-cases.md) |
+| Sell an agentic product to its first customers | [Guide 10](guides/10-take-an-agentic-product-to-market.md) |
 
-Available to every visitor in this repository:
+The guides are written in Arabic, with English terms. Founded and maintained by **Prof. Mamdouh Alenezi** as an independent personal initiative, and developed with community contributions.
 
-- **4 courses, 28 lessons, 76 hours**, each lesson with a deck and a quiz, on a low-code track and a coding track
-- **Saudi Market Knowledge Framework:** 12 domains, every fact sourced and dated
-- **12 founder agents** you paste into any AI assistant
-- **14 bilingual templates and 4 calculators**
-- **8 labs** that run with no key and no cost
-- **[A complete reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md)** that ties it together: an invented store taken from problem to controlled pilot, with a bilingual agent whose permissions are enforced in code, tests, a calculator, a pilot blueprint and a four-milestone capstone. The business and its numbers are invented, and say so
-- **Honest status:** not yet piloted with a cohort, no legal review ([readiness](RELEASE-READINESS.md))
+**Status:** v0.15, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 3 December 2026
 
-**Try it in a minute** (Python 3.9 or newer, nothing to install):
-
-```bash
-git clone https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy.git
-cd saudi-agentic-ai-entrepreneurship-academy/03-courses/02-build/labs/reference
-python3 -m order_agent.cli "ما حالة طلبي رقم 84522؟"
-```
-
-The agent looks up the order and drafts the reply. Not a coder? [Start in an hour](#start-in-an-hour) or [open the decks](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html).
-
-Founded and maintained by **Prof. Mamdouh Alenezi** as an independent personal initiative, and developed with community contributions.
-
-**Status:** v0.14, content frozen until a first cohort has run ([why](ROADMAP.md#content-freeze-26-november-2026)) ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 26 November 2026
-
-| First visit? | Want to see the slides? | Want to contribute? |
+| First visit? | Browsing on the site? | Want to contribute? |
 |---|---|---|
-| [Start here](START-HERE.md#english): one page that points you to your route and answers the common questions | [Slide decks in the browser](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html), and [every page on the site](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/read.html?p=README.en.md) | [Contribute](#contribute): every contribution is welcome, and you do not need Git |
+| [Start here](START-HERE.md#english): one page that points you to your route and answers the common questions | The [English home page](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html), and every page as a static page on the site, each with a readiness line and feedback links | [Contribute](#contribute): every contribution is welcome, and you do not need Git |
 
-**Language.** Arabic is the Academy's primary language. Lessons are in Arabic with English terms and an English summary; syllabi, trainer guides, the completion standard and the labs' code are in English or in both.
+**Language.** Arabic is the primary language. Lessons and guides are in Arabic with English terms, and lessons carry an English summary; syllabi, trainer guides, the completion standard and the labs' code are in English or in both.
 
 ---
 
-## Watch: from opportunity to venture
+## What the reference holds: eight pillars
 
-Four short videos in Arabic. Select a picture to watch, or [see all four on the Academy's page](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html#h-videos).
+Each pillar is useful on its own, and every resource carries a declared evidence level. Details in [identity and ecosystem](ecosystem/README.md) and the [content architecture](ecosystem/architecture.md).
 
-| [<img src="assets/videos/01-opportunity.jpg" alt="Video 1: The biggest business opportunity may be in front of you now" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/01-opportunity.mp4) | [<img src="assets/videos/02-chatbot-vs-agent.jpg" alt="Video 2: What separates a chatbot from an AI agent?" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/02-chatbot-vs-agent.mp4) | [<img src="assets/videos/03-validate-before-build.jpg" alt="Video 3: Do not build before you have shown that someone will buy" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/03-validate-before-build.mp4) | [<img src="assets/videos/04-saudi-market.jpg" alt="Video 4: How to build an AI company in the Saudi market" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/04-saudi-market.mp4) |
-|---|---|---|---|
-| **1. The biggest business opportunity may be in front of you now** · 1:36 | **2. What separates a chatbot from an AI agent?** · 1:31 | **3. Do not build before you have shown that someone will buy** · 1:35 | **4. How to build an AI company in the Saudi market** · 1:48 |
+| Pillar | What it holds | Readiness |
+|---|---|---|
+| 1. [Knowledge base](knowledge/README.md) | The 28 lessons regrouped by topic, readable without enrolling in a course | Available; not tried with learners |
+| 2. [**Saudi Market Knowledge Framework**](02-saudi-market-knowledge-framework/README.md) | Twelve domains: establishment, AI regulation, data, cybersecurity, tax, funding, IP, e-commerce, employment, sectors, market intelligence, government procurement. With a [regulatory register](02-saudi-market-knowledge-framework/regulatory-register.md), a [compliance checklist](02-saudi-market-knowledge-framework/founder-compliance-checklist.md), the [official directory](02-saudi-market-knowledge-framework/official-directory.md) and a [compliance toolkit](02-saudi-market-knowledge-framework/compliance-toolkit/). Every fact has a source and a check date | **The flagship pillar.** Available; not reviewed by a lawyer or a tax adviser |
+| 3. [Founder Toolkit](04-entrepreneur-toolkit/README.md) | Fourteen bilingual templates, four calculators with browser versions, and [twelve founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md) to paste into any AI assistant | Available; eleven agents have one recorded run each with one assistant, not tried with founders |
+| 4. [Engineering and application lab](05-agentic-ai-lab/README.md) | [Eight labs](03-courses/02-build/labs/README.md) that run with no API key and no cost; [five agent templates](05-agentic-ai-lab/agent-templates/workflows/README.md) that import into n8n and enforce the oversight table in code; [seventeen exercises](05-agentic-ai-lab/exercises/README.md); and a [complete reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md): an invented store taken from problem to controlled pilot, with a bilingual agent; the business and its numbers are invented, and say so | Technically tested; the templates' instructions were run three times with a language model outside n8n ([results](05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.md)); no channel or business connected |
+| 5. [Case studies](06-case-studies/README.md) | Fifteen operating cases from public sources (eight Saudi) with evidence levels, twenty-two sourced venture pages, six scenarios | Available; owner-written cases wanted |
+| 6. [Methodology library](09-methodology-library/README.md) | Eighty-six standard cards, each with a source, a template and an example, fifteen diagrams, and a [page to browse them](library.html) | Available; no card tried with learners |
+| 7. Academy and learning pathways | The four courses, the optional [venture journey](journey/README.md), [learning pathways](01-academy/learning-pathways.md), the [instructor kit](01-academy/instructor-kit/README.md) and the [venture workbook](workbook/index.html) ([details below](#the-guided-path-the-academy-and-the-venture-journey)) | First content release available; no course piloted with a cohort |
+| 8. Opportunities and community | The [Opportunity Exchange](opportunities/README.md), the [Agentic AI Venture Challenge](challenge/README.md), the [impact ledger](impact/README.md), and the [community and showcase](08-community/README.md) | **Not started in practice:** the registry is empty and Challenge applications are not open |
 
-Motion graphics with a synthetic voice and generated music; no filmed footage. [How they were made, and their limits](assets/videos/README.md#english).
+## Why this reference
 
-## Why this academy
-
-- **From opportunity to revenue.** A pathway from a real problem inside a Saudi business to a working agent and a paying customer. The aim is ventures founded, products launched and revenue earned, not classroom training alone.
-- **Arabic first.** Content, models and examples in Modern Standard Arabic and Saudi dialect, with the English term where it is needed.
-- **Local in substance.** Regulation, funding and sectors as they are in the Kingdom, each fact with a source and a review date.
-- **Four disciplines in one pathway.** Entrepreneurship, engineering, operations and governance.
-- **Measured by outcomes.** Opportunities validated and products launched, not certificates issued.
+- **From opportunity to revenue.** The aim is ventures founded, products launched and revenue earned, not knowledge alone.
+- **Arabic first.** Modern Standard Arabic, Saudi dialect in the examples and cases, the English term where it is needed.
+- **The Saudi context, undiluted.** Its regulations, authorities, funding and sectors, each fact with a source and a check date.
+- **Useful on the first visit.** No registration, no accounts, no cohort to wait for.
+- **Evidence before claims.** We separate available, tested, reviewed and tried with users, and we say what has not happened yet.
 
 **Why now?** GASTAT reports that 33.1% of establishments in the Kingdom used AI technologies in 2025, up from 27.6% in 2024, which leaves roughly two thirds yet to start. The 2024 figure is Arab News' report of that year's edition; the 2025 publication does not print it.
 
@@ -83,23 +75,48 @@ Motion graphics with a synthetic voice and generated music; no filmed footage. [
 
 | You are | Start with | Then |
 |---|---|---|
-| A first-time, non-technical founder | The [Founder Context Template](04-entrepreneur-toolkit/10-founder-context-template.md) | [Course 1](03-courses/01-opportunity/syllabus.md) on the core track |
-| An SME owner | The [AI Opportunity Assessment](04-entrepreneur-toolkit/02-ai-opportunity-assessment.md) on your own operations | [Module 1.4](03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md), then the [founder compliance checklist](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) |
-| A technical founder | [Course 1](03-courses/01-opportunity/syllabus.md), compressed | [Course 2](03-courses/02-build/syllabus.md) on the deep track |
-| A student or freelancer | The [Founder Toolkit](04-entrepreneur-toolkit/README.md) | The courses in order, and the [case studies](06-case-studies/README.md) |
-| A trainer, or an organisation running a cohort | The [programme trainer guide](03-courses/TRAINER-GUIDE.md) | The [fifteen-week instructor kit](01-academy/instructor-kit/README.md) and the [completion standard](03-courses/assessment-standard.md) |
-| Only after the rules | The [Saudi Market Knowledge Framework](02-saudi-market-knowledge-framework/README.md) | The [regulatory register](02-saudi-market-knowledge-framework/regulatory-register.md) |
+| A founder with an idea | The [diagnostic](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) at the "idea" stage, then [Guide 1](guides/01-discover-and-validate-an-opportunity.md) | [Course 1](03-courses/01-opportunity/syllabus.md) on the core track, to go deeper |
+| An SME owner | [Guide 2](guides/02-agentic-ai-in-your-business.md) and the [opportunity assessment in the browser](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | [Module 1.4](03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md), then the [founder compliance checklist](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) |
+| A developer or technical founder | [Guide 3](guides/03-build-your-first-agent.md) and the [Course 2 labs](03-courses/02-build/labs/README.md) | The [reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) and [Guide 7](guides/07-evaluate-an-agent-before-deployment.md) |
+| Only after the rules | [Guide 4](guides/04-saudi-regulations-for-ai-founders.md) | The [regulatory register](02-saudi-market-knowledge-framework/regulatory-register.md) and the [knowledge framework](02-saudi-market-knowledge-framework/README.md) |
+| A student or freelancer | The [Founder Toolkit](04-entrepreneur-toolkit/README.md) | The [knowledge base](knowledge/README.md) and the [case studies](06-case-studies/README.md) |
+| A trainer, or an organisation running a programme | The [programme trainer guide](03-courses/TRAINER-GUIDE.md) | The [fifteen-week instructor kit](01-academy/instructor-kit/README.md) and the [completion standard](03-courses/assessment-standard.md) |
 
 The full route for each kind of learner is in [learning pathways](01-academy/learning-pathways.md); self-paced learners have a [learner guide](03-courses/LEARNER-GUIDE.md).
 
 ## Start in an hour
 
-1. Fill in the [Startup Idea Canvas](04-entrepreneur-toolkit/01-startup-idea-canvas.md).
+1. [Diagnose your venture's readiness](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html), or fill in the [Startup Idea Canvas](04-entrepreneur-toolkit/01-startup-idea-canvas.md) if the idea is not clear yet.
 2. Read the [founder compliance checklist](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) to see what applies to you.
 3. Paste the [Founder Context Template](04-entrepreneur-toolkit/10-founder-context-template.md) into your preferred AI assistant.
 4. Run the [Regulatory Navigator](02-saudi-market-knowledge-framework/founder-agents/README.md#reference-agent-saudi-regulatory-navigator), another of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md) or one of the [entrepreneurial skills](05-agentic-ai-lab/skills/README.md) on your idea.
 
-## The four courses
+**If you code, run an agent in a minute** (Python 3.9 or newer, nothing to install):
+
+```bash
+git clone https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy.git
+cd saudi-agentic-ai-entrepreneurship-academy/03-courses/02-build/labs/reference
+python3 -m order_agent.cli "ما حالة طلبي رقم 84522؟"
+```
+
+The agent looks up the order and drafts the reply.
+
+## The guided path: the academy and the venture journey
+
+**Optional.** For those who want order and follow-up rather than taking from the reference what they need when they need it. A cohort is an activation mechanism, not a condition of use: [no cohort has started yet](#how-the-reference-is-measured-and-what-has-not-happened-yet).
+
+### The venture journey
+
+Twelve weeks in four stages, with progress decided at three gates passed on evidence ([journey](journey/README.md) · [gates](journey/gates.md) · [session plan](journey/session-plan.md)):
+
+| Stage | You leave with | Gate |
+|---|---|---|
+| [1. Find](journey/1-find.md) | A problem a named business will pay to solve | Problem evidence |
+| [2. Build](journey/2-build.md) | An agent doing the real work beside staff | Agent in shadow mode in a real business |
+| [3. Sell](journey/3-sell.md) | A paid pilot on signed terms | A business has paid |
+| [4. Operate](journey/4-operate.md) | A retained customer or a measured saving | Day-180 follow-up |
+
+### The four courses
 
 Four sequential courses, 76 hours, on two tracks: a low-code core track and a deep track for those who code. Each course ends in a business deliverable graded on evidence.
 
@@ -110,7 +127,7 @@ Four sequential courses, 76 hours, on two tracks: a low-code core track and a de
 | 3 | [Launch and Business Model](03-courses/03-launch/syllabus.md) | Will they pay? | 20 | Intermediate | Launch pack and a pilot with a customer |
 | 4 | [Scale and Govern](03-courses/04-scale-and-govern/syllabus.md) | Can it grow safely? | 16 | Advanced | Scale pack and an investor pitch |
 
-### Status of each course
+#### Status of each course
 
 | Course | Lessons | Decks | Quizzes | Practice material | Status | Not yet tested |
 |---|---|---|---|---|---|---|
@@ -121,7 +138,7 @@ Four sequential courses, 76 hours, on two tracks: a low-code core track and a de
 
 Every course has a glossary and an instructor guide. Details are in the [courses index](03-courses/README.md).
 
-### Programme guides
+#### Programme guides
 
 | For | Guide |
 |---|---|
@@ -130,26 +147,15 @@ Every course has a glossary and an instructor guide. Details are in the [courses
 | Assessors | [Completion standard](03-courses/assessment-standard.md) and the [outcomes-to-assessment alignment](03-courses/alignment.md) |
 | Specialist reviewers, or an organisation piloting a cohort | [Review packets and pilot protocol](03-courses/validation/README.md) |
 
-## What is available now
+## How the reference is measured, and what has not happened yet
 
-| Area | Outputs | Readiness |
-|---|---|---|
-| [**Saudi Market Knowledge Framework**](02-saudi-market-knowledge-framework/README.md) | Twelve domains: establishment, AI regulation, data, cybersecurity, tax, funding, IP, e-commerce, employment, sectors, market intelligence, government procurement. With a [regulatory register](02-saudi-market-knowledge-framework/regulatory-register.md), a [compliance checklist](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) and a [compliance toolkit](02-saudi-market-knowledge-framework/compliance-toolkit/) | **Available and growing** |
-| [Courses](03-courses/README.md) | Four courses: 28 lessons, each with a deck and a quiz, plus templates, worked examples and rubrics ([details above](#status-of-each-course)) | First content release available; not piloted with a cohort |
-| [Founder Toolkit](04-entrepreneur-toolkit/README.md) | Fourteen bilingual business templates and four calculators: cost per resolved task, the customer's return, first-customers funnel, dilution | Available |
-| [Agentic AI Lab](05-agentic-ai-lab/README.md) | Twelve [entrepreneurial skills](05-agentic-ai-lab/skills/README.md), five agent templates, an evaluation template, an Arabic model guide | Available |
-| [Founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md) | Twelve agents: a definition to paste into any assistant, the pages it reads, and three test conversations each | Available; eleven agents have one recorded run each with one assistant, not tried with founders |
-| [Runnable agent templates](05-agentic-ai-lab/agent-templates/workflows/README.md) | Five files that import into n8n and run with a simulated model and no key, enforcing the oversight table in code | Available; their instructions were run three times with a language model outside n8n, the third on 24 November 2026 with repair and one retry ([results](05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.md)); not run through the HTTP node, no channel connected |
-| [Lab exercises](05-agentic-ai-lab/exercises/README.md) | Seventeen hands-on exercises: fourteen use the two companion repositories, three use the Academy's own skills | Available; not yet tried with learners |
-| [Case studies](06-case-studies/README.md) | Fifteen operating cases from public sources (eight Saudi) with evidence levels, an index by topic and course module, six scenarios and a learner worksheet; plus twenty-two sourced venture pages: funding, platforms, exits, ten Saudi companies building for agents and five international ones | Available; owner-written cases wanted |
-| [Methodology library](09-methodology-library/README.md) | One standard card per framework: the essential ones (design thinking, the business model canvas, agent architecture, agent evaluation, unit economics and others) and the Academy's own agent models, with three new templates (capability matrix, tool-access matrix, readiness assessment), and the practitioner tier (class, sequence, entity-relationship, data-flow and swimlane diagrams, RAG, MCP, multi-agent orchestration and others) with ten diagrams drawn in the repository. Each card has a source, a template and an example; the current count and what is still to be written are in the library's index | Available; no card tried with learners |
-| [Learning pathways](01-academy/learning-pathways.md) | A route for each kind of learner, an [instructor kit](01-academy/instructor-kit/README.md) for a 15-week course, and a [venture workbook](workbook/index.html) | Available; not yet tried with learners |
-| [Academy](01-academy/) | [Vision and mission](01-academy/vision-and-mission.md), [learning framework](01-academy/learning-framework.md), [competency framework](01-academy/competency-framework.md) | Available |
-| [Resources](07-resources/README.md) · [Community](08-community/README.md) | Curated references; project showcase | Available |
+On [five levels](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort; the top levels are the [impact ledger](impact/README.md): problems validated, agents running in real businesses, paying customers. Not by courses, lessons or pages.
 
-## Readiness
+**The numbers today:** GitHub's first traffic record shows 295 page views from 42 daily-unique visitors, 19 November to 2 December 2026, the maintainer included ([record](impact/traffic.csv)). No "I used this" report has arrived, no specialist has reviewed a page, no business pilot has run, and every row of the impact ledger is zero. No cohort has started; a first cohort or Challenge is planned for after Eid al-Fitr 2027 if host businesses and reviewers are secured.
 
-We describe what exists as it is. The status of every item and the results of every check are in the [release-readiness report](RELEASE-READINESS.md) and the [QA report](03-courses/QA-REPORT.md).
+### Readiness
+
+We describe what exists as it is. The status of every item and the results of every check are in the [release-readiness report](RELEASE-READINESS.md) and the [QA report](03-courses/QA-REPORT.md); the evidence level of each resource is in the [directory](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) and in [governance and evidence levels](ecosystem/governance.md).
 
 | Available to use | In progress | Not yet tested |
 |---|---|---|
@@ -159,8 +165,19 @@ We describe what exists as it is. The status of every item and the results of ev
 | Course 2 labs with a tested reference implementation | English versions of the lessons: lessons are in Arabic with English terms and an English summary | The completion standard has not been applied to a cohort |
 | The twelve founder agents and the five runnable agent templates | An evaluation set from real Saudi-dialect messages | The test conversations of agents 2 to 12 were recorded once with one assistant (21 November 2026); no founder has used one |
 | Automated link checks and tests on every change | Connecting the runnable templates to real channels and systems | The instructions of the templates and the low-code lab were run once with a real language model outside n8n (21 November 2026); and once with a small local model on a laptop (22 November 2026: 38 of 47 template cases); no run through the HTTP node yet |
+| The diagnostic, the browser tools and the question guides | Calibrating the diagnostic against real founders' reports | No recorded user has tried the diagnostic or the tools yet; the diagnostic's weights and estimates are its designer's |
 
-What comes next, and in what order, is in the [roadmap](ROADMAP.md).
+What comes next, and in what order, is in the [roadmap](ROADMAP.md): the four horizons, the content policy and the known gaps.
+
+## Watch: from opportunity to venture
+
+Four short videos in Arabic. Select a picture to watch, or [see all four on the Academy's page](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html#h-videos).
+
+| [<img src="assets/videos/01-opportunity.jpg" alt="Video 1: The biggest business opportunity may be in front of you now" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/01-opportunity.mp4) | [<img src="assets/videos/02-chatbot-vs-agent.jpg" alt="Video 2: What separates a chatbot from an AI agent?" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/02-chatbot-vs-agent.mp4) | [<img src="assets/videos/03-validate-before-build.jpg" alt="Video 3: Do not build before you have shown that someone will buy" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/03-validate-before-build.mp4) | [<img src="assets/videos/04-saudi-market.jpg" alt="Video 4: How to build an AI company in the Saudi market" width="100%">](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/videos/04-saudi-market.mp4) |
+|---|---|---|---|
+| **1. The biggest business opportunity may be in front of you now** · 1:36 | **2. What separates a chatbot from an AI agent?** · 1:31 | **3. Do not build before you have shown that someone will buy** · 1:35 | **4. How to build an AI company in the Saudi market** · 1:48 |
+
+Motion graphics with a synthetic voice and generated music; no filmed footage. [How they were made, and their limits](assets/videos/README.md#english).
 
 ## Companion repositories
 
@@ -210,27 +227,31 @@ Every contribution is received with respect and answered. We help you complete a
 
 ### Where help matters most right now
 
-- A legal, tax or security specialist to review one of the [review packets](03-courses/validation/README.md).
-- An organisation to pilot a course with a cohort, following the [pilot protocol](03-courses/validation/pilot-protocol.md).
+- **Use it and say so:** ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) or ["something stopped me"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md).
+- A legal, tax, data-protection or security specialist to review one of the priority pages in the [review programme](ecosystem/expert-review.md).
 - Verifying what was removed from the register and the funding directory, and adding the amounts and conditions that programme pages leave out.
-- Practitioner-written guides for tax, IP, employment and government procurement.
-- Real Saudi case studies written by their owners.
+- An online store willing to run one template in [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff.
+- Practitioner-written guides, and real Saudi case studies written by their owners.
 
-Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). New content is admitted under the [content policy](ROADMAP.md#content-policy-from-v015).
 
 ## Principles
 
-1. **An entrepreneurship academy, not an AI academy.** AI is a means of enabling entrepreneurship, not an end in itself.
-2. **Stochastic reasoning, deterministic authorization.** An agent proposes and acts within set bounds; consequential decisions stay under explicit controls and human approval.
-3. **No thin wrappers.** The advantage is in the workflow design, the data and the integrations, not in wrapping an existing model.
-4. **Validate before you sell.** Prove the need, the feasibility and the value before you build and market the solution.
-5. **No number without a source.** And no law, regulation or requirement is presented as current before its currency and force are checked.
-6. **Knowledge is open to everyone.** Every contribution and idea is welcome and received with respect.
+1. **Value does not depend on cohorts.** No important resource is available only by enrolling.
+2. **The question before the curriculum, the reference before instruction.** Visitors move by what they want to get done, and come back after a course as much as before it.
+3. **Every resource stands alone,** with a purpose, an audience, an output and links to what it connects to.
+4. **Evidence before claims.** Available, tested, reviewed, tried with users, operated and commercially proven are kept apart.
+5. **No number without a source and a check date.** No law, regulation or requirement is presented as current before its currency and force are checked.
+6. **Stochastic reasoning, deterministic authorization.** An agent proposes and acts within set bounds; consequential decisions stay under explicit controls and human approval.
+7. **Entrepreneurship is the end, AI the means.** The advantage is in the workflow design, the data and the integrations, not in wrapping an existing model.
+8. **Open to everyone.** No one needs to know GitHub to benefit, and every contribution is received with respect.
 
 ## Repository structure
 
 | Path | Contents |
 |---|---|
+| `diagnostic.html`, [`diagnostic/`](diagnostic/README.md) | The readiness diagnostic: the page, its question model and methodology |
+| `tools.html` | The five browser tools |
 | [`guides/`](guides/README.md) | Ten question guides: from a practical question to the resources that answer it |
 | [`knowledge/`](knowledge/README.md) | Knowledge base: the 28 lessons by topic (generated) |
 | [`ecosystem/`](ecosystem/README.md) | Identity, content architecture, migration record, governance, impact model, four horizons |

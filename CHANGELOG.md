@@ -1,8 +1,18 @@
 # Changelog
 
-## Unreleased
+## v0.15 (2026-12-03)
 
-Content is frozen: see the [roadmap](ROADMAP.md#content-freeze-26-november-2026).
+**SAAEA as an open, Arabic-first reference, and the content freeze lifted.** The repository is repositioned from an academy defined by its cohorts to a reference useful on the first visit. Its entry points are the readiness diagnostic, five browser tools, ten question guides and a directory of 287 resources, with a static, indexable page for every Markdown file. The academy, its four courses and the twelve-week journey are kept whole as an optional guided path. Also in this release: the reference venture, the Opportunity Exchange format and the Venture Challenge documents, the venture journey with its gates and the impact ledger, the online-store recipe and the pilot zero protocol. The plan first set for v0.15, a shadow run in a real store, moved to Horizon 3 because no store has been chosen.
+
+**Still true: nothing has been tried with users or a business, no specialist has reviewed anything, no course has been piloted, and every row of the impact ledger is zero.**
+
+### ROADMAP and README rebuilt on the new positioning; the content freeze lifted (3 December 2026)
+
+- **[ROADMAP](ROADMAP.md)** is now organized by the four horizons (repositioning: done; utility and adoption: in progress; validation and partnerships: not started; ecosystem maturity: later). Each horizon says what is done, what comes next in order, what it waits on, and what is not attempted yet. A full Arabic section opens the page. The release table is kept as written under "Release history", with a v0.15 row; the plans it held for after v0.14 (the first real store and cohort, sector packs, course pilots, the remaining site checks) now sit under the horizons. The Arabic release history is kept, folded. [`ecosystem/roadmap.md`](ecosystem/roadmap.md) keeps the detailed horizon cards, with their statuses updated.
+- **The content freeze is lifted,** on the owner's decision. The repositioning removed its premise, that the initiative's value depends on a cohort, and the cohort it waited for has no date. A [content policy](ROADMAP.md#content-policy-from-v015) replaces it: new content must answer a real question or a listed gap, carry its source, check date and evidence level, link rather than duplicate, be reachable from the directory, and pass `make check`. Corrections and restoring removed items come first. The freeze's record stays in the roadmap under its old heading, so earlier links still resolve. The methodology library's 39 waiting names may be written one at a time; the `frozen-content` label is retired (no issue carried it).
+- **[README](README.md) and [README.en](README.en.md)** now open with the descriptor and a "Start here" table of the four entry points, then all ten guides by need. The inventory is set out as the eight pillars, each with its readiness. The journey and the four courses move together under "The guided path", marked optional. A section on measurement states the numbers as they are (the first traffic record; no user report, review or pilot). The eight principles condense the initiative's seven and keep the two agent-engineering principles from before. "Four components" is no longer used: the Exchange and the Challenge are named in pillar 8, marked as not started.
+- **Pages that mentioned the freeze** now point to the content policy: the knowledge framework and case-study indexes, the reference venture, which records that it shipped in v0.15, and the Venture Challenge, whose cohort report no longer lifts anything. `CITATION.cff` moves to 0.15 with the new descriptor.
+- **Limits.** The policy is a set of rules applied at review, not a check in CI. Lifting the freeze adds no content by itself.
 
 ### Saudi Startup Readiness Diagnostic (3 December 2026)
 
