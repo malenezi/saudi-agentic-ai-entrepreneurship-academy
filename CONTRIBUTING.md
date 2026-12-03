@@ -57,6 +57,7 @@
 - **تعدّل عرضاً؟** عدّل المقطع في `slides/src/` ثم `python3 tools/build_slides.py`. شريحة لكل فكرة، والتفصيل في ملاحظات المتحدث.
 - **أضفت صفحة أو غيّرت عنواناً فيها؟** شغّل `python3 tools/build_site.py` ليتحدّث فهرس البحث في الموقع (`site-index.json`).
 - **عدّلت حاسبة في `04-entrepreneur-toolkit/`؟** عدّل مثيلتها في `assets/site/tools-core.js` أيضاً، فاختبار `tests/test_browser_tools.py` يفشل إن اختلفت أرقام المتصفح عن أرقام السكربت.
+- **عدّلت صفحة في الإطار لها نسخة عربية (`.ar.md`)؟** عدّل الاثنتين معاً؛ `tools/check_twins.py` يفشل إن اختلفت المصادر أو الأرقام أو الروابط أو تاريخ المراجعة.
 - **عدّلت أي ملف Markdown؟** شغّل `python3 tools/build_pages.py` لتتحدّث صفحته الثابتة في `pages/` (يحتاج Node 18 فأحدث). إن لم تستطع تشغيل أي منهما فأرسل طلب الدمج كما هو واذكر ذلك، وسنحدّثه نحن.
 - **تعدّل معيار الإتمام أو سلّماً؟** غيّر رقم إصدار المعيار، وحدّث `tools/score_submission.py` واختباراته معه.
 
@@ -150,6 +151,7 @@ These are not barriers. If you cannot meet one, send your contribution anyway an
 - **Changing a deck?** Edit the fragment in `slides/src/`, then `python3 tools/build_slides.py`. One idea per slide; detail goes in the speaker notes.
 - **Added a page or changed a heading?** Run `python3 tools/build_site.py` so the site's search index (`site-index.json`) is updated.
 - **Changed a calculator in `04-entrepreneur-toolkit/`?** Change its twin in `assets/site/tools-core.js` too: `tests/test_browser_tools.py` fails if the browser and the script disagree.
+- **Changed a framework page that has an Arabic twin (`.ar.md`)?** Change both: `tools/check_twins.py` fails if their sources, figures, links or review date differ.
 - **Changed any Markdown file?** Run `python3 tools/build_pages.py` so its static page in `pages/` is updated (needs Node 18 or newer). If you cannot run either, send the pull request as it is and say so; a maintainer will update it.
 - **Changing the completion standard or a rubric?** Bump the standard's version, and update `tools/score_submission.py` and its tests with it.
 - Third-party components and their terms are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
