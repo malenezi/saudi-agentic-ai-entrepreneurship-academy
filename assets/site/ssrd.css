@@ -1,0 +1,69 @@
+/* SAAEA · Saudi Startup Readiness Diagnostic, on top of page.css and tools.css. Licence: Apache-2.0. */
+.privacy { font-size: 15.5px; color: var(--muted); }
+.method { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px 16px; margin-block: 12px; }
+.method summary { font-weight: 700; cursor: pointer; }
+.method p { margin-block: .6em; }
+.scenarios { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.scenario { font: inherit; text-align: start; display: grid; gap: 4px; padding: 12px 14px; border: 1px solid var(--line); border-block-start: 4px solid var(--accent);
+  border-radius: 12px; background: var(--card); color: var(--ink); cursor: pointer; }
+.scenario:hover, .scenario:focus-visible { border-color: var(--accent); }
+.scenario small { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.ssrd fieldset { border: 0; padding: 0; margin: 0; min-inline-size: 0; }
+.stages-box legend h2 { margin-block: 1.2em .5em; }
+.stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 10px; }
+.stage { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
+.stage:has(input:checked) { border-color: var(--accent-ink); background: var(--accent-soft); }
+.stage span { display: grid; gap: 2px; }
+.stage small { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.stage input, .opt input { margin-block-start: .45em; accent-color: var(--accent-ink); inline-size: 18px; block-size: 18px; flex: none; }
+.dim h3 { border-block-end: 2px solid var(--line); padding-block-end: 4px; }
+.q { background: var(--card); border: 1px solid var(--line) !important; border-radius: 12px; padding: 10px 16px 12px !important; margin-block: 12px !important; }
+.q legend { font-weight: 700; padding: 0; line-height: 1.7; float: inline-start; inline-size: 100%; margin-block-end: 6px; }
+.qid { font: 600 12px var(--font-en); color: var(--muted); background: #f1f5f9; border-radius: 6px; padding: 1px 6px; vertical-align: middle; }
+.opt { display: flex; gap: 10px; align-items: flex-start; padding: 6px 8px; border-radius: 8px; cursor: pointer; line-height: 1.7; font-size: 16px; clear: both; }
+.opt:hover { background: #f8fafc; }
+.opt:has(input:checked) { background: var(--accent-soft); }
+.opt.unk { color: var(--muted); font-size: 15px; }
+.basis { display: inline-block; font-size: 12.5px; font-weight: 600; line-height: 1.6; padding: 0 9px; border-radius: 999px; margin-inline: 6px; vertical-align: middle; border: 1px solid; }
+.basis.verified { color: #166534; border-color: #86efac; background: #f0fdf4; }
+.basis.official { color: #1e40af; border-color: #93c5fd; background: #eff6ff; }
+.basis.guidance { color: #475569; border-color: #cbd5e1; background: #f8fafc; }
+.basis.professional { color: #9a3412; border-color: #fdba74; background: #fff7ed; }
+.runbar { position: sticky; inset-block-end: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: rgb(248 250 252 / .96); border-block-start: 1px solid var(--line); padding: 10px 4px; margin-block-start: 16px; }
+.run { font: inherit; font-weight: 700; padding: 10px 26px; border-radius: 999px; border: 0; background: var(--accent-ink); color: #fff; cursor: pointer; }
+.report { margin-block-start: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 4px 22px 18px; }
+.report:focus { outline: none; }
+.summary { font-size: 17px; }
+.warn { background: #fff7ed; border-inline-start: 4px solid #f97316; padding: 8px 12px; border-radius: 8px; font-size: 15px; }
+.disclaimer { font-size: 14.5px; color: var(--muted); border-inline-start: 4px solid var(--line); padding-inline-start: 10px; }
+.doc .dims { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+.dimcard { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; display: grid; gap: 6px; border-block-start: 5px solid var(--line); }
+.dimcard.ready { border-block-start-color: #16a34a; } .dimcard.progress { border-block-start-color: #d97706; } .dimcard.gap { border-block-start-color: #dc2626; } .dimcard.later { border-block-start-color: #94a3b8; }
+.dimcard small { color: var(--muted); font-size: 14px; }
+.chip { display: inline-block; justify-self: start; font-size: 13px; font-weight: 600; padding: 0 10px; border-radius: 999px; margin-inline: 6px; }
+.chip.ready { background: #dcfce7; color: #166534; } .chip.progress { background: #fef3c7; color: #92400e; } .chip.gap { background: #fee2e2; color: #991b1b; } .chip.later { background: #f1f5f9; color: #475569; }
+.dimcard .chip { margin: 0; }
+.bar { block-size: 10px; background: #f1f5f9; border-radius: 999px; overflow: hidden; }
+.bar span { display: block; block-size: 100%; background: var(--accent); border-radius: 999px; }
+.crit li { color: #991b1b; }
+.recs > li { margin-block: 14px; padding-block-end: 10px; border-block-end: 1px solid var(--line); }
+.recs p { margin-block: .25em; }
+.recs .now { font-size: 15px; color: var(--muted); }
+.links { font-size: 15px; }
+.weeks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 12px; }
+.week { border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px 10px; }
+.week h4 { margin: .6em 0 .3em; font-size: 17px; }
+.doc .week ul { list-style: none; padding: 0; margin: 0; }
+.week li { display: grid; gap: 2px; padding-block: 8px; border-block-end: 1px dashed var(--line); font-size: 15px; line-height: 1.7; }
+.week li:last-child { border: 0; }
+.week li small { color: var(--muted); font-size: 13.5px; }
+.week .free, .week .rerun { color: var(--muted); font-style: normal; }
+.week .rerun { font-weight: 600; color: var(--accent-ink); }
+.doc .saudi { list-style: none; padding: 0; }
+.saudi > li { border: 1px solid var(--line); border-radius: 12px; padding: 6px 14px; margin-block: 10px; }
+.saudi p { margin-block: .35em; }
+.saudi .basis { margin-inline: 0 6px; }
+.limits ul { padding-inline-start: 1.3em; }
+@media (max-width: 720px) { .report { padding-inline: 14px; } .q { padding-inline: 12px !important; } .runbar { padding-inline: 0; } }
+@media print { section[aria-labelledby="h-scen"], .ssrd, .method, .btns, .tell, .limits, .ready, .privacy, .lede, h1 { display: none; } .report { border: 0; padding: 0; margin: 0; } .week, .dimcard, .saudi > li { break-inside: avoid; } }

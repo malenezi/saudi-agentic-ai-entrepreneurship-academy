@@ -27,6 +27,8 @@ jobs:
         run: python tools/check_opportunities.py
       - name: Arabic twins of framework pages
         run: python tools/check_twins.py
+      - name: Readiness diagnostic (model and pages)
+        run: python tools/build_diagnostic.py --check
       - name: Static pages
         run: node --version && python tools/build_pages.py --check
       - name: Script tests

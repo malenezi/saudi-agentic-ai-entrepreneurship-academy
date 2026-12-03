@@ -570,6 +570,47 @@
    "href": "pages/guides/10-take-an-agentic-product-to-market.html"
   },
   {
+   "id": "diagnostic",
+   "p": "diagnostic.html",
+   "pillar": "toolkit",
+   "type": "tool",
+   "t_ar": "تشخيص جاهزية المشروع للسوق السعودي",
+   "t_en": "Saudi Startup Readiness Diagnostic",
+   "d_ar": "ثلاثون سؤالاً عن الأدلة في ستة أبعاد، وتقرير بالفجوات الحرجة لمرحلتك وتوصيات مرتبة وخطة لثلاثين يوماً مرتبطة بموارد المرجع. لا يُرسل أي جواب.",
+   "d_en": "Thirty evidence questions across six dimensions; a report with the critical gaps for your stage, prioritized recommendations and a 30-day plan linked to the reference's resources. No answer is sent.",
+   "stages": [
+    "discover",
+    "validate",
+    "build",
+    "commercialise",
+    "operate"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "sme",
+    "consultant",
+    "incubator",
+    "student",
+    "trainer"
+   ],
+   "tasks": [
+    "opportunity",
+    "sme",
+    "first-agent",
+    "regulations",
+    "economics",
+    "company",
+    "evaluate",
+    "integrate",
+    "sell"
+   ],
+   "ev": "tested",
+   "nature": "",
+   "href": "diagnostic.en.html",
+   "href_ar": "diagnostic.html"
+  },
+  {
    "id": "tools",
    "p": "tools.html",
    "pillar": "toolkit",

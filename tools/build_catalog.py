@@ -126,7 +126,14 @@ def collect():
         items = [x for x in items if x["p"] != rel]
         items.append(item(rel, "saudi", "register", d_ar=d_ar, d_en=d_en, aud=EVERYONE_SAUDI + ["investor"], tasks=tasks))
 
-    # Pillar 3: the toolkit. The browser tools come first: they need nothing installed.
+    # Pillar 3: the toolkit. The diagnostic and the browser tools come first: they need nothing installed.
+    items.append(item("diagnostic.html", "toolkit", "tool", "تشخيص جاهزية المشروع للسوق السعودي",
+                      "Saudi Startup Readiness Diagnostic",
+                      "ثلاثون سؤالاً عن الأدلة في ستة أبعاد، وتقرير بالفجوات الحرجة لمرحلتك وتوصيات مرتبة وخطة لثلاثين يوماً مرتبطة بموارد المرجع. لا يُرسل أي جواب.",
+                      "Thirty evidence questions across six dimensions; a report with the critical gaps for your stage, prioritized recommendations and a 30-day plan linked to the reference's resources. No answer is sent.",
+                      stages=["discover", "validate", "build", "commercialise", "operate"],
+                      aud=["founder", "startup", "sme", "consultant", "incubator", "student", "trainer"],
+                      tasks=["opportunity", "sme", "first-agent", "regulations", "economics", "company", "evaluate", "integrate", "sell"], ev="tested"))
     items.append(item("tools.html", "toolkit", "tool", "أدوات تعمل في متصفحك: تقييم الفرص والحاسبات الأربع",
                       "Browser tools: the opportunity assessment and the four calculators",
                       "قيّم فرصتك، واحسب تكلفة المهمة المنجزة ووفر عميلك وقمع عملائك وتخفيف ملكيتك، دون تسجيل ودون تثبيت. لا يُرسل أي رقم تدخله.",
@@ -276,6 +283,8 @@ def catalog():
     }
     for it in data["items"]:
         it["href"] = href(it)
+        if it["p"] == "diagnostic.html":
+            it["href"], it["href_ar"] = "diagnostic.en.html", "diagnostic.html"  # the English directory opens the English page
         if checked(it["p"]):
             it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""

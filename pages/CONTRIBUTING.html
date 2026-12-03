@@ -28,6 +28,7 @@
     <nav aria-label="أقسام الأكاديمية">
       <a href="../index.html">الرئيسية</a>
       <a href="../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../diagnostic.html">تشخيص الجاهزية</a>
       <a href="../tools.html">أدوات المتصفح</a>
       <a href="../explore.html">استكشف الموارد</a>
       <a href="../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
@@ -145,6 +146,7 @@
 <li dir="auto"><strong>أضفت صفحة أو غيّرت عنواناً فيها؟</strong> شغّل <code dir="ltr">python3 tools/build_site.py</code> ليتحدّث فهرس البحث في الموقع (<code dir="ltr">site-index.json</code>).</li>
 <li dir="auto"><strong>عدّلت حاسبة في <code dir="ltr">04-entrepreneur-toolkit/</code>؟</strong> عدّل مثيلتها في <code dir="ltr">assets/site/tools-core.js</code> أيضاً، فاختبار <code dir="ltr">tests/test_browser_tools.py</code> يفشل إن اختلفت أرقام المتصفح عن أرقام السكربت.</li>
 <li dir="auto"><strong>عدّلت صفحة في الإطار لها نسخة عربية (<code dir="ltr">.ar.md</code>)؟</strong> عدّل الاثنتين معاً؛ <code dir="ltr">tools/check_twins.py</code> يفشل إن اختلفت المصادر أو الأرقام أو الروابط أو تاريخ المراجعة.</li>
+<li dir="auto"><strong>عدّلت تشخيص الجاهزية؟</strong> عدّل <code dir="ltr">diagnostic/model.json</code> وحده، ثم شغّل <code dir="ltr">python3 tools/build_diagnostic.py</code>، واكتب أي تغيير في القواعد في <code dir="ltr">diagnostic/README.md</code>.</li>
 <li dir="auto"><strong>عدّلت أي ملف Markdown؟</strong> شغّل <code dir="ltr">python3 tools/build_pages.py</code> لتتحدّث صفحته الثابتة في <code dir="ltr">pages/</code> (يحتاج Node 18 فأحدث). إن لم تستطع تشغيل أي منهما فأرسل طلب الدمج كما هو واذكر ذلك، وسنحدّثه نحن.</li>
 <li dir="auto"><strong>تعدّل معيار الإتمام أو سلّماً؟</strong> غيّر رقم إصدار المعيار، وحدّث <code dir="ltr">tools/score_submission.py</code> واختباراته معه.</li>
 </ul>
@@ -270,6 +272,7 @@
 <li dir="auto"><strong>Added a page or changed a heading?</strong> Run <code dir="ltr">python3 tools/build_site.py</code> so the site&#39;s search index (<code dir="ltr">site-index.json</code>) is updated.</li>
 <li dir="auto"><strong>Changed a calculator in <code dir="ltr">04-entrepreneur-toolkit/</code>?</strong> Change its twin in <code dir="ltr">assets/site/tools-core.js</code> too: <code dir="ltr">tests/test_browser_tools.py</code> fails if the browser and the script disagree.</li>
 <li dir="auto"><strong>Changed a framework page that has an Arabic twin (<code dir="ltr">.ar.md</code>)?</strong> Change both: <code dir="ltr">tools/check_twins.py</code> fails if their sources, figures, links or review date differ.</li>
+<li dir="auto"><strong>Changed the readiness diagnostic?</strong> Edit <code dir="ltr">diagnostic/model.json</code> only, run <code dir="ltr">python3 tools/build_diagnostic.py</code>, and record any rule change in <code dir="ltr">diagnostic/README.md</code>.</li>
 <li dir="auto"><strong>Changed any Markdown file?</strong> Run <code dir="ltr">python3 tools/build_pages.py</code> so its static page in <code dir="ltr">pages/</code> is updated (needs Node 18 or newer). If you cannot run either, send the pull request as it is and say so; a maintainer will update it.</li>
 <li dir="auto"><strong>Changing the completion standard or a rubric?</strong> Bump the standard&#39;s version, and update <code dir="ltr">tools/score_submission.py</code> and its tests with it.</li>
 <li dir="auto">Third-party components and their terms are listed in <a href="../pages/THIRD-PARTY.html">THIRD-PARTY.md</a>.</li>

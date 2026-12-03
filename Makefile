@@ -1,7 +1,7 @@
-.PHONY: check links opportunities twins pages test
+.PHONY: check links opportunities twins diagnostic pages test
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities twins pages test
+check: links opportunities twins diagnostic pages test
 
 links:
 	python3 tools/check_repo.py
@@ -11,6 +11,9 @@ opportunities:
 
 twins:
 	python3 tools/check_twins.py
+
+diagnostic:
+	python3 tools/build_diagnostic.py --check
 
 pages:
 	python3 tools/build_pages.py --check

@@ -17,7 +17,8 @@ BODY_AR = r'''<body>
       <p class="lead">مرجع مفتوح، محتواه باللغة العربية أساساً، لكل من يبني مشروعاً بالذكاء الاصطناعي القائم على الوكلاء <bdi dir="ltr" lang="en">(Agentic AI)</bdi> في المملكة أو يدعمه: معرفة موثّقة بأنظمة المملكة وسوقها، وأدوات وقوالب وحاسبات، ومختبرات هندسية، ودراسات حالة، ومقررات منظمة.</p>
       <p>استخدمه الآن، دون تسجيل ودون انتظار فوج. ابدأ من سؤالك، أو من دورك، أو ابحث عن مورد بعينه.</p>
       <div class="actions">
-        <a class="btn" href="#h-today">اخرج بنتيجة اليوم</a>
+        <a class="btn" href="diagnostic.html">شخّص جاهزية مشروعك</a>
+        <a class="btn ghost" href="#h-today">اخرج بنتيجة اليوم</a>
         <a class="btn ghost" href="tools.html">أدوات في متصفحك</a>
         <a class="btn ghost" href="explore.html">استكشف الموارد</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">إطار السوق السعودي</a>
@@ -59,6 +60,7 @@ BODY_AR = r'''<body>
     <h2 id="h-today">اخرج بنتيجة اليوم، في جلسة واحدة</h2>
     <p>خمس رحلات لخمس حاجات تتكرر. كل رحلة تبدأ بثلاث خطوات تنجزها في نحو ساعة، وتنتهي بمخرج ملموس تبني عليه غداً. لا تسجيل، ولا فوج، ولا مقرر سابق.</p>
     <ul class="grid">
+      <li><a href="diagnostic.html"><span class="meta">لا تعرف من أين تبدأ؟</span><span class="t">شخّص جاهزية مشروعك للسوق السعودي</span><span class="d">ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، وتقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً. نحو عشرين دقيقة، ولا يُرسل أي جواب.</span></a></li>
       <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">لديك فكرة</span><span class="t">تحقّق من فكرة مشروع</span><span class="d">تخرج بمرشح مختار بدرجة موزونة، والمعيار الذي تختبره أولاً، وثلاثة طلبات مقابلة مرسلة.</span></a></li>
       <li><a href="pages/guides/02-agentic-ai-in-your-business.html"><span class="meta">تملك منشأة</span><span class="t">اعرف أين يفيدك الوكيل في منشأتك</span><span class="d">تخرج بعمل مرشح، وتقدير أولي للوفر تعرف ما يلزم لتأكيده، وحدود مكتوبة لما يُسمح للوكيل به.</span></a></li>
       <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">تبني</span><span class="t">شغّل أول وكيل على جهازك</span><span class="d">تخرج بوكيل يعمل دون مفتاح <bdi dir="ltr" lang="en">API</bdi>، وملاحظات أول اختبار، وورقة تصميم لوكيلك.</span></a></li>
@@ -268,7 +270,8 @@ BODY_EN = r'''<body>
       <p>Use it today, with no registration and no cohort to wait for. Start from your question, from your role, or search for a resource.</p>
       <p class="ar" lang="ar" dir="rtl">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</p>
       <div class="actions">
-        <a class="btn" href="#h-today">Get a result today</a>
+        <a class="btn" href="diagnostic.en.html">Diagnose your readiness</a>
+        <a class="btn ghost" href="#h-today">Get a result today</a>
         <a class="btn ghost" href="tools.html">Browser tools</a>
         <a class="btn ghost" href="explore.en.html">Explore the resources</a>
         <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">Saudi market framework</a>
@@ -310,6 +313,7 @@ BODY_EN = r'''<body>
     <h2 id="h-today">Get a result today, in one sitting</h2>
     <p>Five journeys for five recurring needs. Each opens with three steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels.</p>
     <ul class="grid">
+      <li><a href="diagnostic.en.html"><span class="meta">Not sure where to start?</span><span class="t">Diagnose your venture's readiness for the Saudi market</span><span class="d">Thirty questions about the evidence you hold across six dimensions, and a report with the critical gaps for your stage and a 30-day plan. About twenty minutes; no answer is sent.</span></a></li>
       <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">You have an idea</span><span class="t">Validate a business idea</span><span class="d">A chosen candidate with a weighted score, the criterion to test first, and three interview requests sent.</span></a></li>
       <li><a href="pages/guides/02-agentic-ai-in-your-business.html"><span class="meta">You run a business</span><span class="t">Find where an agent helps your business</span><span class="d">A candidate task, a first estimate of the saving and what it takes to confirm it, and written limits for the agent.</span></a></li>
       <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">You build</span><span class="t">Run a first agent on your machine</span><span class="d">A working agent with no API key, notes from a first test, and a design sheet for your own agent.</span></a></li>
