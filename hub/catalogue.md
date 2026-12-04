@@ -63,14 +63,14 @@
 | SFH-098 | [Bridge international expansion support](https://ntdp.mcit.gov.sa/bridge) · Bridge: دعم التوسع الخارجي | National Technology Development Program (NTDP) | growth | grant | 2026-11-20 (directory) | Verified | 16 B |
 | SFH-099 | [Saudi Unicorns growth support](https://ntdp.mcit.gov.sa/saudi-unicorn) · Saudi Unicorns: دعم النمو | National Technology Development Program (NTDP) | growth | free | 2026-11-20 (directory) | Verified | 16 B |
 | SFH-127 | [Lendo](https://www.lendo.sa/pricing) · ليندو | Lendo | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
-| SFH-128 | [Raqamyah](https://raqamyah.sa/ar/borrowers) · رقمية | Raqamyah Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Partly verified | 17 B |
+| SFH-128 | [Raqamyah](https://raqamyah.sa/ar/borrowers) · رقمية | Raqamyah Debt Crowdfunding | growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-129 | [Funding Souq](https://fundingsouq.com/sa/ar/borrow/) · فندينق سوق | Funding Souq | growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-130 | [Dnaneer](https://dnaneer.sa/%d8%a7%d9%84%d9%85%d9%82%d8%aa%d8%b1%d8%b6/) · دنانير | Dnaneer Financing Company | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-131 | [Tameed](https://www.ta3meed.com/get-funding) · تعميد | Tameed Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
-| SFH-132 | [Forus](https://forusinvest.com/) · فرص | Forus Debt Crowdfunding Company | launched, growth, sme | loan | 2026-12-04 (browser) | Partly verified | 17 B |
-| SFH-133 | [Manafa](https://manafa.sa/pricing) · منافع | Manafa Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Partly verified | 17 B |
+| SFH-132 | [Forus](https://forusinvest.com/) · فرص | Forus Debt Crowdfunding Company | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
+| SFH-133 | [Manafa](https://manafa.sa/sme) · منافع | Manafa Debt Crowdfunding | growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-134 | [Themar](https://www.themar.sa/page/purchase-financing) · ثمار | Themar Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Partly verified | 14 C |
-| SFH-135 | [Thara](https://tharaco.sa/) · ذرى | Thara Debt Crowdfunding | growth, sme | loan | 2026-12-04 (browser) | Partly verified | 17 B |
+| SFH-135 | [Thara](https://tharaco.sa/borrower) · ذرى | Thara Debt Crowdfunding | growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-136 | [Hala Financing](https://halafinancing.com/merchant/) · هلا للتمويل | Hala Financing | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
 | SFH-137 | [Tal Finance](https://www.talfinance.sa/) · تال | Tal Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Partly verified | 14 C |
 | SFH-138 | [Madd Plus](https://mddplus.sa/faq/) · مدد بلس | Madd Plus Debt Crowdfunding | launched, growth, sme | loan | 2026-12-04 (browser) | Verified | 17 B |
@@ -89,7 +89,7 @@
 |---|---|---|---|---|---|---|---|
 | SFH-040 | [Misk Accelerator](https://misk.org.sa/en/programs/misk-accelerator/) · مسرّعة مسك | Misk Foundation | mvp, launched | free | 2026-12-03 (fetch) | Verified | 17 B |
 | SFH-041 | [KAUST TAQADAM accelerator](https://taqadam.kaust.edu.sa/) · مسرّعة «تقدّم» من كاوست | KAUST | mvp, launched | grant | 2026-12-04 (fetch) | Verified | 19 A |
-| SFH-042 | [Wa'ed Ventures (Aramco)](https://waed.net/) · واعد من أرامكو | Saudi Aramco | idea, mvp, launched, growth | varies | 2026-12-03 (fetch) | Needs recheck | 16 B |
+| SFH-042 | [Wa'ed Ventures (Aramco)](https://www.aramco.com/en/what-we-do/commercial-ecosystems/waed-ventures) · واعد فنتشرز من أرامكو | Saudi Aramco | idea, mvp, launched, growth | equity | 2026-12-04 (browser) | Verified | 18 B |
 | SFH-043 | [Falak Investment Hub](https://falak.sa/) · فلك | Falak | mvp, launched, growth | unknown | 2026-12-03 (fetch) | Verified | 16 B |
 | SFH-044 | [CODE digital entrepreneurship centre](https://mcit.gov.sa/code) · مركز ريادة الأعمال الرقمية «كود» | Ministry of Communications and IT | idea, mvp, launched | unknown | 2026-12-03 (browser) | Verified | 17 B |
 | SFH-101 | [Code AI Catalyst](https://mcit.gov.sa/code) · Code AI Catalyst | CODE centre, MCIT | idea, mvp | unknown | 2026-11-20 (directory) | Verified | 16 B |

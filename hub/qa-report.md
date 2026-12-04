@@ -76,6 +76,15 @@ Each of the 12 platforms on the CMA's permit list (SFH-140) was opened in the ow
 
 Totals: 111 records, 95 verified, 16 partly verified, none needing recheck. Nineteen debt crowdfunding platforms in all: thirteen licensed by SAMA and six permitted by the CMA, plus the CMA's list itself.
 
+## Round 7: rechecks (4 December 2026)
+
+- **SFH-042 Wa'ed:** waed.net still showed a certificate error in Chrome. The record now follows Aramco's own Wa'ed Ventures page and is **verified**: a venture capital fund for local tech start-ups (tickets up to USD 20 million, a USD 500 million fund as of 2022) with a 12-month incubation programme. That page no longer mentions the collateral-free loans and the non-repayable seed funding the earlier record listed, so they were removed, in the funding directory too (new source A267).
+- **Four platforms now verified**, their conditions found on pages not read before: Raqamyah (SFH-128: two years of financial statements, profitable), Forus (SFH-132: at least a year of operation; documents listed), Manafa (SFH-133: the SME Bank programme page, revenue of at least SAR 1 million, audited statements, B2B or B2G customers) and Thara (SFH-135: the borrower page, up to 70% of the property value, Murabaha from 0.7% a month).
+- **Still partly verified:** Themar, Tal, Owais, Kafaa (its FAQ answers did not load), Arat and Safqah. Qarar's site still did not load.
+- **Count corrected:** rounds 5 and 6 above started from round 4's totals and missed that the Arabic-pages pass had set Wa'ed to needs recheck. The right totals were 95 verified, 15 partly verified and 1 needing recheck after round 6.
+
+Totals: 111 records, 100 verified, 11 partly verified, none needing recheck.
+
 ## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |

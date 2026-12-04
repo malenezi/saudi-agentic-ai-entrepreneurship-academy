@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Resource Hub rechecks (4 December 2026)
+
+- **Wa'ed (SFH-042)** follows Aramco's own Wa'ed Ventures page, because waed.net still shows a certificate error. Aramco describes a venture capital fund with an incubation programme; the loans and seed grant the old site listed are no longer stated, so the hub and the [funding directory](02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) no longer list them (source A267).
+- **Raqamyah, Forus, Manafa and Thara** are now verified, with their conditions read from pages not opened before.
+- **Count corrected:** the verification report's totals for rounds 5 and 6 missed Wa'ed's needs-recheck status. Now 100 verified, 11 partly verified, none needing recheck.
+
 ### The CMA's debt-instrument platforms, one by one (4 December 2026)
 
 - **Six records (SFH-141 to SFH-146), 111 in all:** Rakeez and Ajdar (verified: eligibility, amounts and timing on their pages), Owais Capital, Kafaa, Arat and Safqah (partly verified: no written eligibility). Each was opened from the address on the CMA's permit list. Arat and Safqah finance real estate developers only.

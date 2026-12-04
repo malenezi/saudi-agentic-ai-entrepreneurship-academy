@@ -1683,18 +1683,18 @@
   {
    "id": "SFH-042",
    "category": "support",
-   "subcategory": "corporate venturing",
-   "name_ar": "واعد من أرامكو",
+   "subcategory": "corporate venture capital",
+   "name_ar": "واعد فنتشرز من أرامكو",
    "name_en": "Wa'ed Ventures (Aramco)",
    "provider_ar": "أرامكو السعودية",
    "provider_en": "Saudi Aramco",
-   "url": "https://waed.net/",
-   "desc_ar": "ذراع أرامكو لريادة الأعمال: قروض بلا ضمان، واستثمار جريء بحصص أقلية، وتمويل أولي غير مسترد للشركات المحتضنة في حاضنة StartUp Lab.",
-   "desc_en": "Aramco's entrepreneurship arm: collateral-free loans, minority-equity venture capital, and non-repayable seed funding for startups incubated in its StartUp Lab.",
-   "problem_ar": "تحتاج تمويلاً بالدين أو بالحصة مع احتضان.",
-   "problem_en": "You need debt or equity funding with incubation.",
-   "use_ar": "حدّد أي المسارات يناسبك (قرض، أو حصة، أو احتضان) قبل أن تتواصل.",
-   "use_en": "Decide which track suits you (loan, equity or incubation) before getting in touch.",
+   "url": "https://www.aramco.com/en/what-we-do/commercial-ecosystems/waed-ventures",
+   "desc_ar": "صندوق أرامكو للاستثمار الجريء في الشركات الناشئة التقنية المحلية: تذكرة تصل إلى 20 مليون دولار للصفقة، وصندوق بقيمة 500 مليون دولار (كما في 2022)، وبرنامج احتضان مدته 12 شهراً للشركات في مراحلها الأولى بإرشاد ومساحات عمل وورش.",
+   "desc_en": "Aramco's venture capital fund for local tech start-ups: tickets up to USD 20 million per deal, a USD 500 million fund (as of 2022), and a 12-month incubation programme for early-stage start-ups with mentoring, workspace and workshops.",
+   "problem_ar": "تبني شركة تقنية وتبحث عن مستثمر جريء أو برنامج احتضان.",
+   "problem_en": "You are building a tech company and looking for a venture investor or an incubation programme.",
+   "use_ar": "حدّد ما تطلبه (استثمار أو احتضان) وجهّز ملخصاً لمشروعك قبل التواصل؛ الاستثمار يعني التنازل عن حصة.",
+   "use_en": "Decide what you are asking for (investment or incubation) and prepare a project summary before you get in touch; investment means giving up equity.",
    "stages": [
     "idea",
     "mvp",
@@ -1708,11 +1708,11 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
-   "eligibility_en": "Not stated on the page we opened.",
-   "cost": "varies",
-   "cost_ar": "قرض أو حصة أو منحة أولية بحسب المسار.",
-   "cost_en": "A loan, equity or a seed grant, depending on the track.",
+   "eligibility_ar": "لا تذكر صفحة أرامكو شروط الأهلية ولا طريقة التقديم.",
+   "eligibility_en": "Aramco's page states neither eligibility nor how to apply.",
+   "cost": "equity",
+   "cost_ar": "حصة في الشركة مقابل الاستثمار؛ الاحتضان لم تُذكر له تكلفة.",
+   "cost_en": "Equity in return for investment; no cost is stated for incubation.",
    "language": [
     "en"
    ],
@@ -1721,10 +1721,10 @@
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "needs-recheck",
-    "date": "2026-12-03",
-    "method": "fetch",
-    "note": "Read by fetch on 3 Dec 2026. On 4 Dec 2026 Chrome showed a certificate (privacy) error for waed.net and www.waed.net; check the site yourself before relying on it."
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "waed.net still showed a certificate error in Chrome on 4 Dec 2026, so the record now follows Aramco's own Wa'ed Ventures page. That page no longer mentions the collateral-free loans or the non-repayable seed funding the earlier record listed; they were removed. The funding directory entry was updated the same way (A267)."
    },
    "applications": "not-stated",
    "related": [
@@ -1738,7 +1738,7 @@
     "usefulness": 2,
     "relevance": 3,
     "accessibility": 2,
-    "freshness": 1,
+    "freshness": 3,
     "ease": 2,
     "impact": 3
    },
@@ -5891,7 +5891,6 @@
    "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
    "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
    "stages": [
-    "launched",
     "growth",
     "sme"
    ],
@@ -5902,23 +5901,23 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "الصفحة تعرض أسئلة الأهلية والمبالغ ولم تظهر إجاباتها لنا؛ تقول إن المنصة تموّل منشآت ذات ملاءة وأرباح مستقرة.",
-   "eligibility_en": "The page lists questions on eligibility and amounts whose answers did not display for us; it says it finances solvent businesses with stable, growing profits.",
+   "eligibility_ar": "سجل تجاري سعودي، وقوائم مالية لآخر سنتين على الأقل، وأن تكون الشركة رابحة، وتدفقات نقدية تُظهر قدرتها على السداد؛ ثم تقييم ائتماني.",
+   "eligibility_en": "A Saudi commercial registration, financial statements for at least the last two years, a profitable company, and cash flows showing it can repay; then a credit assessment.",
    "cost": "loan",
    "cost_ar": "أسعار تقديرية لكل المنتجات: معدل نسبة سنوي 13% إلى 20% ورسوم إدارية 2% إلى 5%، بحسب التقييم الائتماني والمدة والمبلغ ومؤشر سايبور.",
    "cost_en": "Indicative for all products: an APR of 13% to 20% and an administrative fee of 2% to 5%, depending on credit assessment, term, amount and SAIBOR.",
-   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
-   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "prerequisites_ar": "قوائم مالية لآخر سنتين على الأقل.",
+   "prerequisites_en": "Financial statements for at least the last two years.",
    "language": [
     "ar"
    ],
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "partial",
+    "status": "verified",
     "date": "2026-12-04",
     "method": "browser",
-    "note": "Borrowers page read in Chrome; the FAQ answers (eligibility, minimum and maximum amounts) did not load. SAMA announced the licence on 1 Feb 2023 (news-818)."
+    "note": "Borrowers page and the 'everything you need to know' financing page read in Chrome (the second gives the acceptance criteria). SAMA announced the licence on 1 Feb 2023 (news-818)."
    },
    "applications": "not-stated",
    "related": [
@@ -6157,23 +6156,23 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "الصفحة تتيح فحص الأهلية دون أثر على درجتك الائتمانية، ولا تذكر شروطاً مكتوبة.",
-   "eligibility_en": "The page offers an eligibility check that does not affect your credit score, and states no written conditions.",
+   "eligibility_ar": "أي شركة أو مؤسسة مقرها المملكة، بسجل تجاري ساري، وتاريخ تشغيلي لا يقل عن سنة، وخطة أعمال واضحة. المستندات: القوائم المالية، والسجل التجاري، والتراخيص إن وجدت، وكشف حساب بنكي، وخطة العمل.",
+   "eligibility_en": "Any company or establishment based in the Kingdom with a valid commercial registration, at least one year of operation and a clear business plan. Documents: financial statements, commercial registration, licences if any, a bank statement and the business plan.",
    "cost": "loan",
    "cost_ar": "صفحة الأسعار (آخر تحديث مايو 2025، وتقول إنها توضيحية): رأس المال العامل بمعدل نسبة سنوي 32.91%، والفواتير 22% إلى 26.37%، والتطوير العقاري 18.05% إلى 23.16%؛ ورسوم إدارية 2% إلى 5% تُخصم من مبلغ التمويل.",
    "cost_en": "Pricing page (last updated May 2025, stated as illustrative): working capital at an APR of 32.91%, invoices 22% to 26.37%, real estate development 18.05% to 23.16%; an administrative fee of 2% to 5% deducted from the amount.",
-   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
-   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "prerequisites_ar": "سنة تشغيل على الأقل، وقوائم مالية وكشف حساب بنكي وخطة عمل.",
+   "prerequisites_en": "At least a year of operation, financial statements, a bank statement and a business plan.",
    "language": [
     "ar"
    ],
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "partial",
+    "status": "verified",
     "date": "2026-12-04",
     "method": "browser",
-    "note": "Home and pricing pages read in Chrome; no written eligibility conditions were found. The pricing page is dated May 2025. SAMA's own announcement for Forus was not opened."
+    "note": "Home page (with FAQ) and pricing page read in Chrome. The pricing page is dated May 2025 and calls itself illustrative. SAMA's own announcement for Forus was not opened."
    },
    "applications": "not-stated",
    "related": [
@@ -6202,15 +6201,14 @@
    "name_en": "Manafa",
    "provider_ar": "منافع للتمويل الجماعي بالدين",
    "provider_en": "Manafa Debt Crowdfunding",
-   "url": "https://manafa.sa/pricing",
-   "desc_ar": "منصة مرخصة من البنك المركزي للتمويل الجماعي بالدين، ومصرح لها في تمويل سلاسل الإمداد ضمن البيئة التجريبية. منتجاتها: الفواتير (حتى 80% من قيمة الفاتورة)، وأوامر الشراء، والرواتب، وخطابات الضمان، والتطوير العقاري، ورأس المال العامل، والتمويل خلال 48 ساعة بحسب الموقع.",
-   "desc_en": "SAMA-licensed for debt crowdfunding, and permitted in the sandbox for supply-chain finance. Products: invoices (up to 80% of the invoice value), purchase orders, payroll, letters of guarantee, real estate development and working capital, funded within 48 hours according to the site.",
+   "url": "https://manafa.sa/sme",
+   "desc_ar": "منصة مرخصة من البنك المركزي للتمويل الجماعي بالدين، ومصرح لها في تمويل سلاسل الإمداد ضمن البيئة التجريبية. لها برنامج مع بنك المنشآت الصغيرة والمتوسطة بتمويل يصل إلى 7.5 ملايين ريال، ومنتجاتها: الفواتير (حتى 80% من قيمة الفاتورة)، وأوامر الشراء، والرواتب، وخطابات الضمان، والتطوير العقاري، ورأس المال العامل.",
+   "desc_en": "SAMA-licensed for debt crowdfunding, and permitted in the sandbox for supply-chain finance. It runs a programme with the SME Bank of up to SAR 7.5 million; products: invoices (up to 80% of the invoice value), purchase orders, payroll, letters of guarantee, real estate development and working capital.",
    "problem_ar": "تحتاج تمويلاً لفاتورة أو رواتب أو خطاب ضمان لمشروع.",
    "problem_en": "You need finance for an invoice, payroll or a letter of guarantee for a project.",
    "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
    "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
    "stages": [
-    "launched",
     "growth",
     "sme"
    ],
@@ -6221,23 +6219,23 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "لم تذكر الصفحات التي قرأناها شروط أهلية مكتوبة.",
-   "eligibility_en": "The pages we read state no written eligibility conditions.",
+   "eligibility_ar": "في برنامج بنك المنشآت: سنة تشغيل على الأقل، وقوائم مالية مدققة، وإيرادات سنوية لا تقل عن مليون ريال، وسجل تجاري قائم في المملكة، وعملاء من الشركات الخاصة أو الجهات الحكومية وشبه الحكومية.",
+   "eligibility_en": "In the SME Bank programme: at least one year of operation, audited financial statements, annual revenue of at least SAR 1 million, an active Saudi commercial registration, and customers that are private companies or government or semi-government bodies.",
    "cost": "loan",
    "cost_ar": "تمويل الفواتير: معدل نسبة سنوي 6% إلى 20% ورسوم إدارية حتى 3% تُستقطع من قيمة التمويل؛ لم تظهر لنا أسعار بقية المنتجات. وقد تتغير بحسب السجل الائتماني للمنشأة.",
    "cost_en": "Invoice finance: an APR of 6% to 20% and an administrative fee up to 3% deducted from the amount; rates for the other products did not display for us. Prices can vary with the business's credit history.",
-   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
-   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "prerequisites_ar": "قوائم مالية مدققة وإيرادات لا تقل عن مليون ريال.",
+   "prerequisites_en": "Audited financial statements and revenue of at least SAR 1 million.",
    "language": [
     "ar"
    ],
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "partial",
+    "status": "verified",
     "date": "2026-12-04",
     "method": "browser",
-    "note": "Home, borrower and pricing pages read in Chrome; no eligibility conditions found, and only the invoice-finance row of the pricing table displayed. SAMA announced the licence on 8 Dec 2022 (news-801)."
+    "note": "Home, borrower, pricing and SME Bank programme pages read in Chrome; the eligibility is the programme page's. Only the invoice-finance row of the pricing table displayed. SAMA announced the licence on 8 Dec 2022 (news-801)."
    },
    "applications": "not-stated",
    "related": [
@@ -6330,9 +6328,9 @@
    "name_en": "Thara",
    "provider_ar": "ذرى للتمويل الجماعي بالدين",
    "provider_en": "Thara Debt Crowdfunding",
-   "url": "https://tharaco.sa/",
-   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 84/أ ش/202401) متخصصة في تمويل مشاريع التطوير العقاري بصيغة المرابحة، ولها برامج بحسب الحجم: الريادة حتى 10 ملايين ريال، والنمو حتى 20 مليوناً، والتوسع لما فوق ذلك، إضافة إلى تمويل فواتير المقاولين حتى 7.5 ملايين ريال.",
-   "desc_en": "SAMA-licensed (licence 84/A Sh/202401), specialising in real estate development finance through Murabaha, with programmes by size: up to SAR 10 million, up to SAR 20 million, and above; plus contractor invoice finance up to SAR 7.5 million.",
+   "url": "https://tharaco.sa/borrower",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 84/أ ش/202401) لتمويل التطوير العقاري بالمرابحة حتى 70% من قيمة العقار، ببرامج حتى 10 ملايين ريال و20 مليوناً وما فوق، ولتمويل فواتير الموردين والمقاولين حتى 7.5 ملايين ريال.",
+   "desc_en": "SAMA-licensed (licence 84/A Sh/202401): real estate development finance through Murabaha up to 70% of the property value, in programmes up to SAR 10 million, 20 million and above, and supplier and contractor invoice finance up to SAR 7.5 million.",
    "problem_ar": "أنت مطوّر عقاري تحتاج تمويلاً لمشروع، أو مقاول تنتظر سداد فواتيرك.",
    "problem_en": "You are a real estate developer who needs project finance, or a contractor waiting on invoices.",
    "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
@@ -6348,23 +6346,23 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "شركات التطوير العقاري والمقاولون بحسب البرنامج؛ لم تذكر الصفحة شروطاً مكتوبة.",
-   "eligibility_en": "Real estate developers and contractors, by programme; the page states no written conditions.",
+   "eligibility_ar": "شركة أو مؤسسة مقرها المملكة، بسجل تجاري ساري، تعمل في التطوير العقاري أو المقاولات ولها مشاريع سابقة. المستندات تشمل السجل التجاري والقوائم المالية المدققة.",
+   "eligibility_en": "A company or establishment based in the Kingdom with a valid commercial registration, working in real estate development or contracting, with previous projects. Documents include the commercial registration and audited financial statements.",
    "cost": "loan",
-   "cost_ar": "لم تذكر الصفحة الرسوم ولا معدل النسبة السنوي.",
-   "cost_en": "The page states no fees or APR.",
-   "prerequisites_ar": "سجل تجاري ساري ومشروع عقاري أو فواتير مقاولات.",
-   "prerequisites_en": "A valid commercial registration and a real estate project or contracting invoices.",
+   "cost_ar": "نسبة المرابحة تبدأ من 0.7% شهرياً، والرسوم الإدارية تُخصم من المبلغ قبل تحويله؛ والسداد المبكر ممكن، وقد تُعفى الأرباح المتبقية بتقدير الشركة.",
+   "cost_en": "A Murabaha rate from 0.7% a month; administrative fees are deducted before the funds are transferred; early repayment is possible, and remaining profit may be waived at the company's discretion.",
+   "prerequisites_ar": "مشاريع سابقة في التطوير العقاري أو المقاولات، وقوائم مالية مدققة.",
+   "prerequisites_en": "Previous real estate or contracting projects, and audited financial statements.",
    "language": [
     "ar"
    ],
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "partial",
+    "status": "verified",
     "date": "2026-12-04",
     "method": "browser",
-    "note": "Home page and its FAQ read in Chrome; no fees or eligibility conditions found. SAMA announced the licence on 22 Jan 2024 (news-1008), as the ninth debt crowdfunding company."
+    "note": "Home and borrower pages (with FAQ) read in Chrome. SAMA announced the licence on 22 Jan 2024 (news-1008), as the ninth debt crowdfunding company."
    },
    "applications": "not-stated",
    "related": [
