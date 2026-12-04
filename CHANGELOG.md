@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Incubators in Al Jouf and Jazan (4 December 2026)
+
+- **SFH-155 (Sakaka) and SFH-156 (Jazan)**, from their SIAN pages; partly verified. SIAN lists no member in Hail, Najran or Tabuk, which stays in [gaps](hub/gaps.md). 121 records in all.
+
 ### Regional incubators in the Resource Hub (4 December 2026)
 
 - **Five incubators outside the four support-centre cities (SFH-150 to SFH-154):** Al Baha, AlUla, Abha, Taif and Yanbu, each from its page in Monsha'at's SIAN directory, with services, sectors and incubation period. Partly verified: none states admission criteria or costs. 119 records in all.
