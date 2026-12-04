@@ -44,7 +44,7 @@ Have you seen the workflow you want to improve with your own eyes? · weight 2
 
 **Resources:** [Lesson: workflow shadowing](../03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md) · [Workflow map template](../03-courses/01-opportunity/templates/workflow-map.md) · [Guide: put an agent into a workflow](../guides/08-integrate-an-agent-into-a-workflow.md) · effort about 2 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [Contextual inquiry](https://www.nngroup.com/articles/contextual-inquiry/) `SFH-112` · [Immersion method](https://www.designkit.org/methods/immersion.html) `SFH-113`
 
 ### P3 · هل تعرف كم تتكرر المشكلة وكم تكلّف؟
 
@@ -63,7 +63,7 @@ Do you know how often the problem occurs and what it costs? · weight 2
 
 **Resources:** [Customer return calculator](../tools.html#return) · [Lesson: workflow shadowing](../03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md) · effort about 2 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [Labor Market Statistics](https://www.stats.gov.sa/en/statistics-tabs/-/categories/417515?category=417515&tab=436312) `SFH-117`
 
 ### P4 · ما مدى معرفتك بالقطاع الذي تستهدفه في المملكة؟
 
@@ -160,7 +160,7 @@ Do you know what the customer compares you with? · weight 1
 
 **Resources:** [Competitor benchmark](../04-entrepreneur-toolkit/04-competitor-benchmark.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [Jobs to Be Done theory](https://www.christenseninstitute.org/theory/jobs-to-be-done/) `SFH-114`
 
 ### C4 · هل قيمة حلك مكتوبة ومختبرة؟
 
@@ -198,7 +198,7 @@ Does your solution handle customers in their own language and dialect? · weight
 
 **Resources:** [Lesson: context engineering in Arabic](../03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md) · [Exercise B1: agent messages in Arabic](../05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md) · [Invented store test data](../05-agentic-ai-lab/datasets/ecommerce-store/README.md) · effort about 2 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [BALSAM Arabic language model benchmark](https://benchmarks.ksaa.gov.sa/) `SFH-111`
 
 ## نموذج العمل · Business model
 
@@ -257,7 +257,7 @@ Do you have a tested pricing hypothesis? · weight 2
 
 **Resources:** [Card: pricing and revenue models](../09-methodology-library/cards/pricing-and-revenue-models.md) · [Guide: cost and pricing](../guides/05-price-an-agent-and-estimate-economics.md) · [Customer return calculator](../tools.html#return) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [The AI pricing and monetization playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) `SFH-115`
 
 ### B4 · هل تعرف كم يوفّر عميلك فعلاً؟
 
@@ -276,7 +276,7 @@ Do you know what your customer really saves? · weight 2
 
 **Resources:** [Customer return calculator](../tools.html#return) · [Paid pilot terms sheet](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [Labor Market Statistics](https://www.stats.gov.sa/en/statistics-tabs/-/categories/417515?category=417515&tab=436312) `SFH-117`
 
 ### B5 · هل خطة التمويل مناسبة لمرحلتك؟
 
@@ -354,7 +354,7 @@ How do you know the agent does its job? · weight 3 · **critical**
 
 **Resources:** [Evaluation template](../05-agentic-ai-lab/evaluation/eval-template.md) · [Guide: evaluate an agent before deployment](../guides/07-evaluate-an-agent-before-deployment.md) · [Lesson: evaluation](../03-courses/02-build/lessons/2-5-evaluation.md) · [Exercise R6: agent evaluation](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md) · effort about 2 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) `SFH-108` · [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) `SFH-109` · [Inspect evaluation framework](https://inspect.aisi.org.uk/) `SFH-110`
 
 ### T4 · ما الذي يمنع الوكيل من فعل ما لا يجوز له؟
 
@@ -606,4 +606,4 @@ Do you track the venture's numbers? · weight 1
 
 **Resources:** [Exercise B5: venture dashboard](../05-agentic-ai-lab/exercises/b5-venture-dashboard.md) · [Card: north star metric](../09-methodology-library/cards/north-star-metric.md) · [Lesson: monitoring quality and cost](../03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** none yet; see [gaps](../hub/gaps.md)
+**External resources (Resource Hub):** [16 Startup Metrics](https://a16z.com/16-startup-metrics/) `SFH-116`

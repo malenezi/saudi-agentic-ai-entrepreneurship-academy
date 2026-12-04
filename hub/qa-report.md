@@ -1,6 +1,6 @@
 # تقرير التحقق · Verification report
 
-**3 December 2026** · Scope: the 72 records and 8 journeys of the [Resource Hub](README.md) v1.0 · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+**3 December 2026, updated 4 December 2026** · Scope: the 82 records and 8 journeys of the [Resource Hub](README.md) v1.1 (72 in round 1, 10 in round 2) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
 
 <div dir="rtl">
 
@@ -10,7 +10,13 @@
 
 </div>
 
-## How records were checked
+## Round 2: 4 December 2026 (v1.1)
+
+Ten records added (SFH-108 to SFH-117), one for each of the eight diagnostic questions that had no external resource, the critical T3 first. Nine were read by automated fetch on 4 December 2026 and are verified. SFH-117 (GASTAT Labor Market Statistics) was opened in Chrome and is **partly verified**: the category page lists the issues up to Q2 2026, but the wage indicator is taken from GASTAT's methodology report and the wage figures of the latest issue were not opened. Totals now: 82 records, 77 verified, 4 partly verified, 1 needing recheck. The coverage table shows 30 of 30 questions with an external resource.
+
+What this round does not change: seven of the ten are international guides, so the Saudi questions they serve (pricing, metrics, alternatives) still lack a Saudi source; BALSAM (SFH-111) does not mention dialects, so C5 is met for model choice only, not for dialect testing.
+
+## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |
 |---|---|---|

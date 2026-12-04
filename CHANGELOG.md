@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Every diagnostic question now has an external resource (4 December 2026)
+
+- **Ten new hub records (SFH-108 to SFH-117), 82 in all:** one or more for each of the eight diagnostic questions that had none. For T3, evaluating an agent (critical): Anthropic's *Define success criteria and build evaluations*, OpenAI's *Evaluation best practices* and the UK AI Security Institute's open-source *Inspect*. For C5, Arabic: KSAA's BALSAM benchmark. For P2: Nielsen Norman Group on contextual inquiry and IDEO.org's Immersion method. For C3: the Christensen Institute on Jobs to Be Done. For B3: Bessemer's AI pricing playbook. For E5: a16z's *16 Startup Metrics*. For P3 and B4: GASTAT's Labor Market Statistics, for the cost of a staff minute.
+- **Coverage:** 30 of 30 questions ([coverage table](hub/coverage.md)). Nine records verified by fetch on 4 December 2026; SFH-117 partly verified (the wage figures of the latest issue were not opened). Seven of the ten are international, so Saudi sources for pricing, metrics, alternatives and observation, and Arabic dialect test sets, stay in [gaps](hub/gaps.md).
+- **Journeys:** "Build a product with AI" adds evaluation and BALSAM; "Validate the idea" adds contextual inquiry, Jobs to Be Done and pricing.
+- **Docs:** the [verification report](hub/qa-report.md) and [research inventory](hub/research-inventory.md) gain a round-2 section; the hub README, both READMEs and ROADMAP say 82.
+
 ### The diagnostic and the Resource Hub as one founder support loop (3 December 2026)
 
 - **In the diagnostic report:** every recommendation now lists up to three external resources from the [Resource Hub](hub.html) beside its SAAEA tools. They come shortlist first, each with its check date, and never one that needs rechecking. For the Saudi questions with a regulatory label, only government sources appear. Each 30-day plan task cites the first one. A button opens the hub on every resource for your gaps, ordered by the report's priority. The copied and downloaded report includes them too.

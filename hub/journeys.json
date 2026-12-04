@@ -88,9 +88,19 @@
      "why_en": "A weekly rhythm from idea to first customers."
     },
     {
+     "res": "SFH-112",
+     "why_ar": "راقب سير العمل بعينك قبل أن تصمم الحل.",
+     "why_en": "Watch the workflow yourself before you design the solution."
+    },
+    {
      "res": "SFH-010",
      "why_ar": "أرقام رسمية لحجم السوق.",
      "why_en": "Official figures for market size."
+    },
+    {
+     "res": "SFH-114",
+     "why_ar": "منافسك ما يؤدي المهمة نفسها، لا ما يشبه منتجك.",
+     "why_en": "Your competitor is whatever does the same job, not what looks like your product."
     },
     {
      "res": "SFH-013",
@@ -111,6 +121,11 @@
      "res": "SFH-012",
      "why_ar": "القطاعات التي تعدّها الدولة أولوية.",
      "why_en": "The sectors the state treats as priorities."
+    },
+    {
+     "res": "SFH-115",
+     "why_ar": "اختر وحدة السعر ثم اختبر السعر في المقابلات.",
+     "why_en": "Choose the pricing unit, then test the price in interviews."
     }
    ],
    "saaea": [
@@ -360,6 +375,16 @@
      "res": "SFH-060",
      "why_ar": "هل تحتاج وكيلاً أم سير عمل محدداً؟",
      "why_en": "Do you need an agent or a fixed workflow?"
+    },
+    {
+     "res": "SFH-108",
+     "why_ar": "اكتب معايير النجاح وحالات الاختبار قبل أن يصل الوكيل إلى عميل.",
+     "why_en": "Write success criteria and test cases before the agent reaches a customer."
+    },
+    {
+     "res": "SFH-111",
+     "why_ar": "قارن النماذج في العربية قبل أن تختار.",
+     "why_en": "Compare models in Arabic before you choose."
     },
     {
      "res": "SFH-061",

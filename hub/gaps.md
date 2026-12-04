@@ -1,6 +1,6 @@
 # الثغرات · Resource gaps needing further research
 
-**3 December 2026** · What the [Resource Hub](README.md) v1.0 does not yet cover well, in rough order of value to a founder. Each needs research from official or primary sources before anything is published.
+**3 December 2026, updated 4 December 2026** · What the [Resource Hub](README.md) v1.0 does not yet cover well, in rough order of value to a founder. Each needs research from official or primary sources before anything is published.
 
 <div dir="rtl">
 
@@ -12,7 +12,8 @@
 
 | Gap | Why it matters | Where to start |
 |---|---|---|
-| **Agent evaluation before deployment (diagnostic question T3, critical)** | The diagnostic's critical question on evaluation has SAAEA tools but no verified external resource | Published evaluation guides from model providers and standards bodies, read at source; Arabic evaluation sets |
+| **Saudi sources for the questions met only by international guides** | Since 4 December 2026 every diagnostic question has an external resource, but pricing (B3), venture metrics (E5), alternatives (C3) and workflow observation (P2) rest on international guides | Monsha'at and SME Bank guidance, university entrepreneurship centres, chambers' SME programmes |
+| **Arabic dialect test sets (C5)** | BALSAM (SFH-111) helps choose a model but does not mention dialects | Published Saudi dialect datasets with a stated licence, read at source |
 | **Saudi-specific validation resources** | Only three validation records, all international | University entrepreneurship centres, Monsha'at business support centres, chambers' SME programmes |
 | **Mentorship networks** | No mentor network is listed beyond accelerator programmes | Monsha'at, chambers, university alumni and angel networks, with their own pages |
 | **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | The CMA and SAMA lists of licensed or permitted companies, read from the regulators' pages |
