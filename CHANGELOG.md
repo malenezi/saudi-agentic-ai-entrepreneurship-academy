@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### The CMA's debt-instrument platforms, one by one (4 December 2026)
+
+- **Six records (SFH-141 to SFH-146), 111 in all:** Rakeez and Ajdar (verified: eligibility, amounts and timing on their pages), Owais Capital, Kafaa, Arat and Safqah (partly verified: no written eligibility). Each was opened from the address on the CMA's permit list. Arat and Safqah finance real estate developers only.
+- **Not published:** six permit holders whose sites showed no borrower terms, or did not load (Alamin Capital, CFC, Tarmeez, Qarar, Trh, Sahem). They stay named in SFH-140 and listed in the research inventory.
+
 ### CMA crowdfunding list in the Resource Hub (4 December 2026)
 
 - **SFH-140, the CMA's FinTech permit holders for debt instruments:** 12 of the 47 companies on the CMA's list are permitted to run platforms where a business issues sukuk or debt instruments to investors. The record names them, links the CMA's Arabic and English lists, and says what the CMA's September 2025 framework changed. 105 records in all.

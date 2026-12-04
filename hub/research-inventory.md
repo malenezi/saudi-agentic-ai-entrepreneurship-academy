@@ -66,6 +66,7 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 | NTDP Source Tech | Grants for IT outsourcing companies only | Not published in this round; a narrow audience |
 | etimad.sa (bare address) | Redirects to a login error page | Published under portal.etimad.sa (SFH-053) |
 | lcgpa.gov.sa/en | Returned a 404 | Published under the address the root opens (SFH-054) |
+| CMA debt-instrument platforms without borrower terms: Alamin Capital (mudaraba.sa), CFC (cfc.sa), Tarmeez (tarmeez.co), Qarar (qararplatform.com), Trh (trh.sa), Sahem (sahemfinancial.com) | Opened in Chrome on 4 Dec 2026 from the CMA's list. Alamin's site still shows its former name and dated content; CFC states no terms; Tarmeez and Trh send borrowers to a login; Qarar did not load; Sahem has a request form only. Tarmeez's footer gives a CMA arranging licence (32-25330) | Not published one by one; all six are named in SFH-140. Re-open in the next round |
 | Debt crowdfunding platforms not found on 4 Dec 2026: Thara, Hala Financing, Tal Finance, Madd Plus, Mansat Hima (SAMA news-1008, 1024, 1064, 1122, 1162) | Their own addresses were supplied by the owner the same day and opened in Chrome | **Published 4 Dec 2026 as SFH-135 to SFH-139** |
 
 ## Addresses that moved
