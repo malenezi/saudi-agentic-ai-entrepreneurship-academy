@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Angel networks in the Resource Hub (4 December 2026)
+
+- **OQAL (SFH-147)** and **Riyadh Angel Investors (SFH-148)**: two angel groups that invest in and mentor early-stage startups, each read on its own site. OQAL's acceptance criteria are recorded; RAI's page gives its thesis only. 113 records in all.
+- **Badir and Biban** still do not load; they stay in [gaps](hub/gaps.md).
+
 ### Equity and arranger crowdfunding: researched, not published (4 December 2026)
 
 - **No record added.** The CMA's list of capital market institutions has no crowdfunding field, and its FinTech permit list holds no equity crowdfunding permit, so no official page shows who runs an arranging-licensed or equity platform today. Tahaluf Capital, named in the press as the only active equity platform, has no site we could open. What was checked, and the next steps, are in the hub's [research inventory](hub/research-inventory.md) and [gaps](hub/gaps.md).
