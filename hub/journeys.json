@@ -48,6 +48,11 @@
      "why_en": "Tax registration and your obligations."
     },
     {
+     "res": "SFH-122",
+     "why_ar": "مزود فوترة إلكترونية متوافق قبل أول فاتورة.",
+     "why_en": "A compliant e-invoicing provider before your first invoice."
+    },
+    {
      "res": "SFH-033",
      "why_ar": "احفظ الإيصالات: بعض الرسوم يُسترد.",
      "why_en": "Keep receipts: some fees are refundable."
@@ -275,6 +280,11 @@
      "res": "SFH-074",
      "why_ar": "الوكالات والتحقق ودليل المحامين المرخصين.",
      "why_en": "Powers of attorney, verification and licensed lawyers."
+    },
+    {
+     "res": "SFH-125",
+     "why_ar": "إن كنت تستورد منتجات استهلاكية أو تصنعها.",
+     "why_en": "If you import or make consumer products."
     }
    ],
    "saaea": [
@@ -477,6 +487,11 @@
      "why_en": "The same mentoring remotely if you are outside those cities."
     },
     {
+     "res": "SFH-123",
+     "why_ar": "مكتب لمنشآت في غرفة منطقتك لعقبة إجرائية.",
+     "why_en": "A Monsha'at office at your region's chamber for a procedural obstacle."
+    },
+    {
      "res": "SFH-040",
      "why_ar": "تسريع بلا حصة لشركات التقنية في البذرة.",
      "why_en": "Zero-equity acceleration for seed-stage tech."
@@ -495,6 +510,11 @@
      "res": "SFH-043",
      "why_ar": "مستثمرون ملائكيون ومسرّعة.",
      "why_en": "Angel investors and an accelerator."
+    },
+    {
+     "res": "SFH-107",
+     "why_ar": "حاضنة ومسرّعة في الرياض بمساحات عمل مجانية لشركات برامجها.",
+     "why_en": "An incubator and accelerator in Riyadh with free workspace for companies in its programmes."
     },
     {
      "res": "SFH-101",
@@ -540,6 +560,11 @@
      "res": "SFH-051",
      "why_ar": "التوظيف والعقود والتوطين.",
      "why_en": "Hiring, contracts and Saudization."
+    },
+    {
+     "res": "SFH-124",
+     "why_ar": "أين تُعلن الوظائف وما يعلنه غيرك.",
+     "why_en": "Where jobs are posted, and what others post."
     },
     {
      "res": "SFH-080",

@@ -1,6 +1,6 @@
 # الثغرات · Resource gaps needing further research
 
-**3 December 2026, updated 4 December 2026** · What the [Resource Hub](README.md) v1.0 does not yet cover well, in rough order of value to a founder. Each needs research from official or primary sources before anything is published.
+**3 December 2026, updated 4 December 2026 (round 4)** · What the [Resource Hub](README.md) v1.0 does not yet cover well, in rough order of value to a founder. Each needs research from official or primary sources before anything is published.
 
 <div dir="rtl">
 
@@ -16,11 +16,10 @@
 | **Arabic dialect text test sets (C5)** | BALSAM (SFH-111) does not mention dialects; SADA (SFH-121) covers Saudi dialects in speech only and bars commercial use | Published Saudi dialect text datasets with a licence that allows commercial testing, read at source |
 | **Saudi-specific validation resources** | Only three validation records, all international | University entrepreneurship centres, Monsha'at business support centres, chambers' SME programmes |
 | **Mentorship networks beyond Monsha'at** | Monsha'at's support centres and Nawafth app (SFH-119, SFH-120) are listed since 4 December 2026; no chamber, university or angel mentor network is | Chambers, university alumni and angel networks, with their own pages |
-| **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | The CMA and SAMA lists of licensed or permitted companies, read from the regulators' pages |
-| **ZATCA-qualified e-invoicing solution providers** | Every new business must invoice electronically | ZATCA's published list of qualified providers |
-| **Badir, Biban, Jadarat, SABER** | Important national programmes whose pages did not load on 3 Dec 2026 | Re-open in a browser; record the correct addresses |
+| **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | Checked 4 December 2026: SAMA's licensed-entities page lists 32 finance companies with no activity column (SAMA's July 2026 news counts 78), and the CMA's September 2025 announcement links no list. Next: SAMA's Arabic licensed-entities pages and the CMA's list of capital market institutions, or one record per platform read from each SAMA licensing announcement |
+| **Badir and Biban** | National programmes whose sites did not load on 3 or 4 December 2026 (Jadarat and SABER opened on 4 December and are SFH-124 and SFH-125) | Find their current addresses from Monsha'at's or KACST's own pages |
 | **SAMA regulatory sandbox and the SDAIA AI ethics documents** | Pages returned errors | Re-open; the [regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) already records the instruments |
-| **Support outside the four support-centre cities** | Monsha'at's centres are in Riyadh, Jeddah, Al Khobar and Madinah (SFH-119); Nawafth (SFH-120) is remote | Chambers and university centres in other regions, with their own pages |
+| **Support outside the four support-centre cities** | Monsha'at's centres are in Riyadh, Jeddah, Al Khobar and Madinah (SFH-119); Nawafth (SFH-120) is remote; since 4 December 2026 the Business Facilitation Offices at the chambers (SFH-123, partly verified) are listed, but their branch list did not render and they handle procedural obstacles, not mentoring | Chambers and university centres in other regions, with their own pages |
 
 ## Also missing
 
@@ -36,6 +35,5 @@
 ## Records to re-open soon
 
 - The 19 records carried from the funding directory (checked 18 to 20 November 2026): due by mid-February 2027 at the latest.
-- SFH-107 (The Garage): needs recheck now.
 - SFH-033 (Estrdad): its stated registration window ends with 2026.
 - SFH-102 (Sanabil): the batch shown ends on 9 December 2026; look for the next one.

@@ -4502,12 +4502,12 @@
    "provider_ar": "لا تسمّي الصفحة الجهة المشغّلة",
    "provider_en": "Operator not named on its page",
    "url": "https://thegarage.sa/",
-   "desc_ar": "حاضنة للأفكار في مرحلتها الأولى، وبرنامج «الجسر» من 16 أسبوعاً بين الحاضنات والمسرّعات.",
-   "desc_en": "An incubator for early ideas, and The Bridge, a 16-week programme between incubation and acceleration.",
+   "desc_ar": "حاضنة تستقبل الأفكار في مرحلتها الأولى حتى تصير منتجاً أولياً بنموذج عمل واضح، ومسرّعة لشركات قائمة تحقق مبيعات، وبرامج تستضيفها لجهات أخرى، مع مساحات عمل مجانية لشركات برامجها في الرياض.",
+   "desc_en": "An incubator that takes early ideas to a prototype with a clear business model, an accelerator for companies already selling, and programmes it hosts for other bodies, with free workspace in Riyadh for companies in its programmes.",
    "problem_ar": "تبحث عن مساحة واحتضان في الرياض.",
    "problem_en": "You are looking for space and incubation in Riyadh.",
-   "use_ar": "تحقق من الموقع بنفسك: لم يفتح في 3 ديسمبر 2026.",
-   "use_en": "Check the site yourself: it did not open on 3 December 2026.",
+   "use_ar": "اختر بين الحاضنة والمسرّعة بحسب مبيعاتك، وتابع حساباته لمواعيد التقديم؛ ونتائج القبول تستغرق شهرين إلى ثلاثة.",
+   "use_en": "Choose the incubator or the accelerator by whether you have sales, and follow its accounts for intake dates; decisions take two to three months.",
    "stages": [
     "idea",
     "mvp"
@@ -4518,12 +4518,13 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
-   "eligibility_en": "Not stated on the page we opened.",
-   "cost": "unknown",
-   "cost_ar": "لا تذكر الصفحة تكلفة.",
-   "cost_en": "The page states no cost.",
+   "eligibility_ar": "برامجه متاحة لمختلف الجنسيات بحسب الصفحة؛ وشروط كل برنامج في صفحته.",
+   "eligibility_en": "Open to all nationalities, per the page; each programme's conditions are on its page.",
+   "cost": "free",
+   "cost_ar": "المرافق ومساحات العمل بلا رسوم لشركات برامجه، بحسب الصفحة. لا تذكر حصة أو مبلغاً.",
+   "cost_en": "Facilities and workspace are free for companies in its programmes, per the page. No equity or amount stated.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4531,10 +4532,10 @@
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "needs-recheck",
-    "date": "2026-11-20",
-    "method": "directory",
-    "note": "Verified in the funding directory on 20 Nov 2026; the site returned an error to an automated fetch on 3 Dec 2026."
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page and FAQ read 4 Dec 2026; the operator is still not named. The funding directory entry (checked 20 Nov 2026) also lists The Bridge programme."
    },
    "applications": "not-stated",
    "related": [
@@ -4546,8 +4547,8 @@
     "credibility": 2,
     "usefulness": 2,
     "relevance": 3,
-    "accessibility": 2,
-    "freshness": 1,
+    "accessibility": 3,
+    "freshness": 3,
     "ease": 2,
     "impact": 2
    },
@@ -5433,6 +5434,259 @@
    "gaps": [
     "C5"
    ]
+  },
+  {
+   "id": "SFH-122",
+   "category": "operations",
+   "subcategory": "e-invoicing providers",
+   "name_ar": "قائمة مزودي حلول الفوترة الإلكترونية",
+   "name_en": "E-invoicing Solution Providers Directory",
+   "provider_ar": "هيئة الزكاة والضريبة والجمارك",
+   "provider_en": "Zakat, Tax and Customs Authority (ZATCA)",
+   "url": "https://zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx",
+   "desc_ar": "قائمة استرشادية بمزودي حلول اجتازوا شروط التأهيل لدى الهيئة، يمكن تصفيتها بالمرحلة الأولى (الإصدار والحفظ) أو الثانية (الربط والتكامل). كانت في نحو 140 صفحة بثمانية مزودين لكل صفحة يوم فتحناها.",
+   "desc_en": "An indicative list of solution providers that passed ZATCA's qualification criteria, filterable by Phase 1 (generation and storage) or Phase 2 (integration). It ran to about 140 pages of eight providers each on the day we opened it.",
+   "problem_ar": "تحتاج إلى نظام فوترة إلكترونية متوافق، ولا تعرف من أين تبدأ البحث.",
+   "problem_en": "You need a compliant e-invoicing system and do not know where to start looking.",
+   "use_ar": "صفِّ القائمة بالمرحلة التي تلزمك، واختر مزودين أو ثلاثة، واسأل كلاً منهم كيف يربط نظامه بمتجرك أو وكيلك قبل أن توقّع.",
+   "use_en": "Filter by the phase you need, shortlist two or three providers, and ask each how its system connects to your store or agent before you sign.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "القائمة مفتوحة للتصفح. وتقول الهيئة إن المكلف ملتزم إن استوفى نظامه المتطلبات ولو لم يكن مزوده في القائمة.",
+   "eligibility_en": "Open to browse. ZATCA says a taxpayer is compliant if its system meets the requirements, even when the provider is not on the list.",
+   "cost": "free",
+   "cost_ar": "التصفح مجاني؛ أسعار الحلول يحددها كل مزود.",
+   "cost_en": "Free to browse; each provider sets its own prices.",
+   "prerequisites_ar": "لا شيء للتصفح.",
+   "prerequisites_en": "Nothing to browse.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "The page says the list is indicative, not binding on taxpayers, and is not ZATCA's approval of the solutions. Page last updated 10 Aug 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md",
+    "02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md",
+    "02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md"
+   ],
+   "gaps": [
+    "S4"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-123",
+   "category": "support",
+   "subcategory": "mentoring and advice",
+   "name_ar": "مكاتب تسهيل الأعمال",
+   "name_en": "Monsha'at Business Facilitation Offices",
+   "provider_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)، مع الغرف التجارية",
+   "provider_en": "Small and Medium Enterprises General Authority (Monsha'at), with the chambers of commerce",
+   "url": "https://monshaat.gov.sa/en/EODBoffices",
+   "desc_ar": "مكاتب لمنشآت داخل الغرف التجارية في مناطق المملكة، تستمع إلى العقبات التي تواجهك مع الجهات وتعمل على حلها مع القطاع العام. ونشرت منشآت افتتاح مكتب في غرفة تبوك (فبراير 2025)، ومكاتب خدمة في جازان والباحة وعسير والقصيم.",
+   "desc_en": "Monsha'at offices inside chambers of commerce across the Kingdom's regions that hear the obstacles you meet with government bodies and work on them with the public sector. Monsha'at has announced an office at the Tabuk Chamber (February 2025) and service offices in Jazan, Al-Baha, Aseer and Qassim.",
+   "problem_ar": "أنت خارج الرياض وجدة والخبر والمدينة، وتعطّلك عقبة إجرائية لا تعرف من يحلها.",
+   "problem_en": "You are outside Riyadh, Jeddah, Al Khobar and Madinah, and a procedural obstacle is holding you up.",
+   "use_ar": "اكتب العقبة في سطرين مع الجهة والخطوة التي توقفت عندها، ثم اسأل غرفة منطقتك عن مواعيد المكتب وزره.",
+   "use_en": "Write the obstacle in two lines, naming the body and the step where you got stuck, then ask your region's chamber for the office's hours and visit.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "المنشآت الصغيرة والمتوسطة ورواد الأعمال.",
+   "eligibility_en": "SMEs and entrepreneurs.",
+   "cost": "free",
+   "cost_ar": "خدمة مجانية بحسب الصفحة.",
+   "cost_en": "A free service, per the page.",
+   "prerequisites_ar": "زيارة المكتب في الغرفة التجارية بعد التحقق من مواعيده.",
+   "prerequisites_en": "A visit to the office at the chamber after checking its hours.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "The service page did not render its list of branches; the Tabuk and Jazan offices are from Monsha'at's own news pages (4 Feb 2025, 19 Nov 2025). Service in Arabic only."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-124",
+   "category": "talent",
+   "subcategory": "job platform",
+   "name_ar": "جدارات: المنصة الوطنية الموحدة للتوظيف",
+   "name_en": "Jadarat: National Unified Employment Platform",
+   "provider_ar": "صندوق تنمية الموارد البشرية (هدف)",
+   "provider_en": "Human Resources Development Fund (HRDF)",
+   "url": "https://jadarat.sa/",
+   "desc_ar": "المنصة الوطنية لاستقبال طلبات التوظيف ومعالجتها، فيها وظائف من القطاعات الخاص والحكومي وشبه الحكومي في مناطق المملكة. عرضت أكثر من 23 ألف وظيفة في القطاع الخاص يوم فتحناها.",
+   "desc_en": "The national platform for receiving and processing hiring, with private, government and semi-government vacancies across the regions. It showed more than 23,000 private-sector jobs on the day we opened it.",
+   "problem_ar": "ستوظف أول موظف سعودي، ولا تعرف أين تعلن الوظيفة أو بكم يعلن غيرك عن مثلها.",
+   "problem_en": "You are about to hire your first Saudi employee and do not know where to post the job or what similar posts look like.",
+   "use_ar": "تصفّح وظائف مثل وظيفتك في منطقتك قبل أن تكتب إعلانك، ثم اقرأ «التوظيف الأول» في إطار المعرفة.",
+   "use_en": "Browse posts like yours in your region before writing your own, then read 'the first hire' in the knowledge framework.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "التصفح مفتوح؛ التقديم والحسابات تتطلب تسجيل الدخول. لا تشرح الصفحة الرئيسية خطوات صاحب العمل.",
+   "eligibility_en": "Browsing is open; applying and accounts need a login. The home page does not explain the employer steps.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة الرئيسية رسوماً.",
+   "cost_en": "The home page states no fees.",
+   "prerequisites_ar": "تسجيل الدخول للتقديم أو النشر.",
+   "prerequisites_en": "A login to apply or post.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page read; the operator is named in the page's own news items (HRDF). Employer posting not checked."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md"
+   ],
+   "gaps": [],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-125",
+   "category": "operations",
+   "subcategory": "product conformity",
+   "name_ar": "منصة سابر",
+   "name_en": "SABER",
+   "provider_ar": "الهيئة السعودية للمواصفات والمقاييس والجودة",
+   "provider_en": "Saudi Standards, Metrology and Quality Organization (SASO)",
+   "url": "https://saber.sa/",
+   "desc_ar": "منصة تسجيل المنتجات الاستهلاكية وشهادات المطابقة وإصدار شهادات الإرسالية قبل دخولها السوق السعودي، للمستوردين والمصانع المحلية والأفراد، مع قوائم جهات تقويم المطابقة واللوائح الفنية.",
+   "desc_en": "The platform for registering consumer products, conformity certificates and shipment certificates before goods enter the Saudi market, for importers, local factories and individuals, with lists of conformity bodies and technical regulations.",
+   "problem_ar": "ستبيع في متجرك منتجات تستوردها أو تصنعها، ولا تعرف ما تحتاجه قبل الفسح.",
+   "problem_en": "Your store will sell products you import or make, and you do not know what is needed before clearance.",
+   "use_ar": "ابحث عن منتجك في اللوائح الفنية في سابر قبل أن تطلب أول شحنة، واحسب وقت الشهادات وتكلفتها في خطة الإطلاق.",
+   "use_en": "Look up your product in SABER's technical regulations before ordering the first shipment, and put certificate time and cost into your launch plan.",
+   "stages": [
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "المستوردون والمصانع المحلية والأفراد والجهات الحكومية.",
+   "eligibility_en": "Importers, local factories, individuals and government bodies.",
+   "cost": "varies",
+   "cost_ar": "للتكاليف سؤال في أسئلة المنصة الشائعة؛ لم نقرأ جوابه.",
+   "cost_en": "Costs are covered in the platform's FAQ, which we did not read.",
+   "prerequisites_ar": "حساب في المنصة.",
+   "prerequisites_en": "An account on the platform.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page read. Costs and certificate times not checked."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md",
+    "02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md"
+   ],
+   "gaps": [
+    "S1"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
   }
  ]
 }

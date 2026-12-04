@@ -1,6 +1,6 @@
 # تقرير التحقق · Verification report
 
-**3 December 2026, updated 4 December 2026** · Scope: the 86 records and 8 journeys of the [Resource Hub](README.md) v1.1 (72 in round 1, 10 in round 2, 4 in round 3) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+**3 December 2026, updated 4 December 2026** · Scope: the 90 records and 8 journeys of the [Resource Hub](README.md) v1.2 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
 
 <div dir="rtl">
 
@@ -21,6 +21,14 @@ What this round does not change: seven of the ten are international guides, so t
 Four Saudi government records added to replace or sit beside international guides: SFH-118 Monsha'at Tool Kit (B3, E5; **partly verified**: the service page and listing were read, the guides need a unified-profile login and were not opened), SFH-119 Monsha'at SME Support Centers and SFH-120 the Nawafth app (mentoring and consultations, E4; verified by fetch), and SFH-121 SADA, SDAIA's Saudi-dialect speech dataset (C5; opened in Chrome on Kaggle, verified). SADA's licence is CC BY-NC-SA 4.0, which bars commercial use; the record says so. Totals: 86 records, 80 verified, 5 partly verified, 1 needing recheck.
 
 SFH-117 stays partly verified: the Q2 2026 issue could not be opened from GASTAT's category page in Chrome (the publication link did not open), and its press coverage was not used as a source.
+
+## Round 4: rechecks and practical gaps (4 December 2026)
+
+Four Saudi government records added, all opened in the owner's Chrome on 4 December 2026: SFH-122 ZATCA's E-invoicing Solution Providers Directory (S4; verified; about 140 pages of eight providers; the page calls the list indicative and not an approval), SFH-123 Monsha'at's Business Facilitation Offices (E4; **partly verified**: the service page was read but did not render its branch list; the Tabuk office and the Jazan, Al-Baha, Aseer and Qassim offices are taken from Monsha'at's news pages of 4 February 2025 and 19 November 2025, read by fetch), SFH-124 Jadarat (verified; home page only, employer steps not checked) and SFH-125 SABER (S1; verified; costs not checked).
+
+Rechecks: SFH-107 The Garage opened and is **verified** (home page and FAQ; operator still not named). Badir (badir.com.sa) and Biban (biban.sa) still did not load. SAMA's licensed-entities page for finance companies opened but lists 32 names with no activity column, so no crowdfunding record could be written from it; the regulator's own count in its July 2026 news is 78 finance companies.
+
+Totals: 90 records, 84 verified, 6 partly verified, none needing recheck.
 
 ## How records were checked (round 1, 3 December 2026)
 

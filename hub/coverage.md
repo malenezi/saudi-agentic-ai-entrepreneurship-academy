@@ -26,15 +26,15 @@ For each question of the [readiness diagnostic](../diagnostic/README.md): its SA
 | T3 | How do you know the agent does its job? | yes | 4 | SFH-108 Define success criteria and build evaluations · SFH-109 Evaluation best practices · SFH-110 Inspect evaluation framework · SFH-111 BALSAM Arabic language model benchmark |
 | T4 | What stops the agent from doing what it must not? | yes | 3 | SFH-075 OWASP Top 10 for LLM Applications · SFH-062 Model Context Protocol (MCP) · SFH-076 NIST AI Risk Management Framework |
 | T5 | Do you know where data goes and who your providers are? |  | 3 | SFH-070 National Data Governance Platform · SFH-071 National Cybersecurity Authority: controls and guidelines · SFH-062 Model Context Protocol (MCP) |
-| S1 | Have you checked whether your activity is regulated or needs a licence? | yes | 3 | SFH-001 Saudi Center for Competitiveness and Business · SFH-074 Najiz · SFH-066 Saudi Data and AI Authority (SDAIA) · SFH-039 CMA FinTech Lab · SFH-106 CST regulatory sandbox |
+| S1 | Have you checked whether your activity is regulated or needs a licence? | yes | 3 | SFH-001 Saudi Center for Competitiveness and Business · SFH-074 Najiz · SFH-066 Saudi Data and AI Authority (SDAIA) · SFH-125 SABER · SFH-039 CMA FinTech Lab · SFH-106 CST regulatory sandbox |
 | S2 | Are you prepared for personal data protection? | yes | 4 | SFH-070 National Data Governance Platform |
 | S3 | What is your legal set-up for trading and invoicing? | yes | 2 | SFH-001 Saudi Center for Competitiveness and Business · SFH-002 Ministry of Commerce e-services · SFH-056 Freelance document · SFH-003 Ministry of Investment: investor registration · SFH-004 Balady · SFH-074 Najiz |
-| S4 | Do you know your position on VAT and e-invoicing? |  | 3 | SFH-050 Zakat, Tax and Customs Authority (ZATCA) |
+| S4 | Do you know your position on VAT and e-invoicing? |  | 3 | SFH-050 Zakat, Tax and Customs Authority (ZATCA) · SFH-122 E-invoicing Solution Providers Directory |
 | S5 | Have you put together the compliance file buyers ask for? |  | 4 | SFH-071 National Cybersecurity Authority: controls and guidelines · SFH-072 Saudi Authority for Intellectual Property (SAIP) · SFH-054 Local Content and Government Procurement Authority (LCGPA) · SFH-076 NIST AI Risk Management Framework |
 | E1 | How much time and team does the venture have? |  | 2 | SFH-051 Qiwa · SFH-052 GOSI · SFH-080 Human Resources Development Fund (Hadaf) · SFH-081 Tuwaiq Academy · SFH-082 Doroob · SFH-090 Tech Crew salary support · SFH-091 Boost founder stipend · SFH-097 Tamkeen talent retention · SFH-100 Lead It technical leadership training |
 | E2 | Do you have a plan to reach your first customers? |  | 4 | SFH-053 Etimad · SFH-006 Federation of Saudi Chambers · SFH-096 Connect qualification grant · SFH-055 Saudi Exports Development Authority · SFH-105 9/10ths |
 | E3 | How is the trial with a customer run? | yes | 4 | SFH-073 Saudi Center for Commercial Arbitration (SCCA) · SFH-096 Connect qualification grant |
-| E4 | How do you plan and decide? |  | 3 | SFH-020 Y Combinator Startup School · SFH-119 Monsha'at SME Support Centers · SFH-120 Nawafth Monsha'at app |
+| E4 | How do you plan and decide? |  | 3 | SFH-020 Y Combinator Startup School · SFH-119 Monsha'at SME Support Centers · SFH-120 Nawafth Monsha'at app · SFH-123 Monsha'at Business Facilitation Offices |
 | E5 | Do you track the venture's numbers? |  | 3 | SFH-118 Monsha'at Tool Kit · SFH-116 16 Startup Metrics |
 
 **30 of 30 questions** have at least one external resource. Without one yet: none.
