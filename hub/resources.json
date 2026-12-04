@@ -7274,6 +7274,316 @@
     "ease": 3,
     "impact": 2
    }
+  },
+  {
+   "id": "SFH-150",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "حاضنة الهيدب لحاضنات ومسرعات الأعمال (الباحة)",
+   "name_en": "Al-Hudaib Business Incubators and Accelerators (Al Baha)",
+   "provider_ar": "شركة الهيدب لحاضنات ومسرعات الأعمال",
+   "provider_en": "Al-Hudaib Business Incubators and Accelerators Company",
+   "url": "https://sian.monshaat.gov.sa/ar/members/233",
+   "desc_ar": "حاضنة في الباحة مرخصة من منشآت، تقدم التوجيه والإرشاد وقاعات التدريب وخدمات قانونية ومحاسبية وخدمات الموارد البشرية، في قطاعات منها التقنية والسياحة والتقنية المالية والتعليم الإلكتروني والزراعة وريادة الأعمال الاجتماعية. مدة الاحتضان 24 شهراً.",
+   "desc_en": "A Monsha'at-licensed incubator in Al Baha offering mentoring, training rooms, legal, accounting and HR services, in sectors including technology, tourism, fintech, e-learning, agriculture and social entrepreneurship. Incubation period: 24 months.",
+   "problem_ar": "تبني مشروعاً في الباحة وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Al Baha and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. Two ventures incubated at the time."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-151",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "فايبز العلا",
+   "name_en": "Vibes AlUla",
+   "provider_ar": "الهيئة الملكية لمحافظة العلا",
+   "provider_en": "Royal Commission for AlUla",
+   "url": "https://sian.monshaat.gov.sa/ar/members/225",
+   "desc_ar": "مركز لريادة الأعمال تملكه الهيئة الملكية لمحافظة العلا لتمكين رواد الأعمال في العلا ببرامج مشتركة وإرشاد وخدمات ومساحات مكتبية، في قطاعات التقنية والسياحة والترفيه وخدمات الأعمال والزراعة. مدة الاحتضان 6 أشهر.",
+   "desc_en": "An entrepreneurship hub owned by the Royal Commission for AlUla to enable AlUla's entrepreneurs with shared programmes, mentoring, services and office space, in technology, tourism, entertainment, business services and agriculture. Incubation period: 6 months.",
+   "problem_ar": "تبني مشروعاً في العلا وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in AlUla and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. 15 ventures incubated and 30 graduates at the time; the description is in English on the Arabic page."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-152",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "وورك كورنر (أبها)",
+   "name_en": "Work Corner (Abha)",
+   "provider_ar": "وورك كورنر",
+   "provider_en": "Work Corner",
+   "url": "https://sian.monshaat.gov.sa/ar/members/134",
+   "desc_ar": "حاضنة أعمال من الفئة (أ) في أبها ببرنامج للتوجيه والإرشاد وتطوير الأعمال ومساحات عمل مشتركة، وخدمات تسويق وهوية واستشارات مالية وقانونية ومحاسبية، في قطاعات منها الحلول التقنية والبرمجيات كخدمة والسياحة والزراعة. مدة الاحتضان 6 أشهر.",
+   "desc_en": "A class-A business incubator in Abha with mentoring and business development, coworking space, and marketing, branding, financial, legal and accounting services, in sectors including tech solutions, SaaS, tourism and agriculture. Incubation period: 6 months.",
+   "problem_ar": "تبني مشروعاً في أبها وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Abha and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. 15 ventures incubated and 130 graduates at the time."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-153",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "دور الريادة (الطائف)",
+   "name_en": "Dour Al-Riyadah (Taif)",
+   "provider_ar": "دور الريادة",
+   "provider_en": "Dour Al-Riyadah",
+   "url": "https://sian.monshaat.gov.sa/ar/members/82",
+   "desc_ar": "حاضنة أعمال ومساحات عمل مشتركة ومكاتب افتراضية في الطائف، لرواد الأعمال والمهن الحرة، في قطاعات منها البرمجيات كخدمة والسياحة والحلول المالية. مدة الاحتضان 12 شهراً.",
+   "desc_en": "A business incubator with coworking space and virtual offices in Taif, for entrepreneurs and freelancers, in sectors including SaaS, tourism and financial solutions. Incubation period: 12 months.",
+   "problem_ar": "تبني مشروعاً في الطائف وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Taif and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. 19 ventures incubated at the time."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-154",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "مركز التنمية الصناعية (ينبع الصناعية)",
+   "name_en": "Industrial Development Centre (Yanbu Industrial)",
+   "provider_ar": "الهيئة الملكية للجبيل وينبع: الإدارة العامة للتعليم بينبع",
+   "provider_en": "Royal Commission for Jubail and Yanbu: education department, Yanbu",
+   "url": "https://sian.monshaat.gov.sa/ar/members/128",
+   "desc_ar": "مركز لريادة الأعمال تحت مظلة الإدارة العامة للتعليم بالهيئة الملكية بينبع، مرخص من منشآت حاضنةَ أعمال، يقدم برامج وخدمات لرواد الأعمال والمنشآت في القطاع الصناعي: التوجيه والإرشاد وقاعات التدريب، في قطاعات منها البتروكيماويات والصناعات الدوائية والسياحة والحلول التقنية. مدة الاحتضان 3 أشهر.",
+   "desc_en": "An entrepreneurship centre under the Royal Commission's education department in Yanbu, licensed by Monsha'at as an incubator, with programmes for entrepreneurs and businesses in industry: mentoring and training rooms, in sectors including petrochemicals, pharmaceuticals, tourism and tech solutions. Incubation period: 3 months.",
+   "problem_ar": "تبني مشروعاً في ينبع وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Yanbu and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. 25 ventures incubated and 10 graduates at the time."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
   }
  ]
 }
