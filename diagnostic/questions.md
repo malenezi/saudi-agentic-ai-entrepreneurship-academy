@@ -295,7 +295,7 @@ Does your funding plan fit your stage? · weight 1
 
 **Resources:** [Funding directory (verified entries only)](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) · [Lesson: growth paths and funding](../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md) · [Dilution calculator](../tools.html#dilution) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [Monsha'at support programmes and services guide](https://monshaat.gov.sa/en/catalyst-listing?page=0) `SFH-034` · [Entrepreneurs Financing](https://www.sdb.gov.sa/ar/enterprise-financing/entrepreneur-financing) `SFH-030` · [Kafalah financing guarantee (SME Bank)](https://www.smebank.gov.sa/ar) `SFH-031`
+**External resources (Resource Hub):** [Monsha'at support programmes and services guide](https://monshaat.gov.sa/en/catalyst-listing?page=0) `SFH-034` · [Entrepreneurs Financing](https://www.sdb.gov.sa/ar/enterprise-financing/entrepreneur-financing) `SFH-030` · [Kafalah financing guarantee (SME Bank)](https://www.smebank.gov.sa/ar/services/programs/loan-guarantee) `SFH-031`
 
 ## المنتج والتقنية · Product and technology
 

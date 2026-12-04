@@ -1,6 +1,6 @@
 # السجل التنظيمي · Regulatory register
 
-Last full review: **16 November 2026** · Data protection and tax rows updated **18 November 2026** · **20 November 2026:** every row and claim that was marked "to verify" was checked against the issuer's own site or the Bureau of Experts; what could not be confirmed was removed and is listed in [what was removed](not-adopted.md). Rows confirmed earlier keep their earlier dates and sources · **22 November 2026:** zakat, income tax, the E-Commerce Law's articles, the Anti-Commercial Fraud Law, wage protection, work permits and the two financial sandboxes were restored or added, each from its issuer's page (A152 to A160)
+Last full review: **16 November 2026** · Data protection and tax rows updated **18 November 2026** · **20 November 2026:** every row and claim that was marked "to verify" was checked against the issuer's own site or the Bureau of Experts; what could not be confirmed was removed and is listed in [what was removed](not-adopted.md). Rows confirmed earlier keep their earlier dates and sources · **22 November 2026:** zakat, income tax, the E-Commerce Law's articles, the Anti-Commercial Fraud Law, wage protection, work permits and the two financial sandboxes were restored or added, each from its issuer's page (A152 to A160) · **4 December 2026:** the procurement row now names the new Government Tenders and Procurement Law (Royal Decree M/76, in force about 2 January 2027; A266)
 
 النسخة العربية: [regulatory-register.ar.md](regulatory-register.ar.md)
 
@@ -101,7 +101,7 @@ Last full review: **16 November 2026** · Data protection and tax rows updated *
 
 | Instrument | Authority | Status | Verification | Domain |
 |---|---|---|---|---|
-| Government Tenders and Procurement Law and regulations | Ministry of Finance | Binding | ✔ Royal Decree M/128 of 13/11/1440H on the Bureau of Experts' site. ✔ the Ministry's regulations page lists a **new** Government Tenders and Procurement Law with its implementing regulation next to the earlier one (A129). Which text governs a given tender is stated in the tender documents: check there and on the Ministry's page | 12 |
+| Government Tenders and Procurement Law and regulations | Ministry of Finance | Binding | ✔ Royal Decree M/128 of 13/11/1440H on the Bureau of Experts' site. ✔ a **new** law, Royal Decree M/76 of 27/2/1448H, published in the gazette on 4 September 2026, replaces M/128 and takes effect 120 days after publication, about 2 January 2027 by our count (A266). Tenders issued under M/128 stay under it. Which text governs a given tender is stated in the tender documents | 12 |
 | Regulation on preference for local content, local SMEs and listed companies in works and procurement | Local Content and Government Procurement Authority; Ministry of Finance | Binding in public procurement | ✔ approved by Council of Ministers Resolution 245 of 29/3/1441H; listed on the Ministry's regulations page (A129) | 12 |
 
 ## Metadata standard for new entries

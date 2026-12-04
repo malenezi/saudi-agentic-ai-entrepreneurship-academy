@@ -22,6 +22,19 @@ Four Saudi government records added to replace or sit beside international guide
 
 SFH-117 stays partly verified: the Q2 2026 issue could not be opened from GASTAT's category page in Chrome (the publication link did not open), and its press coverage was not used as a source.
 
+## Audit: 4 December 2026
+
+A full check of all 90 records after round 4, by the maintainer's assistant (not an independent reviewer).
+
+- **Automated:** the build, 429 tests and the CI checks pass; every `related` path and journey link resolves; no duplicate IDs; no record says applications are open; the hub and the diagnostic render at 1280 and 390 px without errors, and a diagnostic report's "open in the hub" link shows the matching records.
+- **External links (GitHub's weekly workflow, run by hand):** JADA's address had moved; SFH-038 now points to jada.com.sa (the home page states 47 portfolio funds, as recorded).
+- **Re-read against their pages:** ten records with figures were sampled. Three corrected: **SFH-041** TAQADAM (USD 40,000 is for teams that pass the bootcamp, not for every accepted team), **SFH-065** Microsoft for Startups (credits unlock over time, up to USD 5,000 first; eligibility now stated, so verified), **SFH-111** BALSAM (its page does not name a lead body). SFH-030, SFH-075, SFH-112 and SFH-121 matched.
+- **Duplicate addresses:** SFH-031 Kafalah shared the SME Bank's home page with SFH-013; it now points to the programme's own page. SFH-044 and SFH-101 share CODE's page, which describes both.
+- **Scoring:** SFH-060 had freshness 2 though its page was opened on its date; set to 3 by the anchor, which moves it to A.
+- **Language field:** it records the language of the page we read, not whether the provider serves in Arabic. The label now says so; 60 records list English only (see [gaps](gaps.md)).
+
+Totals after the audit: 90 records, 85 verified, 5 partly verified, none needing recheck; A 22, B 66, C 2.
+
 ## Round 4: rechecks and practical gaps (4 December 2026)
 
 Four Saudi government records added, all opened in the owner's Chrome on 4 December 2026: SFH-122 ZATCA's E-invoicing Solution Providers Directory (S4; verified; about 140 pages of eight providers; the page calls the list indicative and not an approval), SFH-123 Monsha'at's Business Facilitation Offices (E4; **partly verified**: the service page was read but did not render its branch list; the Tabuk office and the Jazan, Al-Baha, Aseer and Qassim offices are taken from Monsha'at's news pages of 4 February 2025 and 19 November 2025, read by fetch), SFH-124 Jadarat (verified; home page only, employer steps not checked) and SFH-125 SABER (S1; verified; costs not checked).
