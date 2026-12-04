@@ -197,6 +197,11 @@
      "why_en": "A guarantee when a lender asks for collateral."
     },
     {
+     "res": "SFH-126",
+     "why_ar": "قبل منصات التمويل الجماعي بالدين: ما يجب أن يذكره عقدك، وسقف التمويل ومدته. والمنصات المرخصة في الفهرس بفئة التمويل.",
+     "why_en": "Before a debt crowdfunding platform: what your contract must state, and the cap and term. The licensed platforms are in the catalogue under funding."
+    },
+    {
      "res": "SFH-041",
      "why_ar": "مسرّعة بتمويل للفرق المقبولة.",
      "why_en": "An accelerator that funds accepted teams."

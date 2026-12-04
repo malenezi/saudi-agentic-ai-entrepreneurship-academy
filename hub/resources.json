@@ -5747,6 +5747,899 @@
     "ease": 2,
     "impact": 2
    }
+  },
+  {
+   "id": "SFH-126",
+   "category": "legal",
+   "subcategory": "financial regulation",
+   "name_ar": "قواعد ممارسة نشاط التمويل الجماعي بالدين: أحكام النشاط",
+   "name_en": "Rules for Engaging in Debt-Based Crowdfunding: activity provisions",
+   "provider_ar": "البنك المركزي السعودي",
+   "provider_en": "Saudi Central Bank (SAMA)",
+   "url": "https://rulebook.sama.gov.sa/en/entiresection/2708",
+   "desc_ar": "الفصل الرابع من القواعد في دليل أنظمة البنك المركزي: التمويل مقصور على المنشآت التجارية المسجلة في المملكة، وسقف التمويل القائم للمنشأة الصغيرة أو المتوسطة 7.5 ملايين ريال، ومدة جمع التمويل حتى 60 يوماً، ويصل المبلغ خلال خمسة أيام عمل من اكتماله، والسداد حتى 60 شهراً وإلكترونياً فقط. ويحدد ما يجب أن يذكره عقدك: الرسوم، ومعدل النسبة السنوي، والضمانات، والسداد المبكر، وأثر التأخر.",
+   "desc_en": "Chapter IV of the rules in SAMA's rulebook: finance only for commercial enterprises registered in Saudi Arabia; existing finance for an SME capped at SAR 7.5 million; a raise of up to 60 days, with funds reaching you within five working days of completion; repayment up to 60 months, electronically only. It lists what your contract must state: fees, APR, security, early repayment and the consequences of late payment.",
+   "problem_ar": "تفكر في تمويل من منصة تمويل جماعي بالدين، ولا تعرف ما الذي يحميك وما الذي ستُلزم به.",
+   "problem_en": "You are considering finance from a debt crowdfunding platform and do not know what protects you or what you will be bound to.",
+   "use_ar": "اقرأ المادتين 25 و28 قبل التقديم، واجعلهما قائمة تراجع بها عقد المنصة: هل ذكر الرسوم ومعدل النسبة السنوي والضمانات والسداد المبكر؟ واعلم أن المنصة ستنشر للمستثمرين وصف مشروعك ومؤشراته المالية.",
+   "use_en": "Read Articles 25 and 28 before applying and use them as a checklist for the platform's contract: does it state the fees, APR, security and early repayment? Expect the platform to publish your project description and financial indicators to investors.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "التمويل للمنشآت التجارية المسجلة في المملكة، ولا يُمنح لأغراض استهلاكية (المادة 26). ويُطلب منك تقديم قوائمك المالية وكشوف حسابك سنوياً على الأقل.",
+   "eligibility_en": "Finance is for commercial enterprises registered in Saudi Arabia and not for consumer purposes (Art. 26). You must submit financial statements, including bank statements, at least annually.",
+   "cost": "free",
+   "cost_ar": "القراءة مجانية. والقواعد لا تحدد أسعاراً ولا سقفاً للرسوم؛ تلزم المنصة بالإفصاح عنها.",
+   "cost_en": "Free to read. The rules set no prices or fee caps; they require the platform to disclose them.",
+   "prerequisites_ar": "لا شيء.",
+   "prerequisites_en": "Nothing.",
+   "language": [
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "Articles 23 to 29 read on SAMA's rulebook. SAMA's licensed-entities pages did not open (a 404 and a server error on 4 Dec 2026), so the rulebook and SAMA's licensing news are the sources for the platform records."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-127",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "ليندو",
+   "name_en": "Lendo",
+   "provider_ar": "شركة ليندو السعودية",
+   "provider_en": "Lendo",
+   "url": "https://www.lendo.sa/pricing",
+   "desc_ar": "منصة تمويل جماعي بالدين تقول إنها مرخصة من البنك المركزي ومتوافقة مع الشريعة: تمويل الفواتير وأوامر الشراء، ورأس المال العامل، والتمويل الآجل. صفحة الأسعار تذكر برامج مشتركة مع بنك المنشآت والصندوق الثقافي.",
+   "desc_en": "A debt crowdfunding platform that states it is SAMA-licensed and Sharia-compliant: invoice and purchase-order finance, working capital and term finance. Its pricing page lists joint programmes with the SME Bank and the Cultural Fund.",
+   "problem_ar": "تحتاج سيولة لفاتورة آجلة أو أمر شراء أو رأس مال عامل.",
+   "problem_en": "You need cash against an unpaid invoice, a purchase order, or for working capital.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "للمنشآت المسجلة في المملكة بعد استيفاء متطلبات الأهلية والتقييم الائتماني لدى المنصة. يصل التمويل الآجل إلى 3 ملايين ريال، وعنوان الموقع يذكر حتى 7.5 ملايين. تموّل فواتير المبيعات الآجلة لا فواتير المشتريات.",
+   "eligibility_en": "Businesses registered in Saudi Arabia that meet Lendo's eligibility and credit assessment. Term finance up to SAR 3 million; the site's title gives up to SAR 7.5 million. It finances sales invoices on credit, not purchase invoices.",
+   "cost": "loan",
+   "cost_ar": "تمويل الفواتير وأوامر الشراء: رسوم إدارية حتى 3% وعائد سنوي بين 12% و24%. برنامج بنك المنشآت: رسوم 2% وعائد يبدأ من 12%. الأسعار قد تتغير بحسب السجل الائتماني (آخر تحديث للصفحة: 1 فبراير 2026).",
+   "cost_en": "Invoice and purchase-order finance: an administrative fee up to 3% and an annual return of 12% to 24%. SME Bank programme: a 2% fee and a return from 12%. Prices can vary with credit history (page last updated 1 Feb 2026).",
+   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
+   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page and pricing page (with its FAQ) read in Chrome. The site states the SAMA licence; SAMA's own announcement for Lendo was not opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-128",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "رقمية",
+   "name_en": "Raqamyah",
+   "provider_ar": "رقمية للتمويل الجماعي بالدين",
+   "provider_en": "Raqamyah Debt Crowdfunding",
+   "url": "https://raqamyah.sa/ar/borrowers",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 67/أ ش/202301) تموّل الفواتير والمخزون وأوامر الشراء، ومنتجاً للشركات الناشئة والمنشآت الصغيرة يصل إلى 300 ألف ريال بموافقة خلال 48 ساعة. الحد الأعلى للتمويل في الصفحة 7.5 ملايين ريال.",
+   "desc_en": "SAMA-licensed (licence 67/A Sh/202301): invoice, inventory and purchase-order finance, and a product for startups and small businesses of up to SAR 300,000 with approval within 48 hours. The page gives up to SAR 7.5 million.",
+   "problem_ar": "تحتاج تمويلاً قصير الأجل لفاتورة أو مخزون أو أمر شراء، أو تمويلاً صغيراً سريعاً لشركة ناشئة.",
+   "problem_en": "You need short-term finance for an invoice, inventory or a purchase order, or a small, fast loan for a startup.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "الصفحة تعرض أسئلة الأهلية والمبالغ ولم تظهر إجاباتها لنا؛ تقول إن المنصة تموّل منشآت ذات ملاءة وأرباح مستقرة.",
+   "eligibility_en": "The page lists questions on eligibility and amounts whose answers did not display for us; it says it finances solvent businesses with stable, growing profits.",
+   "cost": "loan",
+   "cost_ar": "أسعار تقديرية لكل المنتجات: معدل نسبة سنوي 13% إلى 20% ورسوم إدارية 2% إلى 5%، بحسب التقييم الائتماني والمدة والمبلغ ومؤشر سايبور.",
+   "cost_en": "Indicative for all products: an APR of 13% to 20% and an administrative fee of 2% to 5%, depending on credit assessment, term, amount and SAIBOR.",
+   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
+   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Borrowers page read in Chrome; the FAQ answers (eligibility, minimum and maximum amounts) did not load. SAMA announced the licence on 1 Feb 2023 (news-818)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-129",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "فندينق سوق",
+   "name_en": "Funding Souq",
+   "provider_ar": "فندينق سوق",
+   "provider_en": "Funding Souq",
+   "url": "https://fundingsouq.com/sa/ar/borrow/",
+   "desc_ar": "تمويل متوافق مع الشريعة للشركات الصغيرة والمتوسطة، يُسدَّد شهرياً، بلا رسوم على السداد المبكر. مرخصة من البنك المركزي (ترخيص 86/أ ش/202403)، وتعرض الصفحة أمثلة للأسعار لمدد 6 و9 و12 شهراً.",
+   "desc_en": "Sharia-compliant finance for SMEs, repaid monthly, with no early-repayment fee. SAMA-licensed (licence 86/A Sh/202403); the page shows example rates for 6, 9 and 12 months.",
+   "problem_ar": "منشأتك قائمة ولها إيرادات، وتحتاج تمويلاً لرأس المال العامل.",
+   "problem_en": "Your business is established with revenue and needs working capital.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "شركة مسجلة في المملكة منذ سنتين على الأقل، بإيرادات لا تقل عن مليوني ريال، رابحة أو في طريقها إلى الربح، وتخضع للعناية الواجبة والتقييم الائتماني.",
+   "eligibility_en": "A company registered in Saudi Arabia for at least two years, with revenue of at least SAR 2 million, profitable or on the way to profit, subject to due diligence and credit assessment.",
+   "cost": "loan",
+   "cost_ar": "تقول الصفحة إن التسعير واضح بلا رسوم خفية، وتعرض نسباً تقريبية بحسب المدة؛ العرض النهائي بعد التقييم.",
+   "cost_en": "The page says pricing is clear with no hidden fees and shows indicative rates by term; the final offer follows the assessment.",
+   "prerequisites_ar": "سجل تجاري عمره سنتان على الأقل، وما يثبت الإيرادات.",
+   "prerequisites_en": "A commercial registration at least two years old, and evidence of revenue.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Borrow page read in Chrome. SAMA announced the licence on 3 Apr 2024 (news-1018), as the tenth debt crowdfunding company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-130",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "دنانير",
+   "name_en": "Dnaneer",
+   "provider_ar": "شركة دنانير للتمويل",
+   "provider_en": "Dnaneer Financing Company",
+   "url": "https://dnaneer.sa/%d8%a7%d9%84%d9%85%d9%82%d8%aa%d8%b1%d8%b6/",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 81/أ ش/202311) تقدم تمويل رأس المال العامل (لشركات التجارة الإلكترونية، مدة 12 شهراً)، وتمويل العقود، وتمويل المستخلصات، كل منها حتى 7.5 ملايين ريال، وتقول إن الموافقة خلال يومين وإن التمويل يمكن أن يُبنى على الإيرادات بربط بيانات المنشأة البنكية.",
+   "desc_en": "SAMA-licensed (licence 81/A Sh/202311): working capital (for e-commerce businesses, 12 months), contract finance and progress-billing finance, each up to SAR 7.5 million, with approval in two days; finance can be based on revenue by connecting the business's bank data.",
+   "problem_ar": "تبيع عبر متجر إلكتروني أو لديك عقد أو مستخلص، وتحتاج سيولة قبل أن يدفع عميلك.",
+   "problem_en": "You sell online or hold a contract or progress claim, and need cash before your customer pays.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "سجل تجاري ساري، والقوائم المالية أو كشف حساب معتمد لآخر 12 شهراً على الأقل؛ وللمنصة أن تطلب مستندات أخرى. مراجعة الطلب يوما عمل من اكتمال المتطلبات.",
+   "eligibility_en": "A valid commercial registration and financial statements or a certified bank statement for at least the last 12 months; the platform may ask for more. Review takes two working days once complete.",
+   "cost": "loan",
+   "cost_ar": "تقول الصفحة إنها تعرض الرسوم كاملة؛ لم نرَ نسباً في صفحة المقترض.",
+   "cost_en": "The page says all fees are shown in full; we saw no rates on the borrower page.",
+   "prerequisites_ar": "كشف حساب بنكي لآخر 12 شهراً.",
+   "prerequisites_en": "Twelve months of bank statements.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and borrower pages read in Chrome. SAMA announced the licence on 22 Nov 2023 (news-995), as the eighth debt crowdfunding company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-131",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "تعميد",
+   "name_en": "Tameed",
+   "provider_ar": "تعميد للتمويل الجماعي بالدين",
+   "provider_en": "Tameed Debt Crowdfunding",
+   "url": "https://www.ta3meed.com/get-funding",
+   "desc_ar": "منصة مرخصة من البنك المركزي متخصصة في تمويل الموردين: تمويل أوامر الشراء والفواتير المعتمدة من جهات حكومية أو شركات كبرى، والتمويل يصل خلال 48 ساعة بحسب الصفحة. الحد الأعلى 7.5 ملايين ريال للمنشآت متناهية الصغر والصغيرة والمتوسطة.",
+   "desc_en": "A SAMA-licensed platform for supplier finance: purchase orders and approved invoices from government bodies or large companies, funded within 48 hours according to the page. Up to SAR 7.5 million for micro, small and medium businesses.",
+   "problem_ar": "فزت بأمر شراء من جهة حكومية أو شركة كبرى، وتحتاج سيولة لتنفيذه.",
+   "problem_en": "You have won a purchase order from a government body or a large company and need cash to deliver it.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "منشآت صغيرة ومتوسطة لديها أوامر شراء أو فواتير معتمدة. التسجيل يطلب رقم السجل التجاري ورقم ضريبة القيمة المضافة وهوية المفوض.",
+   "eligibility_en": "SMEs holding purchase orders or approved invoices. Sign-up asks for the commercial registration number, VAT number and the authorised person's ID.",
+   "cost": "loan",
+   "cost_ar": "رسوم إدارية حتى 2.95% ومعدل ربح شهري بين 1% و2%. الضمانات: التنازل عن المستحقات وسندات لأمر. ويُحوَّل التمويل إلى المورد أو مقدم الخدمة لا إلى حسابك.",
+   "cost_en": "An administrative fee up to 2.95% and a monthly profit rate of 1% to 2%. Security: assignment of receivables and promissory notes. Funds go to the supplier or service provider, not to your account.",
+   "prerequisites_ar": "سجل تجاري، وتسجيل في ضريبة القيمة المضافة، وأمر شراء أو فاتورة معتمدة.",
+   "prerequisites_en": "A commercial registration, VAT registration, and an approved purchase order or invoice.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and supplier pages (with FAQ) read in Chrome. The site states the SAMA licence; SAMA's own announcement for Tameed was not opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-132",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "فرص",
+   "name_en": "Forus",
+   "provider_ar": "شركة فرص للتمويل الجماعي بالدين",
+   "provider_en": "Forus Debt Crowdfunding Company",
+   "url": "https://forusinvest.com/",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 65/أش/202301): تمويل رأس المال العامل حتى 5 ملايين ريال من الرصيد النشط، وتمويل الفواتير، وتمويل قصير مقابل متحصلات نقاط البيع حتى 500 ألف ريال، لمدد من شهر إلى 36 شهراً، وقرار خلال 24 ساعة بحسب الصفحة.",
+   "desc_en": "SAMA-licensed (licence 65/A Sh/202301): working capital up to SAR 5 million of active balance, invoice finance, and short-term finance against point-of-sale receipts up to SAR 500,000, for 1 to 36 months, with a decision within 24 hours according to the page.",
+   "problem_ar": "تحتاج رأس مال عامل، أو سيولة مقابل فواتير أو مبيعات نقاط البيع.",
+   "problem_en": "You need working capital, or cash against invoices or point-of-sale sales.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "الصفحة تتيح فحص الأهلية دون أثر على درجتك الائتمانية، ولا تذكر شروطاً مكتوبة.",
+   "eligibility_en": "The page offers an eligibility check that does not affect your credit score, and states no written conditions.",
+   "cost": "loan",
+   "cost_ar": "صفحة الأسعار (آخر تحديث مايو 2025، وتقول إنها توضيحية): رأس المال العامل بمعدل نسبة سنوي 32.91%، والفواتير 22% إلى 26.37%، والتطوير العقاري 18.05% إلى 23.16%؛ ورسوم إدارية 2% إلى 5% تُخصم من مبلغ التمويل.",
+   "cost_en": "Pricing page (last updated May 2025, stated as illustrative): working capital at an APR of 32.91%, invoices 22% to 26.37%, real estate development 18.05% to 23.16%; an administrative fee of 2% to 5% deducted from the amount.",
+   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
+   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and pricing pages read in Chrome; no written eligibility conditions were found. The pricing page is dated May 2025. SAMA's own announcement for Forus was not opened."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-133",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "منافع",
+   "name_en": "Manafa",
+   "provider_ar": "منافع للتمويل الجماعي بالدين",
+   "provider_en": "Manafa Debt Crowdfunding",
+   "url": "https://manafa.sa/pricing",
+   "desc_ar": "منصة مرخصة من البنك المركزي للتمويل الجماعي بالدين، ومصرح لها في تمويل سلاسل الإمداد ضمن البيئة التجريبية. منتجاتها: الفواتير (حتى 80% من قيمة الفاتورة)، وأوامر الشراء، والرواتب، وخطابات الضمان، والتطوير العقاري، ورأس المال العامل، والتمويل خلال 48 ساعة بحسب الموقع.",
+   "desc_en": "SAMA-licensed for debt crowdfunding, and permitted in the sandbox for supply-chain finance. Products: invoices (up to 80% of the invoice value), purchase orders, payroll, letters of guarantee, real estate development and working capital, funded within 48 hours according to the site.",
+   "problem_ar": "تحتاج تمويلاً لفاتورة أو رواتب أو خطاب ضمان لمشروع.",
+   "problem_en": "You need finance for an invoice, payroll or a letter of guarantee for a project.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر الصفحات التي قرأناها شروط أهلية مكتوبة.",
+   "eligibility_en": "The pages we read state no written eligibility conditions.",
+   "cost": "loan",
+   "cost_ar": "تمويل الفواتير: معدل نسبة سنوي 6% إلى 20% ورسوم إدارية حتى 3% تُستقطع من قيمة التمويل؛ لم تظهر لنا أسعار بقية المنتجات. وقد تتغير بحسب السجل الائتماني للمنشأة.",
+   "cost_en": "Invoice finance: an APR of 6% to 20% and an administrative fee up to 3% deducted from the amount; rates for the other products did not display for us. Prices can vary with the business's credit history.",
+   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
+   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home, borrower and pricing pages read in Chrome; no eligibility conditions found, and only the invoice-finance row of the pricing table displayed. SAMA announced the licence on 8 Dec 2022 (news-801)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-134",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "ثمار",
+   "name_en": "Themar",
+   "provider_ar": "ثمار للتمويل الجماعي بالدين",
+   "provider_en": "Themar Debt Crowdfunding",
+   "url": "https://www.themar.sa/page/purchase-financing",
+   "desc_ar": "منصة لتمويل أعمال المنشآت الصغيرة والمتوسطة تحت إشراف البنك المركزي (رخصة 75/أ ش/202307): تعرض مشروع المنشأة على مستثمرين يموّلونه، ويُسدَّد التمويل على دفعات محددة بعقود متوافقة مع الشريعة.",
+   "desc_en": "A platform financing SMEs under SAMA supervision (licence 75/A Sh/202307): it presents the business's project to investors who fund it, repaid in set instalments under Sharia-compliant contracts.",
+   "problem_ar": "تحتاج تمويلاً لمشتريات منشأتك أو أعمالها.",
+   "problem_en": "You need finance for your business's purchases or operations.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر الصفحة شروط أهلية.",
+   "eligibility_en": "The page states no eligibility conditions.",
+   "cost": "loan",
+   "cost_ar": "لم تذكر الصفحة أسعاراً ولا رسوماً.",
+   "cost_en": "The page states no prices or fees.",
+   "prerequisites_ar": "سجل تجاري ساري وحساب بنكي للمنشأة.",
+   "prerequisites_en": "A valid commercial registration and a business bank account.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Business financing page read in Chrome; it gives no amounts, eligibility or prices. SAMA announced the licence on 1 Aug 2023 (news-862), as the seventh debt crowdfunding company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 1,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-135",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "ذرى",
+   "name_en": "Thara",
+   "provider_ar": "ذرى للتمويل الجماعي بالدين",
+   "provider_en": "Thara Debt Crowdfunding",
+   "url": "https://tharaco.sa/",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 84/أ ش/202401) متخصصة في تمويل مشاريع التطوير العقاري بصيغة المرابحة، ولها برامج بحسب الحجم: الريادة حتى 10 ملايين ريال، والنمو حتى 20 مليوناً، والتوسع لما فوق ذلك، إضافة إلى تمويل فواتير المقاولين حتى 7.5 ملايين ريال.",
+   "desc_en": "SAMA-licensed (licence 84/A Sh/202401), specialising in real estate development finance through Murabaha, with programmes by size: up to SAR 10 million, up to SAR 20 million, and above; plus contractor invoice finance up to SAR 7.5 million.",
+   "problem_ar": "أنت مطوّر عقاري تحتاج تمويلاً لمشروع، أو مقاول تنتظر سداد فواتيرك.",
+   "problem_en": "You are a real estate developer who needs project finance, or a contractor waiting on invoices.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "شركات التطوير العقاري والمقاولون بحسب البرنامج؛ لم تذكر الصفحة شروطاً مكتوبة.",
+   "eligibility_en": "Real estate developers and contractors, by programme; the page states no written conditions.",
+   "cost": "loan",
+   "cost_ar": "لم تذكر الصفحة الرسوم ولا معدل النسبة السنوي.",
+   "cost_en": "The page states no fees or APR.",
+   "prerequisites_ar": "سجل تجاري ساري ومشروع عقاري أو فواتير مقاولات.",
+   "prerequisites_en": "A valid commercial registration and a real estate project or contracting invoices.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page and its FAQ read in Chrome; no fees or eligibility conditions found. SAMA announced the licence on 22 Jan 2024 (news-1008), as the ninth debt crowdfunding company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-136",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "هلا للتمويل",
+   "name_en": "Hala Financing",
+   "provider_ar": "هلا للتمويل",
+   "provider_en": "Hala Financing",
+   "url": "https://halafinancing.com/merchant/",
+   "desc_ar": "تمويل رأس مال عامل متوافق مع الشريعة بصيغة التورق للمنشآت الصغيرة والمتوسطة: من 12 ألف ريال إلى مليونين، وعادة حتى مرة ونصف من مبيعاتك الشهرية، لمدة تصل إلى 24 شهراً، ويُصرف دفعة واحدة. تقول الصفحة إنها خاضعة لتنظيم البنك المركزي.",
+   "desc_en": "Sharia-compliant working capital through Tawarruq for SMEs: SAR 12,000 to 2 million, typically up to 1.5 times monthly sales, for up to 24 months, disbursed once. The page says it is regulated by SAMA.",
+   "problem_ar": "متجرك أو نشاطك يبيع منذ سنة على الأقل، وتحتاج سيولة لمخزون أو مصاريف تشغيل أو معدات.",
+   "problem_en": "Your shop or business has been selling for at least a year and needs cash for inventory, operating costs or equipment.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "عمر النشاط 12 شهراً على الأقل، وعمر المالك من 22 إلى 70 سنة، وإيرادات سنوية من 500 ألف ريال، ولا تغيير في الملكية خلال آخر 12 شهراً؛ ثم التقييم الائتماني.",
+   "eligibility_en": "Business at least 12 months old, owner aged 22 to 70, annual turnover from SAR 500,000, no ownership change in the last 12 months; then a credit assessment.",
+   "cost": "loan",
+   "cost_ar": "رسوم إدارية من 1% إلى 5% من مبلغ التمويل مضافاً إليها ضريبة القيمة المضافة، تُخصم من المبلغ، ومعدل ربح يبدأ من 1.25% شهرياً.",
+   "cost_en": "An administrative fee of 1% to 5% of the amount plus VAT, deducted from it, and a profit rate from 1.25% a month.",
+   "prerequisites_ar": "سجل تجاري عمره سنة على الأقل، ورخصة بلدي مطابقة للسجل، وموقع المحل على خرائط Google وصوره، وهوية المالك.",
+   "prerequisites_en": "A commercial registration at least a year old, a Balady licence matching it, the shop's Google Maps location and photos, and the owner's ID.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Merchant page (with eligibility, documents and FAQ) read in Chrome, in English; no licence number shown there. SAMA announced its debt crowdfunding licence on 15 May 2024 (news-1024), as the eleventh company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-137",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "تال",
+   "name_en": "Tal Finance",
+   "provider_ar": "تال للتمويل الجماعي بالدين",
+   "provider_en": "Tal Debt Crowdfunding",
+   "url": "https://www.talfinance.sa/",
+   "desc_ar": "شركة مساهمة مقفلة مرخصة من البنك المركزي تموّل أوامر شراء المنشآت الصغيرة والمتوسطة بالمرابحة: تشتري المنصة البضاعة من المورد وتبيعها لطالب التمويل. وإن لم يكتمل المبلغ المطلوب يُلغى الطلب وتُرد أموال المستثمرين.",
+   "desc_en": "A SAMA-licensed closed joint-stock company that finances SME purchase orders through Murabaha: the platform buys goods from the supplier and sells them to the applicant. If the amount is not fully raised, the request is cancelled and investors are refunded.",
+   "problem_ar": "لديك أمر شراء وتحتاج تمويل البضاعة اللازمة لتنفيذه.",
+   "problem_en": "You hold a purchase order and need to finance the goods to fulfil it.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر الصفحة شروط الأهلية لطالب التمويل.",
+   "eligibility_en": "The page states no eligibility conditions for applicants.",
+   "cost": "loan",
+   "cost_ar": "لم تذكر الصفحة الرسوم ولا معدل الربح لطالب التمويل.",
+   "cost_en": "The page states no fees or profit rate for applicants.",
+   "prerequisites_ar": "سجل تجاري ساري وأمر شراء.",
+   "prerequisites_en": "A valid commercial registration and a purchase order.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Landing page and FAQ read in Chrome; borrower terms not stated. The page reported nine opportunities as of 30 Sep 2026. SAMA announced the licence on 31 Dec 2024 (news-1064), as the twelfth company."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 1,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-138",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "مدد بلس",
+   "name_en": "Madd Plus",
+   "provider_ar": "مدد بلس للتمويل الجماعي بالدين",
+   "provider_en": "Madd Plus Debt Crowdfunding",
+   "url": "https://mddplus.sa/faq/",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 107/أ ش/202511) بعقود متوافقة مع الشريعة: تمويل حتى 7.5 ملايين ريال لمدة أقصاها 120 يوماً، ودراسة الطلب خلال ثلاثة أيام عمل من اكتمال المستندات.",
+   "desc_en": "SAMA-licensed (licence 107/A Sh/202511), Sharia-compliant: finance up to SAR 7.5 million for up to 120 days, with a review within three working days once documents are complete.",
+   "problem_ar": "تحتاج تمويلاً قصيراً لا يتجاوز أربعة أشهر.",
+   "problem_en": "You need short-term finance of no more than four months.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "المستندات: سجل تجاري ساري، والقوائم المالية، وكشف حساب بنكي، والموافقة على الاطلاع على السجل الائتماني، والتراخيص إن وجدت، وشهادة الضريبة، وخطة العمل.",
+   "eligibility_en": "Documents: a valid commercial registration, financial statements, a bank statement, consent to a credit-record check, licences if any, the tax certificate and a business plan.",
+   "cost": "loan",
+   "cost_ar": "توجد رسوم دراسة لم تذكر الصفحة قيمتها، وتُخصم الرسوم الإدارية قبل إيداع التمويل. الضمانات: سند لأمر على المنشأة والملاك، وللمنصة طلب غيرها.",
+   "cost_en": "A study fee applies, amount not stated; administrative fees are deducted before the funds are deposited. Security: a promissory note from the business and its owners, and others at the platform's discretion.",
+   "prerequisites_ar": "القوائم المالية وخطة عمل.",
+   "prerequisites_en": "Financial statements and a business plan.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "FAQ page read in Chrome. SAMA announced the licence on 24 Nov 2025 (news-1122), bringing licensed debt crowdfunding companies to 14."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-139",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "همّة",
+   "name_en": "Himma",
+   "provider_ar": "منصة همة للتمويل",
+   "provider_en": "Mansat Hima for Financing (Himma)",
+   "url": "https://ar.himma.sa/",
+   "desc_ar": "منصة مرخصة من البنك المركزي (ترخيص 119/أش/202607) لتمويل الفواتير المعتمدة لدى جهات مشترية مشاركة في البرنامج، بالمرابحة: لا رهن ولا ضمانات شخصية، ويصل المبلغ عادة خلال 24 ساعة من التوقيع، وتحصّل المنصة قيمة الفاتورة من المشتري عند الاستحقاق.",
+   "desc_en": "SAMA-licensed (licence 119/A Sh/202607) finance of approved invoices issued to buyers enrolled in its programme, through Murabaha: no collateral or personal guarantees, funds usually within 24 hours of signing, and the platform collects from the buyer at maturity.",
+   "problem_ar": "تبيع لشركة كبرى وتنتظر 60 يوماً أو أكثر حتى تدفع.",
+   "problem_en": "You sell to a large company and wait 60 days or more to be paid.",
+   "use_ar": "قبل أن توقّع: تأكد من ترخيصها في موقع البنك المركزي، واطلب عرضاً مكتوباً بمعدل النسبة السنوي والرسوم الإدارية والضمانات، وقارنه بعرض منصة أخرى على الأقل، واحسب أثر الرسوم على هامشك.",
+   "use_en": "Before you sign: confirm the licence on SAMA's site, ask for a written offer with the APR, administrative fee and security, compare it with at least one other platform, and work out what the fees do to your margin.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "موردو المنشآت الصغيرة والمتوسطة في المملكة الذين يصدرون فواتير لجهات معتمدة ضمن البرنامج؛ تظهر العروض بعد توثيق الحساب وربطه بجهة مشاركة.",
+   "eligibility_en": "SME suppliers in Saudi Arabia invoicing buyers enrolled in the programme; offers appear once the account is verified and linked to a participating buyer.",
+   "cost": "loan",
+   "cost_ar": "المبلغ والمدة والرسوم ومعدل النسبة السنوي تتحدد بقيمة الفاتورة وشروطها وسلوك سداد المشتري، وتُعرض قبل التوقيع؛ لم تذكر الصفحة نسباً.",
+   "cost_en": "Amount, term, fees and APR depend on the invoice, its terms and the buyer's payment record, and are shown before signing; the page gives no rates.",
+   "prerequisites_ar": "فاتورة لجهة مشترية مشاركة في همّة.",
+   "prerequisites_en": "An invoice to a buyer that participates in Himma.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Arabic home page and FAQ read in Chrome. SAMA announced the licence on 28 Jul 2026 (news-1162), bringing licensed finance companies to 78."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/founder-agents/08-funding-opportunity-finder.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
   }
  ]
 }

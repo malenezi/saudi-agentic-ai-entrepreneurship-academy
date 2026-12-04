@@ -16,7 +16,7 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 | **2** | [**Browser tools**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | Score an agent opportunity and work out cost per resolved task, the customer's return, the first-customers funnel and dilution, with nothing to install |
 | **3** | [**Ten question guides**](guides/README.md) | Each opens with **Start today**: three steps for one sitting that end in something concrete |
 | **4** | [**Resource directory**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | All 288 SAAEA resources, filtered by role, question, pillar and evidence level |
-| **5** | [**Saudi Founder Resource Hub**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) | 90 external resources: where to register, who funds what, which platforms handle hiring, tax and tenders; each with the problem it solves, how to use it and the date it was checked, in eight journeys by need |
+| **5** | [**Saudi Founder Resource Hub**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) | 104 external resources: where to register, who funds what, the licensed debt crowdfunding platforms, which platforms handle hiring, tax and tenders; each with the problem it solves, how to use it and the date it was checked, in eight journeys by need |
 
 **Or start from what you need:**
 

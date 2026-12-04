@@ -1,6 +1,6 @@
 # تقرير التحقق · Verification report
 
-**3 December 2026, updated 4 December 2026** · Scope: the 90 records and 8 journeys of the [Resource Hub](README.md) v1.2 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+**3 December 2026, updated 4 December 2026** · Scope: the 104 records and 8 journeys of the [Resource Hub](README.md) v1.3 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4, 14 in round 5) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
 
 <div dir="rtl">
 
@@ -53,6 +53,19 @@ Four Saudi government records added, all opened in the owner's Chrome on 4 Decem
 Rechecks: SFH-107 The Garage opened and is **verified** (home page and FAQ; operator still not named). Badir (badir.com.sa) and Biban (biban.sa) still did not load. SAMA's licensed-entities page for finance companies opened but lists 32 names with no activity column, so no crowdfunding record could be written from it; the regulator's own count in its July 2026 news is 78 finance companies.
 
 Totals: 90 records, 84 verified, 6 partly verified, none needing recheck.
+
+## Round 5: debt crowdfunding (4 December 2026)
+
+SAMA publishes no list of licensed debt crowdfunding companies that we could read: on 4 December 2026 its licensed-entities address returned a 404 and the finance page a server error. So each platform was taken from its own site, read in the owner's Chrome, and its licence from the licence number the site states and, where it was opened, SAMA's licensing news.
+
+- **SFH-126, SAMA's rules for debt crowdfunding (Chapter IV, Articles 23 to 29):** read by fetch on SAMA's rulebook; verified. Finance only for commercial enterprises registered in the Kingdom; a SAR 7.5 million cap on an SME's existing finance; a raise of up to 60 days; funds within five working days; repayment up to 60 months, electronically; the contract must state fees, APR, security and early repayment. It sets no prices or fee caps. Added to the "funding" journey after Kafalah.
+- **First eight platforms, all "company", all scored B except Themar (C):** Lendo (SFH-127), Funding Souq (SFH-129), Dnaneer (SFH-130) and Tameed (SFH-131) are verified; Raqamyah (SFH-128), Forus (SFH-132) and Manafa (SFH-133) are partly verified (eligibility not stated or not displayed; Forus's pricing page is dated May 2025); Themar (SFH-134) is partly verified, its page giving no amounts, eligibility or prices.
+- **SAMA news opened:** Manafa (news-801, 8 Dec 2022), Raqamyah (news-818, 1 Feb 2023), Themar (news-862, 1 Aug 2023, seventh), Dnaneer (news-995, 22 Nov 2023, eighth), Funding Souq (news-1018, 3 Apr 2024, tenth). Lendo, Tameed and Forus rest on their own sites' statements of licence.
+- **Five more, from addresses the owner supplied the same day:** Hala Financing (SFH-136), Madd Plus (SFH-138) and Himma (SFH-139) are verified; Thara (SFH-135, real estate development and contractor invoices) is partly verified, with no fees or conditions on its page; Tal Finance (SFH-137) is partly verified and scored C, its page giving no borrower terms. Hala's merchant page was read in English and shows no licence number; its licence rests on SAMA's news-1024. SAMA's news for Thara (news-1008), Tal (news-1064), Madd Plus (news-1122) and Himma (news-1162) had been opened earlier the same day.
+- **Not covered:** CMA-licensed crowdfunding. In [gaps](gaps.md).
+- **What the records do not say:** that a platform will finance you, that its rates are current, or that it is the cheapest. Every platform record tells the founder to confirm the licence on SAMA's site and compare written offers.
+
+Totals: 104 records, 92 verified, 12 partly verified, none needing recheck. Thirteen debt crowdfunding platforms: seven verified, six partly verified.
 
 ## How records were checked (round 1, 3 December 2026)
 

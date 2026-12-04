@@ -48,7 +48,7 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 
 *"Carried" means the record keeps the funding directory's own date (18 to 20 November 2026) and was not re-opened in this round. Kafalah (SFH-031) counts as re-opened: the bank's page was opened today, and the guarantee details are those the directory recorded.*
 
-## Examined and not published (12 open, 2 since published)
+## Examined and not published (12 open, 3 since published or replaced)
 
 | Candidate | What happened | Decision |
 |---|---|---|
@@ -56,7 +56,7 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 | Biban forum (biban.sa) | The page did not load in a browser on 3 or 4 Dec 2026 | Not published; it is an event, and dates must be read from its page |
 | SABER product conformity platform (saber.sa) | Both addresses returned "404 backend NotFound" on 3 Dec 2026 | **Published 4 Dec 2026 as SFH-125** after saber.sa opened in Chrome |
 | SAMA regulatory sandbox page | An error page with a request ID was returned | Not published; the sandbox stays in the [regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) |
-| SAMA licensed finance companies (sama.gov.sa, Supervision › Licensed Entities) | Opened 4 Dec 2026: 32 names, no activity column, while SAMA news of 28 Jul 2026 gives 78 licensed finance companies | Not published as a crowdfunding source: it cannot show which companies hold a debt-crowdfunding licence. Listed in [gaps](gaps.md) |
+| SAMA licensed finance companies (sama.gov.sa, Supervision › Licensed Entities) | Opened 4 Dec 2026: 32 names, no activity column, while SAMA news of 28 Jul 2026 gives 78 licensed finance companies | Not used as a crowdfunding source. **Replaced 4 Dec 2026** by SAMA's rulebook (SFH-126) and one record per platform (SFH-127 to SFH-134), each read on the platform's own page, with SAMA's licensing news where it was opened. On a second visit the same day the licensed-entities address returned a 404 and the finance page a server error |
 | SDAIA AI ethics page | "Request Rejected" to an automated read | The SDAIA home page was published instead (SFH-066, partly verified) |
 | Jadarat national employment platform (jadarat.sa) | Only the page title loaded on 3 Dec 2026 | **Published 4 Dec 2026 as SFH-124** after the page rendered in Chrome |
 | Y Combinator Startup Library | Only the page title loaded | Not published; Startup School (SFH-020) covers the need |
@@ -66,6 +66,7 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 | NTDP Source Tech | Grants for IT outsourcing companies only | Not published in this round; a narrow audience |
 | etimad.sa (bare address) | Redirects to a login error page | Published under portal.etimad.sa (SFH-053) |
 | lcgpa.gov.sa/en | Returned a 404 | Published under the address the root opens (SFH-054) |
+| Debt crowdfunding platforms not found on 4 Dec 2026: Thara, Hala Financing, Tal Finance, Madd Plus, Mansat Hima (SAMA news-1008, 1024, 1064, 1122, 1162) | Their own addresses were supplied by the owner the same day and opened in Chrome | **Published 4 Dec 2026 as SFH-135 to SFH-139** |
 
 ## Addresses that moved
 
