@@ -85,6 +85,13 @@ Totals: 111 records, 95 verified, 16 partly verified, none needing recheck. Nine
 
 Totals: 111 records, 100 verified, 11 partly verified, none needing recheck.
 
+## Round 8: angel networks (4 December 2026)
+
+- **SFH-147 OQAL** (verified): an endowment connecting angels with startups from seed to Series A; its acceptance criteria are on the entrepreneurs page. **SFH-148 Riyadh Angel Investors** (partly verified): thesis and 50+ members on its English home page, no written criteria.
+- **Not found:** Badir (badir.com.sa) and Biban (biban.sa, www.biban.sa) still did not load in Chrome, and no current official page for Badir turned up.
+
+Totals: 113 records, 101 verified, 12 partly verified, none needing recheck.
+
 ## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |

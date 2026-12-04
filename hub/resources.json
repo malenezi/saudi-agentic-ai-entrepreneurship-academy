@@ -7085,6 +7085,130 @@
     "ease": 1,
     "impact": 2
    }
+  },
+  {
+   "id": "SFH-147",
+   "category": "support",
+   "subcategory": "angel network",
+   "name_ar": "مجموعة عقال للمستثمرين الملائكيين",
+   "name_en": "OQAL Angel Investors",
+   "provider_ar": "مجموعة عقال (مؤسسة وقفية)",
+   "provider_en": "OQAL (an endowment foundation)",
+   "url": "https://oqal.org/%D8%B1%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84/",
+   "desc_ar": "مؤسسة وقفية أسسها شباب أعمال تجمع المستثمرين الملائكيين بالشركات الريادية الناشئة، وتقدم الاستثمار مع الخبرة («رأس المال الذكي»)، من مرحلة البذرة حتى الجولة (أ). تستقبل الشركات عبر نموذج «عرّفنا على شركتك».",
+   "desc_en": "An endowment founded by young business people that connects angel investors with startups and offers investment with expertise ('smart capital'), from seed to Series A. Startups apply through an 'introduce your company' form.",
+   "problem_ar": "أطلقت منتجاً وبدأت المبيعات، وتبحث عن أول مستثمر يضيف خبرة وشبكة علاقات مع المال.",
+   "problem_en": "You have launched a product and started selling, and want a first investor who brings expertise and a network with the money.",
+   "use_ar": "راجع معاييرهم واحداً واحداً قبل التقديم، وجهّز عرضاً استثمارياً يبيّن المبيعات والميزة التنافسية وخطة التمويل. والاستثمار الملائكي يعني التنازل عن حصة: احسب أثرها قبل التفاوض.",
+   "use_en": "Check their criteria one by one before applying, and prepare a pitch that shows sales, competitive edge and funding plan. Angel investment means giving up equity: work out the dilution before you negotiate.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "فريق متكامل قادر على قيادة الشركة، ومنتج ابتكاري رقمي أُطلق وقابل للنمو السريع، ونموذج عمل أثبت المبيعات، وميزة تنافسية واضحة، وخطة تمويل مدروسة، وفريق مؤسس متفرغ أو مستعد للتفرغ؛ من البذرة حتى الجولة (أ).",
+   "eligibility_en": "A complete team able to lead the company, a launched, scalable digital product, a business model proven by sales, a clear competitive edge, a considered funding plan, and founders who are full-time or ready to be; seed to Series A.",
+   "cost": "equity",
+   "cost_ar": "حصة في الشركة مقابل الاستثمار؛ لم تذكر الصفحة الحجم.",
+   "cost_en": "Equity in return for investment; the page states no amounts.",
+   "prerequisites_ar": "منتج مُطلق ومبيعات وعرض استثماري.",
+   "prerequisites_en": "A launched product, sales, and a pitch deck.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "nonprofit",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and entrepreneurs pages read in Chrome; the acceptance criteria sit in a tab of the entrepreneurs page. The footer still reads 2021, and the amounts invested did not render."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
+    "04-entrepreneur-toolkit/08-pitch-deck-outline.md",
+    "tools.html#dilution"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-148",
+   "category": "support",
+   "subcategory": "angel network",
+   "name_ar": "مستثمرو الرياض الملائكيون",
+   "name_en": "Riyadh Angel Investors (RAI)",
+   "provider_ar": "مستثمرو الرياض الملائكيون",
+   "provider_en": "Riyadh Angel Investors",
+   "url": "https://riyadhangels.com/",
+   "desc_ar": "مجموعة استثمار ملائكي تضم أكثر من 50 عضواً من كبار التنفيذيين في القطاعات السعودية، تستثمر في المشاريع المحلية والإقليمية في مراحل البذرة والمراحل المبكرة التي تغيّر الأعمال التقليدية بتقنية قابلة للتوسع، وتمنح من تستثمر فيهم شبكة علاقات وإرشاداً ومشورة.",
+   "desc_en": "An angel group of 50+ senior executives from Saudi sectors, investing in local and regional seed and early-stage ventures that disrupt traditional businesses with scalable technology, and giving investees access to its network, mentoring and advice.",
+   "problem_ar": "تبني شركة تقنية في مرحلة مبكرة وتحتاج مستثمراً يعرف قطاعك ويرشدك.",
+   "problem_en": "You are building an early-stage tech company and need an investor who knows your sector and will mentor you.",
+   "use_ar": "اعرض فكرتك عبر رابط «Pitch your business idea»، وابدأ بالعضو الأقرب إلى قطاعك من صفحة الفريق. والاستثمار الملائكي يعني التنازل عن حصة: احسب أثرها قبل التفاوض.",
+   "use_en": "Pitch through the 'Pitch your business idea' link, and start with the member closest to your sector on the team page. Angel investment means giving up equity: work out the dilution before you negotiate.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "مشاريع تقنية في مراحل البذرة والمراحل المبكرة في المنطقة؛ لم تذكر الصفحة شروطاً مكتوبة غير ذلك.",
+   "eligibility_en": "Seed and early-stage technology ventures in the region; the page states no other written conditions.",
+   "cost": "equity",
+   "cost_ar": "حصة في الشركة مقابل الاستثمار؛ لم تذكر الصفحة الحجم.",
+   "cost_en": "Equity in return for investment; the page states no amounts.",
+   "prerequisites_ar": "عرض استثماري لمشروع تقني.",
+   "prerequisites_en": "A pitch for a technology venture.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page read in Chrome, in English; it gives the thesis and membership but no written criteria or amounts."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.md",
+    "04-entrepreneur-toolkit/08-pitch-deck-outline.md",
+    "tools.html#dilution"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
   }
  ]
 }
