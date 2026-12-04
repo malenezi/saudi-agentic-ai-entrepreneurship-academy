@@ -84,3 +84,5 @@ Run before merging any later restructuring. All items passed on 3 December 2026.
 - [x] Licences, `CITATION.cff`, `SECURITY.md`, `THIRD-PARTY.md` unchanged
 - [x] All 362 earlier tests still pass; the opportunity validator passes
 - [x] Git history preserved: one branch, ordinary commits, no force push
+
+**Note, 4 December 2026 (v0.16):** the four horizons named above became five. `ROADMAP.md` and `ecosystem/roadmap.md` were rebuilt in place; the v0.15 text of Horizons 3 and 4 is kept in both as a record. No file was deleted or moved.

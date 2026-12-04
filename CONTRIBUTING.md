@@ -49,6 +49,16 @@
 - **الحياد.** نذكر الأدوات والجهات لقيمتها التعليمية، دون ترويج.
 - **الاحترام.** راجع [ميثاق السلوك](CODE_OF_CONDUCT.md).
 
+## استقبال المساهمات · Contribution intake
+
+**منذ 4 ديسمبر 2026 (الأفق الثالث في [خارطة الطريق](ROADMAP.md)).** طريق واحد لكل مساهمة، على نماذج البلاغات القائمة، دون منصة جديدة:
+
+1. **رد أول خلال سبعة أيام** على كل بلاغ أو طلب دمج: شكر، ووسم بنوعه (`used-this`، تصحيح، مراجعة، حالة، فرصة)، وما الخطوة التالية.
+2. **تصحيح المعلومة السعودية يتقدّم على كل شيء:** يُتحقق منه من مصدره الرسمي، ويُدمج أو يُرد بسبب مكتوب.
+3. **مستوى الدليل يُحدَّد عند الدمج** وفق [سلّم الدليل](ecosystem/governance.md)، ولا يُرفع لاحقاً إلا بدليله.
+4. **المساهمة تُنسب إلى صاحبها** في طلب الدمج، وفي رأس الصفحة إن كانت مراجعة أو حالة، إلا إن طلب ألا يُذكر.
+5. **موجز شهري علني** في بلاغ واحد: ما وصل، وما دُمج، وما رُدّ ولماذا، ومدة الرد الأول. يُحتسب منه مؤشر «مدة الرد الأول» في [مؤشرات النتائج](ROADMAP.md#outcome-kpis).
+
 ## مراجعة مختص، وتجربة فوج، ومساهمة في الشيفرة
 
 - **مختص قانوني أو ضريبي أو أمني أو استثماري؟** في [حزم المراجعة](03-courses/validation/README.md) سجل لكل معلومة وأسئلة محددة ونموذج توقيع. ساعاتك الثلاث أثمن مساهمة يحتاجها المستودع اليوم.
@@ -143,6 +153,10 @@ These are not barriers. If you cannot meet one, send your contribution anyway an
 - **Regulatory content is educational**, not legal or tax advice.
 - **Neutrality.** Tools and organisations are named for their teaching value, without promotion.
 - **Respect.** See the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Contribution intake
+
+**From 4 December 2026 (Horizon 3 of the [roadmap](ROADMAP.md)).** One route for every contribution, on the existing issue forms, with no new platform: (1) a first response within seven days to every issue or pull request, with a label for its type (`used-this`, correction, review, case, opportunity) and the next step; (2) corrections to Saudi facts come first, checked at their official source and merged or answered with a written reason; (3) an evidence level assigned at merge, on the [evidence ladder](ecosystem/governance.md), raised later only with its evidence; (4) credit to the contributor in the pull request, and in the page header for a review or a case, unless they ask not to be named; (5) a short monthly public digest in one issue (what arrived, what was merged, what was declined and why, the first-response time), which feeds the "first response" KPI in the [roadmap](ROADMAP.md#outcome-kpis).
 
 ## Specialist review, cohort pilots and code contributions
 

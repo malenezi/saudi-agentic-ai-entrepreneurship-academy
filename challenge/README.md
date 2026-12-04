@@ -1,6 +1,6 @@
 # تحدي ريادة الأعمال في الذكاء الاصطناعي الوكيلي · Agentic AI Venture Challenge
 
-**Status:** Designed 2 December 2026 · **Not open: no call is published and no one has applied** · No participant, host business, reviewer or mentor is secured · Never run · The dates are estimates · Not reviewed by a lawyer
+**Status:** Designed 2 December 2026 · **Not open: no call is published and no one has applied** · No participant, host business, reviewer or mentor is secured · Never run · The dates are estimates · Not reviewed by a lawyer · **Roadmap v0.16:** Horizon 4, and only if a host organization delivers it; SAAEA supplies the open materials ([roadmap](../ROADMAP.md#horizon-4-ecosystem-expansion-and-network-effects--gated-on-horizon-3))
 
 <div dir="rtl">
 

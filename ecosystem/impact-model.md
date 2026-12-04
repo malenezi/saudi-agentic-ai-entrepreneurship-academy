@@ -1,6 +1,6 @@
 # نموذج الأثر · Impact model
 
-**Status:** 3 December 2026 · Extends the [impact ledger](../impact/README.md); it does not replace it · **Level 1 recorded from 3 December 2026; nothing at levels 2 to 5 yet**
+**Status:** 3 December 2026; outcome KPIs added 4 December 2026 (v0.16) · Extends the [impact ledger](../impact/README.md); it does not replace it · **Level 1 recorded from 3 December 2026; nothing at levels 2 to 5 yet**
 
 <div dir="rtl">
 
@@ -28,6 +28,24 @@
 4. **Evidence class on every number:** self-reported, documented, independently verified, or technically measured. The ledger already distinguishes claimed from seen; this extends the same rule upward.
 5. **No fabricated numbers on any page.** Where a figure is not measured, the page says "not yet measured", not zero and not an estimate.
 6. **A cohort is one source of level 3 and 4 evidence, not the only one.** An independent founder who reports a Gate 1 result with evidence counts the same way.
+
+## Outcome KPIs (from v0.16)
+
+The [roadmap](../ROADMAP.md#outcome-kpis) replaces content counts with these. Each sits on one level above and carries its evidence class; targets are hypotheses, set so that failure is visible.
+
+| KPI | Level | Evidence class | Today (4 Dec 2026) | 90 days | Horizon 3 exit |
+|---|---|---|---|---|---|
+| **North star:** founders who applied a SAAEA resource to a real decision | 3 | Documented | 0 | 1 | 3+ |
+| Independent "I used this" reports naming an output | 2 | Self-reported | 0 | 10 | 10+ |
+| Pages at "specialist reviewed" | 5 | Documented | 0 | 1 | 3 |
+| Pilot zero stage (S0, S1, S2, report) | 4 | Seen by a reviewer | none | S0 | Report |
+| Saudi cases written by their owners | 5 | Documented | 0 | 0–1 | 1+ |
+| Outside contributions merged | 5 | Git history | 1 | 2 | 2+ |
+| Median first response to an issue | — | Measured | not yet measured | ≤ 7 days | ≤ 7 days |
+| Hub records checked within 180 days | — | Measured | 100% | 100% | 100% |
+| **Guardrails:** unverified claims; privacy incidents | — | — | 0 | 0 | 0 |
+
+**The north star is level 3, not level 2,** because a report that someone opened a page says little; a decision taken with a resource is the first sign of real value. **Horizon 5's long-term measures** sit at level 4: venture survival at 12 and 24 months, solutions still in use at 6 and 12 months, paying customers, and savings against a baseline.
 
 ## A dashboard that can grow
 

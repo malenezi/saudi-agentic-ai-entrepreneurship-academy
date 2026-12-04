@@ -273,10 +273,10 @@
   },
   {
    "id": "deployed",
-   "ar": "يعمل في منشأة",
-   "en": "Deployed in a business",
-   "d_ar": "يعمل في منشأة حقيقية، بتقرير تشغيل.",
-   "d_en": "Running in a real business, with an operating report."
+   "ar": "جُرِّب في منشأة",
+   "en": "Piloted in a business",
+   "d_ar": "جُرِّب في منشأة حقيقية بوضع الظل أو بتقييم مضبوط، بتقرير تجربة.",
+   "d_en": "Piloted in a real business, in shadow mode or a controlled evaluation, with a pilot report."
   },
   {
    "id": "commercial",

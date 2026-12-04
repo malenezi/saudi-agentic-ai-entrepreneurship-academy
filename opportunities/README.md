@@ -1,6 +1,6 @@
 # منصة فرص الذكاء الاصطناعي الوكيلي · Opportunity Exchange
 
-**Status:** Added 2 December 2026 · a registry and a validator, nothing more · **Opportunities registered: 0** · No business has submitted one, no reviewer has validated one, and no builder has been matched · Not reviewed by a lawyer
+**Status:** Added 2 December 2026 · a registry and a validator, nothing more · **Opportunities registered: 0** · No business has submitted one, no reviewer has validated one, and no builder has been matched · Not reviewed by a lawyer · **Roadmap v0.16:** Horizon 4. Kept as built; public submissions open only after three records from pilot zero pass validation and the host terms are reviewed by a lawyer ([roadmap](../ROADMAP.md#horizon-4-ecosystem-expansion-and-network-effects--gated-on-horizon-3))
 
 <div dir="rtl">
 

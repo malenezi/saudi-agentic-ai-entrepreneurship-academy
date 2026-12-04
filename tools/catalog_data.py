@@ -93,7 +93,8 @@ EVIDENCE = [
      "Reviewed by a named lawyer, tax adviser or security specialist, with a date."),
     ("user-tested", "جُرِّب مع مستخدمين", "Tested with users", "استخدمه متعلمون أو مؤسسون حقيقيون، ووُثّقت النتيجة.",
      "Used by real learners or founders, with the result recorded."),
-    ("deployed", "يعمل في منشأة", "Deployed in a business", "يعمل في منشأة حقيقية، بتقرير تشغيل.", "Running in a real business, with an operating report."),
+    ("deployed", "جُرِّب في منشأة", "Piloted in a business", "جُرِّب في منشأة حقيقية بوضع الظل أو بتقييم مضبوط، بتقرير تجربة.",
+     "Piloted in a real business, in shadow mode or a controlled evaluation, with a pilot report."),
     ("commercial", "نتيجة تجارية مثبتة", "Commercial outcome shown", "دفع عميل، أو وفر مَقيس بخط أساس.",
      "A customer paid, or a saving was measured against a baseline."),
 ]

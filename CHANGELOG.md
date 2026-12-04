@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Roadmap v0.16: five horizons, from building resources to real outcomes (4 December 2026)
+
+- **[ROADMAP](ROADMAP.md) rebuilt on five evidence-gated horizons**, in Arabic and English: repositioning (done), utility and adoption (closing, three items left), **real-world validation and activation**, **ecosystem expansion and network effects**, and **ecosystem maturity**. Each of Horizons 3 to 5 states its objective, initiatives, dependencies, what SAAEA can do alone, exit criteria, risks, what is out of scope, and sequencing. The v0.15 text of Horizons 3 and 4 is kept as a record. The detailed cards in [`ecosystem/roadmap.md`](ecosystem/roadmap.md) follow the same structure.
+- **A 90-day plan** (7 December 2026 to 6 March 2027) that separates the repository's work from the steps only the owner can take, and **outcome KPIs** that replace content counts, led by one north star: founders who applied a SAAEA resource to a real decision, with evidence. Added to the [impact model](ecosystem/impact-model.md); the [impact ledger](impact/README.md) now names the cohort table as one source among several.
+- **Resource Hub in maintenance mode:** rechecks continue, and new records only for a gap a founder or the diagnostic has shown (content policy).
+- **Evidence level 5 renamed** "piloted in a business" (جُرِّب في منشأة), so that shadow mode and a controlled evaluation count as what they are; nothing had reached it ([governance](ecosystem/governance.md), `tools/catalog_data.py`).
+- **A founder validation session kit** (invitation, consent, 45-minute script, two-week follow-up, findings template) in the [adoption kit](08-community/adoption-kit.md), and a **contribution intake routine** in [CONTRIBUTING](CONTRIBUTING.md#contribution-intake).
+- **Status lines:** the [Opportunity Exchange](opportunities/README.md) and the [Venture Challenge](challenge/README.md) are placed in Horizon 4, gated; both READMEs, the landing pages and the migration record say "five horizons".
+- **Nothing in Horizons 3 to 5 has happened.** No file was deleted or moved.
+
 ### Incubators in Al Jouf and Jazan (4 December 2026)
 
 - **SFH-155 (Sakaka) and SFH-156 (Jazan)**, from their SIAN pages; partly verified. SIAN lists no member in Hail, Najran or Tabuk, which stays in [gaps](hub/gaps.md). 121 records in all.

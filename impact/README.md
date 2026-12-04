@@ -2,11 +2,11 @@
 
 <div dir="rtl">
 
-**تُقاس الأكاديمية بما ينجزه المشاركون في [رحلة المشروع](../journey/README.md)، لا بعدد مقرراتها ودروسها.** هذا السجل هو مقياسها الوحيد المعلن.
+**يُقاس المرجع بما يُنجزه الناس به، لا بعدد صفحاته.** والمقياس العام اليوم [مؤشرات النتائج](../ROADMAP.md#outcome-kpis) على مستويات [نموذج الأثر](../ecosystem/impact-model.md)، ومؤشرها الأول: مؤسسون طبّقوا مورداً على قرار حقيقي، بدليل. أما الجدول أدناه فسجل الأفواج ومن يسير على [رحلة المشروع](../journey/README.md)، وهو مصدر من مصادر المستويين الثالث والرابع، لا المصدر الوحيد (تحديث 4 ديسمبر 2026).
 
 ## الأرقام اليوم
 
-آخر تحديث: **26 نوفمبر 2026** · لم يبدأ أي فوج بعد، وكل الأرقام أصفار.
+آخر تحديث: **4 ديسمبر 2026** · لم يبدأ أي فوج بعد، ولا يُخطَّط له قبل أن تتولاه جهة مستضيفة (الأفق الرابع)، وكل الأرقام أصفار.
 
 | المقياس | النوع | الرقم | هدف التخطيط للفوج الأول (12 مشاركاً) |
 |---|---|---|---|
@@ -58,9 +58,9 @@
 
 ## English
 
-**The Academy is measured by what participants achieve on the [venture journey](../journey/README.md), not by its count of courses and lessons.** This ledger is its only headline measure.
+**SAAEA is measured by what people achieve with it, not by its page count.** Since v0.16 (4 December 2026) the headline measures are the [outcome KPIs](../ROADMAP.md#outcome-kpis) on the levels of the [impact model](../ecosystem/impact-model.md), led by one north star: founders who applied a SAAEA resource to a real decision, with evidence. The cohort table here records participants on the [venture journey](../journey/README.md); it is one source of level 3 and 4 evidence, not the only one.
 
-**Today (26 November 2026): no cohort has started, and every number is zero.** The table above lists each measure, its kind (learning, bridge, economic impact) and a planning target for a first cohort of twelve: 9 through opportunity validation, 6 solutions running in a real business, 3 signed paid pilots, 2 paying customers at day 180. The targets are hypotheses, set so that failure is visible; they come from no benchmark.
+**Today (4 December 2026): no cohort has started, none is planned before a host organization takes it on (Horizon 4), and every number is zero.** The table above lists each measure, its kind (learning, bridge, economic impact) and a planning target for a first cohort of twelve: 9 through opportunity validation, 6 solutions running in a real business, 3 signed paid pilots, 2 paying customers at day 180. The targets are hypotheses, set so that failure is visible; they come from no benchmark.
 
 **Rules.** (1) Evidence or nothing: a claim without an artifact the assessor has seen is recorded as "claimed" and left out. (2) Dropouts and no-gos are published. (3) Modest attribution: "participants achieved", never "the Academy generated". (4) Privacy first: revenue and price in bands; no business or participant named without written consent; invoices and contracts are seen by the assessor and never enter the repository. (5) One file, [`ledger.csv`](ledger.csv): one row per participant per checkpoint, by code, updated at days 0, 30, 60, 90 and 180 from the cohort's start.
 

@@ -1,6 +1,6 @@
 # الحوكمة ومستويات الدليل · Governance and evidence levels
 
-**Status:** 3 December 2026 · Applies to every page, tool and claim in the repository · Builds on the existing rules in `CONTRIBUTING.md`, `RELEASE-READINESS.md` and the framework's content standard; it replaces none of them
+**Status:** 3 December 2026; level 5 renamed and contribution intake added on 4 December 2026 (v0.16) · Applies to every page, tool and claim in the repository · Builds on the existing rules in `CONTRIBUTING.md`, `RELEASE-READINESS.md` and the framework's content standard; it replaces none of them
 
 <div dir="rtl">
 
@@ -18,7 +18,7 @@ The resource directory shows one level per resource: the highest it has reached.
 | Technically tested | مختبَر تقنياً | Automated tests in `tests/` or recorded runs, on invented data | Calculators, founder agents (scripted and stand-in runs), the five n8n templates, Course 2 labs, the reference venture, the store dataset |
 | Specialist reviewed | راجعه مختص | A named lawyer, tax adviser or security specialist, with a date and scope, recorded in the page | **Nothing** |
 | Tested with users | جُرِّب مع مستخدمين | Real learners or founders used it; the result is recorded | **Nothing** |
-| Deployed in a business | يعمل في منشأة | Running in a real business, with an operating report | **Nothing** |
+| Piloted in a business | جُرِّب في منشأة | A real business ran it in shadow mode or a controlled evaluation (staff approve every output), with a pilot report. Named "Deployed in a business" until v0.16; a production deployment is recorded as evidence at this level or the next | **Nothing** |
 | Commercial outcome shown | نتيجة تجارية مثبتة | A customer paid, or a saving was measured against a baseline | **Nothing** |
 
 `tests/test_catalog.py` fails if any resource claims a level above the two reached. Raising that ceiling is a deliberate change to `REACHED` in `tools/catalog_data.py`, made in the same pull request as the evidence.
@@ -64,14 +64,14 @@ Material drafted with an AI assistant is never presented as independently verifi
 | Locally tested | Run on the maintainer's machine with a local model; results committed |
 | API tested | Run against a hosted model API; results committed |
 | Integration tested | Connected to the real channel or platform (WhatsApp, Salla, Zid) and exercised |
-| User tested | Used by a real business's staff or customers |
+| User tested | Used by a real business's staff or customers (counts as "piloted in a business" when it runs in shadow mode or under staff approval) |
 | Production deployed | Running for a business, with an operating report |
 
 Today the five n8n templates are simulated and locally tested (three recorded runs with a small local model); the reference venture is simulated, its code tested on the maintainer's machine without a language model; no implementation is integration tested, user tested or deployed.
 
 ## 6. Contributions
 
-The open contribution model in `CONTRIBUTING.md` is unchanged. For contributors who do not use Git, issue forms remain the route. A new question guide is accepted when it routes existing resources to a question that recurs; it is not a place for new curriculum. A new Saudi case is accepted with sources and an evidence level.
+The open contribution model in `CONTRIBUTING.md` is unchanged. From v0.16 every contribution goes through one [intake routine](../CONTRIBUTING.md#contribution-intake): a first response within seven days, Saudi corrections first, an evidence level assigned at merge, credit to the contributor, and a monthly public digest. For contributors who do not use Git, issue forms remain the route. A new question guide is accepted when it routes existing resources to a question that recurs; it is not a place for new curriculum. A new Saudi case is accepted with sources and an evidence level.
 
 ## 7. Licensing
 

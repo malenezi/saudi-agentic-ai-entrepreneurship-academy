@@ -1,38 +1,75 @@
 # خارطة الطريق · Roadmap
 
-**Version 0.15 · 3 December 2026** · A plan, not a promise · No partnership, user or adoption is assumed · [العربية](#بالعربية) · [English](#in-english)
+**Version 0.16 · 4 December 2026** · A plan, not a promise · No partnership, user, contributor, funding or adoption is assumed · [العربية](#بالعربية) · [English](#in-english)
 
 <div dir="rtl">
 
 ## بالعربية
 
-**المبادرة اليوم مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة.** يُنتفع به من الزيارة الأولى دون تسجيل ودون انتظار فوج، ومداخله الرئيسة: [تشخيص جاهزية المشروع](diagnostic.html)، و[أدوات المتصفح](tools.html)، و[أدلة الأسئلة العشرة](guides/README.md)، و[دليل الموارد](explore.html). أما الأكاديمية ومقرراتها ورحلة المشروع ذات الأسابيع الاثني عشر فمكوّن اختياري لمن يريد مساراً موجَّهاً ([هوية المبادرة](ecosystem/README.md)).
+**المبادرة اليوم مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة.** يُنتفع به من الزيارة الأولى دون تسجيل ودون انتظار فوج، ومداخله الرئيسة: [تشخيص جاهزية المشروع](diagnostic.html)، و[مركز موارد المؤسس](hub.html)، و[أدوات المتصفح](tools.html)، و[أدلة الأسئلة العشرة](guides/README.md)، و[دليل الموارد](explore.html). أما الأكاديمية ومقرراتها ورحلة المشروع ذات الأسابيع الاثني عشر فمكوّن اختياري لمن يريد مساراً موجَّهاً ([هوية المبادرة](ecosystem/README.md)).
 
-**ما تغيّر في الإصدار 0.15:** أُعيد بناء هذه الخارطة وصفحتي README على التموضع الجديد، ورُفع تجميد المحتوى الذي بدأ في 26 نوفمبر 2026. والمقياس لم يتغير: ما يُنجزه الناس بالمرجع، لا عدد صفحاته.
+**ما تغيّر في الإصدار 0.16:** صارت الخارطة خمسة آفاق بعد أن كانت أربعة. لم يعد السؤال: كم مورداً في المرجع؟ بل: هل نفع أحداً، وهل يثق به الناس، وهل يقوم بغير مؤسسه، وهل يُفضي إلى مشاريع سعودية حقيقية؟ بقي الأفقان الأول والثاني على غايتهما، وأُعيد بناء الثالث والرابع، وأُضيف أفق خامس لنضج المنظومة. ونص الأفقين الثالث والرابع كما كُتبا في الإصدار 0.15 محفوظ في القسم الإنجليزي.
 
-### الآفاق الأربعة
+### ما أظهرته المراجعة قبل إعادة البناء
 
-| الأفق | الغاية | الحالة |
+اكتمل بناء المداخل، ولم يتحرك الدليل بعد. كل مورد ما زال في مستوى «موثّق» أو «مختبَر تقنياً»؛ لا بلاغ استخدام، ولا مراجعة مختص، ولا سجل فرصة، ولا تجربة في منشأة. وفي اليوم التالي للإصدار 0.15 اتسع مركز الموارد من 72 سجلاً إلى 121، وكل سجل منها موثّق من مصدره، بينما بقيت حزمة الانتشار دون إرسال. فالذي ينقص المرجع اليوم ليس المحتوى، بل أول مستخدم مستقل.
+
+### الآفاق الخمسة
+
+لا يُفتح أفق بموعد، بل بدليل: يبدأ حين يستوفي الأفق الذي قبله حدّه الأدنى. ويجوز أن يسبق ذلك ما لا يحتاج إلى طرف خارجي من عمل تحضيري، أما الادعاء فلا يسبق الدليل.
+
+| الأفق | التحول المقصود | الحالة |
 |---|---|---|
-| **1. إعادة التموضع** | أن يفهم الزائر من شاشة واحدة أن المبادرة مرجع يُستخدم اليوم، ويصل إلى المورد المناسب من سؤاله أو دوره | **أُنجز** في 3 ديسمبر 2026 |
-| **2. النفع والتبنّي** | أن يكون كل مورد سهل الاستخدام وحده، وأن يُعثر عليه من محركات البحث | **جارٍ.** أُنجز معظمه، ومنه مركز موارد المؤسس؛ والتالي ربط التشخيص بالمركز، ثم معايرة التشخيص بتقارير مؤسسين حقيقيين، وإرسال حزمة التبنّي، وأول تصحيح من خارج المشروع |
-| **3. التحقق والشراكات** | دليل أعلى من «مختبَر تقنياً» للموارد الأهم: مراجعة مختصين، وملاحظات مستخدمين، وتجربة مع منشأة حقيقية | **لم يبدأ.** يتوقف على أطراف من خارج المشروع، ولم يُضمن أي منها بعد |
-| **4. نضج المنظومة** | مرجع يتعهده أكثر من مؤسسه، وتستخدمه جهات بتصريحها | لاحقاً |
+| **1. إعادة التموضع** | من أكاديمية تُعرَّف بأفواجها إلى مرجع مفتوح يُستخدم اليوم | **أُنجز** في 3 ديسمبر 2026 |
+| **2. النفع والتبنّي** | من مرجع متاح إلى مرجع سهل الاستخدام يُعثر عليه من محركات البحث | **يُختتم.** بقيت ثلاثة بنود |
+| **3. التحقق الميداني والتفعيل** | من مرجع صالح للاستخدام إلى مرجع ثبت نفعه في الميدان | **التالي.** مقترح |
+| **4. توسيع المنظومة وأثر الشبكة** | من مشرف واحد يخدم المستخدمين إلى مشاركين ينفع بعضهم بعضاً | مقترح، **مشروط** باجتياز الأفق 3 |
+| **5. نضج المنظومة** | من مبادرة فرد إلى منظومة مشتركة تقوم بذاتها | طموح بعيد المدى |
 
-### التشخيص ومركز الموارد معاً: منظومة دعم واحدة للمؤسس
+**سلّم الدليل:** موثّق ← مختبَر تقنياً ← راجعه مختص ← جُرِّب مع مستخدمين ← **جُرِّب في منشأة** ← نتيجة تجارية مثبتة. والمستوى الخامس كان اسمه «يعمل في منشأة»، فصار اسمه يشمل وضع الظل والتشغيل المضبوط؛ ولم يبلغه أي مورد، فلا يتغير شيء في المستودع غير الاسم.
 
-**هذا جزء من التموضع الاستراتيجي، لا ميزة إضافية.** [التشخيص](diagnostic.html) يحدد فجوات المؤسس في مرحلته، و[مركز موارد المؤسس](hub.html) يحدد الموارد الخارجية الموثّقة وأدوات المرجع التي تسدّها. وحين يعملان معاً يخرج المؤسس من جلسة واحدة بثلاثة أشياء: أين يقف، وما الذي يسدّ كل فجوة، ومن أين يبدأ غداً.
+### الأفق 2: يُختتم ولا يتسع
 
-- **لغة واحدة للفجوات:** أسئلة التشخيص الثلاثون في أبعاده الستة هي المفتاح المشترك. يحمل كل مورد في المركز أرقام الأسئلة التي يساعد على سدّها، ويحمل كل سؤال في التشخيص الموارد الخارجية إلى جانب أدوات المرجع التي يحيل إليها اليوم.
-- **في تقرير التشخيص:** لكل فجوة ذات أولوية أدوات من المرجع وموارد خارجية بتاريخ التحقق منها، وتستشهد بها خطة الثلاثين يوماً.
-- **في المركز:** رابط من التقرير يفتح عرض «لفجواتك» مرتباً بأولوية التقرير، ويقول كل مورد أي فجوة يعالج.
-- **القواعد لا تتغير:** يجري كل شيء في المتصفح، ولا يحمل الرابط إلا أرقام الأسئلة، ولا يُرسل شيء. لا يُقال إن برنامجاً يستقبل طلبات، والأسئلة السعودية لا تحيل إلا إلى مصادر رسمية موثّقة أو إلى طريق مختص مرخّص.
+بقيت ثلاثة بنود: إعادة فحص جلب خريطة الموقع في Search Console ثم Bing؛ وفحص الموقع في متصفحي Safari وFirefox؛ و**وضع مركز الموارد في طور الصيانة**، فيستمر التحقق الدوري من سجلاته، ولا يُضاف إليه سجل جديد إلا لفجوة أظهرها مؤسس أو التشخيص. وانتقلت معايرة التشخيص وإرسال حزمة الانتشار إلى الأفق الثالث، لأن كلاً منهما يحتاج إلى مؤسسين حقيقيين.
 
-**بُنيت في 3 ديسمبر 2026:** لـ22 من أسئلة التشخيص الثلاثين موارد خارجية، وما بقي مدوّن في [الثغرات](hub/gaps.md)، والمطابقة في [جدول التغطية](hub/coverage.md). وتفصيلها في القسم الإنجليزي.
+### الأفق 3: التحقق الميداني والتفعيل
 
-### سياسة المحتوى بعد رفع التجميد
+**الغاية:** رفع عدد قليل من الموارد ذات الأولوية درجةً أو درجتين على سلّم الدليل، بالاستخدام الحقيقي لا بالكتابة. العمق في ثلاثة موارد أو خمسة، لا الاتساع في خمسمئة.
 
-يُقبل المحتوى الجديد إذا **أجاب عن سؤال يطرحه زائر** أو أظهره التشخيص فجوةً، أو سدّ ثغرة معلنة في هذه الخارطة؛ و**حمل مصدراً وتاريخ تحقق** لكل معلومة سعودية، ومستوى دليل في الفهرس؛ و**لم يكرر** ما هو قائم (نربط ولا ننسخ)؛ و**وصل إليه الزائر** من دليل الموارد وله صفحة ثابتة؛ و**اجتاز** `make check`. والأولوية بالترتيب: التصحيح، ثم توثيق ما حُذف من مصدره الرسمي، ثم مراجعة المختصين، ثم تحسين الموارد القائمة، ثم الموارد الجديدة. ولا يُقبل ما يجعل عدد الصفحات هدفاً، ولا ادعاء مستخدمين أو شركاء أو أثر لم يحدث.
+1. **جلسات تحقق مع مؤسسين:** حزمة جلسة من 45 دقيقة (التشخيص، ثم المركز، ثم «ابدأ اليوم» في دليل واحد) بنص موافقة وأسئلة ونموذج نتائج؛ من عشر جلسات إلى خمس عشرة؛ ثم مذكرة نتائج مُخفاة الهوية، ونسخة ثانية من التشخيص تُعايَر على عشرة تقارير أو أكثر.
+2. **مراجعة المختصين** للسجل التنظيمي، والدليل التطبيقي لحماية البيانات، وأساسيات الضريبة، وأسئلة التشخيص السعودية الخمسة؛ لكل مراجعة اسم وتاريخ ونطاق.
+3. **التجربة صفر بمراحلها:** رسائل مصدَّرة من المتجر تُعالج دون اتصال، ثم وضع الظل أسبوعين دون أي تواصل مع العملاء، ثم تقييم مضبوط يعتمد فيه الموظف كل رد قبل إرساله، ثم تقرير ختامي. والتوقف الموثّق نتيجة مقبولة. وتسبق المراجعةُ القانونية لشروط التجربة واتفاقية البيانات أيَّ مرحلة حيّة.
+4. **حالات حقيقية وبيانات:** حتى ثلاث حالات يكتبها أصحابها، ومجموعة تقييم باللهجة السعودية من رسائل التجربة، مُخفاة الهوية وبإذن أصحابها.
+5. **استقبال المساهمات:** قاعدة فرز واحدة على نماذج البلاغات القائمة: رد أول خلال سبعة أيام، ومستوى دليل يُحدَّد عند الدمج، وموجز شهري علني. دون منصة جديدة.
+
+**الحد الأدنى لفتح الأفق 4:** عشرة بلاغات استخدام مستقلة أو أكثر تسمّي ما خرج به صاحبها، وتقرير ختامي للتجربة صفر، وصفحة واحدة على الأقل بلغت «راجعه مختص». **وخارج النطاق:** الفوج والتحدي، والعروض المدفوعة، ومطابقة الفرص، والمقررات الجديدة، وأي وكيل يتصرف وحده مع عميل.
+
+### الأفق 4: توسيع المنظومة وأثر الشبكة
+
+يصير المرجع طبقة مفتوحة موثوقة بين المشاركين، لا مقدّم خدمة: أدوار للمساهمين (مراجع، وكاتب حالة، و«راعي صفحة» يتعهد صفحة بعينها، ومنفّذ)؛ و**منصة الفرص** تُفتح للعموم بعد أن تمر ثلاثة سجلات حقيقية من التجربة بمرحلة التحقق، ويثبت المنفّذ قدرته على المشروع المرجعي قبل أن يرى سجلاً حقيقياً، ولا يتوسط المرجع في عقد ولا يمسّ مالاً؛ و**دليل بناء مشاريع التجارة الإلكترونية** يُكتب من ثلاث تجارب حقيقية في متاجر أو أكثر، ثم يُختار القطاع الثاني بما تُظهره سجلات الفرص؛ و**«نحيل ولا نكرر»**: يُعرض التشخيص والمركز على الحاضنات ومراكز ريادة الأعمال أداةً مجانية قبل القبول، دون مذكرة تفاهم، ولا يُحتسب استخدامها إلا بتصريح علني منها. **ولا يُفترض شريك ولا تمويل ولا فريق.**
+
+### الأفق 5: نضج المنظومة
+
+النضج حالٌ تُرى في الواقع، لا قائمة ميزات: **أن يستمر المرجع ستة أشهر دون مؤسسه**؛ وثلاثة مشرفين أو أكثر من خلفيات غير مرتبطة؛ وميثاق حوكمة بقواعد القرار وتعارض المصالح والتعاقب؛ ودورات مراجعة مستقلة تنزل بكل صفحة انتهت مراجعتها درجةً على سلّم الدليل آلياً؛ وعشر حالات سعودية أو أكثر يكتبها أصحابها، منها ثلاث بنتيجة تجارية مثبتة؛ وتقرير دوري مُخفى الهوية عن المشكلات المتكررة وأسباب إخفاق الوكلاء، مستخرج من السجلات لا من الاستبانات؛ وتكلفة تشغيل تقارب الصفر، وتمويل معلن لا يشتري تحريراً ولا حصرية، ولا تسجيل يُشترط للوصول. **ويُقاس الأثر البعيد** ببقاء المشاريع بعد 12 و24 شهراً، واستمرار الحلول بعد 6 و12 شهراً، والعملاء الذين يدفعون، والوفر المقيس على خط أساس.
+
+### التسعون يوماً القادمة (7 ديسمبر 2026 إلى 6 مارس 2027)
+
+يبدأ رمضان نحو 8 فبراير 2027، فيُقدَّم التواصل.
+
+| الأسابيع | في المستودع | ما لا يقوم به إلا صاحب المبادرة |
+|---|---|---|
+| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر؛ إعادة فحص خريطة الموقع | إرسال الدعوات (نحو ثلاث ساعات في المجموع) |
+| 3–6 | معالجة ما توقِف عنده الجلسات خلال 48 ساعة؛ تسجيل البلاغات؛ حزم المراجعة للنطاقات المتفق عليها | عقد الجلسات أو ترتيبها؛ متجر واحد ومحامٍ واحد |
+| 7–10 | النسخة الثانية من التشخيص بعد عشرة تقارير؛ المرحلة الأولى من التجربة صفر على الرسائل المصدَّرة | الحديث مع المتجر |
+| 11–13 | مذكرة منتصف الأفق 3، بعدد المشاركين في كل نتيجة؛ قرار الاستمرار أو التعديل | مراجعة المذكرة |
+
+### مؤشرات النتائج
+
+**المؤشر الأول:** عدد المؤسسين الذين طبّقوا مورداً من المرجع على قرار حقيقي، بدليل. ومعه: بلاغات الاستخدام المستقلة، والصفحات التي راجعها مختص، ومرحلة التجربة صفر، والحالات التي يكتبها أصحابها، والمساهمات الخارجية المدموجة، ومدة الرد الأول على البلاغات، وحداثة التحقق في المركز. **وخطّان لا يُتجاوزان:** صفر ادعاء غير موثّق، وصفر حادثة خصوصية. ولم تعد أعداد السجلات والصفحات والبطاقات والدروس والإيداعات مقياساً للتقدم. والجدول بأهدافه في القسم الإنجليزي و[نموذج الأثر](ecosystem/impact-model.md).
+
+### سياسة المحتوى
+
+يُقبل المحتوى الجديد إذا **أجاب عن سؤال يطرحه زائر** أو أظهره التشخيص فجوةً، أو سدّ ثغرة معلنة في هذه الخارطة؛ و**حمل مصدراً وتاريخ تحقق** لكل معلومة سعودية، ومستوى دليل في الفهرس؛ و**لم يكرر** ما هو قائم (نربط ولا ننسخ)؛ و**وصل إليه الزائر** من دليل الموارد وله صفحة ثابتة؛ و**اجتاز** `make check`. والأولوية بالترتيب: التصحيح، ثم توثيق ما حُذف من مصدره الرسمي، ثم مراجعة المختصين، ثم تحسين الموارد القائمة، ثم الموارد الجديدة. **ومنذ الإصدار 0.16 مركز الموارد في طور الصيانة:** لا سجل جديداً إلا لفجوة أظهرها مستخدم أو التشخيص. ولا يُقبل ما يجعل عدد الصفحات هدفاً، ولا ادعاء مستخدمين أو شركاء أو أثر لم يحدث.
 
 ### لماذا رُفع التجميد قبل الفوج
 
@@ -40,13 +77,13 @@
 
 ### أين تشتد الحاجة الآن
 
-1. **استخدمه وأخبرنا:** شخّص مشروعك أو جرّب دليلاً، ثم افتح [«استخدمت هذا»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) أو [«شيء أوقفني»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md).
-2. **مختصون يراجعون** الصفحات الثماني ذات الأولوية في [برنامج المراجعة](ecosystem/expert-review.md)، وأولها السجل التنظيمي ودليل حماية البيانات وأساسيات الضريبة.
-3. **توثيق ما حُذف** من [إطار المعرفة](02-saudi-market-knowledge-framework/not-adopted.md) من مصدره الرسمي.
-4. **متجر إلكتروني** يقبل تشغيل قالب واحد في [وضع الظل](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) إلى جانب موظفيه (التجربة صفر).
-5. **رسائل عملاء حقيقية مُخفاة الهوية** باللهجة السعودية، بإذن أصحابها، ودراسات حالة يكتبها أصحابها.
+1. **جرّبه وأخبرنا:** شخّص مشروعك أو اتبع «ابدأ اليوم» في دليل، ثم افتح [«استخدمت هذا»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) أو [«شيء أوقفني»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md). هذا أهم ما يحتاجه المرجع اليوم.
+2. **جلسة تحقق مدتها 45 دقيقة** إن كنت مؤسساً أو صاحب منشأة صغيرة: [حزمة الجلسة](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session).
+3. **مختصون يراجعون** الصفحات ذات الأولوية في [برنامج المراجعة](ecosystem/expert-review.md)، وأولها السجل التنظيمي ودليل حماية البيانات وأساسيات الضريبة.
+4. **متجر إلكتروني** يقبل التجربة صفر: رسائل مصدَّرة أولاً، ثم [وضع الظل](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) إلى جانب موظفيه.
+5. **حالات سعودية حقيقية** يكتبها أصحابها، وتصحيح أي معلومة تجدها خاطئة.
 
-الآفاق بتفصيلها، والثغرات المعلنة، وسجل الإصدارات كله، في القسم الإنجليزي أدناه.
+الآفاق بتفصيلها، ومؤشراتها، والثغرات المعلنة، وسجل الإصدارات كله، في القسم الإنجليزي أدناه.
 
 </div>
 
@@ -54,73 +91,244 @@
 
 SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**, useful on the first visit with no registration and no cohort to wait for. Its entry points are the [readiness diagnostic](diagnostic.en.html), the [Founder Resource Hub](hub.en.html), the [browser tools](tools.html), the ten [question guides](guides/README.md) and the [resource directory](explore.en.html). The academy, its four courses and the twelve-week [venture journey](journey/README.md) are one optional component for those who want a guided path ([identity and ecosystem](ecosystem/README.md)).
 
-This roadmap is organized by the **four horizons** first set out on 3 December 2026. Each says what is done, what comes next, what it waits on, and what is not attempted yet, because skipping ahead is the fastest way to claim what has not happened. The detailed horizon cards (deliverables, dependencies, effort, risks) are kept in [ecosystem/roadmap.md](ecosystem/roadmap.md).
+**What v0.16 changes.** The roadmap moves from four horizons to **five**. Horizons 1 and 2 keep their objectives. Horizons 3 and 4 are rebuilt, and Horizon 5, ecosystem maturity, is new. The question is no longer how much SAAEA contains, but whether it is **useful, trusted, adopted, independently maintained and able to produce real Saudi entrepreneurial outcomes**. The v0.15 text of Horizons 3 and 4 is kept [below](#horizons-3-and-4-as-written-in-v015) as a record. The detailed horizon cards are in [ecosystem/roadmap.md](ecosystem/roadmap.md).
 
-**How progress is measured.** On the [five levels of the impact model](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort. Not by courses, lessons, cards or commits. Today: GitHub's first traffic record (295 page views from 42 daily-unique visitors, 19 November to 2 December 2026, the maintainer included, in [`impact/traffic.csv`](impact/traffic.csv)); no "I used this" report yet; every row of the [impact ledger](impact/README.md) is zero.
+**How progress is measured.** On the [five levels of the impact model](ecosystem/impact-model.md), from reach to commercial outcome, and through the [outcome KPIs](#outcome-kpis) below. Not by courses, lessons, cards, records or commits. Today: GitHub's first traffic record (295 page views from 42 daily-unique visitors, 19 November to 2 December 2026, the maintainer included, in [`impact/traffic.csv`](impact/traffic.csv)); no "I used this" report yet; every row of the [impact ledger](impact/README.md) is zero.
 
-## Where things stand (v0.15)
+## What the review before v0.16 found
+
+- **The entry points are built; the evidence has not moved.** Every resource sits at "documented" or "technically tested". There are no use reports, specialist reviews, opportunity records or business pilots.
+- **Growth resumed in the wrong place.** In the day after v0.15, nineteen pull requests (#97 to #111) took the Resource Hub from 72 to 121 records. Each record is sourced, but the [adoption kit](08-community/adoption-kit.md) was still unsent. The constraint is no longer content. It is the first independent user.
+- **Two components were built ahead of demand.** The [Opportunity Exchange](opportunities/README.md) and the [Venture Challenge](challenge/README.md) are well designed and have no inputs. They are kept as they are and get no further investment until real inputs exist (Horizon 4).
+- **The old Horizon 3 assumed partners.** "Validation and partnerships" and a cohort "after Eid 2027 if hosts are secured" both rested on actors nobody has secured.
+- **The binding constraint is outreach by a person.** Founders, store owners and specialists respond to someone they know. The repository can prepare every message, protocol and form, but it cannot send them.
+
+## Where things stand (v0.16)
 
 | | |
 |---|---|
-| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 90 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
+| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan), connected to the hub; five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 121 external resources (102 verified at their sources, 19 partly verified) in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
 | **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fourteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
-| **Evidence** | Technically tested where code can be tested (413 tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
-| **Content policy** | The freeze is lifted; new content is admitted under the [policy below](#content-policy-from-v015) |
-| **Not started** | Opportunity Exchange (empty registry), Venture Challenge (applications not open), pilot zero (no store chosen), first cohort (no date) |
+| **Evidence** | Technically tested where code can be tested (tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
+| **Content policy** | New content admitted under the [policy below](#content-policy-from-v015); the Resource Hub in maintenance mode from v0.16 |
+| **Built, waiting for real inputs** | Opportunity Exchange (empty registry), Venture Challenge (not open), pilot zero (no store chosen), first cohort (no date) |
 
 ## The founder support loop: the diagnostic and the Resource Hub together
 
-**Built on 3 December 2026** (see the [coverage table](hub/coverage.md)). **Part of the strategic positioning, not an extra feature.** The [readiness diagnostic](diagnostic.en.html) identifies a founder's gaps for their stage; the [Founder Resource Hub](hub.en.html) identifies the verified external resources and the SAAEA tools that close them. Working together, they turn one sitting into three answers: where you stand, what closes each gap, and where to start tomorrow. This is what makes SAAEA a founder support ecosystem rather than a library, and it is the first item of Horizon 2.
+**Built on 3 December 2026** (see the [coverage table](hub/coverage.md)). **Part of the strategic positioning, not an extra feature.** The [readiness diagnostic](diagnostic.en.html) identifies a founder's gaps for their stage; the [Founder Resource Hub](hub.en.html) identifies the verified external resources and the SAAEA tools that close them. Working together, they turn one sitting into three answers: where you stand, what closes each gap, and where to start tomorrow. This is what makes SAAEA a founder support ecosystem rather than a library. **It is also what Horizon 3 tests first:** whether a founder who takes the diagnostic actually acts on what it points to.
 
-| | Today | With the loop |
+| | Before | With the loop |
 |---|---|---|
 | **Diagnostic report** | Each gap points to SAAEA resources (guides, templates, tools, lessons) | Each priority gap also lists external resources from the hub, with their check date and freshness; the 30-day plan cites them |
 | **Resource Hub** | Browsed by journey or filters | A link from the report opens a "for your gaps" view, ordered by the report's priority; each card says which diagnostic gaps it addresses |
 | **Journeys** | Eight journeys by founder need | Each journey names the diagnostic dimensions it serves, and links back to the diagnostic |
 
-**How it is built.**
-
-1. **One gap vocabulary.** The diagnostic's 30 questions in six dimensions (P, C, B, T, S, E) are the shared key. Each hub record gains a `gaps` field with the question IDs it helps close; each diagnostic question gains `hub` references beside its existing SAAEA `res` list. One mapping, maintained in the data, not in the pages.
-2. **Stages aligned.** The diagnostic's four stages (idea, MVP, launched, operating SME) map onto the hub's five (the hub adds growth), so a resource is offered only at stages where it applies.
-3. **In the report.** For each recommended gap: the SAAEA tools first, then up to three external resources, shortlist first, never one that needs recheck, each with its date. The Saudi questions link only to verified official sources, or, where the diagnostic says a professional is needed, to the way to find a licensed one (the Ministry of Justice's licensee directory, SAIP's licensed agents).
-4. **In the hub.** `hub.html#gaps=P1,C2,S2&stage=idea` filters to the resources for those gaps and orders them by the report's priority. The report's existing "copy a link" carries only question IDs and the stage.
-5. **Checks.** The build fails if a hub record names a question that does not exist, or a question names a hub record that does not exist. A coverage table, generated on every build, shows each question's SAAEA tools and external resources; every **critical** question must have at least one SAAEA tool, and a critical question with no verified external resource is listed in the hub's [gaps](hub/gaps.md) as research to do.
-
 **Rules that do not change.** Everything runs in the browser; nothing is sent or stored; no account. No resource is described as taking applications. Listing is never paid for and does not depend on the provider. A gap answered by a resource is still the founder's to close: the report suggests, it does not certify.
 
-**Measured by:** every critical question covered by at least one SAAEA tool and, where one exists, one verified external resource; then the first founder reports, through the ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) form (which gains a "came from the diagnostic" option), that a resource the report pointed to helped. No tracking is added to count it.
+**Status:** all 30 questions have at least one external resource since 4 December 2026; several rest on international guides, and Saudi sources for them remain in the hub's [gaps](hub/gaps.md). Not yet used by a founder.
 
-**Not yet:** saved reports or accounts; recommendations written by an AI service; ranking providers by anything other than the published scores.
+## The five horizons
 
-**Status:** built in one pull request after the hub (#95) was merged. All 30 questions now have at least one external resource (22 at merge on 3 December; the other eight, including the critical T3 on evaluating an agent, were researched on 4 December 2026). Several of the eight rest on international guides; Saudi sources for them remain in the hub's [gaps](hub/gaps.md). Not yet used by a founder.
+**Horizons are gated by evidence, not dates.** A horizon opens when the previous one meets its minimum gate. Preparatory work that needs no outside party may start early; claims may not.
 
-## The four horizons
+| # | Horizon | Transformation | Status |
+|---|---|---|---|
+| 1 | Strategic repositioning · إعادة التموضع | From an academy defined by cohorts to an open reference usable today | **Done** (3 December 2026) |
+| 2 | Utility and adoption · النفع والتبنّي | From available to easy to use and findable | **Closing:** three items left |
+| 3 | Real-world validation and activation · التحقق الميداني والتفعيل | From usable to demonstrably useful | **Next** · proposed |
+| 4 | Ecosystem expansion and network effects · توسيع المنظومة وأثر الشبكة | From one maintainer serving users to participants serving each other | Proposed · **gated on Horizon 3** |
+| 5 | Ecosystem maturity · نضج المنظومة | From one person's initiative to a self-sustaining commons | Long-term ambition |
+
+**The evidence ladder** ([governance](ecosystem/governance.md)), cumulative, and kept distinct in every claim: documented → technically tested → specialist reviewed → tested with users (user-validated) → **piloted in a business** → commercial outcome shown. From v0.16 the fifth level is named "piloted in a business" (it was "deployed in a business"), so that shadow mode and a controlled evaluation count as what they are. A production deployment is recorded as evidence within the last two levels. Nothing has reached the fifth level, so only its name changes.
 
 ### Horizon 1: Strategic repositioning · **Done (3 December 2026)**
 
 New identity, mission, vision, principles and eight pillars; landing pages that lead with the visitor's question; the resource catalog and directory; ten question guides; the knowledge base by topic; governance with evidence levels; the impact model; a migration record showing that nothing was deleted or moved; the sitemap. Then a static page for every Markdown file. (#87, #88.)
 
-### Horizon 2: Utility and adoption · **In progress**
+### Horizon 2: Utility and adoption · **Closing**
 
-**Objective.** Every resource easy to use on its own and findable from a search engine.
+**Objective (unchanged).** Every resource easy to use on its own and findable from a search engine.
 
-**Done (3 December 2026):** static pages; usage fields for the fourteen toolkit templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review programme](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) as the main entry point (#90 to #92). Google Search Console set up by the owner, with the sitemap submitted. Usage fields for the founder agents and runnable templates (#94). The [Founder Resource Hub](hub/README.md): 72 external resources verified at their sources (90 by 4 December 2026), with an evaluation framework, eight journeys, a verification report, an update policy and a gap list.
+**Done (3 and 4 December 2026):** static pages; usage fields for the toolkit templates, founder agents and runnable templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review program](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) (#90 to #92); Google Search Console set up by the owner, with the sitemap submitted; the [Founder Resource Hub](hub/README.md) (#95) and the founder support loop (#96); the hub's gaps researched to 121 records (#97 to #111).
 
-**Next, in order:**
+**Remaining, and nothing else:**
 
-1. ~~Connect the diagnostic and the Resource Hub~~ **Done 3 December 2026:** the founder support loop set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together) is built. 22 of the 30 questions have external resources; the eight without one, including the critical T3 (evaluation), were covered on 4 December 2026 with ten new records (SFH-108 to SFH-117), followed the same day by four Saudi sources (SFH-118 to SFH-121).
-2. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
-3. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
-4. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.
-5. ~~Usage fields beyond the toolkit~~ **Done 3 December 2026:** what to bring, what you leave with and a first-session estimate for the twelve [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md#استخدم-كل-وكيل-وحدك--use-each-agent-on-its-own) and the five [runnable templates](05-agentic-ai-lab/agent-templates/workflows/README.md#استخدم-كل-قالب-وحدك--use-each-template-on-its-own); the [Course 2 labs](03-courses/02-build/labs/README.md) already state what they need, their time and their result.
-6. **Site checks still open from the v1.0 plan:** Safari and Firefox; a custom domain, if the owner wants one.
-7. **Record traffic every fortnight** with `tools/record_traffic.py`, since GitHub keeps only fourteen days.
+1. **Search indexing.** Search Console could not fetch the sitemap on first submission (3 December 2026); the file is valid XML, so the fetch is re-checked before anything is changed. Then Bing Webmaster Tools.
+2. **Safari and Firefox** checks of the landing pages, the diagnostic and the hub.
+3. **Resource Hub in maintenance mode.** Freshness rechecks continue on the schedule in [`hub/maintenance.md`](hub/maintenance.md); a new record is added only when a founder or the diagnostic shows a gap.
 
-**Success looks like:** a founder who takes the diagnostic leaves with a verified resource for each critical gap; pages indexed one by one; the first level-1 and level-2 numbers recorded with their source; at least one outside correction merged.
+**Moved to Horizon 3:** calibrating the diagnostic and sending the adoption kit, because both need real founders. **Also open, at the owner's choice:** a custom domain; fortnightly traffic recording continues as routine.
 
-**Not yet:** claims of specialist review; adoption announcements; new courses.
+**Exit:** the sitemap is fetched and pages are indexed; both browsers pass; the maintenance rule is in the content policy. All of it can be done without outside parties.
 
-### Horizon 3: Validation and partnerships · **Not started**
+### Horizon 3: Real-world validation and activation · **Next**
+
+**1. Objective and transformation.** Move from an available reference to demonstrated practical value: a few priority assets climb the evidence ladder through real use. Depth on three to five assets, not breadth across five hundred.
+
+**2. Initiatives and deliverables.**
+
+| Workstream | Deliverables |
+|---|---|
+| **3.1 Founder validation sessions** | A [session kit](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session): 45 minutes (diagnostic → hub → one guide's "Start today"), consent wording, a script and a findings template. Ten to fifteen sessions with founders and SME owners. An anonymized findings note with n stated. **Diagnostic v2**, calibrated from ten or more reports, with every change to weights and stage expectations recorded |
+| **3.2 Specialist validation** | Scoped requests for the regulatory register, the PDPL founder guide, tax basics and the diagnostic's five Saudi questions, through the [review program](ecosystem/expert-review.md). Each completed review recorded with reviewer, date and scope; the page's level raised only then |
+| **3.3 Pilot zero** | One real online store, in stages under the [pilot zero protocol](03-courses/validation/pilot-zero.md): **S0** its exported historical messages, run offline → **S1** live [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) for about two weeks, with no customer contact → **S2** a controlled evaluation in which staff approve every draft before it is sent → **an exit report**. A documented stop is a valid result. A legal and privacy review of the pilot terms and the data agreement comes **before S1** |
+| **3.4 Real cases and data** | Up to three Saudi cases written by their owners; an anonymized Saudi-dialect evaluation set from the pilot's messages, with the owner's consent; a native-speaker review of the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s dialect labels |
+| **3.5 Contribution intake** | One triage routine on the existing issue forms, written into [CONTRIBUTING](CONTRIBUTING.md#استقبال-المساهمات--contribution-intake): first response within seven days, an evidence level assigned at merge, a short monthly public digest. No new platform |
+
+**3. Dependencies.** Horizon 2 closed; founders and SME owners willing to spend 45 minutes; one store; one lawyer; at least one specialist. **None is secured today.**
+
+**4. Independent or external.**
+
+| SAAEA can do alone | Needs outside actors |
+|---|---|
+| Session kit, consent wording, findings template; review packets; pilot code, protocol and S0 tooling; triage rule and digest; drafted invitations; diagnostic v2 once reports exist; fixing whatever a session reveals | The sessions themselves; specialist reviews; the store and its data; the legal review; owner-written cases. **Sending the invitations is the owner's step:** they go to named people he knows |
+
+**5. Exit criteria.**
+
+- **Minimum gate to Horizon 4** (all three): ten or more independent "I used this" reports naming an output; a pilot zero exit report (S2 completed, or a documented stop); at least one page at "specialist reviewed".
+- **Full exit** (adds): at least three founders report applying a resource to a real decision; diagnostic v2 published; at least three pages specialist-reviewed; at least one owner-written case and one outside contribution merged; the legal review of the pilot terms done.
+
+**6. Risks and safeguards.**
+
+| Risk | Safeguard |
+|---|---|
+| Demand comes only from the owner's network, which biases findings | Invitations across several channels; each report records how the person arrived |
+| Privacy in the pilot | Exported data only until the legal review; no autonomous customer action at any stage; nothing identifying enters the repository |
+| Overclaiming from a small sample | n stated with every finding; no percentages below n = 20 |
+| Specialist liability | The scoped-review terms in [`expert-review.md`](ecosystem/expert-review.md), stated on the reviewed page |
+| Owner bandwidth | All preparation done in the repository; the owner sends and talks |
+
+**7. Out of scope.** A cohort or the Venture Challenge; paid offers; opportunity matching; new courses; new hub records that no gap calls for; accounts or servers; agents acting alone toward a customer.
+
+**8. Sequencing.** Kits and the triage rule first (weeks 1–2), then invitations, sessions and store conversations in parallel, then diagnostic v2 and pilot S0, then the midpoint note. Paced by outside parties: three to six months is realistic. Horizon 4 preparation that needs no one (contributor roles written down, host terms drafted for the lawyer) may begin once the minimum gate is near.
+
+### Horizon 4: Ecosystem expansion and network effects · **Gated on Horizon 3**
+
+**1. Objective and transformation.** From one maintainer serving users to participants creating value for each other, with SAAEA as the open, trusted layer between them rather than a service provider.
+
+**2. Initiatives and deliverables.**
+
+| Initiative | Design | Opens when |
+|---|---|---|
+| **4.1 Contributor pathways** | Four roles: reviewer, case author, **page steward** (keeps one page current), builder. Credit in page headers and the contributors list | The Horizon 3 intake is working |
+| **4.2 The Opportunity Exchange, activated** | Public submissions open only after three pilot-originated records have passed validation. Builders qualify by evidence (a recorded run of the [reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) or the invented store dataset) before they see a real record. SAAEA lists and validates; it never brokers contracts, ranks builders on self-claims or handles money. The [confidentiality tiers](opportunities/README.md) already designed apply | Three real records validated; host terms reviewed by a lawyer |
+| **4.3 E-commerce venture-building playbook** | Written only from pilot zero and at least two further store engagements: failure modes, integration, evaluation set, pricing bands | Three real engagements |
+| **4.4 Second sector** | Chosen from the exchange records, not by plan. Government tenders is a candidate once the procurement guide is reviewed; clinics last | The playbook has been used once outside SAAEA |
+| **4.5 Route, don't replicate** | Offer the diagnostic and the hub to existing programs (incubators in Monsha'at's SIAN directory, university entrepreneurship centers) as a free, unbranded pre-intake tool they may link. No memorandum needed. Counted only when a program says so publicly | Diagnostic v2 published |
+| **4.6 Cohort or Venture Challenge** | Runs only if a host organization delivers it; SAAEA supplies the open materials ([journey](journey/README.md), [challenge](challenge/README.md), [instructor kit](01-academy/instructor-kit/README.md)) | A host organization |
+
+**3. Dependencies.** The Horizon 3 minimum gate; a lawyer for the host terms; contributors willing to steward a page.
+
+**4. Operating model.** One maintainer who owns governance and merges; two to four page stewards; a monthly digest; everything on GitHub, in files and issue forms. **No partnership, funding, institutional endorsement or team is assumed.**
+
+**5. Exit criteria.** At least three regular contributors beyond the founder; at least two page stewards; at least five validated opportunity records, two matched under a signed host agreement and one reaching PILOTING; the e-commerce playbook built from at least three engagements; at least two external programs using SAAEA, by their own statement.
+
+**6. Risks and safeguards.**
+
+| Risk | Safeguard |
+|---|---|
+| Legal exposure when matching | Lawyer-reviewed host terms before the first MATCHED record |
+| Drifting into a marketplace | No payments, no rankings, no accounts |
+| Duplicating Monsha'at or incubators | Route to them; never offer what they already offer |
+| Quality dilution | Evidence levels enforced in CI; stewards answer for their pages |
+
+**7. Out of scope.** Payments or escrow; builder rankings on self-claims; a second sector before the first playbook is proven; funding promises; any platform beyond the repository and its static site.
+
+**8. Sequencing.** Contributor roles and the host terms first; then the exchange opens with the pilot's records; the playbook follows the third engagement; route-don't-replicate runs alongside once diagnostic v2 exists. Horizon 5 is approached when stewardship and review no longer depend on the founder's time.
+
+### Horizon 5: Ecosystem maturity (نضج المنظومة) · **Long-term ambition**
+
+**1. Objective.** A sustainable, trusted, independently maintainable Saudi agentic AI entrepreneurship ecosystem. Maturity is a condition seen in practice, not a set of features.
+
+**2. What maturity looks like, and its deliverables.**
+
+- **The absence test:** SAAEA keeps running for six months without its founder.
+- **Distributed ownership:** at least three maintainers with merge rights, from at least two unaffiliated backgrounds.
+- **Governance:** a charter covering decision rules, conflicts of interest and succession, for both the community and any institution that later takes a role.
+- **Independent review cycles:** every regulatory page reviewed within twelve months by a specialist with no stake in it; a page whose review has lapsed drops a level automatically.
+- **A verified portfolio:** at least ten Saudi cases written by their owners, at least three with a commercial outcome evidenced.
+- **A mature exchange and an intelligence layer:** a periodic, anonymized report derived from exchange records and pilots (which problems recur, in which sectors, why agents fail), built from records, not surveys.
+- **Sustainability without capture:** running costs near zero (static hosting); any funding pays only for review stipends and maintainer time, comes with no exclusivity and no editorial control, and is disclosed publicly. Access stays open, with no registration.
+- **Replication:** the sector method documented well enough that another sector, or a Gulf counterpart working in Arabic, can fork it. Applicability is shown by use, not run by SAAEA.
+
+**3. Dependencies.** Horizon 4's exit; maintainers and reviewers who are not the founder.
+
+**4. Independent or external.** Almost nothing at this horizon can be done by the founder alone; that is its definition.
+
+**5. Long-term impact measures.** Venture survival at 12 and 24 months; validated solutions still in use at 6 and 12 months; paying customers; savings measured against a baseline; commercial adoption stated by the adopters.
+
+**6. Risks and safeguards.** Capture by a funder or institution (disclosure, no exclusivity, the charter); stale pages (automatic demotion); fragmentation across forks (one canonical evidence ladder).
+
+**7. Out of scope, permanently.** Certification or accreditation; paid membership; gated content; SAAEA turning itself into an institution or running regional programs.
+
+**8. Sequencing.** Reached by handing over, not by adding: stewards become maintainers, review cycles become routine, and the founder's role narrows to one maintainer among several.
+
+## The next 90 days (7 December 2026 to 6 March 2027)
+
+Ramadan begins around 8 February 2027, so outreach is front-loaded.
+
+| Weeks | In the repository | Only the owner |
+|---|---|---|
+| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores; sitemap re-check | Send the invitations (about three hours in all) |
+| 3–6 | Fix any friction a session reveals within 48 hours; record reports; review packets for the agreed scopes; Safari and Firefox checks | Hold or arrange ten or more sessions; secure one store and one lawyer |
+| 7–10 | Diagnostic v2 from ten or more reports; pilot S0 on the exported messages | Pilot conversations with the store |
+| 11–13 | The Horizon 3 midpoint note, with n; a continue-or-adjust decision recorded here | Review the note |
+
+**Ranked by impact:** (1) the founder invitations go out; (2) one store agrees to pilot zero; (3) one specialist review is completed; (4) the diagnostic is calibrated; (5) the hub stops growing for its own sake.
+
+## Outcome KPIs
+
+Each KPI states its [impact-model level](ecosystem/impact-model.md) and evidence class. Targets are hypotheses, set so that failure is visible.
+
+| KPI | Level | Evidence class | Today | 90 days | Horizon 3 exit |
+|---|---|---|---|---|---|
+| **North star:** founders who applied a SAAEA resource to a real decision | 3 | Documented | 0 | 1 | 3 or more |
+| Independent "I used this" reports naming an output | 2 | Self-reported | 0 | 10 | 10 or more |
+| Pages at "specialist reviewed" | 5 | Documented | 0 | 1 | 3 |
+| Pilot zero stage reached (S0, S1, S2, report) | 4 | Seen by a reviewer | none | S0 | Report |
+| Saudi cases written by their owners | 5 | Documented | 0 | 0 to 1 | 1 or more |
+| Outside contributions merged | 5 | Git history | 1 | 2 | 2 or more |
+| Median first response to an issue | — | Measured | not yet measured | 7 days or less | 7 days or less |
+| Hub records checked within 180 days | — | Measured | 100% | 100% | 100% |
+| **Guardrails:** unverified claims; privacy incidents | — | — | 0 | 0 | 0 |
+
+**No longer progress measures:** counts of records, pages, cards, lessons, releases and commits. They stay in the [changelog](CHANGELOG.md).
+
+## Content policy from v0.15
+
+The content freeze ended with v0.15 on 3 December 2026. New content is admitted when it:
+
+1. **Answers a real question:** one a visitor asks, a gap the diagnostic reports, or a gap listed below.
+2. **Carries its evidence:** a source and a check date for every Saudi fact, and an evidence level in the catalog.
+3. **Does not duplicate:** it links to what exists, in this repository or in Riyada and Bayan, instead of copying it.
+4. **Is reachable:** listed in the directory, with a static page, and linked from at least one guide or index.
+5. **Passes `make check`.**
+
+**Priority, in order:** corrections; restoring removed items from their official sources; specialist review; making existing resources easier to use; new resources. **Still not accepted:** content written to raise a count; any claim of users, partners or impact that has not happened.
+
+**The Resource Hub is in maintenance mode from v0.16.** Rechecks continue as [`hub/maintenance.md`](hub/maintenance.md) sets out; a new record is admitted only for a gap a founder or the diagnostic has shown.
+
+**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may be written one at a time under this policy, when a user asks for one; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
+
+## Content freeze (26 November 2026)
+
+*Lifted on 3 December 2026 with v0.15. Kept here as a record.*
+
+On 26 November 2026, after eleven days of building, the Academy had four written courses, a twelve-domain framework, founder agents, runnable templates and a methodology library, and no founder had used any of it. The freeze stopped new lessons, decks, quizzes, library cards, case pages, framework restorations, funding-directory entries and synthetic model runs. It let through corrections, what a first cohort would need, and anything real use showed to be needed. It was to be lifted when the first cohort's results were published.
+
+**What it produced:** the [venture journey](journey/README.md) and its [gates](journey/gates.md); the [impact ledger](impact/README.md); the [online-store recipe](05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md); the adapter rules and the [pilot zero protocol](03-courses/validation/pilot-zero.md); the [reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) (30 November); the [Opportunity Exchange](opportunities/README.md) format and the [Venture Challenge](challenge/README.md) documents (2 December); then the repositioning, the static pages, the browser tools, the twin checks and the diagnostic (3 December), each admitted because it routes to existing content or serves a first visitor.
+
+**Why it was lifted before a cohort.** The repositioning removed its premise, that the initiative's value depends on a cohort. The cohort became an optional activation mechanism with no fixed date, so a lift condition tied to it no longer measured anything. The owner decided on 3 December 2026 to lift it with v0.15. What the freeze protected stays: outcome measures instead of content counts, and no claim without evidence.
+
+
+## Horizons 3 and 4 as written in v0.15
+
+*Superseded by v0.16 on 4 December 2026. Kept as written, as a record of the plan this roadmap replaced.*
+
+<details>
+<summary>Horizon 3: Validation and partnerships, and Horizon 4: Ecosystem maturity (v0.15 text)</summary>
+
+#### Horizon 3: Validation and partnerships · Not started
 
 **Objective.** Evidence above "technically tested" for the resources that matter most.
 
@@ -138,36 +346,15 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 **Not yet:** institutional adoption claims; sector programmes; scale targets.
 
-### Horizon 4: Ecosystem maturity · **Later**
+#### Horizon 4: Ecosystem maturity · Later
 
 A reference maintained by more than its founder: review cycles for the regulatory pages, co-maintainers, growing contributions, verified commercial cases, sector-specific opportunity packs built from what real participants shipped (online stores first, then government tenders once the procurement guide rests on confirmed sources; clinics last), and a governance model that does not depend on one person. Nothing here needs servers, accounts or paid staff unless a demonstrated need and a funder exist.
 
-## Content policy from v0.15
+</details>
 
-The content freeze ended with v0.15 on 3 December 2026. New content is admitted when it:
+## Known gaps (v0.16)
 
-1. **Answers a real question:** one a visitor asks, a gap the diagnostic reports, or a gap listed below.
-2. **Carries its evidence:** a source and a check date for every Saudi fact, and an evidence level in the catalog.
-3. **Does not duplicate:** it links to what exists, in this repository or in Riyada and Bayan, instead of copying it.
-4. **Is reachable:** listed in the directory, with a static page, and linked from at least one guide or index.
-5. **Passes `make check`.**
-
-**Priority, in order:** corrections; restoring removed items from their official sources; specialist review; making existing resources easier to use; new resources. **Still not accepted:** content written to raise a count; any claim of users, partners or impact that has not happened.
-
-**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may now be written one at a time under this policy; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
-
-## Content freeze (26 November 2026)
-
-*Lifted on 3 December 2026 with v0.15. Kept here as a record.*
-
-On 26 November 2026, after eleven days of building, the Academy had four written courses, a twelve-domain framework, founder agents, runnable templates and a methodology library, and no founder had used any of it. The freeze stopped new lessons, decks, quizzes, library cards, case pages, framework restorations, funding-directory entries and synthetic model runs. It let through corrections, what a first cohort would need, and anything real use showed to be needed. It was to be lifted when the first cohort's results were published.
-
-**What it produced:** the [venture journey](journey/README.md) and its [gates](journey/gates.md); the [impact ledger](impact/README.md); the [online-store recipe](05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md); the adapter rules and the [pilot zero protocol](03-courses/validation/pilot-zero.md); the [reference venture](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) (30 November); the [Opportunity Exchange](opportunities/README.md) format and the [Venture Challenge](challenge/README.md) documents (2 December); then the repositioning, the static pages, the browser tools, the twin checks and the diagnostic (3 December), each admitted because it routes to existing content or serves a first visitor.
-
-**Why it was lifted before a cohort.** The repositioning removed its premise, that the initiative's value depends on a cohort. The cohort became an optional activation mechanism with no fixed date, so a lift condition tied to it no longer measured anything. The owner decided on 3 December 2026 to lift it with v0.15. What the freeze protected stays: outcome measures instead of content counts, and no claim without evidence.
-
-## Known gaps in v0.15
-
+- **The roadmap's later horizons are plans.** Nothing in Horizons 3 to 5 has happened; every exit criterion is unmet.
 - **No user has been recorded.** No "I used this" report, no specialist review, no business pilot. Traffic counts views, not use.
 - **The diagnostic is uncalibrated.** Its weights, stage expectations and effort estimates are the designer's; no founder has used it; its Saudi questions have had no specialist review.
 - **The browser tools and "Start today" steps** have not been tried with users; their time estimates are the designer's.
@@ -187,18 +374,16 @@ On 26 November 2026, after eleven days of building, the Academy had four written
 - The twelve founder agents are definitions with specified test conversations. Agents 2 to 12 each have one [recorded run](02-saudi-market-knowledge-framework/founder-agents/recorded-runs/README.md) with one assistant (Claude Fable 5.2, 21 November 2026): 30 of 33 conversations consistent with the expected behaviour, 3 not fully exercised for want of the input the case describes. None has been tried with a founder, and no second assistant has been used.
 - There is no evaluation set from real Saudi-dialect messages: every test case in the repository is invented.
 
+
 ## Where help matters most right now
 
-1. **Use it and say so.** Run the [diagnostic](diagnostic.en.html) or follow a guide's "Start today", then open an ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) or a ["something stopped me"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md) issue.
-2. **Specialist review** of the eight priority pages in the [review programme](ecosystem/expert-review.md): a lawyer, a data-protection specialist, a tax adviser, a security specialist.
-3. **Restoring what was removed** from the [knowledge framework](02-saudi-market-knowledge-framework/not-adopted.md) as unverified, each item from its official source ([SOURCES.md](SOURCES.md), C52).
-4. **An online store** willing to run one template in [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff (pilot zero).
-5. **Re-opening the hub's carried and failed records**, and researching its [gaps](hub/gaps.md): licensed crowdfunding platforms, qualified e-invoicing providers, mentor networks, Saudi validation resources.
-6. **Anonymised real customer messages** in Saudi dialect, with the owner's permission, for a shared evaluation set; and native speakers to review the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s messages and label their dialects.
-7. **Practitioner-written guides** for tax, IP, employment and procurement, and **real Saudi cases** written by their owners.
-8. **Entries for the funding directory** from programme operators, with the amounts and eligibility their public pages leave out.
-9. **More recorded runs of the [founder agents](02-saudi-market-knowledge-framework/founder-agents/README.md)**, with the assistant and the date; the [runner](05-agentic-ai-lab/founder-agents/README.md) writes the record from any chat-completions endpoint.
-10. **Host businesses, reviewers and a delivering organisation** for a first cohort, if one is to run after Eid al-Fitr 2027.
+1. **Use it and say so.** Run the [diagnostic](diagnostic.en.html) or follow a guide's "Start today", then open an ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) or a ["something stopped me"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md) issue. Nothing matters more to SAAEA today.
+2. **A 45-minute validation session**, if you are a founder or SME owner: the [session kit](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session).
+3. **Specialist review** of the priority pages in the [review program](ecosystem/expert-review.md): a lawyer, a data-protection specialist, a tax adviser, a security specialist.
+4. **An online store** willing to take part in pilot zero: exported messages first, then [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff.
+5. **Real Saudi cases written by their owners**, and anonymized real customer messages in Saudi dialect, with the owner's permission, for a shared evaluation set.
+6. **Corrections** to any Saudi fact you know to be wrong or out of date, and **restoring what was removed** from the [knowledge framework](02-saudi-market-knowledge-framework/not-adopted.md), each item from its official source.
+7. **Practitioner-written guides** for tax, IP, employment and procurement.
 
 ## Release history
 
@@ -220,7 +405,8 @@ Each release shipped something usable the same day. Rows are kept as written at 
 | **v0.12** | **Second framework batch, first local-model run** | Four more subjects restored to the knowledge framework from pages opened in a browser (the Anti-Commercial Fraud Law's articles, flexible and remote work, the Open Banking Framework, e-learning licences) and three entries upgraded; the agent templates and the Course 2 lab answered once by a small local model on a laptop, with the failures recorded | Released 22 November 2026. Pages were read in a browser, not by a specialist; the local run is one small model, one run, on invented cases, and did not pass through n8n's HTTP node |
 | **v0.13** | **From template to a first paid pilot** | Shadow mode in the runnable templates, with a comparison report and a section in Module 3.6; authentication on the templates' webhooks; repair and one retry of unreadable model output, then a second local-model run; an invented e-commerce dataset pack for the lab; a bilingual pilot terms sheet and a buyer-facing return sheet from the existing calculator | Released 24 November 2026. Shadow mode, the webhook token and the repair-and-retry nodes were checked inside n8n 2.35.7 against a stub model. A small local model then answered the templates (43 of 47 cases) and the invented store (54 of 85 messages, against the keyword simulator's 73) outside n8n; it never reported a second request in a message, so the multiple-request gate did not fire with it, and the run was not repeated after two fixes it led to. The store's 85 messages were approved by the owner, a native speaker; the failure and dialect cases are not reviewed. Nothing was tried with a business or with learners. The terms sheet is a list of what to agree, not a contract: binding wording waits for a lawyer |
 | **v0.14** | **HTTP runner, methodology library, and the content freeze** | An HTTP runner that keeps an audit log of what a running workflow did (`tools/reality_run.py`); a code-side check for a second request in template 1; a third local-model run; a four-video series; a methodology library of 86 cards with fifteen diagrams and three templates; the content freeze above | Released 26 November 2026. Nothing in it was tried with a business or with learners. The integration recipes first planned here move to v0.15 |
-| **v0.15** | **An open reference, and the freeze lifted** | Repositioning as an open, Arabic-first reference (identity, eight pillars, question guides, directory, knowledge base, governance, impact model); a static page for every Markdown file; five browser tools; "Start today" in every guide; readiness lines and feedback links on every page; reconciled framework twins with a CI check; the Saudi Startup Readiness Diagnostic; the reference venture; the Opportunity Exchange format and the Venture Challenge documents; the venture journey, impact ledger, online-store recipe, adapter rules and pilot zero protocol; this roadmap and both READMEs rebuilt on the four horizons; the content freeze lifted | **This release** (3 December 2026). Nothing in it was tried with users or a business, and nothing was reviewed by a specialist. The shadow run in a real store, first planned as v0.15's condition, moved to Horizon 3 (pilot zero); no store is chosen |
+| **v0.15** | **An open reference, and the freeze lifted** | Repositioning as an open, Arabic-first reference (identity, eight pillars, question guides, directory, knowledge base, governance, impact model); a static page for every Markdown file; five browser tools; "Start today" in every guide; readiness lines and feedback links on every page; reconciled framework twins with a CI check; the Saudi Startup Readiness Diagnostic; the reference venture; the Opportunity Exchange format and the Venture Challenge documents; the venture journey, impact ledger, online-store recipe, adapter rules and pilot zero protocol; this roadmap and both READMEs rebuilt on the four horizons; the content freeze lifted | Released 3 December 2026. Nothing in it was tried with users or a business, and nothing was reviewed by a specialist. The shadow run in a real store, first planned as v0.15's condition, moved to Horizon 3 (pilot zero); no store is chosen |
+| **v0.16** | **Five horizons: from building resources to real outcomes** | The roadmap rebuilt on five evidence-gated horizons (Horizons 3 and 4 redesigned, Horizon 5 added, the v0.15 text kept as a record); a 90-day plan; outcome KPIs replacing content counts; the evidence level "piloted in a business"; the Resource Hub researched to 121 records (#97 to #111) and then put in maintenance mode; a founder validation session kit; a contribution triage rule | **Prepared 4 December 2026.** A plan: nothing in Horizons 3 to 5 has happened. Nothing was tried with users or a business, and nothing was reviewed by a specialist |
 
 ### First-year targets (proposed before the freeze, now retired)
 
@@ -246,3 +432,4 @@ These targets count content and were set before the freeze. They are kept as wri
 </details>
 
 </div>
+
