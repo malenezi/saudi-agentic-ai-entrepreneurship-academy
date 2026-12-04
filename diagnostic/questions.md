@@ -486,7 +486,7 @@ Do you know your position on VAT and e-invoicing? · weight 2 · basis: Verified
 
 **Resources:** [Tax and zakat basics](../02-saudi-market-knowledge-framework/05-tax-accounting-finance/tax-basics-for-founders.md) · [Tax adviser review pack](../02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.md) · [Regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [Zakat, Tax and Customs Authority (ZATCA)](https://zatca.gov.sa/en/) `SFH-050`
+**External resources (Resource Hub):** [Zakat, Tax and Customs Authority (ZATCA)](https://zatca.gov.sa/en/) `SFH-050` · [E-invoicing Solution Providers Directory](https://zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx) `SFH-122`
 
 ### S5 · هل جمعت ملف الامتثال الذي يطلبه المشتري؟
 

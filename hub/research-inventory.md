@@ -48,16 +48,17 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 
 *"Carried" means the record keeps the funding directory's own date (18 to 20 November 2026) and was not re-opened in this round. Kafalah (SFH-031) counts as re-opened: the bank's page was opened today, and the guarantee details are those the directory recorded.*
 
-## Examined and not published (13)
+## Examined and not published (12 open, 2 since published)
 
 | Candidate | What happened | Decision |
 |---|---|---|
-| Badir Program for Technology Incubators (badir.com.sa) | The page did not load in a browser on 3 Dec 2026 | Not published until it can be read. Listed in [gaps](gaps.md) |
-| Biban forum (biban.sa) | The page did not load in a browser on 3 Dec 2026 | Not published; it is an event, and dates must be read from its page |
-| SABER product conformity platform (saber.sa) | Both addresses returned "404 backend NotFound" | Not published; the correct address is to be found |
+| Badir Program for Technology Incubators (badir.com.sa) | The page did not load in a browser on 3 or 4 Dec 2026 | Not published until it can be read. Listed in [gaps](gaps.md) |
+| Biban forum (biban.sa) | The page did not load in a browser on 3 or 4 Dec 2026 | Not published; it is an event, and dates must be read from its page |
+| SABER product conformity platform (saber.sa) | Both addresses returned "404 backend NotFound" on 3 Dec 2026 | **Published 4 Dec 2026 as SFH-125** after saber.sa opened in Chrome |
 | SAMA regulatory sandbox page | An error page with a request ID was returned | Not published; the sandbox stays in the [regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) |
+| SAMA licensed finance companies (sama.gov.sa, Supervision › Licensed Entities) | Opened 4 Dec 2026: 32 names, no activity column, while SAMA news of 28 Jul 2026 gives 78 licensed finance companies | Not published as a crowdfunding source: it cannot show which companies hold a debt-crowdfunding licence. Listed in [gaps](gaps.md) |
 | SDAIA AI ethics page | "Request Rejected" to an automated read | The SDAIA home page was published instead (SFH-066, partly verified) |
-| Jadarat national employment platform (jadarat.sa) | Only the page title loaded; no text | Not published until its content can be read |
+| Jadarat national employment platform (jadarat.sa) | Only the page title loaded on 3 Dec 2026 | **Published 4 Dec 2026 as SFH-124** after the page rendered in Chrome |
 | Y Combinator Startup Library | Only the page title loaded | Not published; Startup School (SFH-020) covers the need |
 | Flat6Labs Saudi Arabia | Marked inactive by its operator in the funding directory | Not published |
 | NTDP Fuel | Supports venture funds, not startups directly | Not published: no direct founder action |

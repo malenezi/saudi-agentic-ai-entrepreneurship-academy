@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### E-invoicing providers, regional offices, hiring and product conformity (4 December 2026)
+
+- **Four Saudi government records (SFH-122 to SFH-125), 90 in all:** ZATCA's E-invoicing Solution Providers Directory (S4; an indicative list, not an approval, and the record says so), Monsha'at's Business Facilitation Offices at the chambers of commerce (E4; partly verified, because the service page did not show its branch list and the regional offices come from Monsha'at's own news), Jadarat, the national employment platform, and SASO's SABER product conformity platform (S1).
+- **Rechecks:** The Garage (SFH-107) opened in Chrome and is verified again; its record now follows the home page (incubator, accelerator, hosted programmes, free workspace for programme companies). Jadarat and SABER, unreadable on 3 December, are now published. Badir and Biban still did not load.
+- **Not published:** a crowdfunding record. SAMA's licensed-entities page lists 32 finance companies without saying which hold a debt-crowdfunding licence, while SAMA's news of July 2026 gives 78 finance companies; the CMA's September 2025 announcement links no list. The gap stays open in [gaps](hub/gaps.md).
+- **Journeys:** "Start a company" adds the e-invoicing directory after ZATCA; "Accelerator or mentor" adds the facilitation offices and The Garage; "Expand" adds Jadarat; "Regulation" adds SABER.
+- **Totals:** 84 verified, 6 partly verified, none needing recheck.
+
 ### Saudi sources for pricing, metrics, mentoring and dialect (4 December 2026)
 
 - **Four Saudi government records (SFH-118 to SFH-121), 86 in all:** Monsha'at's Tool Kit of guides and templates (pricing, financial statements and ratios; B3, E5; partly verified because the guides need a login), Monsha'at's SME Support Centers and the Nawafth app (free mentoring and consultations; E4), and SDAIA's SADA Saudi-dialect speech dataset (C5; its CC BY-NC-SA 4.0 licence bars commercial use, and the record says so).

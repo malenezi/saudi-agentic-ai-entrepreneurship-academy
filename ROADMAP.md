@@ -62,7 +62,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 | | |
 |---|---|
-| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 86 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
+| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 90 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
 | **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fourteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
 | **Evidence** | Technically tested where code can be tested (413 tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
 | **Content policy** | The freeze is lifted; new content is admitted under the [policy below](#content-policy-from-v015) |
