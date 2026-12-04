@@ -7,23 +7,23 @@ For each question of the [readiness diagnostic](../diagnostic/README.md): its SA
 | Q | Question | Critical | SAAEA tools | External resources (all stages, best first) |
 |---|---|---|---|---|
 | P1 | What evidence do you have that the problem is real? | yes | 4 | SFH-020 Y Combinator Startup School · SFH-022 GV Design Sprint |
-| P2 | Have you seen the workflow you want to improve with your own eyes? |  | 3 | none yet |
-| P3 | Do you know how often the problem occurs and what it costs? |  | 2 | none yet |
+| P2 | Have you seen the workflow you want to improve with your own eyes? |  | 3 | SFH-112 Contextual inquiry · SFH-113 Immersion method |
+| P3 | Do you know how often the problem occurs and what it costs? |  | 2 | SFH-117 Labor Market Statistics |
 | P4 | How well do you know your target sector in the Kingdom? |  | 4 | SFH-010 General Authority for Statistics (GASTAT) · SFH-011 Saudi Open Data Platform · SFH-012 Invest Saudi investment opportunities · SFH-105 9/10ths |
 | P5 | Have you checked that the problem needs an AI agent at all? | yes | 3 | SFH-060 Building effective agents |
 | C1 | Who is your customer, and who decides to buy? |  | 3 | SFH-013 SME Bank: definitions and the Afaq bulletin · SFH-006 Federation of Saudi Chambers |
 | C2 | Has anyone shown willingness to pay? | yes | 4 | SFH-020 Y Combinator Startup School · SFH-022 GV Design Sprint |
-| C3 | Do you know what the customer compares you with? |  | 1 | none yet |
+| C3 | Do you know what the customer compares you with? |  | 1 | SFH-114 Jobs to Be Done theory |
 | C4 | Is your value proposition written down and tested? |  | 3 | SFH-021 Strategyzer Business Model Canvas · SFH-022 GV Design Sprint |
-| C5 | Does your solution handle customers in their own language and dialect? |  | 3 | none yet |
+| C5 | Does your solution handle customers in their own language and dialect? |  | 3 | SFH-111 BALSAM Arabic language model benchmark |
 | B1 | Is your business model written down? |  | 3 | SFH-021 Strategyzer Business Model Canvas |
 | B2 | Do you know the cost of one resolved task? |  | 3 | SFH-092 +Transform cloud and GPU subsidy · SFH-063 AWS Activate credits · SFH-064 Google for Startups Cloud Program · SFH-065 Microsoft for Startups |
-| B3 | Do you have a tested pricing hypothesis? |  | 3 | none yet |
-| B4 | Do you know what your customer really saves? |  | 2 | none yet |
+| B3 | Do you have a tested pricing hypothesis? |  | 3 | SFH-115 The AI pricing and monetization playbook |
+| B4 | Do you know what your customer really saves? |  | 2 | SFH-117 Labor Market Statistics |
 | B5 | Does your funding plan fit your stage? |  | 3 | SFH-034 Monsha'at support programmes and services guide · SFH-030 Entrepreneurs Financing · SFH-031 Kafalah financing guarantee (SME Bank) · SFH-032 MVPLAB grant and incubation · SFH-041 KAUST TAQADAM accelerator · SFH-014 Saudi Venture Capital Company (SVC) · SFH-033 Estrdad (second edition) · SFH-035 Saudi Industrial Development Fund (SIDF) · SFH-038 JADA Fund of Funds · SFH-042 Wa'ed Ventures (Aramco) · SFH-040 Misk Accelerator · SFH-043 Falak Investment Hub · SFH-091 Boost founder stipend · SFH-093 Lendtech financing · SFH-094 NTDP Loan Guarantee · SFH-095 Nextera R&D grants · SFH-102 Sanabil Accelerator (500 Global) · SFH-104 Riyadh Valley Company · SFH-037 RDIA Saudi Innovation Grants |
 | T1 | Is the scope of your first product defined? |  | 3 | SFH-060 Building effective agents |
 | T2 | Where is your prototype? |  | 4 | SFH-061 Hugging Face AI Agents Course · SFH-044 CODE digital entrepreneurship centre · SFH-062 Model Context Protocol (MCP) · SFH-101 Code AI Catalyst · SFH-103 Monsha'at AI Incubator |
-| T3 | How do you know the agent does its job? | yes | 4 | none yet |
+| T3 | How do you know the agent does its job? | yes | 4 | SFH-108 Define success criteria and build evaluations · SFH-109 Evaluation best practices · SFH-110 Inspect evaluation framework · SFH-111 BALSAM Arabic language model benchmark |
 | T4 | What stops the agent from doing what it must not? | yes | 3 | SFH-075 OWASP Top 10 for LLM Applications · SFH-062 Model Context Protocol (MCP) · SFH-076 NIST AI Risk Management Framework |
 | T5 | Do you know where data goes and who your providers are? |  | 3 | SFH-070 National Data Governance Platform · SFH-071 National Cybersecurity Authority: controls and guidelines · SFH-062 Model Context Protocol (MCP) |
 | S1 | Have you checked whether your activity is regulated or needs a licence? | yes | 3 | SFH-001 Saudi Center for Competitiveness and Business · SFH-074 Najiz · SFH-066 Saudi Data and AI Authority (SDAIA) · SFH-039 CMA FinTech Lab · SFH-106 CST regulatory sandbox |
@@ -35,6 +35,6 @@ For each question of the [readiness diagnostic](../diagnostic/README.md): its SA
 | E2 | Do you have a plan to reach your first customers? |  | 4 | SFH-053 Etimad · SFH-006 Federation of Saudi Chambers · SFH-096 Connect qualification grant · SFH-055 Saudi Exports Development Authority · SFH-105 9/10ths |
 | E3 | How is the trial with a customer run? | yes | 4 | SFH-073 Saudi Center for Commercial Arbitration (SCCA) · SFH-096 Connect qualification grant |
 | E4 | How do you plan and decide? |  | 3 | SFH-020 Y Combinator Startup School |
-| E5 | Do you track the venture's numbers? |  | 3 | none yet |
+| E5 | Do you track the venture's numbers? |  | 3 | SFH-116 16 Startup Metrics |
 
-**22 of 30 questions** have at least one external resource. Without one yet: P2, P3, C3, C5, B3, B4, T3, E5.
+**30 of 30 questions** have at least one external resource. Without one yet: none.

@@ -62,7 +62,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 | | |
 |---|---|
-| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 72 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
+| **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan); five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 82 verified external resources in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
 | **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fourteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
 | **Evidence** | Technically tested where code can be tested (413 tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
 | **Content policy** | The freeze is lifted; new content is admitted under the [policy below](#content-policy-from-v015) |
@@ -92,7 +92,7 @@ This roadmap is organized by the **four horizons** first set out on 3 December 2
 
 **Not yet:** saved reports or accounts; recommendations written by an AI service; ranking providers by anything other than the published scores.
 
-**Status:** built in one pull request after the hub (#95) was merged. 22 of 30 questions have at least one external resource; every critical question has SAAEA tools, and the one critical question without an external resource (T3, evaluating an agent) is listed as research in the hub's [gaps](hub/gaps.md). Not yet used by a founder.
+**Status:** built in one pull request after the hub (#95) was merged. All 30 questions now have at least one external resource (22 at merge on 3 December; the other eight, including the critical T3 on evaluating an agent, were researched on 4 December 2026). Several of the eight rest on international guides; Saudi sources for them remain in the hub's [gaps](hub/gaps.md). Not yet used by a founder.
 
 ## The four horizons
 
@@ -108,7 +108,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 **Next, in order:**
 
-1. ~~Connect the diagnostic and the Resource Hub~~ **Done 3 December 2026:** the founder support loop set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together) is built. 22 of the 30 questions have external resources; the eight without one, including the critical T3 (evaluation), are listed in the hub's [gaps](hub/gaps.md).
+1. ~~Connect the diagnostic and the Resource Hub~~ **Done 3 December 2026:** the founder support loop set out [above](#the-founder-support-loop-the-diagnostic-and-the-resource-hub-together) is built. 22 of the 30 questions have external resources; the eight without one, including the critical T3 (evaluation), were covered on 4 December 2026 with ten new records (SFH-108 to SFH-117).
 2. **Calibrate the diagnostic** against the reports of real founders who choose to share them, and have its five Saudi questions reviewed by a specialist. Its weights, expectations and effort estimates are the designer's today.
 3. **Send the [adoption kit](08-community/adoption-kit.md)** to named people (founders, SME owners, entrepreneurship centres, specialists), asking each for a result rather than a like.
 4. **Search indexing.** Search Console reported on first submission (3 December 2026) that it could not fetch the sitemap; the file is valid XML with 512 URLs, so the fetch is to be re-checked before anything is changed. Then Bing Webmaster Tools.

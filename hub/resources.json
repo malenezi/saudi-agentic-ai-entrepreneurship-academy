@@ -4552,6 +4552,631 @@
     "impact": 2
    },
    "funding_directory": "The Garage"
+  },
+  {
+   "id": "SFH-108",
+   "name_ar": "حدّد معايير النجاح وابنِ التقييمات",
+   "name_en": "Define success criteria and build evaluations",
+   "provider_ar": "Anthropic",
+   "provider_en": "Anthropic",
+   "url": "https://platform.claude.com/docs/en/test-and-evaluate/develop-tests",
+   "category": "ai",
+   "subcategory": "agent evaluation",
+   "desc_ar": "صفحة من وثائق منصة Claude تشرح كيف تحوّل هدفاً عاماً إلى معايير نجاح محددة قابلة للقياس، ثم تبني حالات اختبار تشمل الحالات الصعبة، وتصحّحها بالشيفرة أو بنموذج لغوي أو بمراجع بشري، مع أمثلة.",
+   "desc_en": "A Claude Platform documentation page on turning a vague goal into specific, measurable success criteria, then building test cases that include edge cases and grading them by code, by a language model or by a human reviewer, with worked examples.",
+   "problem_ar": "لا تعرف كيف تثبت أن وكيلك يؤدي عمله قبل أن يصل إلى عميل.",
+   "problem_en": "You cannot show that your agent does its job before it reaches a customer.",
+   "use_ar": "اكتب معايير النجاح منها قبل أي تشغيل، ثم املأ قالب التقييم في المختبر بعشرين حالة على الأقل، خمس منها صعبة.",
+   "use_en": "Write your success criteria from it before any run, then fill the lab evaluation template with at least twenty cases, five of them hard.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "No date on the page. Running the examples calls a paid API."
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/evaluation/eval-template.md",
+    "guides/07-evaluate-an-agent-before-deployment.md",
+    "03-courses/02-build/lessons/2-5-evaluation.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "T3"
+   ]
+  },
+  {
+   "id": "SFH-109",
+   "name_ar": "أفضل ممارسات التقييم",
+   "name_en": "Evaluation best practices",
+   "provider_ar": "OpenAI",
+   "provider_en": "OpenAI",
+   "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+   "category": "ai",
+   "subcategory": "agent evaluation",
+   "desc_ar": "دليل في وثائق OpenAI بخمس خطوات للتقييم: الهدف ومعايير النجاح، ثم بيانات تشبه الاستخدام الحقيقي، ثم المقاييس، ثم التشغيل والمقارنة، ثم التقييم المستمر بعد كل تغيير. وفيه ما يُختبر في الوكيل الواحد وفي تعدد الوكلاء.",
+   "desc_en": "An OpenAI documentation guide with a five-step evaluation workflow: objective and success criteria, a dataset that reflects real traffic, metrics, running and comparing, then evaluating continuously after every change. It covers what to test in a single agent and in multi-agent systems.",
+   "problem_ar": "جرّبت الوكيل بيدك ببضع رسائل، ولا تعرف ماذا تختبر ولا متى.",
+   "problem_en": "You tried the agent by hand with a few messages and do not know what to test, or when.",
+   "use_ar": "خذ منه قائمة الحالات الصعبة (طلبان في رسالة، طلب غامض، محادثة طويلة، محاولة اختراق) وأضفها إلى مجموعة اختبارك، وأعد التشغيل بعد كل تغيير كما في تمرين R6.",
+   "use_en": "Take its list of hard cases (two requests in one message, an ambiguous request, a long conversation, a jailbreak attempt) into your test set, and re-run after every change as in exercise R6.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page names a specific model as a judge; the hub does not repeat that advice."
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/exercises/r6-agent-evaluation.md",
+    "guides/07-evaluate-an-agent-before-deployment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "T3"
+   ]
+  },
+  {
+   "id": "SFH-110",
+   "name_ar": "إطار Inspect للتقييم",
+   "name_en": "Inspect evaluation framework",
+   "provider_ar": "معهد أمن الذكاء الاصطناعي البريطاني وMeridian Labs",
+   "provider_en": "UK AI Security Institute and Meridian Labs",
+   "url": "https://inspect.aisi.org.uk/",
+   "category": "ai",
+   "subcategory": "agent evaluation",
+   "desc_ar": "إطار مفتوح المصدر لتقييم النماذج اللغوية، يطوّره معهد حكومي بريطاني، ويدعم تقييم الوكلاء والأدوات وتعدد الوكلاء، ويعرض النتائج في عارض خاص.",
+   "desc_en": "An open-source framework for evaluating language models, developed by a UK government institute, with support for agent, tool and multi-agent evaluations and a results viewer.",
+   "problem_ar": "تريد أن تعيد تشغيل اختباراتك آلياً بعد كل تغيير بدل تكرارها يدوياً.",
+   "problem_en": "You want to re-run your tests automatically after every change instead of by hand.",
+   "use_ar": "بعد أن تكتب حالاتك في قالب التقييم، انقلها إليه وشغّلها مع كل تغيير في السياق أو النموذج.",
+   "use_en": "Once your cases are in the evaluation template, move them into it and run them with every change of context or model.",
+   "stages": [
+    "mvp",
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "developer"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مفتوح المصدر ومجاني؛ تدفع لمزوّد النموذج الذي تختبره.",
+   "cost_en": "Open source and free; you pay the provider of the model you test.",
+   "prerequisites_ar": "بيئة Python ومفتاح لمزوّد النموذج.",
+   "prerequisites_en": "A Python environment and an API key for the model provider.",
+   "language": [
+    "en"
+   ],
+   "source_type": "international",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page does not name the licence; it links to the LICENSE file in its repository."
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/evaluation/eval-template.md",
+    "03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "T3"
+   ]
+  },
+  {
+   "id": "SFH-111",
+   "name_ar": "بلسم: مؤشر تقييم النماذج اللغوية العربية",
+   "name_en": "BALSAM Arabic language model benchmark",
+   "provider_ar": "مجمع الملك سلمان العالمي للغة العربية",
+   "provider_en": "King Salman Global Academy for Arabic Language",
+   "url": "https://benchmarks.ksaa.gov.sa/",
+   "category": "ai",
+   "subcategory": "Arabic evaluation",
+   "desc_ar": "مبادرة تعاون بين جهات أكاديمية وحكومية بقيادة المجمع، تقيس النماذج اللغوية في 78 مهمة لغوية عربية، وفيها قائمة متصدرين وتقارير وصفحة لطلب تقييم نموذج.",
+   "desc_en": "A collaboration of academic and government bodies led by the Academy that measures language models on 78 Arabic language tasks, with a leaderboard, reports and a page to request a model evaluation.",
+   "problem_ar": "لا تعرف أي نموذج يتعامل مع العربية جيداً قبل أن تبني عليه.",
+   "problem_en": "You do not know which model handles Arabic well before you build on it.",
+   "use_ar": "راجع قائمة المتصدرين عند اختيار النموذج، ثم اختبر النموذج المختار برسائل عملائك الحقيقية باللهجة، فالصفحة لا تذكر اللهجات.",
+   "use_en": "Check the leaderboard when choosing a model, then test the chosen model on your customers' real messages in dialect: the page does not mention dialects.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "developer",
+    "founder",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page does not mention dialects or a dataset download."
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md",
+    "05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "C5",
+    "T3"
+   ]
+  },
+  {
+   "id": "SFH-112",
+   "name_ar": "الاستقصاء في السياق",
+   "name_en": "Contextual inquiry",
+   "provider_ar": "مجموعة نيلسن نورمان",
+   "provider_en": "Nielsen Norman Group",
+   "url": "https://www.nngroup.com/articles/contextual-inquiry/",
+   "category": "validate",
+   "subcategory": "field observation",
+   "desc_ar": "مقالة (6 ديسمبر 2020) تشرح طريقة ميدانية تراقب فيها الشخص وهو يعمل في مكانه وتسأله عمّا تراه، بجلسة من أربعة أجزاء: التمهيد، ثم الانتقال إلى المراقبة، ثم المقابلة في السياق، ثم الختام.",
+   "desc_en": "An article (6 December 2020) on a field method in which you watch people work in their own setting and ask about what you see, in a four-part session: primer, transition to observation, contextual interview, wrap-up.",
+   "problem_ar": "تعرف سير العمل مما يُروى لك، لا مما رأيته.",
+   "problem_en": "You know the workflow from what people tell you, not from what you have seen.",
+   "use_ar": "استعمل بنية الجلسة في نصف يوم من المراقبة، ودوّن كل خطوة ومن يؤديها ووقتها في قالب خريطة سير العمل.",
+   "use_en": "Use its session structure for half a day of shadowing, and record each step, who does it and its time in the workflow map template.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page does not say whether the article is free; it was readable without sign-in."
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md",
+    "03-courses/01-opportunity/templates/workflow-map.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 3,
+    "relevance": 1,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "P2"
+   ]
+  },
+  {
+   "id": "SFH-113",
+   "name_ar": "طريقة الانغماس",
+   "name_en": "Immersion method",
+   "provider_ar": "IDEO.org",
+   "provider_en": "IDEO.org",
+   "url": "https://www.designkit.org/methods/immersion.html",
+   "category": "validate",
+   "subcategory": "field observation",
+   "desc_ar": "صفحة من منصة Design Kit تشرح كيف تقضي وقتاً مع من تصمم لهم في أماكن عملهم وحياتهم: تراقب وتدوّن التفاصيل والأقوال، وترافق شخصاً يوماً كاملاً، أو بضع ساعات إن ضاق الوقت.",
+   "desc_en": "A Design Kit page on spending time with the people you design for where they live and work: observe, record concrete details and quotes, shadow one person for a day, or for a few hours if time is short.",
+   "problem_ar": "لم تقضِ وقتاً في المكان الذي تريد أن تحسّن العمل فيه.",
+   "problem_en": "You have not spent time where the work you want to improve happens.",
+   "use_ar": "خطّط بها زيارتك الميدانية الأولى، ثم انقل ما رأيته إلى خريطة سير العمل.",
+   "use_en": "Plan your first site visit with it, then move what you saw into the workflow map.",
+   "stages": [
+    "idea"
+   ],
+   "audience": [
+    "founder",
+    "student"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة تكلفة؛ العمل الميداني يحتاج وقتاً وتنقلاً.",
+   "cost_en": "The page states no cost; field work takes time and travel.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "nonprofit",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md",
+    "guides/08-integrate-an-agent-into-a-workflow.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 3,
+    "relevance": 1,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "P2"
+   ]
+  },
+  {
+   "id": "SFH-114",
+   "name_ar": "نظرية المهام المطلوب إنجازها",
+   "name_en": "Jobs to Be Done theory",
+   "provider_ar": "معهد كلايتون كريستنسن",
+   "provider_en": "Clayton Christensen Institute",
+   "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/",
+   "category": "validate",
+   "subcategory": "alternatives",
+   "desc_ar": "صفحة تشرح أن الناس «يوظّفون» المنتج لإحراز تقدم في موقف معيّن، وأن منافسك الحقيقي ما يؤدي المهمة نفسها لا ما يشبه منتجك، بأمثلة وإنفوغرافيك قابل للتنزيل.",
+   "desc_en": "A page explaining that people \"hire\" a product to make progress in a given situation, so your real competitor is whatever does the same job rather than what looks like your product, with examples and a downloadable infographic.",
+   "problem_ar": "تقارن نفسك بمنافسين يشبهونك، وتنسى الموظف والجدول ومجموعة واتساب.",
+   "problem_en": "You compare yourself with lookalike competitors and forget the staff member, the spreadsheet and the WhatsApp group.",
+   "use_ar": "اسأل في المقابلة عمّا يستعمله العميل اليوم لإنجاز المهمة، ثم ضع البدائل كلها في مقارنة المنافسين.",
+   "use_en": "Ask in interviews what the customer uses today to get the job done, then put every alternative in the competitor benchmark.",
+   "stages": [
+    "idea",
+    "mvp"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "unknown",
+   "cost_ar": "لا تذكر الصفحة سعراً.",
+   "cost_en": "The page states no price.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "nonprofit",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": ""
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/04-competitor-benchmark.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 1,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "C3"
+   ]
+  },
+  {
+   "id": "SFH-115",
+   "name_ar": "دليل تسعير منتجات الذكاء الاصطناعي",
+   "name_en": "The AI pricing and monetization playbook",
+   "provider_ar": "Bessemer Venture Partners",
+   "provider_en": "Bessemer Venture Partners",
+   "url": "https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook",
+   "category": "validate",
+   "subcategory": "pricing",
+   "desc_ar": "دليل (10 فبراير 2026) يقارن التسعير بالاستهلاك وبالمهمة المنجزة وبالنتيجة والنموذج المختلط، ويقترح خطوات لاختيار السعر واختباره، ويحذّر من التسعير على أساس التكلفة وحدها.",
+   "desc_en": "A playbook (10 February 2026) comparing consumption, per-workflow, per-outcome and hybrid pricing, with steps for choosing and testing a price, and a warning against pricing on cost alone.",
+   "problem_ar": "لا تعرف بأي وحدة تسعّر وكيلك ولا كم تطلب.",
+   "problem_en": "You do not know what unit to price your agent on, or how much to ask.",
+   "use_ar": "اختر وحدة السعر منه، ثم ضع السعر بين تكلفة المهمة المنجزة وتوفير العميل في حاسبة العائد، واعرضه في المقابلة التالية.",
+   "use_en": "Choose the pricing unit from it, then place the price between your cost per resolved task and the customer's saving in the return calculator, and put it to the next interview.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page does not state its access terms; it was readable without sign-in."
+   },
+   "applications": "not-stated",
+   "related": [
+    "guides/05-price-an-agent-and-estimate-economics.md",
+    "09-methodology-library/cards/pricing-and-revenue-models.md",
+    "tools.html#return"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 3,
+    "relevance": 2,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "B3"
+   ]
+  },
+  {
+   "id": "SFH-116",
+   "name_ar": "16 مقياساً للشركات الناشئة",
+   "name_en": "16 Startup Metrics",
+   "provider_ar": "Andreessen Horowitz (a16z)",
+   "provider_en": "Andreessen Horowitz (a16z)",
+   "url": "https://a16z.com/16-startup-metrics/",
+   "category": "operations",
+   "subcategory": "venture metrics",
+   "desc_ar": "مقالة (21 أغسطس 2015) تعرّف المقاييس التي يسأل عنها المستثمرون وتنبّه إلى أخطاء حسابها: الإيراد المتكرر، والربح الإجمالي، وتكلفة اكتساب العميل، والتسرب، والإنفاق الشهري، وغيرها.",
+   "desc_en": "An article (21 August 2015) defining the metrics investors ask about and the common mistakes in calculating them: recurring revenue, gross profit, customer acquisition cost, churn, burn rate and more.",
+   "problem_ar": "لا تعرف أي أرقام تتابع، ولا كيف تحسبها كما يحسبها المستثمر.",
+   "problem_en": "You do not know which numbers to track, or how to calculate them the way an investor does.",
+   "use_ar": "اختر منها ثلاثة أرقام تناسب مرحلتك، وتابعها أسبوعياً في لوحة المتابعة كما في تمرين B5.",
+   "use_en": "Pick three numbers from it that fit your stage and track them weekly in the dashboard of exercise B5.",
+   "stages": [
+    "launched",
+    "growth"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "global",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "Written for venture-backed startups in 2015; definitions are general."
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/exercises/b5-venture-dashboard.md",
+    "09-methodology-library/cards/north-star-metric.md"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 1,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   },
+   "gaps": [
+    "E5"
+   ]
+  },
+  {
+   "id": "SFH-117",
+   "name_ar": "إحصاءات سوق العمل",
+   "name_en": "Labor Market Statistics",
+   "provider_ar": "الهيئة العامة للإحصاء",
+   "provider_en": "General Authority for Statistics (GASTAT)",
+   "url": "https://www.stats.gov.sa/en/statistics-tabs/-/categories/417515?category=417515&tab=436312",
+   "category": "market",
+   "subcategory": "labour cost",
+   "desc_ar": "نشرة ربع سنوية من مسح القوى العاملة، ومن مؤشراتها متوسط الأجر الشهري للعاملين بأجر بحسب منهجيتها المنشورة. أحدث إصدار ظهر في الصفحة: الربع الثاني من 2026.",
+   "desc_en": "A quarterly publication from the Labour Force Survey; its published methodology lists the average monthly wage of paid employees among its indicators. The latest issue shown on the page: Q2 2026.",
+   "problem_ar": "تحتاج تكلفة دقيقة الموظف لتقدّر كلفة المشكلة وما يوفّره العميل، ولا تريد أن تخمّنها.",
+   "problem_en": "You need the cost of a staff minute to estimate the problem's cost and the customer's saving, and do not want to guess it.",
+   "use_ar": "خذ متوسط الأجر من أحدث نشرة نقطةَ بداية، ثم استبدل به أجر العميل الفعلي في حاسبة العائد متى حصلت عليه.",
+   "use_en": "Take the average wage from the latest issue as a starting point, then replace it with the customer's actual wage in the return calculator once you have it.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
+   "eligibility_en": "Not stated on the page we opened.",
+   "cost": "free",
+   "cost_ar": "مجاني.",
+   "cost_en": "Free.",
+   "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
+   "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "The category page lists the issues up to Q2 2026. The wage indicator is taken from GASTAT's methodology report; the wage figures in the latest issue were not opened in this round."
+   },
+   "applications": "not-stated",
+   "related": [
+    "tools.html#return",
+    "03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md",
+    "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "P3",
+    "B4"
+   ]
   }
  ]
 }

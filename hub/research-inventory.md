@@ -8,7 +8,19 @@
 
 </div>
 
-## Published (72)
+## Round 2: the eight uncovered diagnostic questions (4 December 2026)
+
+| Question | Published | Examined and not published |
+|---|---|---|
+| T3 Agent evaluation (critical) | SFH-108 Anthropic, *Define success criteria and build evaluations*; SFH-109 OpenAI, *Evaluation best practices*; SFH-110 UK AI Security Institute, *Inspect* | — |
+| C5 Arabic and dialect | SFH-111 KSAA, *BALSAM* (also offered for T3) | Open Arabic LLM Leaderboard (OALL, Hugging Face): the page names no benchmarks and no maintainers. Saudi dialect benchmarks in arXiv papers (Absher and others): academic papers, not founder tools; dataset availability not checked |
+| P2 Workflow observation | SFH-112 Nielsen Norman Group, *Contextual inquiry*; SFH-113 IDEO.org, *Immersion* | — |
+| C3 Alternatives | SFH-114 Christensen Institute, *Jobs to Be Done* | — |
+| B3 Pricing | SFH-115 Bessemer, *The AI pricing and monetization playbook* | Vendor blog posts on agent pricing (billing-software companies): commercial, and not a primary source |
+| E5 Venture numbers | SFH-116 a16z, *16 Startup Metrics* | — |
+| P3 and B4 Cost and saving | SFH-117 GASTAT, *Labor Market Statistics* (partly verified) | GASTAT news releases for Q2 and Q3 2025: they report no wages; the category page was published instead |
+
+## Published in round 1 (72)
 
 | Category | Count | Of which re-opened on 3 Dec 2026 | Carried from the funding directory |
 |---|---|---|---|
