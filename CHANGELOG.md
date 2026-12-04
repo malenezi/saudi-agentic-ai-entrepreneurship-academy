@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Saudi sources for pricing, metrics, mentoring and dialect (4 December 2026)
+
+- **Four Saudi government records (SFH-118 to SFH-121), 86 in all:** Monsha'at's Tool Kit of guides and templates (pricing, financial statements and ratios; B3, E5; partly verified because the guides need a login), Monsha'at's SME Support Centers and the Nawafth app (free mentoring and consultations; E4), and SDAIA's SADA Saudi-dialect speech dataset (C5; its CC BY-NC-SA 4.0 licence bars commercial use, and the record says so).
+- **Journeys:** "Accelerator or mentor" now opens with the support centres and Nawafth; "Validate" adds the Tool Kit; "Build with AI" adds SADA for voice agents.
+- **Gaps:** C3 and P2 still rest on international guides; dialect text test sets, mentor networks beyond Monsha'at and support outside the four centre cities remain in [gaps](hub/gaps.md). SFH-117 stays partly verified.
+
 ### Every diagnostic question now has an external resource (4 December 2026)
 
 - **Ten new hub records (SFH-108 to SFH-117), 82 in all:** one or more for each of the eight diagnostic questions that had none. For T3, evaluating an agent (critical): Anthropic's *Define success criteria and build evaluations*, OpenAI's *Evaluation best practices* and the UK AI Security Institute's open-source *Inspect*. For C5, Arabic: KSAA's BALSAM benchmark. For P2: Nielsen Norman Group on contextual inquiry and IDEO.org's Immersion method. For C3: the Christensen Institute on Jobs to Be Done. For B3: Bessemer's AI pricing playbook. For E5: a16z's *16 Startup Metrics*. For P3 and B4: GASTAT's Labor Market Statistics, for the cost of a staff minute.

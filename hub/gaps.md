@@ -12,15 +12,15 @@
 
 | Gap | Why it matters | Where to start |
 |---|---|---|
-| **Saudi sources for the questions met only by international guides** | Since 4 December 2026 every diagnostic question has an external resource, but pricing (B3), venture metrics (E5), alternatives (C3) and workflow observation (P2) rest on international guides | Monsha'at and SME Bank guidance, university entrepreneurship centres, chambers' SME programmes |
-| **Arabic dialect test sets (C5)** | BALSAM (SFH-111) helps choose a model but does not mention dialects | Published Saudi dialect datasets with a stated licence, read at source |
+| **Saudi sources for alternatives (C3) and workflow observation (P2)** | Since 4 December 2026 pricing (B3) and venture metrics (E5) also have a Saudi source, Monsha'at's Tool Kit (SFH-118, partly verified: its guides need a login); C3 and P2 still rest on international guides | University entrepreneurship centres, chambers' SME programmes; open Monsha'at's market-access, SWOT and design-thinking guides after login |
+| **Arabic dialect text test sets (C5)** | BALSAM (SFH-111) does not mention dialects; SADA (SFH-121) covers Saudi dialects in speech only and bars commercial use | Published Saudi dialect text datasets with a licence that allows commercial testing, read at source |
 | **Saudi-specific validation resources** | Only three validation records, all international | University entrepreneurship centres, Monsha'at business support centres, chambers' SME programmes |
-| **Mentorship networks** | No mentor network is listed beyond accelerator programmes | Monsha'at, chambers, university alumni and angel networks, with their own pages |
+| **Mentorship networks beyond Monsha'at** | Monsha'at's support centres and Nawafth app (SFH-119, SFH-120) are listed since 4 December 2026; no chamber, university or angel mentor network is | Chambers, university alumni and angel networks, with their own pages |
 | **Licensed crowdfunding platforms** | Founders ask for them; they are regulated | The CMA and SAMA lists of licensed or permitted companies, read from the regulators' pages |
 | **ZATCA-qualified e-invoicing solution providers** | Every new business must invoice electronically | ZATCA's published list of qualified providers |
 | **Badir, Biban, Jadarat, SABER** | Important national programmes whose pages did not load on 3 Dec 2026 | Re-open in a browser; record the correct addresses |
 | **SAMA regulatory sandbox and the SDAIA AI ethics documents** | Pages returned errors | Re-open; the [regulatory register](../02-saudi-market-knowledge-framework/regulatory-register.md) already records the instruments |
-| **Monsha'at business support centres by region** | Founders outside Riyadh need a physical place | Monsha'at's own pages |
+| **Support outside the four support-centre cities** | Monsha'at's centres are in Riyadh, Jeddah, Al Khobar and Madinah (SFH-119); Nawafth (SFH-120) is remote | Chambers and university centres in other regions, with their own pages |
 
 ## Also missing
 

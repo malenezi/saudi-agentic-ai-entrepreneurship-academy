@@ -20,6 +20,15 @@
 | E5 Venture numbers | SFH-116 a16z, *16 Startup Metrics* | — |
 | P3 and B4 Cost and saving | SFH-117 GASTAT, *Labor Market Statistics* (partly verified) | GASTAT news releases for Q2 and Q3 2025: they report no wages; the category page was published instead |
 
+## Round 3: Saudi sources (4 December 2026)
+
+| Need | Published | Examined and not published |
+|---|---|---|
+| Pricing (B3), metrics (E5) | SFH-118 Monsha'at Tool Kit (partly verified) | The separate guide pages (product pricing, accounting and financial management, market access): each states no method on the open page and needs a login; covered by the Tool Kit record |
+| Mentoring | SFH-119 Monsha'at SME Support Centers; SFH-120 Nawafth app | Monsha'at news items on mentoring programmes in Jeddah and Madinah: events, not standing services |
+| Dialect (C5) | SFH-121 SADA (speech; non-commercial licence) | Saudi dialect text corpora in academic repositories (SDC, SADSLyC, SauDial): research datasets with mixed licences, one generated with a language model; not checked at source in this round |
+| SFH-117 wages | — | GASTAT Q2 2026 issue: the link did not open from the category page |
+
 ## Published in round 1 (72)
 
 | Category | Count | Of which re-opened on 3 Dec 2026 | Carried from the funding directory |
