@@ -41,6 +41,9 @@ main { padding-block: 8px 72px; min-block-size: 60vh; }
 .doc h4 { font-size: 18px; }
 .doc p, .doc ul, .doc ol, .doc blockquote, .doc table, .doc pre { margin-block: 0 1.1em; }
 .doc ul, .doc ol { padding-inline-start: 1.5em; }
+/* A list whose items read in the other direction keeps its markers inside the column (an English list on an Arabic page, and the reverse). */
+.doc :is(ul, ol):has(> li:first-child:dir(ltr)) { direction: ltr; }
+.doc :is(ul, ol):has(> li:first-child:dir(rtl)) { direction: rtl; }
 .doc li { margin-block: .25em; }
 .doc blockquote { margin-inline: 0; padding: 12px 18px; background: var(--accent-soft); border-inline-start: 4px solid var(--accent); border-radius: 8px; }
 .doc blockquote > :last-child { margin-block-end: 0; }

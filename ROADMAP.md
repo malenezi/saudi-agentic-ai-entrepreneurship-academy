@@ -21,16 +21,16 @@
 | الأفق | التحول المقصود | الحالة |
 |---|---|---|
 | **1. إعادة التموضع** | من أكاديمية تُعرَّف بأفواجها إلى مرجع مفتوح يُستخدم اليوم | **أُنجز** في 3 ديسمبر 2026 |
-| **2. النفع والتبنّي** | من مرجع متاح إلى مرجع سهل الاستخدام يُعثر عليه من محركات البحث | **يُختتم.** بقيت ثلاثة بنود |
-| **3. التحقق الميداني والتفعيل** | من مرجع صالح للاستخدام إلى مرجع ثبت نفعه في الميدان | **التالي.** مقترح |
+| **2. النفع والتبنّي** | من مرجع متاح إلى مرجع سهل الاستخدام يُعثر عليه من محركات البحث | **أُنجز** في 4 ديسمبر 2026، وبقي تسجيل الموقع في Bing |
+| **3. التحقق الميداني والتفعيل** | من مرجع صالح للاستخدام إلى مرجع ثبت نفعه في الميدان | **التالي** |
 | **4. توسيع المنظومة وأثر الشبكة** | من مشرف واحد يخدم المستخدمين إلى مشاركين ينفع بعضهم بعضاً | مقترح، **مشروط** باجتياز الأفق 3 |
 | **5. نضج المنظومة** | من مبادرة فرد إلى منظومة مشتركة تقوم بذاتها | طموح بعيد المدى |
 
 **سلّم الدليل:** موثّق ← مختبَر تقنياً ← راجعه مختص ← جُرِّب مع مستخدمين ← **جُرِّب في منشأة** ← نتيجة تجارية مثبتة. والمستوى الخامس كان اسمه «يعمل في منشأة»، فصار اسمه يشمل وضع الظل والتشغيل المضبوط؛ ولم يبلغه أي مورد، فلا يتغير شيء في المستودع غير الاسم.
 
-### الأفق 2: يُختتم ولا يتسع
+### الأفق 2: أُنجز في 4 ديسمبر 2026
 
-بقيت ثلاثة بنود: إعادة فحص جلب خريطة الموقع في Search Console ثم Bing؛ وفحص الموقع في متصفحي Safari وFirefox؛ و**وضع مركز الموارد في طور الصيانة**، فيستمر التحقق الدوري من سجلاته، ولا يُضاف إليه سجل جديد إلا لفجوة أظهرها مؤسس أو التشخيص. وانتقلت معايرة التشخيص وإرسال حزمة الانتشار إلى الأفق الثالث، لأن كلاً منهما يحتاج إلى مؤسسين حقيقيين.
+أُنجزت بنوده الثلاثة الأخيرة. **الفهرسة:** أظهر Search Console أن الصفحة الرئيسية وملف خريطة الموقع كليهما مفهرسان في Google، ولا شيء في الموقع يمنع الزحف؛ وتقرير خرائط الموقع ما زال يقول «تعذّر الجلب»، فيُعاد النظر فيه بعد أسبوع قبل تغيير أي شيء. وبقي تسجيل الموقع في أدوات مشرفي المواقع من Bing، وهو يحتاج إلى دخول صاحب المبادرة بحسابه. **المتصفحات:** فُحصت إحدى عشرة صفحة في Firefox وفي WebKit (محرّك Safari) بعرض الحاسب وعرض الهاتف، فنجحت الفحوص الأربعة والأربعون بعد إصلاحين كشفهما الفحص: موضع نقاط القوائم الإنجليزية في الصفحات العربية، وجدول في الصفحة الرئيسية الإنجليزية. ولم يُجرَّب على جهاز Mac أو iPhone حقيقي. **مركز الموارد** في طور الصيانة: يستمر التحقق الدوري، ولا يُضاف سجل إلا لفجوة أظهرها مستخدم أو التشخيص. وانتقلت معايرة التشخيص وإرسال حزمة الانتشار إلى الأفق الثالث.
 
 ### الأفق 3: التحقق الميداني والتفعيل
 
@@ -58,7 +58,7 @@
 
 | الأسابيع | في المستودع | ما لا يقوم به إلا صاحب المبادرة |
 |---|---|---|
-| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر؛ إعادة فحص خريطة الموقع | إرسال الدعوات (نحو ثلاث ساعات في المجموع) |
+| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر؛ إعادة قراءة حالة خريطة الموقع بعد أسبوع | إرسال الدعوات (نحو ثلاث ساعات في المجموع)؛ تسجيل الموقع في Bing |
 | 3–6 | معالجة ما توقِف عنده الجلسات خلال 48 ساعة؛ تسجيل البلاغات؛ حزم المراجعة للنطاقات المتفق عليها | عقد الجلسات أو ترتيبها؛ متجر واحد ومحامٍ واحد |
 | 7–10 | النسخة الثانية من التشخيص بعد عشرة تقارير؛ المرحلة الأولى من التجربة صفر على الرسائل المصدَّرة | الحديث مع المتجر |
 | 11–13 | مذكرة منتصف الأفق 3، بعدد المشاركين في كل نتيجة؛ قرار الاستمرار أو التعديل | مراجعة المذكرة |
@@ -134,8 +134,8 @@ SAAEA is **an open, Arabic-first reference for building agentic AI businesses in
 | # | Horizon | Transformation | Status |
 |---|---|---|---|
 | 1 | Strategic repositioning · إعادة التموضع | From an academy defined by cohorts to an open reference usable today | **Done** (3 December 2026) |
-| 2 | Utility and adoption · النفع والتبنّي | From available to easy to use and findable | **Closing:** three items left |
-| 3 | Real-world validation and activation · التحقق الميداني والتفعيل | From usable to demonstrably useful | **Next** · proposed |
+| 2 | Utility and adoption · النفع والتبنّي | From available to easy to use and findable | **Done** (4 December 2026); Bing waits on the owner |
+| 3 | Real-world validation and activation · التحقق الميداني والتفعيل | From usable to demonstrably useful | **Next** |
 | 4 | Ecosystem expansion and network effects · توسيع المنظومة وأثر الشبكة | From one maintainer serving users to participants serving each other | Proposed · **gated on Horizon 3** |
 | 5 | Ecosystem maturity · نضج المنظومة | From one person's initiative to a self-sustaining commons | Long-term ambition |
 
@@ -145,21 +145,21 @@ SAAEA is **an open, Arabic-first reference for building agentic AI businesses in
 
 New identity, mission, vision, principles and eight pillars; landing pages that lead with the visitor's question; the resource catalog and directory; ten question guides; the knowledge base by topic; governance with evidence levels; the impact model; a migration record showing that nothing was deleted or moved; the sitemap. Then a static page for every Markdown file. (#87, #88.)
 
-### Horizon 2: Utility and adoption · **Closing**
+### Horizon 2: Utility and adoption · **Done (4 December 2026)**
 
 **Objective (unchanged).** Every resource easy to use on its own and findable from a search engine.
 
 **Done (3 and 4 December 2026):** static pages; usage fields for the toolkit templates, founder agents and runnable templates; browser versions of the four calculators and the opportunity assessment ([`tools.html`](tools.html)); a readiness line and feedback links on every static page; "Start today" in each question guide; verification dates shown and filterable; the thirteen framework twins reconciled and checked in CI; a first traffic record; the "I used this" form; the [specialist review program](ecosystem/expert-review.md) opened; the [Saudi Startup Readiness Diagnostic](diagnostic.en.html) (#90 to #92); Google Search Console set up by the owner, with the sitemap submitted; the [Founder Resource Hub](hub/README.md) (#95) and the founder support loop (#96); the hub's gaps researched to 121 records (#97 to #111).
 
-**Remaining, and nothing else:**
+**The three closing items, done 4 December 2026:**
 
-1. **Search indexing.** Search Console could not fetch the sitemap on first submission (3 December 2026); the file is valid XML, so the fetch is re-checked before anything is changed. Then Bing Webmaster Tools.
-2. **Safari and Firefox** checks of the landing pages, the diagnostic and the hub.
-3. **Resource Hub in maintenance mode.** Freshness rechecks continue on the schedule in [`hub/maintenance.md`](hub/maintenance.md); a new record is added only when a founder or the diagnostic shows a gap.
+1. **Search indexing.** Re-checked in Search Console: the home page and `sitemap.xml` are both "on Google", and nothing on the site blocks crawling. The Sitemaps report still shows "Couldn't fetch", which is to be re-read after a week before anything is changed ([findings](ecosystem/discoverability.md#search-indexing-re-checked-4-december-2026)). **Bing Webmaster Tools waits on the owner's sign-in**, about five minutes.
+2. **Firefox and WebKit (Safari's engine).** `tools/check_browsers.py` checks eleven pages at desktop and phone width: 44 of 44 pass after two fixes it found (list markers on bilingual pages; a table on the English landing page) ([results](ecosystem/discoverability.md#browser-checks-4-december-2026)). Not checked on a real Mac or iPhone.
+3. **Resource Hub in maintenance mode**, written into the content policy and [`hub/maintenance.md`](hub/maintenance.md#maintenance-mode-from-4-december-2026).
 
 **Moved to Horizon 3:** calibrating the diagnostic and sending the adoption kit, because both need real founders. **Also open, at the owner's choice:** a custom domain; fortnightly traffic recording continues as routine.
 
-**Exit:** the sitemap is fetched and pages are indexed; both browsers pass; the maintenance rule is in the content policy. All of it can be done without outside parties.
+**Exit:** met on 4 December 2026, with two owner steps outstanding: adding the site to Bing Webmaster Tools, and re-reading the Search Console sitemap status after a week.
 
 ### Horizon 3: Real-world validation and activation · **Next**
 
@@ -269,8 +269,8 @@ Ramadan begins around 8 February 2027, so outreach is front-loaded.
 
 | Weeks | In the repository | Only the owner |
 |---|---|---|
-| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores; sitemap re-check | Send the invitations (about three hours in all) |
-| 3–6 | Fix any friction a session reveals within 48 hours; record reports; review packets for the agreed scopes; Safari and Firefox checks | Hold or arrange ten or more sessions; secure one store and one lawyer |
+| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores; re-read the sitemap status after a week | Send the invitations (about three hours in all); add the site to Bing Webmaster Tools |
+| 3–6 | Fix any friction a session reveals within 48 hours; record reports; review packets for the agreed scopes | Hold or arrange ten or more sessions; secure one store and one lawyer |
 | 7–10 | Diagnostic v2 from ten or more reports; pilot S0 on the exported messages | Pilot conversations with the store |
 | 11–13 | The Horizon 3 midpoint note, with n; a continue-or-adjust decision recorded here | Review the note |
 

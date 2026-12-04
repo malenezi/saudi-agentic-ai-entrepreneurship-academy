@@ -57,6 +57,8 @@
 
 ## إضافة مورد
 
+**المركز في [طور الصيانة](maintenance.md#طور-الصيانة-منذ-4-ديسمبر-2026) منذ 4 ديسمبر 2026:** يُضاف سجل جديد لفجوة أظهرها مستخدم أو التشخيص فقط.
+
 1. افتح صفحة الجهة الرسمية واقرأ منها وحدها. لا مبالغ ولا شروط من الأخبار أو من الذاكرة.
 2. أضف سجلاً في [`resources.json`](resources.json) بالحقول كلها (أدناه)، برقم `SFH-` جديد، وحالة التحقق وتاريخه وطريقته.
 3. اربطه بمورد من المرجع على الأقل في `related`، وبرحلة في [`journeys.json`](journeys.json) إن كان يجيب عن حاجة فيها.
@@ -70,6 +72,8 @@
 ## In English
 
 The hub lists **external resources a founder in Saudi Arabia can act on**: where to register, who funds what, tools to validate an idea, the platforms for hiring, tax and government tenders. Each record states the problem it solves, how to use it, eligibility and cost as the provider states them, when and how it was checked, and a SAAEA resource to use with it. It complements the [resource directory](../explore.en.html) (SAAEA's own resources), the [funding directory](../02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) (the primary record for funding programmes, which the hub links to rather than copies) and the [official directory](../02-saudi-market-knowledge-framework/official-directory.md).
+
+**Maintenance mode since 4 December 2026:** a new record is added only for a gap a user or the diagnostic has shown ([policy](maintenance.md#maintenance-mode-from-4-december-2026)).
 
 **Scoring.** Seven criteria, 1 to 3 each, out of 21: provider credibility, direct practical usefulness, relevance to Saudi founders, accessibility and affordability, freshness, ease of application or use, and potential business impact. **A (shortlist) is 19 or more, B is 15 to 18, C is 14 or less.** The anchors for each score are in the Arabic table above. It is a declared editorial judgement, not a measurement.
 

@@ -1,6 +1,6 @@
 # قابلية الاكتشاف · Search and discoverability
 
-**Status:** 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item)
+**Status:** 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item) · Updated 4 December 2026: indexing re-checked in Search Console; Firefox and WebKit checks (the last Horizon 2 items)
 
 <div dir="rtl">
 
@@ -49,6 +49,36 @@ Every Markdown file now has its own static page, `pages/<path>.html`, built by `
 - `tests/test_pages.py` fails if a page is missing, stale or orphaned, or if any link or anchor in the 499 pages does not resolve. CI runs `tools/build_pages.py --check` with the runner's Node.
 - The pages are marked `linguist-generated`, so GitHub's language bar still counts only hand-written files.
 
+## Search indexing (re-checked 4 December 2026)
+
+Read in the owner's Search Console on 4 December 2026:
+
+| What | Finding |
+|---|---|
+| The sitemap file | Served as valid XML with 521 URLs, over HTTPS. `malenezi.github.io/robots.txt` does not exist (404), which crawlers read as "everything allowed" |
+| URL inspection of the home page | **"URL is on Google"**: indexed, served over HTTPS |
+| URL inspection of `sitemap.xml` | **"URL is on Google"**: Googlebot has fetched the file itself |
+| Sitemaps report | Two submissions: `/sitemap.xml` (4 December) and `/blob/main/sitemap.xml` (3 December, a GitHub file address that is not on the site). Both still show "Couldn't fetch", 0 pages discovered |
+| Overview | 4 pages served over HTTPS; one valid breadcrumb; page indexing "processing data" |
+
+**Reading.** The site is crawlable and already indexed; nothing in the repository blocks Google. "Couldn't fetch" on a newly verified property usually clears once Google processes the submission, so **nothing is changed in the repository.** Re-read the Sitemaps report after a week. If `/sitemap.xml` still shows "Couldn't fetch" then, remove it and submit it again. The `/blob/main/sitemap.xml` entry can be removed now; it will never resolve.
+
+**Bing Webmaster Tools** needs the owner to sign in, accept Microsoft's terms and, for the quickest route, let it import the verified site from Search Console. That is the owner's step (about five minutes). Once the site is added there, submit the same sitemap address.
+
+## Browser checks (4 December 2026)
+
+`tools/check_browsers.py` serves the repository locally, adds an error catcher to every page, and checks eleven pages (both landing pages, both diagnostics running a sample scenario to a report that links to the hub, both hubs opened on a "for your gaps" link, the browser tools, both directories, the roadmap and a guide) for script errors, horizontal overflow and rendered content. Each page is checked at 1280 px and inside a 390 px frame, because desktop browsers will not shrink a window to phone width.
+
+| Browser | Engine | Result |
+|---|---|---|
+| Firefox 161 | Gecko | 22 of 22 pass |
+| WebKitGTK MiniBrowser 2.52 | WebKit, the engine Safari uses | 22 of 22 pass |
+| Chromium (Playwright) | Blink | Roadmap, English landing page and adoption kit re-checked at 390 px after the fixes: no overflow |
+
+**Found and fixed on the way:** (1) on static pages, a list whose items read in the other direction (an English list on an Arabic page) placed its markers outside the text column; a CSS rule now sets the list's direction from its first item (`assets/site/page.css`), which affected every bilingual page. (2) The evidence-levels table on the English landing page ran 2 px past a 390 px screen; its cells now wrap on narrow screens (`tools/build_site.py`).
+
+**Limits.** WebKitGTK shares Safari's engine but is not Safari: no check ran on macOS or an iPhone. The checks are automated and look for errors and layout, not for how comfortable a page is to read. Re-run with `xvfb-run -a python3 tools/check_browsers.py` after changes to the site's scripts or styles.
+
 ## Still to do
 
-Show verification dates in the directory and filter by them; measure which questions bring visitors (once level 1 measurement exists); submit `sitemap.xml` to Google Search Console and Bing Webmaster Tools, which needs the owner's accounts.
+Measure which questions bring visitors (once level 1 measurement allows it); add the site to Bing Webmaster Tools (the owner's sign-in); re-read the Search Console sitemap status after a week.
