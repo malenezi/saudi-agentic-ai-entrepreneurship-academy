@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Equity and arranger crowdfunding: researched, not published (4 December 2026)
+
+- **No record added.** The CMA's list of capital market institutions has no crowdfunding field, and its FinTech permit list holds no equity crowdfunding permit, so no official page shows who runs an arranging-licensed or equity platform today. Tahaluf Capital, named in the press as the only active equity platform, has no site we could open. What was checked, and the next steps, are in the hub's [research inventory](hub/research-inventory.md) and [gaps](hub/gaps.md).
+
 ### Resource Hub rechecks (4 December 2026)
 
 - **Wa'ed (SFH-042)** follows Aramco's own Wa'ed Ventures page, because waed.net still shows a certificate error. Aramco describes a venture capital fund with an incubation programme; the loans and seed grant the old site listed are no longer stated, so the hub and the [funding directory](02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md) no longer list them (source A267).
