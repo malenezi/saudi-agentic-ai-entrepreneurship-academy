@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### CMA crowdfunding list in the Resource Hub (4 December 2026)
+
+- **SFH-140, the CMA's FinTech permit holders for debt instruments:** 12 of the 47 companies on the CMA's list are permitted to run platforms where a business issues sukuk or debt instruments to investors. The record names them, links the CMA's Arabic and English lists, and says what the CMA's September 2025 framework changed. 105 records in all.
+- **Still open:** each of the 12 platforms' own terms, arranging-licensed platforms and equity crowdfunding. Listed in [gaps](hub/gaps.md).
+
 ### Debt crowdfunding in the Resource Hub (4 December 2026)
 
 - **SAMA's rules for debt crowdfunding (SFH-126):** what a platform may finance (commercial enterprises registered in the Kingdom, up to SAR 7.5 million for an SME), how long a raise and repayment may run, and what your contract must state. Added to the "funding" journey.

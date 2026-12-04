@@ -6640,6 +6640,72 @@
     "ease": 2,
     "impact": 3
    }
+  },
+  {
+   "id": "SFH-140",
+   "category": "funding",
+   "subcategory": "debt crowdfunding",
+   "name_ar": "شركات التقنية المالية المصرحة: طرح أدوات الدين والاستثمار فيها",
+   "name_en": "CMA FinTech permit holders: offering and investment in debt instruments",
+   "provider_ar": "هيئة السوق المالية",
+   "provider_en": "Capital Market Authority (CMA)",
+   "url": "https://cma.gov.sa/en/Market/fintech/Pages/ExpFinTechs.aspx",
+   "url_ar": "https://cma.gov.sa/Market/fintech/Pages/ExpFinTechs.aspx",
+   "desc_ar": "قائمة الهيئة بالشركات الحاصلة على تصريح تجربة التقنية المالية، مع تاريخ التصريح ونوع النشاط وموقع كل شركة. يوم فتحناها كانت 47 شركة، منها 12 بنشاط «طرح أدوات الدين والاستثمار فيها»، أي منصات تتيح لمنشأتك إصدار صكوك أو أدوات دين يموّلها مستثمرون: الأمين كابيتال، وركيز، والتنافسية المالية، وترميز كابيتال، وقرار، وصفقة، وطرح، وأجدر، وآرات، وكفاءة، وأويس الأصول، وساهم.",
+   "desc_en": "The CMA's list of companies holding a FinTech experimental permit, with permit date, activity and each company's website. On the day we opened it, 47 companies were listed, 12 of them for 'offering and investment in debt instruments': platforms through which your business issues sukuk or debt instruments funded by investors. They were Alamin Capital, Rakeez, CFC, Tarmeez, Qarar, Safqah, Trh, Ajdar, Arat, Kafaa, Owais Al-Osool and Sahem.",
+   "problem_ar": "تريد تمويلاً بالدين عبر منصة تمويل جماعي تخضع لهيئة السوق المالية، وتحتاج أن تعرف أيها مصرح له.",
+   "problem_en": "You want debt finance through a crowdfunding platform supervised by the CMA and need to know which ones are permitted.",
+   "use_ar": "صفِّ القائمة بنوع النشاط، وافتح موقع المنصة من القائمة نفسها لا من إعلان. ثم قارن شروطها بمنصات البنك المركزي في هذا الفهرس قبل أن تختار.",
+   "use_en": "Filter by activity and open the platform's site from the list itself, not from an advert. Then compare its terms with the SAMA-licensed platforms in this catalogue before you choose.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "القائمة مفتوحة للتصفح؛ وشروط التمويل تحددها كل منصة. وبحسب إعلان الهيئة في 8 سبتمبر 2025 تستمر الشركات المصرحة حتى انتهاء تصاريحها، ثم تتقدم بطلب الترخيص المناسب، ويجوز الآن لمؤسسات السوق المالية المرخص لها بنشاط «الترتيب» تشغيل هذه المنصات دون تصريح تجربة.",
+   "eligibility_en": "Open to browse; each platform sets its own financing conditions. According to the CMA's announcement of 8 Sep 2025, permit holders continue until their permits expire and then apply for the appropriate licence, and capital market institutions licensed for 'arranging' may now run such platforms without an experimental permit.",
+   "cost": "free",
+   "cost_ar": "التصفح مجاني؛ أسعار التمويل تحددها كل منصة.",
+   "cost_en": "Free to browse; each platform sets its financing prices.",
+   "prerequisites_ar": "لا شيء للتصفح.",
+   "prerequisites_en": "Nothing to browse.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Arabic and English lists read in Chrome (47 companies; 12 for debt instruments, none with a note). The 8 Sep 2025 announcement (CMA_N_3862) read by fetch. The list does not show permit expiry dates, and arranging-licensed institutions that run such platforms are not on it. The platforms' own sites were not read in this round; Alamin Capital's site still showed its former name, Mudaraba."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
   }
  ]
 }
