@@ -1,6 +1,6 @@
 # تقرير التحقق · Verification report
 
-**3 December 2026, updated 4 December 2026** · Scope: the 104 records and 8 journeys of the [Resource Hub](README.md) v1.3 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4, 14 in round 5) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+**3 December 2026, updated 4 December 2026** · Scope: the 105 records and 8 journeys of the [Resource Hub](README.md) v1.3 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4, 15 in round 5) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
 
 <div dir="rtl">
 
@@ -62,10 +62,10 @@ SAMA publishes no list of licensed debt crowdfunding companies that we could rea
 - **First eight platforms, all "company", all scored B except Themar (C):** Lendo (SFH-127), Funding Souq (SFH-129), Dnaneer (SFH-130) and Tameed (SFH-131) are verified; Raqamyah (SFH-128), Forus (SFH-132) and Manafa (SFH-133) are partly verified (eligibility not stated or not displayed; Forus's pricing page is dated May 2025); Themar (SFH-134) is partly verified, its page giving no amounts, eligibility or prices.
 - **SAMA news opened:** Manafa (news-801, 8 Dec 2022), Raqamyah (news-818, 1 Feb 2023), Themar (news-862, 1 Aug 2023, seventh), Dnaneer (news-995, 22 Nov 2023, eighth), Funding Souq (news-1018, 3 Apr 2024, tenth). Lendo, Tameed and Forus rest on their own sites' statements of licence.
 - **Five more, from addresses the owner supplied the same day:** Hala Financing (SFH-136), Madd Plus (SFH-138) and Himma (SFH-139) are verified; Thara (SFH-135, real estate development and contractor invoices) is partly verified, with no fees or conditions on its page; Tal Finance (SFH-137) is partly verified and scored C, its page giving no borrower terms. Hala's merchant page was read in English and shows no licence number; its licence rests on SAMA's news-1024. SAMA's news for Thara (news-1008), Tal (news-1064), Madd Plus (news-1122) and Himma (news-1162) had been opened earlier the same day.
-- **Not covered:** CMA-licensed crowdfunding. In [gaps](gaps.md).
+- **CMA side (SFH-140):** the CMA's list of FinTech experimental permit holders, read in Chrome in Arabic and English: 47 companies, 12 of them for offering and investment in debt instruments. Verified as a list; the 12 platforms' own sites were not read (Alamin Capital's still showed its former name, Mudaraba). The CMA's announcement of 8 September 2025 says permit holders continue until their permits expire and that arranging-licensed institutions may now run such platforms; those institutions, and equity crowdfunding, are not covered. In [gaps](gaps.md).
 - **What the records do not say:** that a platform will finance you, that its rates are current, or that it is the cheapest. Every platform record tells the founder to confirm the licence on SAMA's site and compare written offers.
 
-Totals: 104 records, 92 verified, 12 partly verified, none needing recheck. Thirteen debt crowdfunding platforms: seven verified, six partly verified.
+Totals: 105 records, 93 verified, 12 partly verified, none needing recheck. Thirteen debt crowdfunding platforms: seven verified, six partly verified.
 
 ## How records were checked (round 1, 3 December 2026)
 
