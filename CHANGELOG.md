@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Resource Hub in Arabic (4 December 2026)
+
+- **Arabic pages for 23 records**, each opened and confirmed in Arabic, in a new optional field `url_ar`. The Arabic hub and the Arabic diagnostic report now send readers to the provider's Arabic page; the English ones keep the English page. Fifteen more records turned out to open in Arabic, or switch language on the same page; their language field now says so.
+- **Not found in Arabic:** Invest Saudi, the Misk Accelerator page and Sanabil's application page. The international guides stay English.
+- **Wa'ed (SFH-042)** showed a certificate error in Chrome and is set to needs recheck.
+- **Builder and tests:** `url_ar` is validated (https, and the record must then list Arabic); a new test checks that each page links the right one. 62 records now have an Arabic page.
+
 ### Selling to government, checked against the new law (4 December 2026)
 
 - **Every article the [guide](02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md) cites was read in full** on the gazette's site (Royal Decree M/76, in force about 2 January 2027). All article numbers match.

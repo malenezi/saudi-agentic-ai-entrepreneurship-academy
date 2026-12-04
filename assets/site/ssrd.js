@@ -176,7 +176,7 @@
         var ext = external(p.id, r.stage);
         if (ext.length) {
           li.appendChild(document.createTextNode(" · "));
-          li.appendChild(el("a", { href: HUB.records[ext[0]].url, rel: "noopener external" }, HUB.records[ext[0]][L]));
+          li.appendChild(el("a", { href: (L === "ar" && HUB.records[ext[0]].url_ar) || HUB.records[ext[0]].url, rel: "noopener external" }, HUB.records[ext[0]][L]));
         }
         list.appendChild(li);
       });
@@ -243,7 +243,7 @@
       var ul = el("ul");
       ext.forEach(function (rid) {
         var rec = HUB.records[rid], item = el("li");
-        item.appendChild(el("a", { href: rec.url, rel: "noopener external" }, rec[L]));
+        item.appendChild(el("a", { href: (L === "ar" && rec.url_ar) || rec.url, rel: "noopener external" }, rec[L]));
         item.appendChild(el("small", {}, " · " + rec["p_" + L] + " · " + U.checked.replace("{d}", rec.date)));
         ul.appendChild(item);
       });

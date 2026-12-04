@@ -142,7 +142,7 @@
                "   " + T.res + ": " + x.res.map(link).join(" · "));
       var ext = hubFor(hub, id, report.stage);
       if (ext.length) out.push("   " + T.ext + ": " + ext.map(function (rid) {
-        var h = hub.records[rid]; return "[" + h[L] + "](" + h.url + ") (" + T.checked + " " + h.date + ")";
+        var h = hub.records[rid]; return "[" + h[L] + "](" + ((L === "ar" && h.url_ar) || h.url) + ") (" + T.checked + " " + h.date + ")";
       }).join(" · "));
     });
     var withExt = report.recommendations.concat(report.moreRecommendations).filter(function (id) { return hubFor(hub, id, report.stage).length; });
