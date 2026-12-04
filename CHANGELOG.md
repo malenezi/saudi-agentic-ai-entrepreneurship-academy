@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Selling to government, checked against the new law (4 December 2026)
+
+- **Every article the [guide](02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md) cites was read in full** on the gazette's site (Royal Decree M/76, in force about 2 January 2027). All article numbers match.
+- **Corrected:** no obligation arises before signature, but the award decision may stand in for a contract up to SAR 300,000 (Art. 52). The software case is licences, electronic programmes and website subscriptions (32/8).
+- **Added:** direct purchase for training government staff (32/11); advance payments against a bank guarantee (Art. 64); the grievance periods and fees (Art. 84, 85); the transition: the 2019 law keeps the tenders issued under it, and its preference regulation stays in force while it is checked against the new law (Decision 199, A266).
+- **Still open:** the new law's implementing regulations, and whether the 10% SME price preference survives that check (C44).
+
 ### Audit and QA (4 December 2026)
 
 - **Procurement law.** A new Government Tenders and Procurement Law (Royal Decree M/76 of 27/2/1448H) was published in Umm Al-Qura on 4 September 2026; it replaces M/128 and takes effect 120 days after publication, about 2 January 2027 by our count (A266). The regulatory register (both languages), the procurement domain page, the selling-to-government guide and the ROADMAP now say so; C44 is resolved for the decree and date.
