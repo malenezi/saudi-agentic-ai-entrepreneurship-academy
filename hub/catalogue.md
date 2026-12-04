@@ -43,14 +43,14 @@
 | ID | Resource | Provider | Stages | Cost | Checked | Status | Score |
 |---|---|---|---|---|---|---|---|
 | SFH-030 | [Entrepreneurs Financing](https://www.sdb.gov.sa/ar/enterprise-financing/entrepreneur-financing) · تمويل رواد الأعمال | Social Development Bank | idea, mvp, launched | loan | 2026-12-03 (browser) | Verified | 19 A |
-| SFH-031 | [Kafalah financing guarantee (SME Bank)](https://www.smebank.gov.sa/ar) · كفالة: ضمان التمويل عبر بنك المنشآت | SME Bank | launched, sme, growth | varies | 2026-12-03 (browser) | Verified | 19 A |
+| SFH-031 | [Kafalah financing guarantee (SME Bank)](https://www.smebank.gov.sa/ar/services/programs/loan-guarantee) · كفالة: ضمان التمويل عبر بنك المنشآت | SME Bank | launched, sme, growth | varies | 2026-12-04 (browser) | Verified | 19 A |
 | SFH-032 | [MVPLAB grant and incubation](https://ntdp.mcit.gov.sa/mvplab) · MVPLAB: منحة واحتضان | National Technology Development Program (NTDP) | mvp, launched | grant | 2026-12-03 (browser) | Verified | 19 A |
 | SFH-033 | [Estrdad (second edition)](https://monshaat.gov.sa/en/node/360739) · استرداد (النسخة الثانية) | Monsha'at | mvp, launched, sme | refund | 2026-11-18 (directory) | Verified | 18 B |
 | SFH-034 | [Monsha'at support programmes and services guide](https://monshaat.gov.sa/en/catalyst-listing?page=0) · دليل برامج وخدمات الدعم لدى منشآت | Monsha'at | idea, mvp, launched, sme, growth | free | 2026-12-03 (browser) | Verified | 20 A |
 | SFH-035 | [Saudi Industrial Development Fund (SIDF)](https://www.sidf.gov.sa/en) · صندوق التنمية الصناعية السعودي | SIDF | launched, sme, growth | loan | 2026-12-03 (fetch) | Verified | 18 B |
 | SFH-036 | [Saudi EXIM Bank](https://saudiexim.gov.sa/ar/Pages/default.aspx) · بنك التصدير والاستيراد السعودي | Saudi EXIM Bank | launched, sme, growth | unknown | 2026-12-03 (browser) | Verified | 16 B |
 | SFH-037 | [RDIA Saudi Innovation Grants](https://rdia.gov.sa/en) · هيئة البحث والتطوير والابتكار: منح الابتكار | Research, Development and Innovation Authority (RDIA) | mvp, launched, growth | grant | 2026-12-03 (fetch) | Verified | 15 B |
-| SFH-038 | [JADA Fund of Funds](https://jada.com.sa/en/) · جدا: صندوق الصناديق | JADA Fund of Funds (PIF-owned) | launched, growth | free | 2026-12-03 (browser) | Verified | 18 B |
+| SFH-038 | [JADA Fund of Funds](https://www.jada.com.sa/) · جدا: صندوق الصناديق | JADA Fund of Funds (PIF-owned) | launched, growth | free | 2026-12-04 (browser) | Verified | 18 B |
 | SFH-039 | [CMA FinTech Lab](https://cma.gov.sa/en/Market/fintech/Pages/default.aspx) · مختبر التقنية المالية لدى هيئة السوق المالية | Capital Market Authority (CMA) | mvp, launched | unknown | 2026-12-03 (browser) | Verified | 15 B |
 | SFH-090 | [Tech Crew salary support](https://ntdp.mcit.gov.sa/techcrew) · Tech Crew: دعم رواتب التقنيين | National Technology Development Program (NTDP) | launched, sme, growth | grant | 2026-11-19 (directory) | Verified | 16 B |
 | SFH-091 | [Boost founder stipend](https://ntdp.mcit.gov.sa/boost) · Boost: مكافأة المؤسسين | National Technology Development Program (NTDP) | idea, mvp | grant | 2026-11-19 (directory) | Verified | 16 B |
@@ -68,7 +68,7 @@
 | ID | Resource | Provider | Stages | Cost | Checked | Status | Score |
 |---|---|---|---|---|---|---|---|
 | SFH-040 | [Misk Accelerator](https://misk.org.sa/en/programs/misk-accelerator/) · مسرّعة مسك | Misk Foundation | mvp, launched | free | 2026-12-03 (fetch) | Verified | 17 B |
-| SFH-041 | [KAUST TAQADAM accelerator](https://taqadam.kaust.edu.sa/) · مسرّعة «تقدّم» من كاوست | KAUST | mvp, launched | grant | 2026-12-03 (fetch) | Verified | 19 A |
+| SFH-041 | [KAUST TAQADAM accelerator](https://taqadam.kaust.edu.sa/) · مسرّعة «تقدّم» من كاوست | KAUST | mvp, launched | grant | 2026-12-04 (fetch) | Verified | 19 A |
 | SFH-042 | [Wa'ed Ventures (Aramco)](https://waed.net/) · واعد من أرامكو | Saudi Aramco | idea, mvp, launched, growth | varies | 2026-12-03 (fetch) | Verified | 18 B |
 | SFH-043 | [Falak Investment Hub](https://falak.sa/) · فلك | Falak | mvp, launched, growth | unknown | 2026-12-03 (fetch) | Verified | 16 B |
 | SFH-044 | [CODE digital entrepreneurship centre](https://mcit.gov.sa/code) · مركز ريادة الأعمال الرقمية «كود» | Ministry of Communications and IT | idea, mvp, launched | unknown | 2026-12-03 (browser) | Verified | 17 B |
@@ -102,12 +102,12 @@
 
 | ID | Resource | Provider | Stages | Cost | Checked | Status | Score |
 |---|---|---|---|---|---|---|---|
-| SFH-060 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) · بناء وكلاء فعّالين | Anthropic | idea, mvp | free | 2026-12-03 (browser) | Verified | 18 B |
+| SFH-060 | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) · بناء وكلاء فعّالين | Anthropic | idea, mvp | free | 2026-12-03 (browser) | Verified | 19 A |
 | SFH-061 | [Hugging Face AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) · دورة الوكلاء من Hugging Face | Hugging Face | idea, mvp | free | 2026-12-03 (browser) | Verified | 19 A |
 | SFH-062 | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) · بروتوكول سياق النموذج (MCP) | MCP open-source project | mvp, launched | free | 2026-12-03 (browser) | Verified | 17 B |
 | SFH-063 | [AWS Activate credits](https://aws.amazon.com/startups/credits) · AWS Activate: أرصدة سحابية للشركات الناشئة | Amazon Web Services | mvp, launched | free | 2026-12-03 (browser) | Verified | 16 B |
 | SFH-064 | [Google for Startups Cloud Program](https://cloud.google.com/startup) · برنامج Google for Startups السحابي | Google | mvp, launched | free | 2026-12-03 (browser) | Verified | 16 B |
-| SFH-065 | [Microsoft for Startups](https://www.microsoft.com/en-us/startups) · Microsoft for Startups | Microsoft | mvp, launched | free | 2026-12-03 (fetch) | Partly verified | 16 B |
+| SFH-065 | [Microsoft for Startups](https://www.microsoft.com/en-us/startups) · Microsoft for Startups | Microsoft | mvp, launched | free | 2026-12-04 (fetch) | Verified | 16 B |
 | SFH-066 | [Saudi Data and AI Authority (SDAIA)](https://sdaia.gov.sa/en/) · الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) | SDAIA | idea, mvp, launched, sme | free | 2026-12-03 (browser) | Partly verified | 17 B |
 | SFH-108 | [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · حدّد معايير النجاح وابنِ التقييمات | Anthropic | mvp, launched | free | 2026-12-04 (fetch) | Verified | 19 A |
 | SFH-109 | [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) · أفضل ممارسات التقييم | OpenAI | mvp, launched | free | 2026-12-04 (fetch) | Verified | 19 A |

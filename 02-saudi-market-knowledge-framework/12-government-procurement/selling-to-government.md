@@ -1,9 +1,9 @@
 # البيع للجهات الحكومية: ما يقوله نص النظام لمنشأة صغيرة
 # Selling to government: what the law's text says to a small company
 
-Last checked: 19 November 2026 · **Status: the law's text read on the official gazette's site; its decree number and effective date not confirmed; implementing regulations not opened; awaiting a lawyer's review** · Educational, not legal advice
+Last checked: 19 November 2026, law status updated 4 December 2026 · **Status: the law's text read on the official gazette's site; Royal Decree M/76, in force about 2 January 2027 (A266); implementing regulations not opened; awaiting a lawyer's review** · Educational, not legal advice
 
-**In English, briefly.** What a small technology company can take from the text of the Government Tenders and Procurement Law as published on the Umm Al-Qura gazette site (A98): the contracting methods, the direct-purchase cases that matter to a software or innovation supplier, the guarantees and the exemption for local SMEs, subcontracting, and the grievance route. **The published text repeals the 2019 law (Royal Decree M/128). We did not confirm the new text's decree number or the date it takes effect (C44), so confirm which law governs a tender before relying on any article number here.**
+**In English, briefly.** What a small technology company can take from the text of the Government Tenders and Procurement Law as published on the Umm Al-Qura gazette site (A98): the contracting methods, the direct-purchase cases that matter to a software or innovation supplier, the guarantees and the exemption for local SMEs, subcontracting, and the grievance route. **The published text, Royal Decree M/76 of 27/2/1448H (published 4 September 2026), replaces the 2019 law (Royal Decree M/128) and takes effect 120 days after publication, about 2 January 2027 by our count (A266). Tenders issued before then stay under the 2019 law, so confirm which law governs a tender before relying on any article number here.**
 
 <div dir="rtl">
 
@@ -13,7 +13,7 @@ Last checked: 19 November 2026 · **Status: the law's text read on the official 
 |---|---|
 | مواد نظام المنافسات والمشتريات الحكومية: النطاق، أساليب التعاقد، الضمانات، التعاقد من الباطن، التظلم | نص النظام في موقع جريدة أم القرى ([A98](../../SOURCES.md))، قُرئ عبر تلخيص آلي للصفحة لا سطراً سطراً |
 | التفضيل السعري للمنشآت الصغيرة والمتوسطة عند إقرار لائحة التفضيل | تصريح وزير المالية كما نقلته الصحافة ([A98](../../SOURCES.md)) |
-| **تنبيه مهم** | النص المنشور **يلغي** النظام الصادر بالمرسوم الملكي م/128 لعام 1440هـ. لم نتحقق من رقم مرسوم النص الجديد ولا من تاريخ نفاذه ([C44](../../SOURCES.md)). **اسأل الجهة: أي نظام يحكم هذه المنافسة؟** |
+| **تنبيه مهم** | النص المنشور صدر بالمرسوم الملكي م/76 بتاريخ 27/2/1448هـ، ونُشر في 4 سبتمبر 2026، و**يحل محل** النظام الصادر بالمرسوم الملكي م/128 لعام 1440هـ، ويُعمل به بعد 120 يوماً من نشره، أي نحو 2 يناير 2027 بحسابنا ([A266](../../SOURCES.md)). والمنافسات المطروحة قبل ذلك تبقى خاضعة للنظام السابق. **اسأل الجهة: أي نظام يحكم هذه المنافسة؟** |
 | **ما لم يتم** | اللائحة التنفيذية ولائحة التفضيل. خطوات التسجيل في منصة «اعتماد». مراجعة محامٍ |
 
 ## 1. القاعدة العامة

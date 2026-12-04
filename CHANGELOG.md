@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Audit and QA (4 December 2026)
+
+- **Procurement law.** A new Government Tenders and Procurement Law (Royal Decree M/76 of 27/2/1448H) was published in Umm Al-Qura on 4 September 2026; it replaces M/128 and takes effect 120 days after publication, about 2 January 2027 by our count (A266). The regulatory register (both languages), the procurement domain page, the selling-to-government guide and the ROADMAP now say so; C44 is resolved for the decree and date.
+- **Resource Hub.** Three records corrected against their pages (SFH-041 TAQADAM, SFH-065 Microsoft for Startups, SFH-111 BALSAM), two moved addresses fixed (SFH-038 JADA, SFH-031 Kafalah), one score set by its anchor (SFH-060), and the language field relabelled as the language of the page read. 85 verified, 5 partly verified. Details in the hub's [verification report](hub/qa-report.md#audit-4-december-2026).
+- **Sources.** Four dead links in `SOURCES.md` replaced (OWASP threat modeling, SAMA's payment companies, the Ministry of Finance's procurement page, the DSDM handbook) and one marked as no longer loading (ARIS manual).
+
 ### E-invoicing providers, regional offices, hiring and product conformity (4 December 2026)
 
 - **Four Saudi government records (SFH-122 to SFH-125), 90 in all:** ZATCA's E-invoicing Solution Providers Directory (S4; an indicative list, not an approval, and the record says so), Monsha'at's Business Facilitation Offices at the chambers of commerce (E4; partly verified, because the service page did not show its branch list and the regional offices come from Monsha'at's own news), Jadarat, the national employment platform, and SASO's SABER product conformity platform (S1).

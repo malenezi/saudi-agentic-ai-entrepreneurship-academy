@@ -976,7 +976,7 @@
    "name_en": "Kafalah financing guarantee (SME Bank)",
    "provider_ar": "بنك المنشآت الصغيرة والمتوسطة",
    "provider_en": "SME Bank",
-   "url": "https://www.smebank.gov.sa/ar",
+   "url": "https://www.smebank.gov.sa/ar/services/programs/loan-guarantee",
    "desc_ar": "ضمان يُقدَّم لجهة التمويل وليس قرضاً، يُطلب عبر جهة تمويل شريكة (بنك، أو شركة تمويل، أو منصة تمويل جماعي بالدَّين)؛ وللبنك برامج إقراض غير مباشر.",
    "desc_en": "A guarantee given to the lender, not a loan, requested through a partner lender (a bank, finance company or debt crowdfunding platform); the bank also runs indirect lending programmes.",
    "problem_ar": "لديك إيراد لكن جهة التمويل تطلب ضماناً لا تملكه.",
@@ -1010,9 +1010,9 @@
    "geography": "sa",
    "verification": {
     "status": "verified",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "method": "browser",
-    "note": "Bank home page read today; guarantee details as recorded in the funding directory (18 Nov 2026)."
+    "note": "The programme's own page on the bank's site read 4 Dec 2026 (it lists the guarantee products by sector); the record previously pointed to the bank's home page, shared with SFH-013."
    },
    "applications": "not-stated",
    "related": [
@@ -1423,7 +1423,7 @@
    "name_en": "JADA Fund of Funds",
    "provider_ar": "شركة جدا لصندوق الصناديق (مملوكة لصندوق الاستثمارات العامة)",
    "provider_en": "JADA Fund of Funds (PIF-owned)",
-   "url": "https://jada.com.sa/en/",
+   "url": "https://www.jada.com.sa/",
    "desc_ar": "يستثمر في صناديق رأس المال الجريء والملكية الخاصة والدين الخاص، لا في الشركات مباشرة. ويعرض صفحة بصناديق محفظته (47 صندوقاً بحسب صفحته).",
    "desc_en": "Invests in venture capital, private equity and private debt funds, not in companies directly. Lists its portfolio funds (47 by its own page).",
    "problem_ar": "تبحث عن صناديق نشطة تستثمر في السوق السعودي.",
@@ -1455,9 +1455,9 @@
    "geography": "sa",
    "verification": {
     "status": "verified",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "method": "browser",
-    "note": ""
+    "note": "The former address jada.com.sa/en/ now returns 'Page not found'; the home page states 47 portfolio funds."
    },
    "applications": "not-stated",
    "related": [
@@ -1610,8 +1610,8 @@
    "provider_ar": "جامعة الملك عبدالله للعلوم والتقنية (كاوست)",
    "provider_en": "KAUST",
    "url": "https://taqadam.kaust.edu.sa/",
-   "desc_ar": "برنامج مدته ستة أشهر بإرشاد وورش وتمويل ومجتمع. تذكر الصفحة 40 ألف دولار للفرق المقبولة، وتمويلاً يصل إلى 140 ألف دولار.",
-   "desc_en": "A six-month programme with mentorship, workshops, funding and community. The page states USD 40,000 for accepted teams and funding of up to USD 140,000.",
+   "desc_ar": "برنامج مدته ستة أشهر يبدأ بمعسكر لمدة شهر، بإرشاد وورش وتمويل ومجتمع. تذكر الصفحة 40 ألف دولار للفرق التي تجتاز المعسكر، وما يصل إلى 140 ألف دولار للشركات المقبولة.",
+   "desc_en": "A six-month programme that opens with a one-month bootcamp, with mentorship, workshops, funding and community. The page states USD 40,000 for teams that pass the bootcamp and up to USD 140,000 for accepted startups.",
    "problem_ar": "لديك فريق وتقدم ملموس، وتحتاج تمويلاً أولياً مع إرشاد.",
    "problem_en": "You have a team and real progress and need early funding with mentorship.",
    "use_ar": "سجّل اهتمامك من الصفحة، واجمع دليل التقدم الذي تطلبه قبل الدفعة.",
@@ -1629,8 +1629,8 @@
    "eligibility_ar": "مؤسسان على الأقل، ودليل على تقدم المشروع، والتفرغ للبرنامج، وعدم الالتحاق بمسرّعة أخرى. وللشركات الدولية خطة للتوسع إلى المملكة خلال عام.",
    "eligibility_en": "At least two founders, evidence of progress, full commitment and no other accelerator. International startups need a plan to expand to Saudi Arabia within a year.",
    "cost": "grant",
-   "cost_ar": "تمويل للفرق المقبولة كما في الصفحة.",
-   "cost_en": "Funding for accepted teams, as stated.",
+   "cost_ar": "تمويل للفرق التي تجتاز المعسكر كما في الصفحة.",
+   "cost_en": "Funding for teams that pass the bootcamp, as stated.",
    "language": [
     "en"
    ],
@@ -1640,9 +1640,9 @@
    "geography": "sa",
    "verification": {
     "status": "verified",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "method": "fetch",
-    "note": "Only registering interest is offered; applications are not stated open."
+    "note": "Rechecked 4 Dec 2026: USD 40,000 is for teams that pass the bootcamp, not for all accepted teams. Applications are not stated open."
    },
    "applications": "not-stated",
    "related": [
@@ -2350,7 +2350,7 @@
     "usefulness": 3,
     "relevance": 2,
     "accessibility": 3,
-    "freshness": 2,
+    "freshness": 3,
     "ease": 3,
     "impact": 2
    }
@@ -2615,8 +2615,8 @@
    "provider_ar": "Microsoft",
    "provider_en": "Microsoft",
    "url": "https://www.microsoft.com/en-us/startups",
-   "desc_ar": "أرصدة تصل إلى 150 ألف دولار لخدمات Azure المؤهلة، مع الوصول إلى نماذج وأدوات تطوير.",
-   "desc_en": "Credits of up to USD 150,000 for eligible Azure services, with access to models and developer tools.",
+   "desc_ar": "أرصدة Azure للشركات الناشئة تصل إلى 150 ألف دولار تتاح تدريجياً: نحو 5 آلاف دولار بعد التحقق من المنشأة، ثم المزيد مع نمو المنتج والاستخدام، مع نماذج وأدوات تطوير.",
+   "desc_en": "Azure startup credits of up to USD 150,000, unlocked over time: up to USD 5,000 after business verification, then more as the product and its Azure usage grow, with models and developer tools.",
    "problem_ar": "تحتاج بنية سحابية ونماذج لمرحلة التجربة.",
    "problem_en": "You need cloud and models for the pilot stage.",
    "use_ar": "اقرأ شروط الأهلية في صفحة التسجيل؛ فالصفحة الرئيسية لا تذكرها.",
@@ -2632,8 +2632,8 @@
    "sectors": [
     "all"
    ],
-   "eligibility_ar": "لا تذكره صفحة الجهة التي فتحناها.",
-   "eligibility_en": "Not stated on the page we opened.",
+   "eligibility_ar": "الشركات الناشئة في مراحلها الأولى التي تبني منتجات برمجية، بعد قبولها في البرنامج؛ ولا تذكر الصفحة معايير القبول.",
+   "eligibility_en": "Early-stage startups building software products, once approved for the programme; the page does not give the approval criteria.",
    "cost": "free",
    "cost_ar": "أرصدة مجانية بشروط.",
    "cost_en": "Free credits, with conditions.",
@@ -2645,10 +2645,10 @@
    "source_type": "company",
    "geography": "global",
    "verification": {
-    "status": "partial",
-    "date": "2026-12-03",
+    "status": "verified",
+    "date": "2026-12-04",
     "method": "fetch",
-    "note": "Credits confirmed; eligibility not stated on the page."
+    "note": "Rechecked 4 Dec 2026: the page now states the credit tiers and who the programme is for; approval criteria are not stated."
    },
    "applications": "not-stated",
    "related": [
@@ -4750,8 +4750,8 @@
    "url": "https://benchmarks.ksaa.gov.sa/",
    "category": "ai",
    "subcategory": "Arabic evaluation",
-   "desc_ar": "مبادرة تعاون بين جهات أكاديمية وحكومية بقيادة المجمع، تقيس النماذج اللغوية في 78 مهمة لغوية عربية، وفيها قائمة متصدرين وتقارير وصفحة لطلب تقييم نموذج.",
-   "desc_en": "A collaboration of academic and government bodies led by the Academy that measures language models on 78 Arabic language tasks, with a leaderboard, reports and a page to request a model evaluation.",
+   "desc_ar": "مبادرة تعاون بين جهات أكاديمية وحكومية، يستضيفها موقع المجمع، تقيس النماذج اللغوية في 78 مهمة لغوية عربية، وفيها قائمة متصدرين وتقارير وصفحة لطلب تقييم نموذج.",
+   "desc_en": "A collaboration of academic and government bodies, hosted on the Academy's site, that measures language models on 78 Arabic language tasks, with a leaderboard, reports and a page to request a model evaluation.",
    "problem_ar": "لا تعرف أي نموذج يتعامل مع العربية جيداً قبل أن تبني عليه.",
    "problem_en": "You do not know which model handles Arabic well before you build on it.",
    "use_ar": "راجع قائمة المتصدرين عند اختيار النموذج، ثم اختبر النموذج المختار برسائل عملائك الحقيقية باللهجة، فالصفحة لا تذكر اللهجات.",
@@ -4785,7 +4785,7 @@
     "status": "verified",
     "date": "2026-12-04",
     "method": "fetch",
-    "note": "The page does not mention dialects or a dataset download."
+    "note": "The page does not name a lead body (the Academy's logo, address and email are on it), and does not mention dialects or a dataset download. Rechecked 4 Dec 2026."
    },
    "applications": "not-stated",
    "related": [

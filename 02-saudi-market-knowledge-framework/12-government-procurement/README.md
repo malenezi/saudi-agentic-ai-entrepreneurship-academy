@@ -31,7 +31,7 @@ A working AI product does not by itself qualify for deployment in a government e
 
 | Instrument | Status | Verification |
 |---|---|---|
-| Government Tenders and Procurement Law and Implementing Regulations | Binding | ✔ Royal Decree M/128 of 13/11/1440H on the Bureau of Experts' site. ✔ the Ministry of Finance lists a **new** law and its implementing regulation next to the earlier one (A129; see also A98). Its decree number and effective date were not read: the tender documents say which text governs |
+| Government Tenders and Procurement Law and Implementing Regulations | Binding | ✔ Royal Decree M/128 of 13/11/1440H on the Bureau of Experts' site. ✔ a **new** law, Royal Decree M/76 of 27/2/1448H, published 4 September 2026, replaces M/128 and takes effect about 2 January 2027 (120 days after publication, by our count; A266, A98). Tenders issued under M/128 stay under it; the tender documents say which text governs |
 | Regulation on preference for local content, local SMEs and listed companies | Binding in public procurement | ✔ Council of Ministers Resolution 245 of 29/3/1441H (A129) |
 | NCA Essential Cybersecurity Controls (ECC-2:2024) | Binding on entities in scope; reaches vendors by contract | ✔ version (A126). What a given entity asks of its vendors is in its tender documents |
 
