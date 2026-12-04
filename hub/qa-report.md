@@ -1,6 +1,6 @@
 # تقرير التحقق · Verification report
 
-**3 December 2026, updated 4 December 2026** · Scope: the 105 records and 8 journeys of the [Resource Hub](README.md) v1.3 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4, 15 in round 5) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
+**3 December 2026, updated 4 December 2026** · Scope: the 111 records and 8 journeys of the [Resource Hub](README.md) v1.4 (72 in round 1, 10 in round 2, 4 in round 3, 4 in round 4, 15 in round 5, 6 in round 6) · Checked by the maintainer's assistant; **no specialist and no user has reviewed the hub**
 
 <div dir="rtl">
 
@@ -66,6 +66,15 @@ SAMA publishes no list of licensed debt crowdfunding companies that we could rea
 - **What the records do not say:** that a platform will finance you, that its rates are current, or that it is the cheapest. Every platform record tells the founder to confirm the licence on SAMA's site and compare written offers.
 
 Totals: 105 records, 93 verified, 12 partly verified, none needing recheck. Thirteen debt crowdfunding platforms: seven verified, six partly verified.
+
+## Round 6: the CMA's debt-instrument platforms (4 December 2026)
+
+Each of the 12 platforms on the CMA's permit list (SFH-140) was opened in the owner's Chrome from the address the list gives.
+
+- **Published, six:** Rakeez (SFH-141) and Ajdar (SFH-142) are verified, with eligibility, amounts and timing on their pages. Owais Capital (SFH-143, read in English), Kafaa (SFH-144), Arat (SFH-145) and Safqah (SFH-146) are partly verified: no written eligibility, and only Owais states fees (2% to 5% of the issue). Arat and Safqah serve real estate developers only; Safqah gives no amounts and scores C.
+- **Not published, six:** Alamin Capital (its site still shows the former name, Mudaraba, and an outdated market figure), CFC (no borrower terms), Tarmeez (borrowers go straight to a login; its footer says it now holds a CMA arranging licence, 32-25330, with arranging approved to start on 16 Nov 2026), Qarar (the page did not load), Trh (a login page only) and Sahem (a request form only). In the [research inventory](research-inventory.md).
+
+Totals: 111 records, 95 verified, 16 partly verified, none needing recheck. Nineteen debt crowdfunding platforms in all: thirteen licensed by SAMA and six permitted by the CMA, plus the CMA's list itself.
 
 ## How records were checked (round 1, 3 December 2026)
 

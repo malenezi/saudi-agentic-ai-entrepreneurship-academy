@@ -6706,6 +6706,387 @@
     "ease": 2,
     "impact": 2
    }
+  },
+  {
+   "id": "SFH-141",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "ركيز المالية",
+   "name_en": "Rakeez Capital",
+   "provider_ar": "شركة ركيز المالية",
+   "provider_en": "Rakeez Capital Company",
+   "url": "https://rakeez.sa/finances",
+   "desc_ar": "منصة مصرحة من هيئة السوق المالية لطرح أدوات الدين، بثلاثة منتجات: تمويل التطوير العقاري حتى 30 مليون ريال لمدة 12 إلى 36 شهراً بضمانات عقارية، وتمويل سلسلة الإمداد (مخزون أو فواتير) حتى 10 ملايين لمدة 3 إلى 12 شهراً، ورأس مال عامل دوّار حتى 5 ملايين. الموافقة عادة خلال 7 أيام عمل.",
+   "desc_en": "A CMA-permitted debt-instrument platform with three products: real estate development finance up to SAR 30 million for 12 to 36 months against property security, supply-chain finance (inventory or invoices) up to SAR 10 million for 3 to 12 months, and revolving working capital up to SAR 5 million. Approval usually within 7 working days.",
+   "problem_ar": "تحتاج تمويلاً لمشروع عقاري أو لمخزون أو فواتير، أو رأس مال عامل متجدداً.",
+   "problem_en": "You need finance for a real estate project, inventory or invoices, or revolving working capital.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "سجل تجاري ساري في المملكة، و12 شهراً من النشاط على الأقل، وقوائم مالية مدققة لآخر سنة، وسجل ائتماني نظيف لدى سمة، وغرض تمويل واضح ومشروع.",
+   "eligibility_en": "A valid Saudi commercial registration, at least 12 months of trading, audited financial statements for the last year, a clean SIMAH credit record, and a clear, lawful purpose.",
+   "cost": "loan",
+   "cost_ar": "تقول الصفحة إنها تفصح عن الرسوم والشروط كاملة؛ لم تذكر نسباً.",
+   "cost_en": "The page says fees and terms are fully disclosed; it gives no rates.",
+   "prerequisites_ar": "قوائم مالية مدققة لآخر سنة.",
+   "prerequisites_en": "Audited financial statements for the last year.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and financing pages read in Chrome. On the CMA's permit list since 20 Apr 2022 (SFH-140); the site shows decision 03-54-2022."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-142",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "أجدر",
+   "name_en": "Ajdar Fintech",
+   "provider_ar": "شركة أجدر للتقنية المالية",
+   "provider_en": "Ajdar Fintech Company",
+   "url": "https://www.ajdarft.com/ar/borrower",
+   "desc_ar": "منصة مصرحة من هيئة السوق المالية لتمويل الشركات بطرح أدوات دين على مستثمرين، بتمويل يصل إلى 20 مليون ريال، في قطاعات منها الصناعة والمقاولات والأمن السيبراني والتعليم والمعارض والعقارات والطاقة المتجددة. تقدم عرضها خلال 3 أيام عمل من اكتمال الوثائق.",
+   "desc_en": "A CMA-permitted platform that finances companies by offering debt instruments to investors, up to SAR 20 million, in sectors including industry, contracting, cybersecurity, education, exhibitions, real estate and renewable energy. It makes an offer within 3 working days of complete documents.",
+   "problem_ar": "شركتك تحتاج تمويلاً لرأس المال العامل أو لمشروع في أحد هذه القطاعات.",
+   "problem_en": "Your company needs working capital or project finance in one of these sectors.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "شركة مساهمة أو ذات مسؤولية محدودة، بسجل تجاري ساري وعقد تأسيس وقوائم مالية، ويسجّل صاحب الصلاحية.",
+   "eligibility_en": "A joint-stock or limited liability company with a valid commercial registration, articles of association and financial statements, registered by its authorised signatory.",
+   "cost": "loan",
+   "cost_ar": "تقول الصفحة إنه لا رسوم خفية؛ لم تذكر نسباً.",
+   "cost_en": "The page says there are no hidden fees; it gives no rates.",
+   "prerequisites_ar": "شركة مساهمة أو ذات مسؤولية محدودة (لا مؤسسة فردية) وقوائم مالية.",
+   "prerequisites_en": "A joint-stock or limited liability company (not a sole proprietorship) and financial statements.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and borrower pages read in Chrome. On the CMA's permit list since 18 Jan 2023 (SFH-140)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-143",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "أويس كابيتال",
+   "name_en": "Owais Capital",
+   "provider_ar": "شركة أويس الأصول للتقنية المالية",
+   "provider_en": "Owais Al-Osool for Financial Technology",
+   "url": "https://owais.sa/en",
+   "desc_ar": "منصة صكوك مصرحة من هيئة السوق المالية: برامج من 100 ألف ريال حتى 40 مليوناً، قصيرة لرأس المال العامل (6 إلى 12 شهراً) أو طويلة حتى 10 سنوات، بالتورق، وتمويل عقاري حتى 20 مليوناً قائماً. سداد مبكر بلا رسوم إضافية، والربح حتى يوم السداد فقط.",
+   "desc_en": "A CMA-permitted sukuk platform: programmes from SAR 100,000 to 40 million, short-term for working capital (6 to 12 months) or long-term up to 10 years, through Tawarruq, and real estate finance up to SAR 20 million outstanding. Early settlement without extra fees, with profit only to the payment date.",
+   "problem_ar": "تحتاج رأس مال عامل أو تمويلاً طويلاً لمشروع وتريد أن تعرف التكلفة مسبقاً.",
+   "problem_en": "You need working capital or long-term project finance and want to know the cost in advance.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر الصفحة التي قرأناها شروط أهلية.",
+   "eligibility_en": "The page we read states no eligibility conditions.",
+   "cost": "loan",
+   "cost_ar": "رسوم إدارة من 2% إلى 5% من حجم الإصدار، بلا رسوم خفية بحسب الصفحة؛ ولم تذكر معدل الربح.",
+   "cost_en": "Management fees of 2% to 5% of the issue size, with no hidden fees according to the page; no profit rate stated.",
+   "prerequisites_ar": "سجل تجاري ساري وقوائم مالية.",
+   "prerequisites_en": "A valid commercial registration and financial statements.",
+   "language": [
+    "en"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "English home page read in Chrome; no eligibility found. On the CMA's permit list since 8 Jul 2024 (SFH-140)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-144",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "كفاءة المالية",
+   "name_en": "Kafaa Capital",
+   "provider_ar": "شركة كفاءة المالية",
+   "provider_en": "Kafaa Capital",
+   "url": "https://kafaacapital.com/",
+   "desc_ar": "منصة مصرحة من هيئة السوق المالية بأربعة أنواع من التمويل: التطوير العقاري (سنتان إلى 4 سنوات، حتى 20 مليون ريال)، والتوسع الرأسمالي وشراء الأصول (حتى 4 سنوات، حتى 10 ملايين)، والإجارة للاستحواذ على الأصول (حتى 20 مليوناً)، والمرابحة لرأس المال العامل (سنة إلى 3 سنوات، حتى 10 ملايين، للمنشآت حتى متناهية الصغر).",
+   "desc_en": "A CMA-permitted platform with four types of finance: real estate development (2 to 4 years, up to SAR 20 million), capital expansion and asset purchase (up to 4 years, up to SAR 10 million), Ijara for asset acquisition (up to SAR 20 million), and Murabaha working capital (1 to 3 years, up to SAR 10 million, open to micro businesses too).",
+   "problem_ar": "تحتاج أصلاً أو توسعاً أو رأس مال عاملاً بمدة أطول من سنة.",
+   "problem_en": "You need an asset, an expansion or working capital over more than a year.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "launched",
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "الجهات المستفيدة بحسب المنتج (المرابحة للمنشآت الكبيرة والمتوسطة والصغيرة ومتناهية الصغر)؛ لم تذكر الصفحة شروطاً أخرى.",
+   "eligibility_en": "Eligible businesses depend on the product (Murabaha is for large, medium, small and micro businesses); the page states no other conditions.",
+   "cost": "loan",
+   "cost_ar": "تقول الصفحة إن الرسوم الإدارية تنافسية وإن السداد المبكر ممكن؛ لم تذكر نسباً.",
+   "cost_en": "The page calls the administrative fees competitive and allows early repayment; it gives no rates.",
+   "prerequisites_ar": "سجل تجاري ساري.",
+   "prerequisites_en": "A valid commercial registration.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page read in Chrome; no eligibility conditions or rates found. On the CMA's permit list since 10 May 2023 (SFH-140)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-145",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "آرات المالية",
+   "name_en": "Arat Capital",
+   "provider_ar": "شركة آرات المالية",
+   "provider_en": "Arat Capital Company",
+   "url": "https://www.arat.co/",
+   "desc_ar": "منصة مصرحة من هيئة السوق المالية متخصصة في تمويل المطورين العقاريين من المنشآت الصغيرة والمتوسطة بصكوك التمويل الجماعي، بقيمة تصل إلى 20 مليون ريال.",
+   "desc_en": "A CMA-permitted platform specialising in financing small and medium real estate developers through crowdfunding sukuk, up to SAR 20 million.",
+   "problem_ar": "أنت مطوّر عقاري صغير أو متوسط تحتاج تمويلاً لمشروع.",
+   "problem_en": "You are a small or medium real estate developer who needs project finance.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "مطورون عقاريون من المنشآت الصغيرة والمتوسطة؛ لم تذكر الصفحة شروطاً أخرى.",
+   "eligibility_en": "Small and medium real estate developers; the page states no other conditions.",
+   "cost": "loan",
+   "cost_ar": "لم تذكر الصفحة الرسوم ولا معدل الربح.",
+   "cost_en": "The page states no fees or profit rate.",
+   "prerequisites_ar": "سجل تجاري ساري ومشروع تطوير عقاري.",
+   "prerequisites_en": "A valid commercial registration and a real estate development project.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home page read in Chrome; it is written for investors and gives no borrower terms beyond the cap. On the CMA's permit list since 20 Feb 2023 (SFH-140)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 3
+   }
+  },
+  {
+   "id": "SFH-146",
+   "category": "funding",
+   "subcategory": "debt crowdfunding (sukuk)",
+   "name_ar": "صفقة المالية",
+   "name_en": "Safqah Capital",
+   "provider_ar": "شركة صفقة المالية",
+   "provider_en": "Safqah Capital Company",
+   "url": "https://safqah.co/ar/finance",
+   "desc_ar": "منصة مصرحة من هيئة السوق المالية لتمويل التطوير العقاري بالمرابحة: الاستحواذ على الأراضي، وتطوير المشاريع السكنية والتجارية، وتطوير الأراضي الخام، والتمويل التجسيري، مع آلية للسداد المبكر. تقول إن عقودها خالية من رسوم التأخير.",
+   "desc_en": "A CMA-permitted platform for real estate development finance through Murabaha: land acquisition, residential and commercial development, raw land development and bridge finance, with early repayment. It says its contracts carry no late-payment charges.",
+   "problem_ar": "أنت مطوّر عقاري تحتاج تمويلاً لأرض أو مشروع أو تمويلاً تجسيرياً.",
+   "problem_en": "You are a real estate developer needing finance for land, a project or a bridge.",
+   "use_ar": "قبل أن توقّع: تأكد أن المنصة في قائمة هيئة السوق المالية للشركات المصرحة (SFH-140)، واطلب عرضاً مكتوباً بالرسوم ومعدل الربح والضمانات وجدول توزيع الأرباح على حملة الصكوك، وقارنه بمنصات البنك المركزي في هذا الفهرس.",
+   "use_en": "Before you sign: confirm the platform is on the CMA's list of permit holders (SFH-140), ask for a written offer with fees, profit rate, security and the payout schedule to sukuk holders, and compare it with the SAMA-licensed platforms in this catalogue.",
+   "stages": [
+    "growth",
+    "sme"
+   ],
+   "audience": [
+    "sme",
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "مطورون عقاريون؛ لم تذكر الصفحة شروطاً ولا مبالغ.",
+   "eligibility_en": "Real estate developers; the page states no conditions or amounts.",
+   "cost": "loan",
+   "cost_ar": "لم تذكر الصفحة الرسوم ولا معدل الربح.",
+   "cost_en": "The page states no fees or profit rate.",
+   "prerequisites_ar": "سجل تجاري ساري ومشروع تطوير عقاري.",
+   "prerequisites_en": "A valid commercial registration and a real estate development project.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Home and finance pages read in Chrome; no amounts, conditions or rates. On the CMA's permit list since 18 Jan 2023 (SFH-140)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/funding-directory.md",
+    "02-saudi-market-knowledge-framework/regulatory-register.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "gaps": [
+    "B5"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 1,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 1,
+    "impact": 2
+   }
   }
  ]
 }
