@@ -99,6 +99,12 @@ Totals: 113 records, 101 verified, 12 partly verified, none needing recheck.
 
 Totals: 114 records, 102 verified, 12 partly verified, none needing recheck.
 
+## Round 10: regional incubators (4 December 2026)
+
+All 155 SIAN member pages were read in Chrome to find each member's city: 82 in Riyadh, Jeddah, Al Khobar or Madinah, 35 elsewhere, 38 with no city. Five regional members whose pages describe a programme are published, one per region: Al-Hudaib in Al Baha (SFH-150), Vibes AlUla (SFH-151, Royal Commission for AlUla), Work Corner in Abha (SFH-152), Dour Al-Riyadah in Taif (SFH-153) and the Industrial Development Centre in Yanbu (SFH-154, Royal Commission). All are **partly verified**: their SIAN pages, written by the members, state no admission criteria or costs, and their own sites were not opened.
+
+Totals: 119 records, 102 verified, 17 partly verified, none needing recheck.
+
 ## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |
