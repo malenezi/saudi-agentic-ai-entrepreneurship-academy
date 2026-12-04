@@ -72,6 +72,22 @@ class Records(unittest.TestCase):
         broken["resources"][carried]["verification"]["date"] = "2026-12-01"
         self.assertTrue(any("funding directory" in p for p in build_hub.validate(broken, self.jour)))
 
+    def test_arabic_pages_are_linked_on_the_arabic_hub_only(self):
+        with_ar = [r for r in self.res["resources"] if "url_ar" in r]
+        self.assertTrue(with_ar)
+        ar, en = read("hub.html"), read("hub.en.html")
+        for r in with_ar:
+            self.assertIn("ar", r["language"])
+            self.assertIn('href="%s"' % r["url_ar"].replace("&", "&amp;"), ar)
+            self.assertIn('href="%s"' % r["url"].replace("&", "&amp;"), en)
+        idx = build_hub.diagnostic_index(self.res)["records"]
+        for rid, card in idx.items():
+            self.assertTrue(card["url_ar"].startswith("https://"))
+        bad = copy.deepcopy(self.res)
+        bad["resources"][0]["url_ar"] = "https://example.org/ar"
+        bad["resources"][0]["language"] = ["en"]
+        self.assertTrue(any("url_ar" in m for m in build_hub.validate(bad, self.jour)))
+
     def test_tiers_follow_the_published_thresholds(self):
         rec = {"score": dict.fromkeys(["credibility", "usefulness", "relevance", "accessibility", "freshness", "ease", "impact"], 3)}
         self.assertEqual(build_hub.tier(rec), "A")
@@ -97,7 +113,7 @@ class Pages(unittest.TestCase):
             self.assertIn('lang="%s"' % lang, page)
             for r in res["resources"]:
                 self.assertIn('id="%s"' % r["id"], page)
-                self.assertIn('href="%s"' % r["url"].replace("&", "&amp;"), page)
+                self.assertIn('href="%s"' % build_hub.page_url(r, lang).replace("&", "&amp;"), page)
             for j in jour["journeys"]:
                 self.assertIn('id="j-%s"' % j["id"], page)
             for f in ("f-q", "f-cat", "f-stage", "f-aud", "f-cost", "f-geo", "f-fresh", "f-tier"):

@@ -22,6 +22,17 @@ Four Saudi government records added to replace or sit beside international guide
 
 SFH-117 stays partly verified: the Q2 2026 issue could not be opened from GASTAT's category page in Chrome (the publication link did not open), and its press coverage was not used as a source.
 
+## Arabic pages: 4 December 2026
+
+Every record that listed English only was opened again in the owner's Chrome. For the Saudi ones, the Arabic page was opened and confirmed in Arabic before it was recorded.
+
+- **23 records gained an Arabic page** (`url_ar`), now linked from the Arabic hub and the Arabic diagnostic report: the Ministry of Commerce, MISA, GASTAT, SVC, SIDF, RDIA, JADA, the CMA FinTech Lab, TAQADAM, Falak, ZATCA, GOSI, the Local Content and Government Procurement Authority, Saudi Exports, NCA, SAIP, HRDF, CST's sandbox, three Monsha'at pages, the Business Facilitation Offices, and WIPO's business pages.
+- **15 records already open in Arabic or switch on the same page:** the eleven NTDP products (an in-page language switch), the National Data Governance Platform, Riyadh Valley Company and 9/10ths (Arabic by default, with English), and CODE (Arabic).
+- **No Arabic page found:** Invest Saudi (SFH-012), Misk Accelerator (SFH-040) and Sanabil's 500 Global application page (SFH-102). The 19 international guides are in English.
+- **SFH-042 Wa'ed:** Chrome showed a certificate (privacy) error for waed.net and www.waed.net. Set to needs recheck, which also keeps it out of diagnostic reports.
+
+Totals: 90 records, 84 verified, 5 partly verified, 1 needing recheck. Language: 62 with Arabic, 23 English only, 5 Arabic only.
+
 ## Audit: 4 December 2026
 
 A full check of all 90 records after round 4, by the maintainer's assistant (not an independent reviewer).

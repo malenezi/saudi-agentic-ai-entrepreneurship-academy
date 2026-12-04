@@ -85,7 +85,8 @@ The hub lists **external resources a founder in Saudi Arabia can act on**: where
 | `desc_*`, `problem_*`, `use_*` | What it is, the founder problem it solves, how to use it |
 | `stages`, `audience`, `sectors` | idea, mvp, launched, growth, sme; founder, sme, developer, freelancer, student, researcher, investor; `all` or named sectors |
 | `eligibility_*`, `cost`, `cost_*`, `prerequisites_*` | As stated by the provider, or "not stated"; cost type is free, fees, loan, grant, equity, refund, varies or unknown |
-| `language` | The language(s) of the page we read: `en` when we read a provider's English page, both when the page itself shows both. It does not say whether the provider offers its service in Arabic |
+| `language` | The languages of the provider's pages we read: `ar` and `en` when we opened both, or one page that switches between them; `en` alone when no Arabic page was found |
+| `url_ar` | Optional: the provider's Arabic page, opened and confirmed in Arabic. The Arabic hub and the Arabic diagnostic report link it; the English ones link `url` |
 | `source_type`, `geography` | government, semi-government, nonprofit, university, company, international; `sa` or `global` |
 | `verification` | `status`, `date`, `method`, `note` |
 | `applications` | `not-stated` (default), `closed`, or `open-verified:YYYY-MM-DD` only when someone saw it on that date |

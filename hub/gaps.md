@@ -35,6 +35,7 @@
 ## Records to re-open soon
 
 - The 18 records carried from the funding directory (checked 18 to 20 November 2026): due by mid-February 2027 at the latest.
-- Language: 60 records were read on the provider's English page and list `en` only; whether each provider serves in Arabic was not checked. Record the Arabic page where one exists.
+- Language (4 December 2026): 37 Saudi records now have Arabic: 22 with a separate Arabic page, 15 that open in Arabic or switch on the same page. No Arabic page was found for Invest Saudi (SFH-012), the Misk Accelerator page (SFH-040) or Sanabil's application page (SFH-102); the 19 international guides are in English.
+- SFH-042 (Wa'ed): Chrome showed a certificate error for waed.net on 4 December 2026; needs recheck.
 - SFH-033 (Estrdad): its stated registration window ends with 2026.
 - SFH-102 (Sanabil): the batch shown ends on 9 December 2026; look for the next one.

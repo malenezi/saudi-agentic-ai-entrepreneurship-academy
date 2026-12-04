@@ -69,7 +69,7 @@
 |---|---|---|---|---|---|---|---|
 | SFH-040 | [Misk Accelerator](https://misk.org.sa/en/programs/misk-accelerator/) · مسرّعة مسك | Misk Foundation | mvp, launched | free | 2026-12-03 (fetch) | Verified | 17 B |
 | SFH-041 | [KAUST TAQADAM accelerator](https://taqadam.kaust.edu.sa/) · مسرّعة «تقدّم» من كاوست | KAUST | mvp, launched | grant | 2026-12-04 (fetch) | Verified | 19 A |
-| SFH-042 | [Wa'ed Ventures (Aramco)](https://waed.net/) · واعد من أرامكو | Saudi Aramco | idea, mvp, launched, growth | varies | 2026-12-03 (fetch) | Verified | 18 B |
+| SFH-042 | [Wa'ed Ventures (Aramco)](https://waed.net/) · واعد من أرامكو | Saudi Aramco | idea, mvp, launched, growth | varies | 2026-12-03 (fetch) | Needs recheck | 16 B |
 | SFH-043 | [Falak Investment Hub](https://falak.sa/) · فلك | Falak | mvp, launched, growth | unknown | 2026-12-03 (fetch) | Verified | 16 B |
 | SFH-044 | [CODE digital entrepreneurship centre](https://mcit.gov.sa/code) · مركز ريادة الأعمال الرقمية «كود» | Ministry of Communications and IT | idea, mvp, launched | unknown | 2026-12-03 (browser) | Verified | 17 B |
 | SFH-101 | [Code AI Catalyst](https://mcit.gov.sa/code) · Code AI Catalyst | CODE centre, MCIT | idea, mvp | unknown | 2026-11-20 (directory) | Verified | 16 B |

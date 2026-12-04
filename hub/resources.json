@@ -104,6 +104,7 @@
    "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
    "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -132,7 +133,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 3
-   }
+   },
+   "url_ar": "https://mc.gov.sa/ar/pages/default.aspx"
   },
   {
    "id": "SFH-003",
@@ -169,6 +171,7 @@
    "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
    "cost_en": "Some services carry fees, shown by the provider at request.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -197,7 +200,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://misa.gov.sa/ar/"
   },
   {
    "id": "SFH-004",
@@ -425,6 +429,7 @@
    "cost_ar": "مجاني.",
    "cost_en": "Free.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -454,7 +459,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 3
-   }
+   },
+   "url_ar": "https://www.stats.gov.sa/ar/"
   },
   {
    "id": "SFH-011",
@@ -681,6 +687,7 @@
    "cost_ar": "مجاني.",
    "cost_en": "Free.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -709,7 +716,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://svc.com.sa/ar/"
   },
   {
    "id": "SFH-020",
@@ -1264,6 +1272,7 @@
    "cost_ar": "لا تذكر الصفحة الرسوم ولا نسب التكلفة.",
    "cost_en": "The page states no fees or rates.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1291,7 +1300,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 3
-   }
+   },
+   "url_ar": "https://www.sidf.gov.sa/ar"
   },
   {
    "id": "SFH-036",
@@ -1386,6 +1396,7 @@
    "cost_ar": "منح؛ لا تذكر الصفحة مبالغ.",
    "cost_en": "Grants; no amounts stated.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1413,7 +1424,8 @@
     "freshness": 3,
     "ease": 1,
     "impact": 2
-   }
+   },
+   "url_ar": "https://rdia.gov.sa/"
   },
   {
    "id": "SFH-038",
@@ -1447,6 +1459,7 @@
    "cost_ar": "مجاني.",
    "cost_en": "Free.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1475,7 +1488,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://www.jada.com.sa/ar"
   },
   {
    "id": "SFH-039",
@@ -1509,6 +1523,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1537,7 +1552,8 @@
     "freshness": 3,
     "ease": 1,
     "impact": 2
-   }
+   },
+   "url_ar": "https://cma.gov.sa/Market/fintech/Pages/default.aspx"
   },
   {
    "id": "SFH-040",
@@ -1632,6 +1648,7 @@
    "cost_ar": "تمويل للفرق التي تجتاز المعسكر كما في الصفحة.",
    "cost_en": "Funding for teams that pass the bootcamp, as stated.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1660,7 +1677,8 @@
     "ease": 2,
     "impact": 3
    },
-   "funding_directory": "TAQADAM accelerator"
+   "funding_directory": "TAQADAM accelerator",
+   "url_ar": "https://taqadam.kaust.edu.sa/ar/%d8%aa%d9%82%d8%af%d9%85/"
   },
   {
    "id": "SFH-042",
@@ -1703,10 +1721,10 @@
    "source_type": "company",
    "geography": "sa",
    "verification": {
-    "status": "verified",
+    "status": "needs-recheck",
     "date": "2026-12-03",
     "method": "fetch",
-    "note": ""
+    "note": "Read by fetch on 3 Dec 2026. On 4 Dec 2026 Chrome showed a certificate (privacy) error for waed.net and www.waed.net; check the site yourself before relying on it."
    },
    "applications": "not-stated",
    "related": [
@@ -1720,7 +1738,7 @@
     "usefulness": 2,
     "relevance": 3,
     "accessibility": 2,
-    "freshness": 3,
+    "freshness": 1,
     "ease": 2,
     "impact": 3
    },
@@ -1758,6 +1776,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1787,7 +1806,8 @@
     "ease": 2,
     "impact": 2
    },
-   "funding_directory": "Falak Investment Hub"
+   "funding_directory": "Falak Investment Hub",
+   "url_ar": "https://falak.sa/ar"
   },
   {
    "id": "SFH-044",
@@ -1888,6 +1908,7 @@
    "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
    "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -1917,7 +1938,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 3
-   }
+   },
+   "url_ar": "https://zatca.gov.sa/ar/Pages/default.aspx"
   },
   {
    "id": "SFH-051",
@@ -2013,6 +2035,7 @@
    "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
    "cost_en": "Some services carry fees, shown by the provider at request.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2040,7 +2063,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://www.gosi.gov.sa/ar"
   },
   {
    "id": "SFH-053",
@@ -2138,6 +2162,7 @@
    "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
    "cost_en": "Some services carry fees, shown by the provider at request.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2165,7 +2190,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://lcgpa.gov.sa/p/ar_SA/Home"
   },
   {
    "id": "SFH-055",
@@ -2199,6 +2225,7 @@
    "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
    "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2226,7 +2253,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://www.saudiexports.gov.sa/ar/Pages/default.aspx"
   },
   {
    "id": "SFH-056",
@@ -2768,6 +2796,7 @@
    "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
    "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2833,6 +2862,7 @@
    "cost_ar": "مجاني.",
    "cost_en": "Free.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2862,7 +2892,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://nca.gov.sa/ar/"
   },
   {
    "id": "SFH-072",
@@ -2897,6 +2928,7 @@
    "cost_ar": "بعض الخدمات برسوم تذكرها الجهة عند الطلب.",
    "cost_en": "Some services carry fees, shown by the provider at request.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -2924,7 +2956,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://www.saip.gov.sa/ar"
   },
   {
    "id": "SFH-073",
@@ -3210,6 +3243,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3235,7 +3269,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://www.wipo.int/ar/web/business/"
   },
   {
    "id": "SFH-080",
@@ -3270,6 +3305,7 @@
    "cost_ar": "مجاني للتصفح والاستخدام؛ قد تكون لبعض الخدمات رسوم تظهر عند طلبها.",
    "cost_en": "Free to browse and use; some services carry fees shown when you request them.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3298,7 +3334,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 3
-   }
+   },
+   "url_ar": "https://www.hrdf.org.sa/ar/"
   },
   {
    "id": "SFH-081",
@@ -3460,6 +3497,7 @@
    "cost_ar": "دعم رواتب.",
    "cost_en": "Salary support.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3522,6 +3560,7 @@
    "cost_ar": "مكافأة شهرية للمؤسسين.",
    "cost_en": "A monthly founder stipend.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3587,6 +3626,7 @@
    "cost_ar": "دعم جزئي للتكاليف.",
    "cost_en": "Partial cost subsidy.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3650,6 +3690,7 @@
    "cost_ar": "قرض.",
    "cost_en": "A loan.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3713,6 +3754,7 @@
    "cost_ar": "ضمان؛ التكلفة مع جهة التمويل.",
    "cost_en": "A guarantee; cost set with the lender.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3777,6 +3819,7 @@
    "cost_ar": "منحة.",
    "cost_en": "A grant.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3840,6 +3883,7 @@
    "cost_ar": "منحة.",
    "cost_en": "A grant.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3904,6 +3948,7 @@
    "cost_ar": "حوافز رواتب.",
    "cost_en": "Salary incentives.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -3965,6 +4010,7 @@
    "cost_ar": "إعانات.",
    "cost_en": "Subsidies.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4024,6 +4070,7 @@
    "cost_ar": "دعم غير مالي؛ لا مبلغ مذكور.",
    "cost_en": "Non-financial support; no amount stated.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4084,6 +4131,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4147,7 +4195,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
-    "en"
+    "ar"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
    "prerequisites_en": "Nothing beyond what the provider asks at sign-up.",
@@ -4271,6 +4319,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4300,7 +4349,8 @@
     "ease": 1,
     "impact": 2
    },
-   "funding_directory": "AI Incubator"
+   "funding_directory": "AI Incubator",
+   "url_ar": "https://monshaat.gov.sa/ar/node/485041"
   },
   {
    "id": "SFH-104",
@@ -4334,6 +4384,7 @@
    "cost_ar": "استثمار مقابل حصة.",
    "cost_en": "Investment for equity.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4398,6 +4449,7 @@
    "cost_ar": "منصات خدمات.",
    "cost_en": "Service platforms.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4462,6 +4514,7 @@
    "cost_ar": "لا تذكر الصفحة تكلفة.",
    "cost_en": "The page states no cost.",
    "language": [
+    "ar",
     "en"
    ],
    "prerequisites_ar": "لا شيء غير ما تطلبه الجهة عند التسجيل.",
@@ -4491,7 +4544,8 @@
     "ease": 1,
     "impact": 2
    },
-   "funding_directory": "CST regulatory sandbox"
+   "funding_directory": "CST regulatory sandbox",
+   "url_ar": "https://www.cst.gov.sa/about/program-and-initiatives/Communications-Space-Technology-Regulatory-Sandbox"
   },
   {
    "id": "SFH-107",
@@ -5215,6 +5269,7 @@
    "prerequisites_ar": "حساب في الملف الموحد لمنشآت لتنزيل الملفات.",
    "prerequisites_en": "An account in Monsha'at's unified profile to download files.",
    "language": [
+    "ar",
     "en"
    ],
    "source_type": "government",
@@ -5243,7 +5298,8 @@
    "gaps": [
     "B3",
     "E5"
-   ]
+   ],
+   "url_ar": "https://monshaat.gov.sa/ar/node/13700"
   },
   {
    "id": "SFH-119",
@@ -5281,6 +5337,7 @@
    "prerequisites_ar": "الحجز عبر تطبيق نوافذ أو منصة الحجز الموحد بالنفاذ الوطني.",
    "prerequisites_en": "Booking through the Nawafth app or the unified booking platform, with Nafath.",
    "language": [
+    "ar",
     "en"
    ],
    "source_type": "government",
@@ -5307,7 +5364,8 @@
    },
    "gaps": [
     "E4"
-   ]
+   ],
+   "url_ar": "https://monshaat.gov.sa/ar/ssc"
   },
   {
    "id": "SFH-120",
@@ -5536,7 +5594,8 @@
    "prerequisites_ar": "زيارة المكتب في الغرفة التجارية بعد التحقق من مواعيده.",
    "prerequisites_en": "A visit to the office at the chamber after checking its hours.",
    "language": [
-    "ar"
+    "ar",
+    "en"
    ],
    "source_type": "government",
    "geography": "sa",
@@ -5562,7 +5621,8 @@
     "freshness": 3,
     "ease": 2,
     "impact": 2
-   }
+   },
+   "url_ar": "https://monshaat.gov.sa/ar/EODBoffices"
   },
   {
    "id": "SFH-124",
