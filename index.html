@@ -107,7 +107,7 @@ h3 { font-size: 21px; margin-block-start: 36px; }
 .levels th, .levels td { text-align: start; padding: 10px 14px; border-block-end: 1px solid var(--line); vertical-align: top; }
 .levels th { background: #f1f5f9; font-size: 15px; }
 .levels td:last-child { color: var(--muted); white-space: nowrap; }
-@media (max-width: 640px) { .levels td:last-child { white-space: normal; } }
+@media (max-width: 640px) { .levels td:last-child { white-space: normal; } .levels th, .levels td { padding: 9px 10px; overflow-wrap: anywhere; } }
 .more { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
 footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); padding-block: 28px 48px; color: var(--muted); font-size: 15px; }
 @media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 44px; padding-block: 56px 40px; } }

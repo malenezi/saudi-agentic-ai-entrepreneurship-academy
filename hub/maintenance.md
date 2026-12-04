@@ -1,8 +1,12 @@
 # سياسة التحديث · Maintenance and update policy
 
-**Adopted 3 December 2026** for the [Resource Hub](README.md). It is built to be kept by one maintainer with help from contributors, without servers or paid services.
+**Adopted 3 December 2026** for the [Resource Hub](README.md). It is built to be kept by one maintainer with help from contributors, without servers or paid services. **In maintenance mode since 4 December 2026** (roadmap v0.16).
 
 <div dir="rtl">
+
+## طور الصيانة (منذ 4 ديسمبر 2026)
+
+بلغ المركز 121 سجلاً، وغطّى كل أسئلة التشخيص الثلاثين، ولم يستخدمه مؤسس بعد. فصار في **طور الصيانة**: يستمر التحقق الدوري أدناه كما هو، ويُصحَّح كل سجل تغيّر، ولا يُضاف سجل جديد إلا **لفجوة أظهرها مستخدم** (في بلاغ أو جلسة تحقق) **أو أظهرها التشخيص** ولا يسدّها مورد قائم. والبحث في قائمة [الثغرات](gaps.md) يستمر، لكن نتيجته تُدوَّن هناك ولا تصير سجلاً إلا بهذا الشرط. والغرض أن ينمو المركز بما يحتاجه الناس، لا بما يُمكن العثور عليه.
 
 ## القواعد الثلاث
 
@@ -11,6 +15,10 @@
 3. **الشك يخفض الحالة فوراً.** رابط معطّل أو شرط تغيّر أو بلاغ من مستخدم يجعل السجل «يحتاج إعادة تحقق» في اليوم نفسه، قبل أن يُحسم.
 
 </div>
+
+## Maintenance mode (from 4 December 2026)
+
+The hub reached 121 records and covers all 30 diagnostic questions, and no founder has used it yet. Under [roadmap v0.16](../ROADMAP.md#content-policy-from-v015) it is in **maintenance mode**: the cadence below continues, every changed record is corrected, and **a new record is added only for a gap a user has shown** (in a report or a validation session) **or the diagnostic shows** and no existing record closes. Research on the [gaps](gaps.md) list continues, but its findings are noted there and become records only on that condition.
 
 ## Cadence
 

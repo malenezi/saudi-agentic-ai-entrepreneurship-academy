@@ -4,7 +4,7 @@
 
 <div dir="rtl">
 
-تنتقل المبادرة من بناء الموارد إلى تمكين نتائج ريادية حقيقية، على خمسة آفاق تُفتح بالدليل لا بالموعد: إعادة التموضع (أُنجز)، ثم النفع والتبنّي (يُختتم)، ثم التحقق الميداني والتفعيل، ثم توسيع المنظومة وأثر الشبكة، ثم نضج المنظومة. لكل أفق ما لا يُحاوَل فيه بعد، لأن تجاوز الترتيب أسرع طريق إلى ادعاء ما لم يحدث.
+تنتقل المبادرة من بناء الموارد إلى تمكين نتائج ريادية حقيقية، على خمسة آفاق تُفتح بالدليل لا بالموعد: إعادة التموضع (أُنجز)، ثم النفع والتبنّي (أُنجز)، ثم التحقق الميداني والتفعيل، ثم توسيع المنظومة وأثر الشبكة، ثم نضج المنظومة. لكل أفق ما لا يُحاوَل فيه بعد، لأن تجاوز الترتيب أسرع طريق إلى ادعاء ما لم يحدث.
 
 </div>
 
@@ -20,7 +20,7 @@
 | **Risks** | Looking bigger than it is. Mitigated by evidence levels on every resource and the zeros kept visible |
 | **Not yet** | Any claim of users, partners or impact; renaming folders; a backend |
 
-## Horizon 2: Utility and adoption (closing)
+## Horizon 2: Utility and adoption (done, 4 December 2026)
 
 | | |
 |---|---|
@@ -33,6 +33,8 @@
 | **Not yet** | Expert-review claims; adoption announcements; new courses |
 
 **v0.16 (4 December 2026):** the hub was researched to 121 records (#97 to #111). Three items remain: the sitemap fetch and Bing; Safari and Firefox; the hub in maintenance mode (new records only for a gap a founder or the diagnostic shows). Calibrating the diagnostic and sending the adoption kit move to Horizon 3, since both need real founders. **Exit:** sitemap fetched and pages indexed; both browsers pass; the maintenance rule in the content policy.
+
+**Closed 4 December 2026:** Search Console shows the home page and `sitemap.xml` indexed (the Sitemaps report still says "Couldn't fetch"; re-read after a week); Firefox and WebKit checks pass on eleven pages at two widths (`tools/check_browsers.py`, two layout fixes); the hub is in maintenance mode. **Outstanding, the owner's:** Bing Webmaster Tools. Details in [discoverability](discoverability.md).
 
 ## Horizon 3: Real-world validation and activation (next)
 

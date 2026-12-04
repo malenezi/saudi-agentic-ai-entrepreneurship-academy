@@ -53,6 +53,15 @@
     <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="changelog" dir="auto">Changelog</h1>
+<h2 id="unreleased" dir="auto">Unreleased</h2>
+<h3 id="horizon-2-closed-4-december-2026" dir="auto">Horizon 2 closed (4 December 2026)</h3>
+<ul>
+<li dir="auto"><strong>Search indexing re-checked</strong> in the owner&#39;s Search Console: the home page and <code dir="ltr">sitemap.xml</code> are &quot;on Google&quot;; there is no root robots.txt to block crawling. The Sitemaps report still shows &quot;Couldn&#39;t fetch&quot; for both submissions (one of them, <code dir="ltr">/blob/main/sitemap.xml</code>, is a GitHub address and can be removed); it is to be re-read after a week before anything changes. Bing Webmaster Tools needs the owner&#39;s sign-in. See <a href="../pages/ecosystem/discoverability.html#search-indexing-re-checked-4-december-2026">discoverability</a>.</li>
+<li dir="auto"><strong>Firefox and WebKit checks:</strong> <code dir="ltr">tools/check_browsers.py</code> (Selenium; not in <code dir="ltr">make check</code>) checks eleven pages for script errors, overflow and rendered content at 1280 px and in a 390 px frame. Firefox 161 and WebKitGTK 2.52: 44 of 44 pass.</li>
+<li dir="auto"><strong>Two layout fixes it found:</strong> list markers on bilingual static pages now stay inside the column (<code dir="ltr">assets/site/page.css</code> sets a list&#39;s direction from its first item); the evidence table on the English landing page wraps on narrow screens (<code dir="ltr">tools/build_site.py</code>).</li>
+<li dir="auto"><strong>Resource Hub in maintenance mode</strong>, now also in <a href="../pages/hub/maintenance.html#maintenance-mode-from-4-december-2026"><code dir="ltr">hub/maintenance.md</code></a> and the hub README.</li>
+<li dir="auto"><strong>ROADMAP:</strong> Horizon 2 marked done; Horizon 3 is next.</li>
+</ul>
 <h2 id="v016-2026-12-04" dir="auto">v0.16 (2026-12-04)</h2>
 <h3 id="roadmap-v016-five-horizons-from-building-resources-to-real-outcomes-4-december-2026" dir="auto">Roadmap v0.16: five horizons, from building resources to real outcomes (4 December 2026)</h3>
 <ul>

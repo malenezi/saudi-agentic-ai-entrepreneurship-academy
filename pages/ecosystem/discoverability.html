@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>قابلية الاكتشاف · Search and discoverability · SAAEA</title>
-<meta name="description" content="Status: 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item)">
+<meta name="description" content="Status: 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item) · Updated 4 December 2026: indexing re-checked in Search Console; Firefox and WebKit checks (the last…">
 <link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/discoverability.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
 <meta property="og:title" content="قابلية الاكتشاف · Search and discoverability">
-<meta property="og:description" content="Status: 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item)">
+<meta property="og:description" content="Status: 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item) · Updated 4 December 2026: indexing re-checked in Search Console; Firefox and WebKit checks (the last…">
 <meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/discoverability.html">
 <meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
 <link rel="icon" href="data:,">
@@ -53,7 +53,7 @@
     <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="قابلية-الاكتشاف--search-and-discoverability" dir="auto">قابلية الاكتشاف · Search and discoverability</h1>
-<p dir="auto"><strong>Status:</strong> 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item)</p>
+<p dir="auto"><strong>Status:</strong> 3 December 2026 · Updated the same day: static pages built (the first Horizon 2 item) · Updated 4 December 2026: indexing re-checked in Search Console; Firefox and WebKit checks (the last Horizon 2 items)</p>
 <div dir="rtl">
 
 <p dir="auto">يجب أن يجد الموقعَ من يبحث عن إجابة عملية، لا من يعرف اسمه فقط. كانت معظم الصفحات تُعرض في المتصفح من ملفات Markdown عبر <code dir="ltr">read.html</code>، فلا ترى محركات البحث نصها كاملاً. ومنذ 3 ديسمبر 2026 صار لكل ملف صفحة ثابتة بعنوانها في <code dir="ltr">pages/</code>.</p>
@@ -170,8 +170,68 @@
 <li dir="auto"><code dir="ltr">tests/test_pages.py</code> fails if a page is missing, stale or orphaned, or if any link or anchor in the 499 pages does not resolve. CI runs <code dir="ltr">tools/build_pages.py --check</code> with the runner&#39;s Node.</li>
 <li dir="auto">The pages are marked <code dir="ltr">linguist-generated</code>, so GitHub&#39;s language bar still counts only hand-written files.</li>
 </ul>
+<h2 id="search-indexing-re-checked-4-december-2026" dir="auto">Search indexing (re-checked 4 December 2026)</h2>
+<p dir="auto">Read in the owner&#39;s Search Console on 4 December 2026:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">What</th>
+<th dir="auto">Finding</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">The sitemap file</td>
+<td dir="auto">Served as valid XML with 521 URLs, over HTTPS. <code dir="ltr">malenezi.github.io/robots.txt</code> does not exist (404), which crawlers read as &quot;everything allowed&quot;</td>
+</tr>
+<tr>
+<td dir="auto">URL inspection of the home page</td>
+<td dir="auto"><strong>&quot;URL is on Google&quot;</strong>: indexed, served over HTTPS</td>
+</tr>
+<tr>
+<td dir="auto">URL inspection of <code dir="ltr">sitemap.xml</code></td>
+<td dir="auto"><strong>&quot;URL is on Google&quot;</strong>: Googlebot has fetched the file itself</td>
+</tr>
+<tr>
+<td dir="auto">Sitemaps report</td>
+<td dir="auto">Two submissions: <code dir="ltr">/sitemap.xml</code> (4 December) and <code dir="ltr">/blob/main/sitemap.xml</code> (3 December, a GitHub file address that is not on the site). Both still show &quot;Couldn&#39;t fetch&quot;, 0 pages discovered</td>
+</tr>
+<tr>
+<td dir="auto">Overview</td>
+<td dir="auto">4 pages served over HTTPS; one valid breadcrumb; page indexing &quot;processing data&quot;</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Reading.</strong> The site is crawlable and already indexed; nothing in the repository blocks Google. &quot;Couldn&#39;t fetch&quot; on a newly verified property usually clears once Google processes the submission, so <strong>nothing is changed in the repository.</strong> Re-read the Sitemaps report after a week. If <code dir="ltr">/sitemap.xml</code> still shows &quot;Couldn&#39;t fetch&quot; then, remove it and submit it again. The <code dir="ltr">/blob/main/sitemap.xml</code> entry can be removed now; it will never resolve.</p>
+<p dir="auto"><strong>Bing Webmaster Tools</strong> needs the owner to sign in, accept Microsoft&#39;s terms and, for the quickest route, let it import the verified site from Search Console. That is the owner&#39;s step (about five minutes). Once the site is added there, submit the same sitemap address.</p>
+<h2 id="browser-checks-4-december-2026" dir="auto">Browser checks (4 December 2026)</h2>
+<p dir="auto"><code dir="ltr">tools/check_browsers.py</code> serves the repository locally, adds an error catcher to every page, and checks eleven pages (both landing pages, both diagnostics running a sample scenario to a report that links to the hub, both hubs opened on a &quot;for your gaps&quot; link, the browser tools, both directories, the roadmap and a guide) for script errors, horizontal overflow and rendered content. Each page is checked at 1280 px and inside a 390 px frame, because desktop browsers will not shrink a window to phone width.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Browser</th>
+<th dir="auto">Engine</th>
+<th dir="auto">Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Firefox 161</td>
+<td dir="auto">Gecko</td>
+<td dir="auto">22 of 22 pass</td>
+</tr>
+<tr>
+<td dir="auto">WebKitGTK MiniBrowser 2.52</td>
+<td dir="auto">WebKit, the engine Safari uses</td>
+<td dir="auto">22 of 22 pass</td>
+</tr>
+<tr>
+<td dir="auto">Chromium (Playwright)</td>
+<td dir="auto">Blink</td>
+<td dir="auto">Roadmap, English landing page and adoption kit re-checked at 390 px after the fixes: no overflow</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Found and fixed on the way:</strong> (1) on static pages, a list whose items read in the other direction (an English list on an Arabic page) placed its markers outside the text column; a CSS rule now sets the list&#39;s direction from its first item (<code dir="ltr">assets/site/page.css</code>), which affected every bilingual page. (2) The evidence-levels table on the English landing page ran 2 px past a 390 px screen; its cells now wrap on narrow screens (<code dir="ltr">tools/build_site.py</code>).</p>
+<p dir="auto"><strong>Limits.</strong> WebKitGTK shares Safari&#39;s engine but is not Safari: no check ran on macOS or an iPhone. The checks are automated and look for errors and layout, not for how comfortable a page is to read. Re-run with <code dir="ltr">xvfb-run -a python3 tools/check_browsers.py</code> after changes to the site&#39;s scripts or styles.</p>
 <h2 id="still-to-do" dir="auto">Still to do</h2>
-<p dir="auto">Show verification dates in the directory and filter by them; measure which questions bring visitors (once level 1 measurement exists); submit <code dir="ltr">sitemap.xml</code> to Google Search Console and Bing Webmaster Tools, which needs the owner&#39;s accounts.</p>
+<p dir="auto">Measure which questions bring visitors (once level 1 measurement allows it); add the site to Bing Webmaster Tools (the owner&#39;s sign-in); re-read the Search Console sitemap status after a week.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=ecosystem/discoverability.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20ecosystem/discoverability.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20ecosystem/discoverability.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>

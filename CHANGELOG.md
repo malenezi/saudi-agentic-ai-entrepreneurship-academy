@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Horizon 2 closed (4 December 2026)
+
+- **Search indexing re-checked** in the owner's Search Console: the home page and `sitemap.xml` are "on Google"; there is no root robots.txt to block crawling. The Sitemaps report still shows "Couldn't fetch" for both submissions (one of them, `/blob/main/sitemap.xml`, is a GitHub address and can be removed); it is to be re-read after a week before anything changes. Bing Webmaster Tools needs the owner's sign-in. See [discoverability](ecosystem/discoverability.md#search-indexing-re-checked-4-december-2026).
+- **Firefox and WebKit checks:** `tools/check_browsers.py` (Selenium; not in `make check`) checks eleven pages for script errors, overflow and rendered content at 1280 px and in a 390 px frame. Firefox 161 and WebKitGTK 2.52: 44 of 44 pass.
+- **Two layout fixes it found:** list markers on bilingual static pages now stay inside the column (`assets/site/page.css` sets a list's direction from its first item); the evidence table on the English landing page wraps on narrow screens (`tools/build_site.py`).
+- **Resource Hub in maintenance mode**, now also in [`hub/maintenance.md`](hub/maintenance.md#maintenance-mode-from-4-december-2026) and the hub README.
+- **ROADMAP:** Horizon 2 marked done; Horizon 3 is next.
+
 ## v0.16 (2026-12-04)
 
 ### Roadmap v0.16: five horizons, from building resources to real outcomes (4 December 2026)
