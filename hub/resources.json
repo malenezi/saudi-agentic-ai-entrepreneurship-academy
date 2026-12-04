@@ -7584,6 +7584,130 @@
     "ease": 2,
     "impact": 2
    }
+  },
+  {
+   "id": "SFH-155",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "مركز الابتكار وريادة الأعمال (سكاكا)",
+   "name_en": "Innovation and Entrepreneurship Centre (Sakaka)",
+   "provider_ar": "مركز الابتكار وريادة الأعمال؛ بريده على نطاق جامعة الجوف",
+   "provider_en": "Innovation and Entrepreneurship Centre; its email is on Jouf University's domain",
+   "url": "https://sian.monshaat.gov.sa/ar/members/73",
+   "desc_ar": "مركز في سكاكا بوحدة حاضنة أعمال تقدم برامج تدريبية ومساحات عمل واستشارات وربطاً بالجهات الداعمة لمدة لا تزيد على ثلاث سنوات، ووحدة مسرعة أعمال لمدة لا تزيد على تسعة أشهر، في قطاعات منها الحلول التقنية والتجزئة والبرمجيات كخدمة والحلول المالية والعقارات.",
+   "desc_en": "A centre in Sakaka with an incubator unit (training programmes, workspace, consultations and links to support bodies, for up to three years) and an accelerator unit (up to nine months), in sectors including tech solutions, retail, SaaS, financial solutions and real estate.",
+   "problem_ar": "تبني مشروعاً في سكاكا وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Sakaka and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "university",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. The page does not name the operator; its contact email is at ju.edu.sa (Jouf University)."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
+  },
+  {
+   "id": "SFH-156",
+   "category": "support",
+   "subcategory": "regional incubator",
+   "name_ar": "عشرة أضعاف (جازان)",
+   "name_en": "Ten Times (Jazan)",
+   "provider_ar": "عشرة أضعاف",
+   "provider_en": "Ten Times",
+   "url": "https://sian.monshaat.gov.sa/ar/members/71",
+   "desc_ar": "حاضنة أعمال ومساحة عمل مشتركة تأسست عام 2020 في منطقة جازان، تقدم التوجيه والإرشاد والاستشارات المالية والخدمات القانونية وخدمات التسويق وقاعات التدريب، في قطاعات منها الحلول التقنية والبرمجيات كخدمة والسياحة والحلول المالية.",
+   "desc_en": "A business incubator and coworking space founded in 2020 in the Jazan region, offering mentoring, financial advice, legal services, marketing and training rooms, in sectors including tech solutions, SaaS, tourism and financial solutions.",
+   "problem_ar": "تبني مشروعاً في جازان وتحتاج احتضاناً وإرشاداً ومساحة عمل قريبة منك.",
+   "problem_en": "You are building a venture in Jazan and need incubation, mentoring and a workspace near you.",
+   "use_ar": "اتصل بهم وزرهم قبل الالتزام، واسأل عن برنامج الاحتضان فعلاً: من المرشد، وما الخدمات المشمولة، وكم التكلفة، وهل يطلبون حصة. وقارنهم بجهة أخرى في دليل سيان.",
+   "use_en": "Call and visit before you commit, and ask what the programme actually is: who mentors, which services are included, what it costs, and whether they take equity. Compare with another member in the SIAN directory.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "لم تذكر صفحة الجهة في دليل سيان شروط القبول.",
+   "eligibility_en": "The member's SIAN page states no admission criteria.",
+   "cost": "unknown",
+   "cost_ar": "لم تذكر الصفحة التكلفة.",
+   "cost_en": "The page states no cost.",
+   "prerequisites_ar": "لا شيء معلن.",
+   "prerequisites_en": "None stated.",
+   "language": [
+    "ar"
+   ],
+   "source_type": "company",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Read on the member's page in Monsha'at's SIAN directory (SFH-149), whose text the member supplies; the member's own site was not opened, and no admission criteria or costs are stated. No incubation period is stated."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 2,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   }
   }
  ]
 }

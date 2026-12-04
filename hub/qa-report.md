@@ -105,6 +105,12 @@ All 155 SIAN member pages were read in Chrome to find each member's city: 82 in 
 
 Totals: 119 records, 102 verified, 17 partly verified, none needing recheck.
 
+## Round 11: north and south (4 December 2026)
+
+SIAN was searched for members in Qassim, Hail, Al Jouf, Jazan, Najran and Tabuk, by city and in the text of members with no city. Two physical incubators with a described programme are published, partly verified: the Innovation and Entrepreneurship Centre in Sakaka (SFH-155; its contact email is at Jouf University) and Ten Times in Jazan (SFH-156). Not published: a Buraidah coworking space with a three-month period, and virtual incubators that only name Arar, Tabuk or Qassim. No member gives Hail, Najran or Tabuk as its city.
+
+Totals: 121 records, 102 verified, 19 partly verified, none needing recheck.
+
 ## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |
