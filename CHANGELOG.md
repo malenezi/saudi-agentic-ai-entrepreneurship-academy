@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.16 (2026-12-04)
 
 ### Horizon 2 closed (4 December 2026)
 
@@ -9,8 +9,6 @@
 - **Two layout fixes it found:** list markers on bilingual static pages now stay inside the column (`assets/site/page.css` sets a list's direction from its first item); the evidence table on the English landing page wraps on narrow screens (`tools/build_site.py`).
 - **Resource Hub in maintenance mode**, now also in [`hub/maintenance.md`](hub/maintenance.md#maintenance-mode-from-4-december-2026) and the hub README.
 - **ROADMAP:** Horizon 2 marked done; Horizon 3 is next.
-
-## v0.16 (2026-12-04)
 
 ### Roadmap v0.16: five horizons, from building resources to real outcomes (4 December 2026)
 
