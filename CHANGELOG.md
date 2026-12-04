@@ -5,8 +5,8 @@
 ### Debt crowdfunding in the Resource Hub (4 December 2026)
 
 - **SAMA's rules for debt crowdfunding (SFH-126):** what a platform may finance (commercial enterprises registered in the Kingdom, up to SAR 7.5 million for an SME), how long a raise and repayment may run, and what your contract must state. Added to the "funding" journey.
-- **Eight licensed platforms (SFH-127 to SFH-134), 99 records in all:** Lendo, Raqamyah, Funding Souq, Dnaneer, Tameed, Forus, Manafa and Themar, each read on its own site in Chrome, with the products, amounts, eligibility and fees it states, and the licence number it shows. Four are verified; four partly verified where eligibility or prices were missing. None is presented as a recommendation.
-- **Still open:** five more platforms licensed according to SAMA's news (Thara, Hala Financing, Tal Finance, Madd Plus, Mansat Hima) and the CMA's crowdfunding licensees. Listed in [gaps](hub/gaps.md).
+- **Thirteen licensed platforms (SFH-127 to SFH-139), 104 records in all:** Lendo, Raqamyah, Funding Souq, Dnaneer, Tameed, Forus, Manafa, Themar, Thara, Hala Financing, Tal Finance, Madd Plus and Himma, each read on its own site in Chrome, with the products, amounts, eligibility and fees it states, and the licence number it shows. Seven are verified; six partly verified where eligibility or prices were missing. None is presented as a recommendation.
+- **Still open:** the CMA's crowdfunding licensees. Listed in [gaps](hub/gaps.md).
 
 ### Resource Hub in Arabic (4 December 2026)
 

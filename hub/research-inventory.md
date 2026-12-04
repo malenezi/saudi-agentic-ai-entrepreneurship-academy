@@ -66,7 +66,7 @@ Sixty are Saudi and twelve international. The full list, with each record's date
 | NTDP Source Tech | Grants for IT outsourcing companies only | Not published in this round; a narrow audience |
 | etimad.sa (bare address) | Redirects to a login error page | Published under portal.etimad.sa (SFH-053) |
 | lcgpa.gov.sa/en | Returned a 404 | Published under the address the root opens (SFH-054) |
-| Debt crowdfunding platforms not yet opened: Thara (SAMA news-1008, 22 Jan 2024), Hala Financing (news-1024, 15 May 2024), Tal Finance (news-1064, 31 Dec 2024), Madd Plus (news-1122, 24 Nov 2025), Mansat Hima (news-1162, 28 Jul 2026) | Licensed according to SAMA's news; their platforms' own pages were not found or opened on 4 Dec 2026 | Not published until each platform's own page is read. Listed in [gaps](gaps.md) |
+| Debt crowdfunding platforms not found on 4 Dec 2026: Thara, Hala Financing, Tal Finance, Madd Plus, Mansat Hima (SAMA news-1008, 1024, 1064, 1122, 1162) | Their own addresses were supplied by the owner the same day and opened in Chrome | **Published 4 Dec 2026 as SFH-135 to SFH-139** |
 
 ## Addresses that moved
 
