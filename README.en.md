@@ -35,7 +35,7 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 
 The guides are written in Arabic, with English terms. Founded and maintained by **Prof. Mamdouh Alenezi** as an independent personal initiative, and developed with community contributions.
 
-**Status:** v0.15, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 3 December 2026
+**Status:** v0.16, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 4 December 2026
 
 | First visit? | Browsing on the site? | Want to contribute? |
 |---|---|---|
@@ -150,9 +150,9 @@ Every course has a glossary and an instructor guide. Details are in the [courses
 
 ## How the reference is measured, and what has not happened yet
 
-On [five levels](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort; the top levels are the [impact ledger](impact/README.md): problems validated, agents running in real businesses, paying customers. Not by courses, lessons or pages.
+On [five levels](ecosystem/impact-model.md), from reach to commercial outcome, none of which depends on a cohort, and by [outcome KPIs](ROADMAP.md#outcome-kpis) led by one north star: **founders who applied a SAAEA resource to a real decision, with evidence.** Not by courses, lessons, pages or records.
 
-**The numbers today:** GitHub's first traffic record shows 295 page views from 42 daily-unique visitors, 19 November to 2 December 2026, the maintainer included ([record](impact/traffic.csv)). No "I used this" report has arrived, no specialist has reviewed a page, no business pilot has run, and every row of the impact ledger is zero. No cohort has started; a first cohort or Challenge is planned for after Eid al-Fitr 2027 if host businesses and reviewers are secured.
+**The numbers today:** GitHub's first traffic record shows 295 page views from 42 daily-unique visitors, 19 November to 2 December 2026, the maintainer included ([record](impact/traffic.csv)). No "I used this" report has arrived, no specialist has reviewed a page, no business pilot has run, and every row of the impact ledger is zero. No cohort has started, and none is planned unless a host organization takes it on. The next step is [Horizon 3](ROADMAP.md#horizon-3-real-world-validation-and-activation--next): validation sessions with real founders, specialist review of the highest-risk pages, and a first pilot with a real store.
 
 ### Readiness
 
@@ -168,7 +168,7 @@ We describe what exists as it is. The status of every item and the results of ev
 | Automated link checks and tests on every change | Connecting the runnable templates to real channels and systems | The instructions of the templates and the low-code lab were run once with a real language model outside n8n (21 November 2026); and once with a small local model on a laptop (22 November 2026: 38 of 47 template cases); no run through the HTTP node yet |
 | The diagnostic, the browser tools and the question guides | Calibrating the diagnostic against real founders' reports | No recorded user has tried the diagnostic or the tools yet; the diagnostic's weights and estimates are its designer's |
 
-What comes next, and in what order, is in the [roadmap](ROADMAP.md): the four horizons, the content policy and the known gaps.
+What comes next, and in what order, is in the [roadmap](ROADMAP.md): five horizons opened by evidence rather than dates, the 90-day plan, the outcome KPIs, the content policy and the known gaps.
 
 ## Watch: from opportunity to venture
 
@@ -228,10 +228,11 @@ Every contribution is received with respect and answered. We help you complete a
 
 ### Where help matters most right now
 
-- **Use it and say so:** ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) or ["something stopped me"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md).
+- **Use it and say so:** ["I used this"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) or ["something stopped me"](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md). Nothing matters more to SAAEA today.
+- **A 45-minute validation session**, if you are a founder or SME owner: the [session kit](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session).
 - A legal, tax, data-protection or security specialist to review one of the priority pages in the [review programme](ecosystem/expert-review.md).
 - Verifying what was removed from the register and the funding directory, and adding the amounts and conditions that programme pages leave out.
-- An online store willing to run one template in [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff.
+- An online store willing to take part in pilot zero: exported messages first, then [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) beside its staff.
 - Practitioner-written guides, and real Saudi case studies written by their owners.
 
 Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). New content is admitted under the [content policy](ROADMAP.md#content-policy-from-v015).
@@ -256,7 +257,7 @@ Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code o
 | `hub.html`, [`hub/`](hub/README.md) | The Founder Resource Hub: the page, its records and journeys, method, verification report, update policy and gaps |
 | [`guides/`](guides/README.md) | Ten question guides: from a practical question to the resources that answer it |
 | [`knowledge/`](knowledge/README.md) | Knowledge base: the 28 lessons by topic (generated) |
-| [`ecosystem/`](ecosystem/README.md) | Identity, content architecture, migration record, governance, impact model, four horizons |
+| [`ecosystem/`](ecosystem/README.md) | Identity, content architecture, migration record, governance, impact model, five horizons |
 | `catalog/`, `explore.html` | The resource catalog and its filterable directory (generated) |
 | `pages/` | A static page for every Markdown file, built by `tools/build_pages.py` |
 | [`journey/`](journey/README.md) | **An optional guided path:** the twelve-week venture journey, its four stages and three gates |

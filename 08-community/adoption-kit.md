@@ -1,6 +1,6 @@
 # حقيبة الانتشار: كيف نصل إلى أول مستخدمين مستقلين · Adoption kit
 
-**الحالة:** أُضيفت في 3 ديسمبر 2026 · **لا يوجد بعد مستخدم مستقل موثّق، ولا شريك، ولا جهة تبنّت المواد** · الرسائل أدناه لم تُرسل بعد
+**الحالة:** أُعدّت في 3 ديسمبر 2026، وضُمّت إليها جلسة التحقق مع مؤسس في 4 ديسمبر 2026 (الأفق الثالث) · **لا يوجد بعد مستخدم مستقل موثّق، ولا شريك، ولا جهة تبنّت المواد** · الرسائل أدناه لم تُرسل بعد
 
 <div dir="rtl">
 
@@ -73,6 +73,46 @@
 
 **ما يُقاس بعدها:** كم مؤسساً أرسل طلبات المقابلة في الجلسة، وكم أجرى مقابلة خلال أسبوعين. يرسلها المدرّب أعداداً دون أسماء في بلاغ «استخدمت هذا».
 
+## جلسة التحقق مع مؤسس · Founder validation session
+
+**الأداة الأولى في [الأفق الثالث](../ROADMAP.md#الأفق-3-التحقق-الميداني-والتفعيل).** جلسة فردية مدتها 45 دقيقة مع مؤسس أو صاحب منشأة صغيرة، غرضها أن نعرف هل يخرج المؤسس من حلقة الدعم (التشخيص ثم مركز الموارد) بخطوة يعمل بها فعلاً. **لم تُعقد أي جلسة بعد.** والهدف من عشر جلسات إلى خمس عشرة، ثم مذكرة نتائج تذكر عدد المشاركين في كل نتيجة.
+
+### رسالة الدعوة
+
+> السلام عليكم يا [الاسم]. أعمل على مرجع عربي مفتوح ومجاني لمن يبني مشروعاً بالوكلاء الأذكياء في المملكة، وفيه تشخيص لجاهزية المشروع يخرج منه المؤسس بخطة ثلاثين يوماً. لم يجرّبه مؤسس بعد، وأحتاج إلى من يجرّبه بصدق. هل تمنحني 45 دقيقة (حضورياً أو عن بعد) تشخّص فيها مشروعك وأسمع ما أفادك وما أوقفك؟ لا تسجيل، ولا يُحفظ شيء من إجاباتك، ولا يُذكر اسمك إلا بإذنك.
+
+### الموافقة (تُقرأ في أول الجلسة)
+
+> هذه جلسة لاختبار المرجع، لا لاختبارك. ستستخدم التشخيص في متصفحك، ولا يُرسل شيء مما تكتبه. سأدوّن ملاحظات عمّا يسهل وما يصعب، دون اسمك أو اسم منشأتك. وقد أنشر نتائج مجمّعة دون ما يدل عليك. ولك أن توقف الجلسة متى شئت، وأن تطلب حذف ملاحظاتك.
+
+### سير الجلسة
+
+| الدقائق | ما يحدث | ما يُلاحظ |
+|---|---|---|
+| 0–5 | الموافقة، وسؤال واحد: ما أكبر ما يشغلك في مشروعك هذا الشهر؟ | الجواب بكلماته |
+| 5–20 | يجيب المؤسس عن [التشخيص](../diagnostic.html) وحده، ويفكر بصوت مسموع. لا يُشرح له شيء إلا إن توقف | أين تردد؛ أي سؤال لم يفهمه؛ أي سؤال رآه لا ينطبق |
+| 20–30 | يقرأ التقرير، ثم يفتح رابط «لفجواتك» في [مركز الموارد](../hub.html) | هل يوافق على أولوية الفجوات؟ أي مورد فتحه أولاً، ولماذا؟ |
+| 30–40 | يختار خطوة واحدة من خطة الثلاثين يوماً أو من «ابدأ اليوم» في دليل، ويقول متى سيفعلها | الخطوة بعينها وموعدها |
+| 40–45 | ثلاثة أسئلة: ما الذي أفادك؟ ما الذي أوقفك؟ ما الذي كنت تتوقع أن تجده ولم تجده؟ | الأجوبة بكلماته |
+
+**بعد أسبوعين:** رسالة قصيرة واحدة: هل فعلت الخطوة؟ وماذا حدث؟ والجواب، إن كان فيه قرار حقيقي اتُّخذ بالمورد، هو ما يُحتسب في المؤشر الأول.
+
+### نموذج النتائج (لا يدخل المستودع إلا مجمّعاً)
+
+| الحقل | القيمة |
+|---|---|
+| رمز الجلسة، والتاريخ | S01… دون اسم |
+| المرحلة، والقطاع بفئته | من التشخيص |
+| كيف وصل إلى الجلسة | معرفة شخصية، أو إحالة، أو منشور، أو جهة |
+| الأسئلة التي توقف عندها | أرقام الأسئلة |
+| هل وافق على أولوية الفجوات | نعم، أو جزئياً، أو لا، مع السبب |
+| أول مورد فتحه | الرمز (SFH-… أو مسار الملف) |
+| الخطوة التي التزم بها، وموعدها | بكلماته |
+| بعد أسبوعين | فعلها، أو لم يفعلها، أو لا رد؛ والقرار الذي اتخذه إن وُجد |
+| ما يجب إصلاحه | يُفتح بلاغاً «شيء أوقفني» دون ما يدل على صاحبه |
+
+**القواعد:** يُصلَح ما توقف عنده المؤسس خلال 48 ساعة إن كان في المستودع. لا تُذكر نسبة مئوية قبل عشرين جلسة. وتُنشر مذكرة النتائج في `impact/` بعد العاشرة، بأعداد لا أسماء، ومعها ما تغيّر في التشخيص بسببها.
+
 ## كيف نعرف أن الحقيبة نجحت
 
 بالمستويات المنفصلة في [نموذج الأثر](../ecosystem/impact-model.md)، كل منها بمصدره، ولا يُجمع مستوى إلى آخر:
@@ -95,5 +135,7 @@ An adoption kit for reaching the first independent users. **No independent user,
 **Who first:** early-stage founders the maintainer or contributors know; SME owners, especially online stores, the sector the reference venture was built for; university entrepreneurship centres and incubators (through the 90-minute session); developers and computing students; lawyers, tax advisers and security specialists (through the [review programme](../ecosystem/expert-review.md)). Ready-to-edit Arabic messages are given for each, plus a public post.
 
 **The 90-minute session** strings together the "Start today" steps of guides 1 and 2 for a trainer to run with a group: the evidence rule, scoring three candidates in the browser tool, writing and rehearsing five past-tense interview questions, sending three real interview requests before leaving, and writing what must be proven first. It adds no content and has not been run anywhere. Afterwards the trainer reports, as counts without names, how many sent requests and how many held an interview within two weeks.
+
+**Founder validation session (Horizon 3, first tool).** A 45-minute one-to-one session with a founder or SME owner, to learn whether the support loop (diagnostic, then the Resource Hub) leaves them with a step they actually take. The Arabic section gives the invitation, the consent wording read at the start, the script (5 minutes context; 15 minutes on the diagnostic, thinking aloud; 10 minutes on the report and the hub's "for your gaps" view; 10 minutes choosing one dated step; 5 minutes on what helped, what stopped them and what was missing), a two-week follow-up, and a findings template that never enters the repository except in aggregate. Friction found in the repository is fixed within 48 hours; no percentages before twenty sessions; a findings note with counts goes into `impact/` after the tenth. **No session has been held yet.** Target: ten to fifteen.
 
 **How we will know:** the separate levels of the [impact model](../ecosystem/impact-model.md), each with its source: GitHub traffic recorded in `impact/` (reach), "used this" reports (use), reports with an output from a real problem and opportunity records (application), and recorded reviews and outside pull requests (contribution).

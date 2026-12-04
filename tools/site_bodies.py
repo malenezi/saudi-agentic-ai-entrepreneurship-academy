@@ -211,7 +211,7 @@ BODY_AR = r'''<body>
 {LEVELS}
       </tbody>
     </table>
-    <p class="more"><a href="read.html?p=ecosystem/impact-model.md">نموذج الأثر</a><a href="read.html?p=impact/README.md">سجل الأثر</a><a href="read.html?p=ecosystem/governance.md">مستويات الدليل</a><a href="read.html?p=RELEASE-READINESS.md">تقرير جاهزية الإصدار</a><a href="read.html?p=ecosystem/roadmap.md">الآفاق الأربعة</a><a href="read.html?p=ROADMAP.md">خارطة الطريق</a><a href="read.html?p=SOURCES.md">سجل المصادر</a></p>
+    <p class="more"><a href="read.html?p=ecosystem/impact-model.md">نموذج الأثر</a><a href="read.html?p=impact/README.md">سجل الأثر</a><a href="read.html?p=ecosystem/governance.md">مستويات الدليل</a><a href="read.html?p=RELEASE-READINESS.md">تقرير جاهزية الإصدار</a><a href="read.html?p=ecosystem/roadmap.md">الآفاق الخمسة</a><a href="read.html?p=ROADMAP.md">خارطة الطريق</a><a href="read.html?p=SOURCES.md">سجل المصادر</a></p>
   </section>
 
   <section aria-labelledby="h-decks">
@@ -444,7 +444,7 @@ BODY_EN = r'''<body>
     </table>
     <ul class="grid">
       <li><a href="read.html?p=ecosystem/README.md#in-english"><span class="t">Identity and ecosystem</span><span class="d">Positioning, mission, vision, the eight pillars and the three repositories.</span></a></li>
-      <li><a href="read.html?p=ecosystem/roadmap.md"><span class="t">Four horizons</span><span class="d">From repositioning to utility, validation and maturity, with what is not attempted yet.</span></a></li>
+      <li><a href="read.html?p=ecosystem/roadmap.md"><span class="t">Five horizons</span><span class="d">From repositioning to utility, real-world validation, network effects and maturity, each opened by evidence.</span></a></li>
       <li><a href="read.html?p=RELEASE-READINESS.md"><span class="t">Release readiness</span><span class="d">The status of every gap, course by course.</span></a></li>
       <li><a href="read.html?p=SOURCES.md"><span class="t">Source register</span><span class="d">Every external fact, its source, and the date it was checked.</span></a></li>
     </ul>
