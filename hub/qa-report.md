@@ -92,6 +92,13 @@ Totals: 111 records, 100 verified, 11 partly verified, none needing recheck.
 
 Totals: 113 records, 101 verified, 12 partly verified, none needing recheck.
 
+## Round 9: incubator directory (4 December 2026)
+
+- **SFH-149 SIAN, Monsha'at's Saudi Incubators & Accelerators portal** (verified): read in Chrome in Arabic and English; 155 members, filterable by type, region, city and rating. Added to the "accelerator or mentor" journey after the facilitation offices.
+- **Not found:** Numu Angels' own site (numu.sa is an unrelated training platform; numuangels.com did not load) and riyadah.ksu.edu.sa.
+
+Totals: 114 records, 102 verified, 12 partly verified, none needing recheck.
+
 ## How records were checked (round 1, 3 December 2026)
 
 | Method | Records | Why this method |

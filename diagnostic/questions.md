@@ -587,7 +587,7 @@ How do you plan and decide? · weight 1
 
 **Resources:** [Hybrid planning sheet](../04-entrepreneur-toolkit/13-hybrid-planning-sheet.md) · [Founder planning guide](../03-courses/founder-planning-guide.md) · [The venture journey's gates](../journey/gates.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020` · [Monsha'at SME Support Centers](https://www.monshaat.gov.sa/en/ssc) `SFH-119` · [Nawafth Monsha'at app](https://monshaat.gov.sa/en/nawafth) `SFH-120`
+**External resources (Resource Hub):** [Saudi Incubators & Accelerators (SIAN)](https://sian.monshaat.gov.sa/en/members) `SFH-149` · [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020` · [Monsha'at SME Support Centers](https://www.monshaat.gov.sa/en/ssc) `SFH-119`
 
 ### E5 · هل تتابع أرقام المشروع؟
 
