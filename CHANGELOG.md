@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Incubator and accelerator directory in the Resource Hub (4 December 2026)
+
+- **SIAN (SFH-149):** Monsha'at's portal to 155 incubators, accelerators and coworking spaces, filterable by city, so founders outside the four support-centre cities can find one near them. In the "accelerator or mentor" journey. 114 records in all.
+
 ### Angel networks in the Resource Hub (4 December 2026)
 
 - **OQAL (SFH-147)** and **Riyadh Angel Investors (SFH-148)**: two angel groups that invest in and mentor early-stage startups, each read on its own site. OQAL's acceptance criteria are recorded; RAI's page gives its thesis only. 113 records in all.

@@ -502,6 +502,11 @@
      "why_en": "A Monsha'at office at your region's chamber for a procedural obstacle."
     },
     {
+     "res": "SFH-149",
+     "why_ar": "دليل منشآت للحاضنات والمسرعات ومساحات العمل في كل المناطق، تصفيه بمدينتك.",
+     "why_en": "Monsha'at's directory of incubators, accelerators and workspaces in every region, filterable by your city."
+    },
+    {
      "res": "SFH-040",
      "why_ar": "تسريع بلا حصة لشركات التقنية في البذرة.",
      "why_en": "Zero-equity acceleration for seed-stage tech."

@@ -7209,6 +7209,71 @@
     "ease": 2,
     "impact": 3
    }
+  },
+  {
+   "id": "SFH-149",
+   "category": "support",
+   "subcategory": "incubator and accelerator directory",
+   "name_ar": "حاضنات ومسرعات السعودية (سيان)",
+   "name_en": "Saudi Incubators & Accelerators (SIAN)",
+   "provider_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)",
+   "provider_en": "Small and Medium Enterprises General Authority (Monsha'at)",
+   "url": "https://sian.monshaat.gov.sa/en/members",
+   "url_ar": "https://sian.monshaat.gov.sa/ar/members",
+   "desc_ar": "بوابة موحدة من منشآت لشبكة الحاضنات والمسرعات ومساحات العمل المشتركة ومزودي الخدمات في المملكة. يوم فتحناها كانت تضم 155 جهة يمكن تصفيتها بالنوع (حاضنة، حاضنة رقمية، مساحة عمل مشتركة، مسرعة، مسرعات منشآت) والمنطقة والمدينة والتقييم، ولكل جهة صفحة بقطاعاتها ومدة الاحتضان وعدد برامجها.",
+   "desc_en": "Monsha'at's single portal to the Kingdom's incubators, accelerators, coworking spaces and service providers. On the day we opened it, it listed 155 members, filterable by type (incubator, digital incubator, coworking space, accelerator, Monsha'at accelerators), region, city and rating, each with a page giving its sectors, incubation period and number of programmes.",
+   "problem_ar": "تبحث عن حاضنة أو مسرعة أو مساحة عمل في مدينتك أو في قطاعك، ولا تعرف من أين تبدأ.",
+   "problem_en": "You are looking for an incubator, accelerator or workspace in your city or sector and do not know where to start.",
+   "use_ar": "صفِّ القائمة بمدينتك ونوع الدعم الذي تحتاجه، وافتح صفحة كل جهة لترى قطاعاتها ومدة احتضانها، ثم تواصل مع جهتين أو ثلاث واسأل كلاً منها عما تقدمه فعلاً قبل أن تلتزم.",
+   "use_en": "Filter by your city and the kind of support you need, open each member's page for its sectors and incubation period, then contact two or three and ask each what it actually provides before you commit.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "التصفح مفتوح؛ شروط القبول تحددها كل حاضنة أو مسرعة. تسجيل الدخول يتيح متابعة الطلبات والإشعارات.",
+   "eligibility_en": "Open to browse; each incubator or accelerator sets its own admission criteria. Signing in lets you track requests and notifications.",
+   "cost": "free",
+   "cost_ar": "التصفح مجاني؛ لكل جهة رسومها أو شروطها.",
+   "cost_en": "Free to browse; each member sets its own fees or terms.",
+   "prerequisites_ar": "لا شيء للتصفح.",
+   "prerequisites_en": "Nothing to browse.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Arabic home and members pages and the English members page read in Chrome (155 members). The home page's national indicators cite network data last updated in February 2026. A member's page (King Saud University's Entrepreneurship Institute) was seen in search results only."
+   },
+   "applications": "not-stated",
+   "related": [
+    "02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.md",
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "gaps": [
+    "E4"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 3,
+    "impact": 2
+   }
   }
  ]
 }
