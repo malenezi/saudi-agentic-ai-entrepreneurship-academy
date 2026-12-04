@@ -198,7 +198,7 @@ Does your solution handle customers in their own language and dialect? · weight
 
 **Resources:** [Lesson: context engineering in Arabic](../03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md) · [Exercise B1: agent messages in Arabic](../05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md) · [Invented store test data](../05-agentic-ai-lab/datasets/ecommerce-store/README.md) · effort about 2 working day(s)
 
-**External resources (Resource Hub):** [BALSAM Arabic language model benchmark](https://benchmarks.ksaa.gov.sa/) `SFH-111`
+**External resources (Resource Hub):** [BALSAM Arabic language model benchmark](https://benchmarks.ksaa.gov.sa/) `SFH-111` · [SADA: Saudi Audio Dataset for Arabic](https://www.kaggle.com/datasets/sdaiancai/sada2022) `SFH-121`
 
 ## نموذج العمل · Business model
 
@@ -257,7 +257,7 @@ Do you have a tested pricing hypothesis? · weight 2
 
 **Resources:** [Card: pricing and revenue models](../09-methodology-library/cards/pricing-and-revenue-models.md) · [Guide: cost and pricing](../guides/05-price-an-agent-and-estimate-economics.md) · [Customer return calculator](../tools.html#return) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [The AI pricing and monetization playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) `SFH-115`
+**External resources (Resource Hub):** [The AI pricing and monetization playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) `SFH-115` · [Monsha'at Tool Kit](https://monshaat.gov.sa/en/node/13700) `SFH-118`
 
 ### B4 · هل تعرف كم يوفّر عميلك فعلاً؟
 
@@ -587,7 +587,7 @@ How do you plan and decide? · weight 1
 
 **Resources:** [Hybrid planning sheet](../04-entrepreneur-toolkit/13-hybrid-planning-sheet.md) · [Founder planning guide](../03-courses/founder-planning-guide.md) · [The venture journey's gates](../journey/gates.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020`
+**External resources (Resource Hub):** [Y Combinator Startup School](https://www.startupschool.org/) `SFH-020` · [Monsha'at SME Support Centers](https://www.monshaat.gov.sa/en/ssc) `SFH-119` · [Nawafth Monsha'at app](https://monshaat.gov.sa/en/nawafth) `SFH-120`
 
 ### E5 · هل تتابع أرقام المشروع؟
 
@@ -606,4 +606,4 @@ Do you track the venture's numbers? · weight 1
 
 **Resources:** [Exercise B5: venture dashboard](../05-agentic-ai-lab/exercises/b5-venture-dashboard.md) · [Card: north star metric](../09-methodology-library/cards/north-star-metric.md) · [Lesson: monitoring quality and cost](../03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md) · effort about 1 working day(s)
 
-**External resources (Resource Hub):** [16 Startup Metrics](https://a16z.com/16-startup-metrics/) `SFH-116`
+**External resources (Resource Hub):** [Monsha'at Tool Kit](https://monshaat.gov.sa/en/node/13700) `SFH-118` · [16 Startup Metrics](https://a16z.com/16-startup-metrics/) `SFH-116`

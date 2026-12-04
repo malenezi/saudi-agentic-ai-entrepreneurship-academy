@@ -5177,6 +5177,262 @@
     "P3",
     "B4"
    ]
+  },
+  {
+   "id": "SFH-118",
+   "name_ar": "الحقيبة الإرشادية من منشآت",
+   "name_en": "Monsha'at Tool Kit",
+   "provider_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)",
+   "provider_en": "Small and Medium Enterprises General Authority (Monsha'at)",
+   "url": "https://monshaat.gov.sa/en/node/13700",
+   "category": "support",
+   "subcategory": "guides and templates",
+   "desc_ar": "خدمة من منشآت تتيح أدلة وكتيبات، وقوالب وأدوات قابلة للتعبئة (دراسة جدوى، خطة عمل)، وروابط لجهات حكومية وخاصة، في ثلاثة أبواب: التخطيط، وإدارة الأعمال، وتطوير الأعمال. ومن عناوينها: تسعير المنتجات، والقوائم المالية، والنسب والتحليل المالي، والتفكير التصميمي.",
+   "desc_en": "A Monsha'at service offering guides and booklets, fillable templates and tools (feasibility study, business plan) and links to government and private bodies, under planning, business management and business development. Titles include product pricing, financial statements, financial ratios and analysis, and design thinking.",
+   "problem_ar": "تريد مرجعاً سعودياً للتسعير وقراءة أرقامك المالية، لا دليلاً أجنبياً فقط.",
+   "problem_en": "You want a Saudi reference for pricing and reading your financial numbers, not only a foreign guide.",
+   "use_ar": "نزّل دليل تسعير المنتجات مع بطاقة نماذج التسعير، ودليل النسب المالية مع لوحة متابعة المشروع.",
+   "use_en": "Download the product pricing guide alongside the pricing models card, and the financial ratios guide alongside the venture dashboard.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "رواد الأعمال وأصحاب المنشآت والمهتمون بالأعمال، بحسب صفحة الخدمة.",
+   "eligibility_en": "Entrepreneurs, SME owners and people interested in business, per the service page.",
+   "cost": "free",
+   "cost_ar": "لا تذكر الصفحة رسوماً.",
+   "cost_en": "The page mentions no fees.",
+   "prerequisites_ar": "حساب في الملف الموحد لمنشآت لتنزيل الملفات.",
+   "prerequisites_en": "An account in Monsha'at's unified profile to download files.",
+   "language": [
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "partial",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The service page and the listing were read; the guides need a unified-profile login and their contents were not opened. The pricing guide's own page states no method or steps."
+   },
+   "applications": "not-stated",
+   "related": [
+    "09-methodology-library/cards/pricing-and-revenue-models.md",
+    "05-agentic-ai-lab/exercises/b5-venture-dashboard.md",
+    "04-entrepreneur-toolkit/06-unit-economics.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "B3",
+    "E5"
+   ]
+  },
+  {
+   "id": "SFH-119",
+   "name_ar": "مراكز دعم المنشآت",
+   "name_en": "Monsha'at SME Support Centers",
+   "provider_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)",
+   "provider_en": "Small and Medium Enterprises General Authority (Monsha'at)",
+   "url": "https://www.monshaat.gov.sa/en/ssc",
+   "category": "support",
+   "subcategory": "mentoring and advice",
+   "desc_ar": "مراكز حضورية في الرياض وجدة والخبر والمدينة المنورة تقدم دعم الأعمال لتحديد مسارك، وبرنامج إرشاد مع أصحاب أعمال ناجحين في قطاعك، واستشارات فردية مدتها ساعة، وبرامج تدريبية.",
+   "desc_en": "In-person centres in Riyadh, Jeddah, Al Khobar and Madinah offering business support to set your track, a mentoring programme with successful business owners in your sector, one-hour individual consultations and training programmes.",
+   "problem_ar": "لا تجد مرشداً يعرف قطاعك يراجع خطتك وقراراتك.",
+   "problem_en": "You cannot find a mentor who knows your sector to review your plan and decisions.",
+   "use_ar": "احجز جلسة دعم الأعمال أولاً، وخذ معك ورقة التخطيط الهجين لتراجعها مع المرشد.",
+   "use_en": "Book a business support session first, and take your hybrid planning sheet to review with the mentor.",
+   "stages": [
+    "idea",
+    "mvp",
+    "launched",
+    "sme"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "أصحاب الأفكار والمنشآت متناهية الصغر والصغيرة والمتوسطة والمهتمون بريادة الأعمال.",
+   "eligibility_en": "Idea owners, micro, small and medium enterprises, and people interested in entrepreneurship.",
+   "cost": "free",
+   "cost_ar": "مجانية للجميع بحسب الصفحة.",
+   "cost_en": "Free for everyone, per the page.",
+   "prerequisites_ar": "الحجز عبر تطبيق نوافذ أو منصة الحجز الموحد بالنفاذ الوطني.",
+   "prerequisites_en": "Booking through the Nawafth app or the unified booking platform, with Nafath.",
+   "language": [
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page says all courses are currently in Arabic. Consultations are limited to 10 a month, which the consultant may raise."
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md",
+    "guides/06-start-an-ai-native-company.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 3,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "E4"
+   ]
+  },
+  {
+   "id": "SFH-120",
+   "name_ar": "تطبيق نوافذ منشآت",
+   "name_en": "Nawafth Monsha'at app",
+   "provider_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)",
+   "provider_en": "Small and Medium Enterprises General Authority (Monsha'at)",
+   "url": "https://monshaat.gov.sa/en/nawafth",
+   "category": "support",
+   "subcategory": "mentoring and advice",
+   "desc_ar": "تطبيق مجاني على iOS وAndroid لجلسات الاستشارة والإرشاد عن بُعد للمنشآت في مرحلة التأسيس أو النمو، بعشر جلسات استشارة وعشر جلسات إرشاد في الشهر قابلة للتعديل.",
+   "desc_en": "A free iOS and Android app for remote consulting and mentoring sessions for enterprises at the establishment or growth stage, with 10 consulting and 10 mentoring sessions a month, subject to adjustment.",
+   "problem_ar": "أنت خارج المدن التي فيها مراكز دعم، أو لا وقت لديك لزيارة.",
+   "problem_en": "You are outside the cities with support centres, or have no time to visit.",
+   "use_ar": "احجز جلسة إرشاد قبل قرار كبير (تسعير، أول موظف، تمويل)، ودوّن القرار في ورقة التخطيط الهجين.",
+   "use_en": "Book a mentoring session before a big decision (pricing, first hire, funding) and record the decision in the hybrid planning sheet.",
+   "stages": [
+    "launched",
+    "sme",
+    "growth"
+   ],
+   "audience": [
+    "founder",
+    "sme"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "أن تكون المنشأة مصنفة صغيرة أو متوسطة ولها حساب في موقع منشآت.",
+   "eligibility_en": "The enterprise must be classified as an SME and have an account on Monsha'at's website.",
+   "cost": "free",
+   "cost_ar": "مجانية وممولة بالكامل من منشآت.",
+   "cost_en": "Free, fully funded by Monsha'at.",
+   "prerequisites_ar": "التسجيل بالنفاذ الوطني أو الملف الموحد لمنشآت.",
+   "prerequisites_en": "Registration through Nafath or Monsha'at's unified profile.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "fetch",
+    "note": "The page was last changed on 23 October 2026."
+   },
+   "applications": "not-stated",
+   "related": [
+    "04-entrepreneur-toolkit/13-hybrid-planning-sheet.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 3,
+    "relevance": 3,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "E4"
+   ]
+  },
+  {
+   "id": "SFH-121",
+   "name_ar": "صدى: مجموعة البيانات الصوتية السعودية بالعربية",
+   "name_en": "SADA: Saudi Audio Dataset for Arabic",
+   "provider_ar": "المركز الوطني للذكاء الاصطناعي في سدايا والهيئة السعودية للإذاعة والتلفزيون",
+   "provider_en": "National Center for AI at SDAIA, with the Saudi Broadcasting Authority",
+   "url": "https://www.kaggle.com/datasets/sdaiancai/sada2022",
+   "category": "ai",
+   "subcategory": "Arabic evaluation",
+   "desc_ar": "نحو 667 ساعة صوتية مفرّغة نصياً من أكثر من 57 برنامجاً ومسلسلاً، معظمها باللهجات السعودية، مع 20 ساعة مخصصة للاختبار والتحقق، منشورة على Kaggle.",
+   "desc_en": "About 667 hours of transcribed audio from more than 57 TV shows, mostly in Saudi dialects, with 20 hours set aside for development and testing, published on Kaggle.",
+   "problem_ar": "وكيلك يستقبل رسائل صوتية، ولا تعرف كيف يتعامل مع اللهجات السعودية.",
+   "problem_en": "Your agent takes voice messages, and you do not know how it handles Saudi dialects.",
+   "use_ar": "خذ عينة من جزء الاختبار وقِس بها دقة تفريغ الكلام في وكيلك قبل الإطلاق، مع رسائل عملائك الحقيقية.",
+   "use_en": "Take a sample of the test portion to measure your agent's speech transcription before launch, alongside your customers' real messages.",
+   "stages": [
+    "mvp",
+    "launched"
+   ],
+   "audience": [
+    "developer",
+    "researcher"
+   ],
+   "sectors": [
+    "all"
+   ],
+   "eligibility_ar": "متاحة على Kaggle؛ الترخيص CC BY-NC-SA 4.0 يمنع الاستخدام التجاري.",
+   "eligibility_en": "Available on Kaggle; the CC BY-NC-SA 4.0 licence bars commercial use.",
+   "cost": "free",
+   "cost_ar": "مجانية، لغير الأغراض التجارية بحسب الترخيص.",
+   "cost_en": "Free, for non-commercial use under its licence.",
+   "prerequisites_ar": "حساب Kaggle للتنزيل.",
+   "prerequisites_en": "A Kaggle account to download.",
+   "language": [
+    "ar",
+    "en"
+   ],
+   "source_type": "government",
+   "geography": "sa",
+   "verification": {
+    "status": "verified",
+    "date": "2026-12-04",
+    "method": "browser",
+    "note": "Licence CC BY-NC-SA 4.0: testing and research only; do not train or ship a commercial product on it without checking with the provider. Speech only, not text."
+   },
+   "applications": "not-stated",
+   "related": [
+    "05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md",
+    "guides/07-evaluate-an-agent-before-deployment.md"
+   ],
+   "score": {
+    "credibility": 3,
+    "usefulness": 2,
+    "relevance": 2,
+    "accessibility": 2,
+    "freshness": 3,
+    "ease": 2,
+    "impact": 2
+   },
+   "gaps": [
+    "C5"
+   ]
   }
  ]
 }

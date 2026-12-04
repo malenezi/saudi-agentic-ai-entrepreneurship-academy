@@ -126,6 +126,11 @@
      "res": "SFH-115",
      "why_ar": "اختر وحدة السعر ثم اختبر السعر في المقابلات.",
      "why_en": "Choose the pricing unit, then test the price in interviews."
+    },
+    {
+     "res": "SFH-118",
+     "why_ar": "أدلة منشآت للتسعير والقوائم المالية.",
+     "why_en": "Monsha'at's guides on pricing and financial statements."
     }
    ],
    "saaea": [
@@ -387,6 +392,11 @@
      "why_en": "Compare models in Arabic before you choose."
     },
     {
+     "res": "SFH-121",
+     "why_ar": "إن كان وكيلك يستقبل الصوت: اختبره باللهجات السعودية.",
+     "why_en": "If your agent takes voice: test it on Saudi dialects."
+    },
+    {
      "res": "SFH-061",
      "why_ar": "تعلّم البناء بالبرمجة بمنهج متدرج.",
      "why_en": "A structured path to building in code."
@@ -456,6 +466,16 @@
     "B"
    ],
    "steps": [
+    {
+     "res": "SFH-119",
+     "why_ar": "مرشد من قطاعك واستشارات مجانية في أربع مدن.",
+     "why_en": "A mentor from your sector and free consultations in four cities."
+    },
+    {
+     "res": "SFH-120",
+     "why_ar": "الإرشاد نفسه عن بُعد إن كنت خارج تلك المدن.",
+     "why_en": "The same mentoring remotely if you are outside those cities."
+    },
     {
      "res": "SFH-040",
      "why_ar": "تسريع بلا حصة لشركات التقنية في البذرة.",

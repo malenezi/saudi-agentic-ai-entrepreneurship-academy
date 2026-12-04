@@ -15,10 +15,10 @@ For each question of the [readiness diagnostic](../diagnostic/README.md): its SA
 | C2 | Has anyone shown willingness to pay? | yes | 4 | SFH-020 Y Combinator Startup School · SFH-022 GV Design Sprint |
 | C3 | Do you know what the customer compares you with? |  | 1 | SFH-114 Jobs to Be Done theory |
 | C4 | Is your value proposition written down and tested? |  | 3 | SFH-021 Strategyzer Business Model Canvas · SFH-022 GV Design Sprint |
-| C5 | Does your solution handle customers in their own language and dialect? |  | 3 | SFH-111 BALSAM Arabic language model benchmark |
+| C5 | Does your solution handle customers in their own language and dialect? |  | 3 | SFH-111 BALSAM Arabic language model benchmark · SFH-121 SADA: Saudi Audio Dataset for Arabic |
 | B1 | Is your business model written down? |  | 3 | SFH-021 Strategyzer Business Model Canvas |
 | B2 | Do you know the cost of one resolved task? |  | 3 | SFH-092 +Transform cloud and GPU subsidy · SFH-063 AWS Activate credits · SFH-064 Google for Startups Cloud Program · SFH-065 Microsoft for Startups |
-| B3 | Do you have a tested pricing hypothesis? |  | 3 | SFH-115 The AI pricing and monetization playbook |
+| B3 | Do you have a tested pricing hypothesis? |  | 3 | SFH-115 The AI pricing and monetization playbook · SFH-118 Monsha'at Tool Kit |
 | B4 | Do you know what your customer really saves? |  | 2 | SFH-117 Labor Market Statistics |
 | B5 | Does your funding plan fit your stage? |  | 3 | SFH-034 Monsha'at support programmes and services guide · SFH-030 Entrepreneurs Financing · SFH-031 Kafalah financing guarantee (SME Bank) · SFH-032 MVPLAB grant and incubation · SFH-041 KAUST TAQADAM accelerator · SFH-014 Saudi Venture Capital Company (SVC) · SFH-033 Estrdad (second edition) · SFH-035 Saudi Industrial Development Fund (SIDF) · SFH-038 JADA Fund of Funds · SFH-042 Wa'ed Ventures (Aramco) · SFH-040 Misk Accelerator · SFH-043 Falak Investment Hub · SFH-091 Boost founder stipend · SFH-093 Lendtech financing · SFH-094 NTDP Loan Guarantee · SFH-095 Nextera R&D grants · SFH-102 Sanabil Accelerator (500 Global) · SFH-104 Riyadh Valley Company · SFH-037 RDIA Saudi Innovation Grants |
 | T1 | Is the scope of your first product defined? |  | 3 | SFH-060 Building effective agents |
@@ -34,7 +34,7 @@ For each question of the [readiness diagnostic](../diagnostic/README.md): its SA
 | E1 | How much time and team does the venture have? |  | 2 | SFH-051 Qiwa · SFH-052 GOSI · SFH-080 Human Resources Development Fund (Hadaf) · SFH-081 Tuwaiq Academy · SFH-082 Doroob · SFH-090 Tech Crew salary support · SFH-091 Boost founder stipend · SFH-097 Tamkeen talent retention · SFH-100 Lead It technical leadership training |
 | E2 | Do you have a plan to reach your first customers? |  | 4 | SFH-053 Etimad · SFH-006 Federation of Saudi Chambers · SFH-096 Connect qualification grant · SFH-055 Saudi Exports Development Authority · SFH-105 9/10ths |
 | E3 | How is the trial with a customer run? | yes | 4 | SFH-073 Saudi Center for Commercial Arbitration (SCCA) · SFH-096 Connect qualification grant |
-| E4 | How do you plan and decide? |  | 3 | SFH-020 Y Combinator Startup School |
-| E5 | Do you track the venture's numbers? |  | 3 | SFH-116 16 Startup Metrics |
+| E4 | How do you plan and decide? |  | 3 | SFH-020 Y Combinator Startup School · SFH-119 Monsha'at SME Support Centers · SFH-120 Nawafth Monsha'at app |
+| E5 | Do you track the venture's numbers? |  | 3 | SFH-118 Monsha'at Tool Kit · SFH-116 16 Startup Metrics |
 
 **30 of 30 questions** have at least one external resource. Without one yet: none.
