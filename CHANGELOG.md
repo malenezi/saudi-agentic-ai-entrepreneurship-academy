@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.16 (2026-12-04)
 
 ### Roadmap v0.16: five horizons, from building resources to real outcomes (4 December 2026)
 
