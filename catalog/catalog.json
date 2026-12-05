@@ -983,6 +983,30 @@
    "href": "pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html"
   },
   {
+   "id": "04-entrepreneur-toolkit-15-founding-team-sheet",
+   "p": "04-entrepreneur-toolkit/15-founding-team-sheet.md",
+   "pillar": "toolkit",
+   "type": "template",
+   "t_ar": "ورقة الفريق المؤسس",
+   "t_en": "Founding team sheet",
+   "d_ar": "ما يتفاهم عليه المؤسسون قبل المحامي: الأدوار والوقت وقواعد القرار، بلا حكم نظامي.",
+   "d_en": "What founders agree before seeing a lawyer: roles, time and decision rules, with no legal statement.",
+   "stages": [
+    "validate",
+    "commercialise"
+   ],
+   "aud": [
+    "founder",
+    "startup"
+   ],
+   "tasks": [
+    "company"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/04-entrepreneur-toolkit/15-founding-team-sheet.html"
+  },
+  {
    "id": "05-agentic-ai-lab-evaluation-eval-template",
    "p": "05-agentic-ai-lab/evaluation/eval-template.md",
    "pillar": "lab",

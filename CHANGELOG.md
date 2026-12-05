@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+### Adapted founder instruments and build lessons (5 December 2026)
+
+From a review of five open-source courses against SAAEA, the six passages that fill a gap SAAEA had, adapted in Arabic for the Saudi context from MIT-licensed sources (Panaversity's AI-Native Founders Academy and Microsoft's AI Agents for Beginners). Nothing is copied verbatim and nothing is linked out; credits and licence notices are in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).
+
+- **Gate 1: four honest exits** in [the journey's gates](journey/gates.md): proceed, pivot, start as a service first, or stop, each with what would reverse it. The gate's conditions are unchanged.
+- **Paid pilot terms sheet, section 0:** the pilot's sponsor (who wants the result and can approve paying, distinct from the day-to-day contact) and a one-page success agreement, settled before shadow mode ([template 14](04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md)).
+- **Interview evidence pack, section 9:** consent before every interview, four rules (no identifying data, no customer data, no business name without written permission, no invented evidence) and a table of what may be published and what stays private, pointing to the PDPL founder guide ([pack](03-courses/01-opportunity/templates/interview-evidence-pack.md)).
+- **Template 15, the [founding team sheet](04-entrepreneur-toolkit/15-founding-team-sheet.md):** who owns which half of an agentic company, the solo founder's committed expert, time, decision rules, what each brings, earlier work, what happens if something changes, and a list for the lawyer. No legal statement. Linked from diagnostic question E1, Lesson 3.7 and the business setup checklist; the toolkit now has fifteen templates.
+- **Lesson 2.2, section 7:** four context failures (poisoning, distraction, confusion, clash) with online-store examples and a design fix for each.
+- **Lesson 2.5, section 8:** offline and online evaluation as one loop, with shadow mode as the first online evaluation; the [shadow mode README](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) points to it.
+- **Evidence level:** all of it documented; nothing tried with founders. No version number.
+
 ## v0.16 (2026-12-04)
 
 ### Horizon 2 closed (4 December 2026)

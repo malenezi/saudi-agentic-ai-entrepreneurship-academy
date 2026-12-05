@@ -222,6 +222,44 @@
 <td dir="auto">ما الذي يجعل النتيجة مقبولة عند العميل؟</td>
 </tr>
 </tbody></table></div>
+<h2 id="7-أربعة-أعطال-تصيب-السياق" dir="auto">7. أربعة أعطال تصيب السياق</h2>
+<p dir="auto">السياق لا يفسد في الرسالة الأولى، بل مع طول المهمة وتراكم ما فيه. أربعة أعطال تتكرر، وعلاج كل منها في التصميم، لا في جملة تضيفها إلى التعليمات. الأرقام في الأمثلة تعليمية.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">العطل</th>
+<th dir="auto">ما يحدث</th>
+<th dir="auto">مثال من متجر إلكتروني</th>
+<th dir="auto">العلاج</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><strong>التسمّم (Context poisoning)</strong></td>
+<td dir="auto">معلومة خاطئة، من النموذج أو من أداة، تدخل السياق، ثم تُبنى عليها كل خطوة بعدها</td>
+<td dir="auto">يختلق الوكيل أن الطلب «شُحن أمس»، فيبقى ذلك في المحادثة، ويظل يعتذر عن تأخر شحنة لم تخرج أصلاً</td>
+<td dir="auto">لا يدخل الذاكرة إلا ما جاء من مصدر الحقيقة، كنتيجة أداة الطلبات، لا ما استنتجه النموذج. وإن ظهر التسمّم فابدأ سياقاً جديداً بملخص متحقَّق منه</td>
+</tr>
+<tr>
+<td dir="auto"><strong>التشتّت (Context distraction)</strong></td>
+<td dir="auto">تاريخ طويل يطغى على الطلب الحالي، فيكرر الوكيل ما سبق أو ينشغل بتفاصيل قديمة</td>
+<td dir="auto">عميلة تحدثت عشرين رسالة عن استرجاع سابق، ثم سألت: «متى يوصل طلبي الجديد؟»، فعاد الوكيل إلى الاسترجاع</td>
+<td dir="auto">لخّص المحادثة كلما طالت، وأبقِ الحاسم وحده: رقم الطلب، والطلب الحالي، وما وُعد به العميل</td>
+</tr>
+<tr>
+<td dir="auto"><strong>الالتباس (Context confusion)</strong></td>
+<td dir="auto">أدوات أو وثائق لا تلزم المهمة تربك النموذج، فيستدعي ما لا علاقة له بالطلب. والنماذج الصغيرة أشد تأثراً</td>
+<td dir="auto">وكيل أُعطي عشر أدوات، فسأله العميل عن رسوم الشحن إلى أبها، فاستدعى أداة الإلغاء</td>
+<td dir="auto">صنّف الطلب أولاً، ثم أتِح الأدوات التي يحتاجها هذا الصنف وحده</td>
+</tr>
+<tr>
+<td dir="auto"><strong>التعارض (Context clash)</strong></td>
+<td dir="auto">معلومتان متناقضتان في السياق معاً، فيتذبذب الرد أو يأخذ بالقديمة</td>
+<td dir="auto">سياسة الاسترجاع القديمة (7 أيام) والجديدة (14 يوماً) كلتاهما في المعرفة المسترجعة. أو عميل قال «التوصيل للبيت» ثم «لا، للفرع»</td>
+<td dir="auto">احذف القديم حين يصل الجديد، واجعل لكل سياسة تاريخاً ومالكاً. وإن غيّر العميل طلبه فاكتب حالته الأخيرة صراحة في سجل المهمة</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">والعطلان الأول والأخير أخطر الأربعة، لأنهما ينتجان رداً واثقاً خاطئاً يصل إلى العميل. لذلك يُختبران في <a href="../../../../pages/03-courses/02-build/lessons/2-5-evaluation.html">الوحدة 2.5</a> بحالات تحمل تاريخاً طويلاً أو معلومة متغيرة، لا برسائل منفردة فقط.</p>
+<p dir="auto"><sub>هذا القسم مقتبس بتصرف من الدرس 12 «Context Engineering» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT. التفاصيل في <a href="../../../../pages/THIRD-PARTY.html">THIRD-PARTY.md</a>.</sub></p>
 <h2 id="النشاط-90-دقيقة-تطبيق-45-اختبار" dir="auto">النشاط (90 دقيقة تطبيق، 45 اختبار)</h2>
 <ol>
 <li dir="auto">اكتب تعليمات وكيلك بالأقسام التسعة.</li>
@@ -261,6 +299,7 @@
 <li dir="auto">ترك النموذج يحوّل التواريخ ويحسب الضريبة.</li>
 <li dir="auto">نسخ قائمة مصطلحات لهجة من الإنترنت بدل جمعها من رسائل العملاء.</li>
 <li dir="auto">تمرير المخرج المنظم إلى النظام دون فحص.</li>
+<li dir="auto">حفظ ما استنتجه النموذج في الذاكرة كأنه حقيقة، أو إبقاء السياسة القديمة بجانب الجديدة.</li>
 </ul>
 <h2 id="اختبر-فهمك" dir="auto">اختبر فهمك</h2>
 <p dir="auto"><a href="../../../../pages/03-courses/02-build/quizzes/2-2-quiz.html">اختبار الوحدة 2.2</a>: أسئلة من المراجعة السريعة والأخطاء الشائعة، مع الإجابات وشروحها. وللعرض التقديمي: <a href="../../../../pages/03-courses/02-build/slides/README.html">عروض المقرر 2</a>. وللتطبيق العملي: <a href="../../../../pages/03-courses/02-build/labs/lab-2-2-context-and-glossary.html">مختبر الوحدة</a>، يعمل على جهازك دون مفتاح ودون تكلفة.</p>
@@ -268,7 +307,7 @@
 </div>
 
 <hr>
-<p dir="auto"><strong>English summary.</strong> Context as a finite resource; five things to manage (system instructions, business context, task data, tool results, memory); a nine-part instruction structure with a weak and an improved example; handling MSA, Saudi dialect, code-switching and conditional requests; Saudi rules to write into the instructions (dates, time, amounts, VAT, national address, names); structured outputs with validation and categorical confidence; the Founder Context Template. Activity: instructions, the template and five test messages that seed the evaluation set. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-3-tools-and-integrations.html">Module 2.3</a>.</p>
+<p dir="auto"><strong>English summary.</strong> Context as a finite resource; five things to manage (system instructions, business context, task data, tool results, memory); a nine-part instruction structure with a weak and an improved example; handling MSA, Saudi dialect, code-switching and conditional requests; Saudi rules to write into the instructions (dates, time, amounts, VAT, national address, names); structured outputs with validation and categorical confidence; the Founder Context Template; four context failures (poisoning, distraction, confusion, clash) with Saudi online-store examples and a design fix for each, adapted from lesson 12 of Microsoft&#39;s &quot;AI Agents for Beginners&quot; (MIT). Activity: instructions, the template and five test messages that seed the evaluation set. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-3-tools-and-integrations.html">Module 2.3</a>.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2003-courses/02-build/lessons/2-2-context-engineering-in-arabic.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2003-courses/02-build/lessons/2-2-context-engineering-in-arabic.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>

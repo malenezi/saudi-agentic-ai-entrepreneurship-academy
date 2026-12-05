@@ -140,6 +140,21 @@
 | الأسلوب والتصعيد | فصحى أم لهجة؟ ومن يتولى الحالات الحساسة؟ |
 | مؤشرات النجاح | ما الذي يجعل النتيجة مقبولة عند العميل؟ |
 
+## 7. أربعة أعطال تصيب السياق
+
+السياق لا يفسد في الرسالة الأولى، بل مع طول المهمة وتراكم ما فيه. أربعة أعطال تتكرر، وعلاج كل منها في التصميم، لا في جملة تضيفها إلى التعليمات. الأرقام في الأمثلة تعليمية.
+
+| العطل | ما يحدث | مثال من متجر إلكتروني | العلاج |
+|---|---|---|---|
+| **التسمّم (Context poisoning)** | معلومة خاطئة، من النموذج أو من أداة، تدخل السياق، ثم تُبنى عليها كل خطوة بعدها | يختلق الوكيل أن الطلب «شُحن أمس»، فيبقى ذلك في المحادثة، ويظل يعتذر عن تأخر شحنة لم تخرج أصلاً | لا يدخل الذاكرة إلا ما جاء من مصدر الحقيقة، كنتيجة أداة الطلبات، لا ما استنتجه النموذج. وإن ظهر التسمّم فابدأ سياقاً جديداً بملخص متحقَّق منه |
+| **التشتّت (Context distraction)** | تاريخ طويل يطغى على الطلب الحالي، فيكرر الوكيل ما سبق أو ينشغل بتفاصيل قديمة | عميلة تحدثت عشرين رسالة عن استرجاع سابق، ثم سألت: «متى يوصل طلبي الجديد؟»، فعاد الوكيل إلى الاسترجاع | لخّص المحادثة كلما طالت، وأبقِ الحاسم وحده: رقم الطلب، والطلب الحالي، وما وُعد به العميل |
+| **الالتباس (Context confusion)** | أدوات أو وثائق لا تلزم المهمة تربك النموذج، فيستدعي ما لا علاقة له بالطلب. والنماذج الصغيرة أشد تأثراً | وكيل أُعطي عشر أدوات، فسأله العميل عن رسوم الشحن إلى أبها، فاستدعى أداة الإلغاء | صنّف الطلب أولاً، ثم أتِح الأدوات التي يحتاجها هذا الصنف وحده |
+| **التعارض (Context clash)** | معلومتان متناقضتان في السياق معاً، فيتذبذب الرد أو يأخذ بالقديمة | سياسة الاسترجاع القديمة (7 أيام) والجديدة (14 يوماً) كلتاهما في المعرفة المسترجعة. أو عميل قال «التوصيل للبيت» ثم «لا، للفرع» | احذف القديم حين يصل الجديد، واجعل لكل سياسة تاريخاً ومالكاً. وإن غيّر العميل طلبه فاكتب حالته الأخيرة صراحة في سجل المهمة |
+
+والعطلان الأول والأخير أخطر الأربعة، لأنهما ينتجان رداً واثقاً خاطئاً يصل إلى العميل. لذلك يُختبران في [الوحدة 2.5](2-5-evaluation.md) بحالات تحمل تاريخاً طويلاً أو معلومة متغيرة، لا برسائل منفردة فقط.
+
+<sub>هذا القسم مقتبس بتصرف من الدرس 12 «Context Engineering» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT. التفاصيل في [THIRD-PARTY.md](../../../THIRD-PARTY.md).</sub>
+
 ## النشاط (90 دقيقة تطبيق، 45 اختبار)
 
 1. اكتب تعليمات وكيلك بالأقسام التسعة.
@@ -174,6 +189,7 @@
 - ترك النموذج يحوّل التواريخ ويحسب الضريبة.
 - نسخ قائمة مصطلحات لهجة من الإنترنت بدل جمعها من رسائل العملاء.
 - تمرير المخرج المنظم إلى النظام دون فحص.
+- حفظ ما استنتجه النموذج في الذاكرة كأنه حقيقة، أو إبقاء السياسة القديمة بجانب الجديدة.
 
 ## اختبر فهمك
 
@@ -185,4 +201,4 @@
 
 ---
 
-**English summary.** Context as a finite resource; five things to manage (system instructions, business context, task data, tool results, memory); a nine-part instruction structure with a weak and an improved example; handling MSA, Saudi dialect, code-switching and conditional requests; Saudi rules to write into the instructions (dates, time, amounts, VAT, national address, names); structured outputs with validation and categorical confidence; the Founder Context Template. Activity: instructions, the template and five test messages that seed the evaluation set. Next: [Module 2.3](2-3-tools-and-integrations.md).
+**English summary.** Context as a finite resource; five things to manage (system instructions, business context, task data, tool results, memory); a nine-part instruction structure with a weak and an improved example; handling MSA, Saudi dialect, code-switching and conditional requests; Saudi rules to write into the instructions (dates, time, amounts, VAT, national address, names); structured outputs with validation and categorical confidence; the Founder Context Template; four context failures (poisoning, distraction, confusion, clash) with Saudi online-store examples and a design fix for each, adapted from lesson 12 of Microsoft's "AI Agents for Beginners" (MIT). Activity: instructions, the template and five test messages that seed the evaluation set. Next: [Module 2.3](2-3-tools-and-integrations.md).

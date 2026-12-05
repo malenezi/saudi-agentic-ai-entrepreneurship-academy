@@ -112,6 +112,22 @@ Success rate = passed cases ÷ total cases × 100
 
 وبعد الإطلاق: كل إخفاق في التشغيل الفعلي يصير حالة اختبار جديدة.
 
+## 8. قبل التشغيل وأثناءه: التقييم المسبق والتقييم الحي
+
+ما بنيته في هذه الوحدة **تقييم مسبق (Offline evaluation)**: حالات معروفة الجواب تُعاد كما هي، فتعطيك رقماً تقارن به كل تغيير. هو الحد الأدنى قبل أي تشغيل. وحدّه أن الرسائل الحقيقية تأتي بما لم تكتبه: لهجة لم تتوقعها، وطلبان في رسالة واحدة، وموسم يغيّر نوع الأسئلة.
+
+**التقييم الحي (Online evaluation)** يقيس الوكيل على الرسائل الفعلية وقت وصولها. وأصعب ما فيه أن الرسالة الحية لا تأتي ومعها جوابها الصحيح، فلا بد من حَكَم: الموظف الذي يعتمد الرد أو يعدّله، أو مراجعة عيّنة متفق على حجمها.
+
+**وضع الظل هو أول تقييم حي وأسلمه.** يعمل الوكيل على الرسائل الحقيقية ولا يرسل شيئاً، ثم يُقارَن ما كان سيفعله بما فعله الموظفون ([وضع الظل](../../../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md)). وفي المرحلة التالية، حين يعتمد الموظف كل رد قبل إرساله، يصير تعديله هو الحَكَم: رد اعتُمد كما هو نجاح، ورد عُدّل تعديلاً جوهرياً إخفاق يُسجَّل.
+
+والطريقتان حلقة واحدة:
+
+> تقييم مسبق ← وضع الظل ← إخفاقات لم تكن في المجموعة ← حالات جديدة في **مجموعة العمل** (لا المحجوزة) ← تحسين ← تقييم مسبق من جديد
+
+وما يُقاس حياً بعد ذلك يُكتب أسبوعياً في [ورقة المؤشرات وسجل التغييرات](../../04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md) في المقرر 4.
+
+<sub>هذا القسم مقتبس بتصرف من الدرس 10 «AI Agents in Production» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT. التفاصيل في [THIRD-PARTY.md](../../../THIRD-PARTY.md).</sub>
+
 ## النشاط (60 دقيقة تصميم، 120 تنفيذ، 60 تحليل)
 
 1. اكتب قاعدة الإطلاق.
@@ -158,4 +174,4 @@ Success rate = passed cases ÷ total cases × 100
 
 ---
 
-**English summary.** Why a demo is not evidence; the Academy's test-set composition (35 cases by its minimums, which satisfies the course's 30 with 10 in Saudi dialect); the case card with a severity column; pass criteria that can be checked, and abstention as a pass; rule-based, human and model judges and their limits; metrics per category; three runs per case; a release rule written first, with safety and authority cases at 100%; a held-back set against over-fitting; regression testing after every change. Activity: build the set and run the baseline, without fixing anything yet. Next: [Module 2.6](2-6-guardrails-and-human-approval.md).
+**English summary.** Why a demo is not evidence; the Academy's test-set composition (35 cases by its minimums, which satisfies the course's 30 with 10 in Saudi dialect); the case card with a severity column; pass criteria that can be checked, and abstention as a pass; rule-based, human and model judges and their limits; metrics per category; three runs per case; a release rule written first, with safety and authority cases at 100%; a held-back set against over-fitting; regression testing after every change; offline and online evaluation as one loop, with shadow mode as the first and safest online evaluation (adapted from lesson 10 of Microsoft's "AI Agents for Beginners", MIT). Activity: build the set and run the baseline, without fixing anything yet. Next: [Module 2.6](2-6-guardrails-and-human-approval.md).

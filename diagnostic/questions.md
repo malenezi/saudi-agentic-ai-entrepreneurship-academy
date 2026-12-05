@@ -528,7 +528,7 @@ How much time and team does the venture have? · weight 2
 
 **Action:** Block at least nine hours a week: a three-hour session and six hours in the field or at the keyboard. If you are alone, look for someone who covers the side you do not.
 
-**Resources:** [Founder planning guide](../03-courses/founder-planning-guide.md) · [The first hire](../02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md) · effort about 1 working day(s)
+**Resources:** [Founder planning guide](../03-courses/founder-planning-guide.md) · [Founding team sheet](../04-entrepreneur-toolkit/15-founding-team-sheet.md) · [The first hire](../02-saudi-market-knowledge-framework/09-employment-hr/first-hire-in-an-agent-native-company.md) · effort about 1 working day(s)
 
 **External resources (Resource Hub):** [Qiwa](https://www.qiwa.sa/en) `SFH-051` · [GOSI](https://www.gosi.gov.sa/en) `SFH-052` · [Human Resources Development Fund (Hadaf)](https://www.hrdf.org.sa/en/) `SFH-080`
 

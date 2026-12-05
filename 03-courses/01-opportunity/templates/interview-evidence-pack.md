@@ -89,6 +89,41 @@ One row per piece of evidence. Add rows freely.
 | هل ظهر نمط جديد في آخر مقابلتين؟ (قاعدة التشبّع) · Any new pattern in the last two? (saturation) | |
 | القرار: أستمر، أعدّل، أم أغيّر؟ ولماذا؟ · Continue, adjust or change? Why? | |
 
+## 9. الموافقة، وأين تُحفظ الأدلة · Consent, and where evidence is kept
+
+<div dir="rtl">
+
+**قبل كل مقابلة أو جلسة:** عرّف بنفسك، وقل لماذا تسأل، وكيف تُحفظ الملاحظات (برموز لا بأسماء، والخام عندك وحدك)، وأن للمقابَل أن يتوقف متى شاء. واستأذن قبل أي تسجيل صوتي، فإن لم يأذن فلا تسجّل. واكتب في جدول الخطة أن الموافقة أُخذت وتاريخها.
+
+**أربع قواعد لا استثناء فيها:**
+
+1. **لا بيانات تعرّف بشخص** في أي ملف مشترك أو مستودع عام: لا اسم، ولا جوال، ولا بريد، ولا حساب في منصة، ولا صورة، ولا صوت. يُذكر الشخص بدوره.
+2. **لا بيانات منشأة العميل:** رسائل عملائها وفواتيرها ومستنداتها تبقى عندها، والاختبار ببيانات مصطنعة.
+3. **لا اسم منشأة دون إذن مكتوب.** تُذكر بقطاعها وحجمها: «متجر ملابس إلكتروني، ثلاثة موظفين».
+4. **لا دليل مختلق.** مقابلة أو التزام أو دفعة لم تحدث تُسقط الحزمة كلها. وخمس مقابلات حقيقية مع سبب مكتوب لعدم بلوغ العدد خير من عشر فيها واحدة مصنوعة.
+
+</div>
+
+| ما يُجمع · What | في الحزمة أو المستودع · In the pack or repository | في مكان خاص لا يفتحه غيرك · In a private place only you can open |
+|---|---|---|
+| ملاحظات المقابلات · Interview notes | رمز المقابَل، ودوره، وقطاعه، وحجم المنشأة، والتاريخ، واقتباسات قصيرة · Code, role, sector, size, date, short quotes | الملاحظات الخام، والتسجيلات، واسم كل شخص ووسيلة التواصل معه · Raw notes, recordings, each person's name and contact |
+| التواصل · Outreach | نص الرسالة، وجدول متابعة بالرموز والحالة · Message template, tracker by code and status | قائمة الأسماء وأرقامها · The list of names and numbers |
+| جلسات تجربة النموذج الأولي · Prototype sessions | ما فعله كل شخص، بلا ما يعرّف به · What each person did, anonymized | التسجيلات والملاحظات الخام · Recordings and raw notes |
+| اتفاق الاستضافة وشروط التجربة · Host agreement and pilot terms | نسخة حُجبت منها الأسماء والتواقيع ووسائل التواصل · A copy with names, signatures and contacts removed | الأصل الموقّع · The signed original |
+| بيانات التجربة · Pilot data | أرقام مجمّعة فقط · Aggregated figures only | لا شيء خارج أنظمة المنشأة أو ما اتفقتما عليه في شروط التجربة · Nothing outside the business's systems or what the pilot terms allow |
+| الفواتير والمدفوعات · Invoices and payments | نسخة محجوبة، أو فئة المبلغ كما في سجل الأثر · A redacted copy, or the amount band as in the impact ledger | الأصل وسجلات البنك · The original and bank records |
+| دراسة حالة · A case study | بعد موافقة المنشأة المكتوبة فقط · Only after the business approves in writing | الموافقة الأصلية · The original approval |
+
+<div dir="rtl">
+
+المكان الخاص: مجلد مشفّر أو مساحة تخزين بتحقق ثنائي، خارج مجلد المستودع، فلا يلتقطه مساعدك الذكي ولا إيداع خاطئ. وإن احتفظت ببيانات شخصية عن المقابَلين فاقرأ البند 1 من [دليل حماية البيانات للمؤسس](../../../02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.ar.md) لتعرف هل يسري عليك نظام حماية البيانات الشخصية وماذا يطلب.
+
+<sub>هذا القسم مقتبس بتصرف من «Privacy and Evidence» في أكاديمية Panaversity للمؤسسين، رخصة MIT. التفاصيل في [THIRD-PARTY.md](../../../THIRD-PARTY.md).</sub>
+
+</div>
+
+**English.** Before every interview or session: say who you are and why you ask, how notes are kept (codes, raw notes private), that they may stop at any time, and ask before recording. Four rules: no identifying personal data in any shared file or public repository; no customer business data; no business name without written permission; never invent evidence. The table says what may go in the pack and what stays in a private place outside the repository. If you keep personal data about interviewees, read section 1 of the [PDPL founder guide](../../../02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md). Adapted from "Privacy and Evidence" in Panaversity's AI-Native Founders Academy (MIT).
+
 ## قائمة التسليم · Submission checklist
 
 - [ ] خمس مقابلات على الأقل من الشريحة نفسها · At least five interviews in one segment
@@ -97,3 +132,4 @@ One row per piece of evidence. Add rows freely.
 - [ ] جدول «قيل مقابل فُعل» فيه صفّان على الأقل · Said-versus-did with at least two rows
 - [ ] التزام واحد موثّق على الأقل، أو تفسير لغيابه · One documented commitment, or an explanation of why none
 - [ ] لا أسماء ولا بيانات شخصية · No names or personal data
+- [ ] موافقة مسجّلة لكل مقابلة، والخام في مكان خاص خارج المستودع · Consent recorded for every interview; raw material kept privately, outside the repository

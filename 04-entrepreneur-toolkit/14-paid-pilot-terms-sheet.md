@@ -12,6 +12,27 @@
 
 **المشروع · Venture:** ____________  **العميل · Customer:** ____________  **التاريخ · Date:** ____________
 
+## 0. راعي التجربة ومعيار النجاح · The sponsor and the success agreement
+
+<div dir="rtl">
+
+يُتفق على هذا القسم **قبل كل ما بعده، وقبل مرحلة الظل**. تجربة بلا راعٍ تذوي: يتحمس لها موظف ثم لا يجد من يقرر الدفع عند نهايتها. ومعيار النجاح يحوّل «خلّونا نجرّب» إلى قرار في تاريخ معلوم. وإن رفض العميل أن يتفق عليه، فهذا الرفض دليل أيضاً، فسجّله في [سجل الإخفاقات](../03-courses/02-build/templates/failure-and-improvement-log.md) أو في أدلة المقابلات.
+
+**الراعي غير الشخص المسمّى في البند 37.** الشخص المسمّى يتابع التشغيل يوماً بيوم؛ الراعي هو من يريد النتيجة، ويخصص لها وقتاً، ويملك أن يقول «ندفع».
+
+</div>
+
+| # | البند · Item | ما اتفقنا عليه · What we agreed |
+|---|---|---|
+| أ | الراعي عند العميل، بصفته لا باسمه: من يريد النتيجة ويملك قرار الدفع · The sponsor, by role not name: who wants the result and can approve paying | |
+| ب | النتيجة المطلوبة بكلمات العميل، لا بمصطلحاتك · The result in the customer's words, not yours | |
+| ج | كيف تُقاس، ومن أي مصدر (يُفصَّل في القسم 6) · How it is measured, and from what source (detailed in section 6) | |
+| د | تاريخ القرار · The decision date | |
+| هـ | من يعتمد النتيجة عند العميل · Who signs off the result for the customer | |
+| و | السعر إن تحققت النتيجة (يُفصَّل في البند 34) · The price if the result is met (detailed in item 34) | |
+
+<sub>القسم 0 مقتبس بتصرف من الخطوة 26 «First Users» في أكاديمية Panaversity للمؤسسين، رخصة MIT · Section 0 adapted from step 26, "First Users", of Panaversity's AI-Native Founders Academy (MIT). See [THIRD-PARTY.md](../THIRD-PARTY.md).</sub>
+
 ## 1. المهمة وحدودها · The task and its boundary
 
 | # | البند · Item | ما اتفقنا عليه · What we agreed |

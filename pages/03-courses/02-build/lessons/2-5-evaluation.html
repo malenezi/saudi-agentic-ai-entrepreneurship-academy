@@ -213,6 +213,16 @@
 <h2 id="7-الاختبار-الرجعي-regression-testing" dir="auto">7. الاختبار الرجعي (Regression testing)</h2>
 <p dir="auto">بعد <strong>أي</strong> تغيير (في النموذج، التعليمات، المعرفة، أداة، أو صلاحية) شغّل المجموعة كلها من جديد. إصلاح خطأ يكسر كثيراً شيئاً كان يعمل. سجّل في سجل التشغيل بالقالب: التاريخ، النموذج وإصداره، ما الذي تغيّر، والنتائج.</p>
 <p dir="auto">وبعد الإطلاق: كل إخفاق في التشغيل الفعلي يصير حالة اختبار جديدة.</p>
+<h2 id="8-قبل-التشغيل-وأثناءه-التقييم-المسبق-والتقييم-الحي" dir="auto">8. قبل التشغيل وأثناءه: التقييم المسبق والتقييم الحي</h2>
+<p dir="auto">ما بنيته في هذه الوحدة <strong>تقييم مسبق (Offline evaluation)</strong>: حالات معروفة الجواب تُعاد كما هي، فتعطيك رقماً تقارن به كل تغيير. هو الحد الأدنى قبل أي تشغيل. وحدّه أن الرسائل الحقيقية تأتي بما لم تكتبه: لهجة لم تتوقعها، وطلبان في رسالة واحدة، وموسم يغيّر نوع الأسئلة.</p>
+<p dir="auto"><strong>التقييم الحي (Online evaluation)</strong> يقيس الوكيل على الرسائل الفعلية وقت وصولها. وأصعب ما فيه أن الرسالة الحية لا تأتي ومعها جوابها الصحيح، فلا بد من حَكَم: الموظف الذي يعتمد الرد أو يعدّله، أو مراجعة عيّنة متفق على حجمها.</p>
+<p dir="auto"><strong>وضع الظل هو أول تقييم حي وأسلمه.</strong> يعمل الوكيل على الرسائل الحقيقية ولا يرسل شيئاً، ثم يُقارَن ما كان سيفعله بما فعله الموظفون (<a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.html">وضع الظل</a>). وفي المرحلة التالية، حين يعتمد الموظف كل رد قبل إرساله، يصير تعديله هو الحَكَم: رد اعتُمد كما هو نجاح، ورد عُدّل تعديلاً جوهرياً إخفاق يُسجَّل.</p>
+<p dir="auto">والطريقتان حلقة واحدة:</p>
+<blockquote dir="auto">
+<p dir="auto">تقييم مسبق ← وضع الظل ← إخفاقات لم تكن في المجموعة ← حالات جديدة في <strong>مجموعة العمل</strong> (لا المحجوزة) ← تحسين ← تقييم مسبق من جديد</p>
+</blockquote>
+<p dir="auto">وما يُقاس حياً بعد ذلك يُكتب أسبوعياً في <a href="../../../../pages/03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.html">ورقة المؤشرات وسجل التغييرات</a> في المقرر 4.</p>
+<p dir="auto"><sub>هذا القسم مقتبس بتصرف من الدرس 10 «AI Agents in Production» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT. التفاصيل في <a href="../../../../pages/THIRD-PARTY.html">THIRD-PARTY.md</a>.</sub></p>
 <h2 id="النشاط-60-دقيقة-تصميم-120-تنفيذ-60-تحليل" dir="auto">النشاط (60 دقيقة تصميم، 120 تنفيذ، 60 تحليل)</h2>
 <ol>
 <li dir="auto">اكتب قاعدة الإطلاق.</li>
@@ -261,7 +271,7 @@
 </div>
 
 <hr>
-<p dir="auto"><strong>English summary.</strong> Why a demo is not evidence; the Academy&#39;s test-set composition (35 cases by its minimums, which satisfies the course&#39;s 30 with 10 in Saudi dialect); the case card with a severity column; pass criteria that can be checked, and abstention as a pass; rule-based, human and model judges and their limits; metrics per category; three runs per case; a release rule written first, with safety and authority cases at 100%; a held-back set against over-fitting; regression testing after every change. Activity: build the set and run the baseline, without fixing anything yet. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-6-guardrails-and-human-approval.html">Module 2.6</a>.</p>
+<p dir="auto"><strong>English summary.</strong> Why a demo is not evidence; the Academy&#39;s test-set composition (35 cases by its minimums, which satisfies the course&#39;s 30 with 10 in Saudi dialect); the case card with a severity column; pass criteria that can be checked, and abstention as a pass; rule-based, human and model judges and their limits; metrics per category; three runs per case; a release rule written first, with safety and authority cases at 100%; a held-back set against over-fitting; regression testing after every change; offline and online evaluation as one loop, with shadow mode as the first and safest online evaluation (adapted from lesson 10 of Microsoft&#39;s &quot;AI Agents for Beginners&quot;, MIT). Activity: build the set and run the baseline, without fixing anything yet. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-6-guardrails-and-human-approval.html">Module 2.6</a>.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=03-courses/02-build/lessons/2-5-evaluation.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2003-courses/02-build/lessons/2-5-evaluation.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2003-courses/02-build/lessons/2-5-evaluation.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
