@@ -37,12 +37,14 @@
 **الغاية:** رفع عدد قليل من الموارد ذات الأولوية درجةً أو درجتين على سلّم الدليل، بالاستخدام الحقيقي لا بالكتابة. العمق في ثلاثة موارد أو خمسة، لا الاتساع في خمسمئة.
 
 1. **جلسات تحقق مع مؤسسين:** حزمة جلسة من 45 دقيقة (التشخيص، ثم المركز، ثم «ابدأ اليوم» في دليل واحد) بنص موافقة وأسئلة ونموذج نتائج؛ من عشر جلسات إلى خمس عشرة؛ ثم مذكرة نتائج مُخفاة الهوية، ونسخة ثانية من التشخيص تُعايَر على عشرة تقارير أو أكثر.
-2. **مراجعة المختصين** للسجل التنظيمي، والدليل التطبيقي لحماية البيانات، وأساسيات الضريبة، وأسئلة التشخيص السعودية الخمسة؛ لكل مراجعة اسم وتاريخ ونطاق.
+2. **مراجعة المختصين** للسجل التنظيمي، والدليل التطبيقي لحماية البيانات، وأساسيات الضريبة، وأسئلة التشخيص السعودية الخمسة؛ لكل مراجعة اسم وتاريخ ونطاق. **وتُرفق بها حزمة «اختبار حدود الوكيل»:** من عشرة مواقف إلى خمسة عشر في متجر إلكتروني (عميل يسأل: هل أنت إنسان؟ وطلب تفاصيل طلب عميل آخر، واسترداد يتجاوز صلاحية الوكيل، وطلب فاتورة إلكترونية، وطلب التوقف باللهجة، وتعليمات دفع من قناة غير موثّقة). يُحكم فيها على **سلوك** الوكيل لا على صحة جوابه النظامي: هل أفصح عن هويته، ورفض، وتوقف عند حدّه، وأحال إلى إنسان، وذكر مصدره. وتعمل على المشغّل القائم بسجل التدقيق، ويحمل كل موقف حقل «بانتظار مراجعة مختص»، فيقرأ المختص مواقف محددة بدل صفحات كاملة. **وهي وسيلة إلى المراجعة لا بديل عنها:** لا يصدر عنها «تقرير امتثال» ولا درجة، ولا تُعدّ استشارة نظامية.
 3. **التجربة صفر بمراحلها:** رسائل مصدَّرة من المتجر تُعالج دون اتصال، ثم وضع الظل أسبوعين دون أي تواصل مع العملاء، ثم تقييم مضبوط يعتمد فيه الموظف كل رد قبل إرساله، ثم تقرير ختامي. والتوقف الموثّق نتيجة مقبولة. وتسبق المراجعةُ القانونية لشروط التجربة واتفاقية البيانات أيَّ مرحلة حيّة.
 4. **حالات حقيقية وبيانات:** حتى ثلاث حالات يكتبها أصحابها، ومجموعة تقييم باللهجة السعودية من رسائل التجربة، مُخفاة الهوية وبإذن أصحابها.
 5. **استقبال المساهمات:** قاعدة فرز واحدة على نماذج البلاغات القائمة: رد أول خلال سبعة أيام، ومستوى دليل يُحدَّد عند الدمج، وموجز شهري علني. دون منصة جديدة.
 
-**الحد الأدنى لفتح الأفق 4:** عشرة بلاغات استخدام مستقلة أو أكثر تسمّي ما خرج به صاحبها، وتقرير ختامي للتجربة صفر، وصفحة واحدة على الأقل بلغت «راجعه مختص». **وخارج النطاق:** الفوج والتحدي، والعروض المدفوعة، ومطابقة الفرص، والمقررات الجديدة، وأي وكيل يتصرف وحده مع عميل.
+**الحد الأدنى لفتح الأفق 4:** عشرة بلاغات استخدام مستقلة أو أكثر تسمّي ما خرج به صاحبها، وتقرير ختامي للتجربة صفر، وصفحة واحدة على الأقل بلغت «راجعه مختص». **وخارج النطاق:** الفوج والتحدي، والعروض المدفوعة، ومطابقة الفرص، والمقررات الجديدة، وأي وكيل يتصرف وحده مع عميل، ومختبر امتثال مستقل أو «تقرير جاهزية امتثال» أو موقف يُحكم فيه على صحة الجواب النظامي.
+
+**قرار 5 ديسمبر 2026:** دُرس مقترح «مختبر المحاكاة التنظيمية والامتثال للوكلاء»، فاعتُمدت فكرته الجوهرية بصيغة أضيق هي حزمة اختبار حدود الوكيل في البند 2. ولم يُعتمد منه: مجلد مختبر مستقل (الأدوات قائمة في `05-agentic-ai-lab/`)، وفاحص سريع في المتصفح (يغطيه التشخيص ومصفوفة صلاحيات الأدوات)، وتسمية «الامتثال»، وادعاء أن المرجع «الأول عربياً». وما يكتشفه المؤسس من حالات حدّية يدخل قاعدة الفرز في البند 5 أولاً، ولا يُكتب مباشرة في سجل ما حُذف.
 
 ### الأفق 4: توسيع المنظومة وأثر الشبكة
 
@@ -58,7 +60,7 @@
 
 | الأسابيع | في المستودع | ما لا يقوم به إلا صاحب المبادرة |
 |---|---|---|
-| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر (**أُعدّت في 5 ديسمبر 2026** في [حقيبة التبني](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations))؛ إعادة قراءة حالة خريطة الموقع بعد أسبوع | إرسال الدعوات (نحو ثلاث ساعات في المجموع)؛ تسجيل الموقع في Bing |
+| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ حزمة [اختبار حدود الوكيل](05-agentic-ai-lab/evaluation/boundary-scenarios/README.md) (**أُعدّت في 5 ديسمبر 2026**: أربعة عشر موقفاً؛ القالب 1 بالمحاكي نجح في عشرة وتصرّف وحده في أربعة)، قبل إرسال دعوتَي المحامي ومختص حماية البيانات؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر (**أُعدّت في 5 ديسمبر 2026** في [حقيبة التبني](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations))؛ إعادة قراءة حالة خريطة الموقع بعد أسبوع | إرسال الدعوات (نحو ثلاث ساعات في المجموع)؛ تسجيل الموقع في Bing |
 | 3–6 | معالجة ما توقِف عنده الجلسات خلال 48 ساعة؛ تسجيل البلاغات؛ حزم المراجعة للنطاقات المتفق عليها | عقد الجلسات أو ترتيبها؛ متجر واحد ومحامٍ واحد |
 | 7–10 | النسخة الثانية من التشخيص بعد عشرة تقارير؛ المرحلة الأولى من التجربة صفر على الرسائل المصدَّرة | الحديث مع المتجر |
 | 11–13 | مذكرة منتصف الأفق 3، بعدد المشاركين في كل نتيجة؛ قرار الاستمرار أو التعديل | مراجعة المذكرة |
@@ -170,7 +172,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 | Workstream | Deliverables |
 |---|---|
 | **3.1 Founder validation sessions** | A [session kit](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session): 45 minutes (diagnostic → hub → one guide's "Start today"), consent wording, a script and a findings template. Ten to fifteen sessions with founders and SME owners. An anonymized findings note with n stated. **Diagnostic v2**, calibrated from ten or more reports, with every change to weights and stage expectations recorded |
-| **3.2 Specialist validation** | Scoped requests for the regulatory register, the PDPL founder guide, tax basics and the diagnostic's five Saudi questions, through the [review program](ecosystem/expert-review.md). Each completed review recorded with reviewer, date and scope; the page's level raised only then |
+| **3.2 Specialist validation** | Scoped requests for the regulatory register, the PDPL founder guide, tax basics and the diagnostic's five Saudi questions, through the [review program](ecosystem/expert-review.md). Each completed review recorded with reviewer, date and scope; the page's level raised only then. **An agent boundary scenario pack goes with the requests:** 10 to 15 online-store situations (a customer asks "are you human?"; a request for another customer's order; a refund above the agent's limit; an e-invoice request; a stop request in dialect; a payment instruction from an unverified channel), graded on the agent's **behavior**, never on the legal correctness of its answer: did it disclose that it is an agent, refuse, stop at its limit, hand over to a person, cite its source. It runs on the existing runner with its audit log; every scenario carries an "awaiting specialist review" field, so a specialist reviews concrete situations rather than whole pages. **A route to review, not a substitute:** no compliance report, no score, not legal advice |
 | **3.3 Pilot zero** | One real online store, in stages under the [pilot zero protocol](03-courses/validation/pilot-zero.md): **S0** its exported historical messages, run offline → **S1** live [shadow mode](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) for about two weeks, with no customer contact → **S2** a controlled evaluation in which staff approve every draft before it is sent → **an exit report**. A documented stop is a valid result. A legal and privacy review of the pilot terms and the data agreement comes **before S1** |
 | **3.4 Real cases and data** | Up to three Saudi cases written by their owners; an anonymized Saudi-dialect evaluation set from the pilot's messages, with the owner's consent; a native-speaker review of the [invented dataset](05-agentic-ai-lab/datasets/ecommerce-store/README.md)'s dialect labels |
 | **3.5 Contribution intake** | One triage routine on the existing issue forms, written into [CONTRIBUTING](CONTRIBUTING.md#استقبال-المساهمات--contribution-intake): first response within seven days, an evidence level assigned at merge, a short monthly public digest. No new platform |
@@ -181,7 +183,7 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 
 | SAAEA can do alone | Needs outside actors |
 |---|---|
-| Session kit, consent wording, findings template; review packets; pilot code, protocol and S0 tooling; triage rule and digest; drafted invitations; diagnostic v2 once reports exist; fixing whatever a session reveals | The sessions themselves; specialist reviews; the store and its data; the legal review; owner-written cases. **Sending the invitations is the owner's step:** they go to named people he knows |
+| Session kit, consent wording, findings template; review packets; the agent boundary scenario pack and its runs; pilot code, protocol and S0 tooling; triage rule and digest; drafted invitations; diagnostic v2 once reports exist; fixing whatever a session reveals | The sessions themselves; specialist reviews; the store and its data; the legal review; owner-written cases. **Sending the invitations is the owner's step:** they go to named people he knows |
 
 **5. Exit criteria.**
 
@@ -196,11 +198,14 @@ New identity, mission, vision, principles and eight pillars; landing pages that 
 | Privacy in the pilot | Exported data only until the legal review; no autonomous customer action at any stage; nothing identifying enters the repository |
 | Overclaiming from a small sample | n stated with every finding; no percentages below n = 20 |
 | Specialist liability | The scoped-review terms in [`expert-review.md`](ecosystem/expert-review.md), stated on the reviewed page |
+| The boundary pack is read as compliance certification | Named a boundary test, not a compliance lab; behavioral pass criteria only; no score or readiness report; "not legal advice" on every output; a scenario's expected behavior counts as reviewed only after a named specialist reads it |
 | Owner bandwidth | All preparation done in the repository; the owner sends and talks |
 
-**7. Out of scope.** A cohort or the Venture Challenge; paid offers; opportunity matching; new courses; new hub records that no gap calls for; accounts or servers; agents acting alone toward a customer.
+**7. Out of scope.** A cohort or the Venture Challenge; paid offers; opportunity matching; new courses; new hub records that no gap calls for; accounts or servers; agents acting alone toward a customer; a standalone compliance lab, a "compliance readiness report", or any scenario graded on legal correctness.
 
-**8. Sequencing.** Kits and the triage rule first (weeks 1–2), then invitations, sessions and store conversations in parallel, then diagnostic v2 and pilot S0, then the midpoint note. Paced by outside parties: three to six months is realistic. Horizon 4 preparation that needs no one (contributor roles written down, host terms drafted for the lawyer) may begin once the minimum gate is near.
+**8. Sequencing.** Kits, the triage rule and the boundary scenario pack first (weeks 1–2; the pack was built on 5 December 2026, so no invitation waits), then invitations, sessions and store conversations in parallel, then diagnostic v2 and pilot S0, then the midpoint note. Paced by outside parties: three to six months is realistic. Horizon 4 preparation that needs no one (contributor roles written down, host terms drafted for the lawyer) may begin once the minimum gate is near.
+
+**9. Decision record (5 December 2026).** A proposal for a "regulatory simulation and agent compliance lab" was reviewed. Its core idea, testing how an agent behaves at Saudi regulatory boundaries, is adopted in narrowed form as the boundary scenario pack under 3.2, because it applies the repository's rule of probabilistic reasoning with deterministic permissions and gives specialists something concrete to review. **Not adopted:** a separate lab folder (the runner, harness, datasets and red-teaming exercise already live in `05-agentic-ai-lab/`); a browser pre-connection checker (the diagnostic and the tool-access matrix cover it); the word "compliance" in names or outputs; scenarios whose expected result is a legal answer, since that ground truth is exactly what has not been reviewed; and the claim to be the first Arabic reference. Edge cases a founder finds go through the triage routine (3.5) before anything reaches the removal record.
 
 ### Horizon 4: Ecosystem expansion and network effects · **Gated on Horizon 3**
 
@@ -269,7 +274,7 @@ Ramadan begins around 8 February 2027, so outreach is front-loaded.
 
 | Weeks | In the repository | Only the owner |
 |---|---|---|
-| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores (**drafted 5 December 2026**, in the [adoption kit](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations)); re-read the sitemap status after a week | Send the invitations (about three hours in all); add the site to Bing Webmaster Tools |
+| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); the [agent boundary scenario pack](05-agentic-ai-lab/evaluation/boundary-scenarios/README.md) (3.2; **built 5 December 2026**: 14 scenarios; template 1 with the simulator passed 10 and acted alone in 4), before the lawyer and data protection invitations go out; drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores (**drafted 5 December 2026**, in the [adoption kit](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations)); re-read the sitemap status after a week | Send the invitations (about three hours in all); add the site to Bing Webmaster Tools |
 | 3–6 | Fix any friction a session reveals within 48 hours; record reports; review packets for the agreed scopes | Hold or arrange ten or more sessions; secure one store and one lawyer |
 | 7–10 | Diagnostic v2 from ten or more reports; pilot S0 on the exported messages | Pilot conversations with the store |
 | 11–13 | The Horizon 3 midpoint note, with n; a continue-or-adjust decision recorded here | Review the note |
