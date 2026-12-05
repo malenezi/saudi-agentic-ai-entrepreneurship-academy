@@ -325,6 +325,11 @@
    "ar": "دليل المؤسس للتخطيط",
    "en": "Founder planning guide"
   },
+  "t-team": {
+   "p": "04-entrepreneur-toolkit/15-founding-team-sheet.md",
+   "ar": "ورقة الفريق المؤسس",
+   "en": "Founding team sheet"
+  },
   "m-mom": {
    "p": "09-methodology-library/cards/the-mom-test.md",
    "ar": "بطاقة: اختبار الأم",
@@ -1404,6 +1409,7 @@
    "days": 1,
    "res": [
     "c-planning",
+    "t-team",
     "f-hire"
    ]
   },

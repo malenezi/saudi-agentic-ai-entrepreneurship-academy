@@ -21,7 +21,7 @@
 | `02-saudi-market-knowledge-framework/` | 78 | 12 domains, regulatory register, official directory, funding directory (JSON and page), 5 compliance tools, compliance checklist, 12 founder agents with recorded runs |
 | `tools/` | 28 | Site, library, slide, diagram and workflow builders; checkers; run harnesses |
 | root | 23 | README (Arabic, English), START-HERE, ROADMAP, CHANGELOG, RELEASE-READINESS, SOURCES, licences, CITATION.cff, SECURITY, CONTRIBUTING, landing pages, reader, library page, site index |
-| `04-entrepreneur-toolkit/` | 19 | 14 templates, 4 calculators |
+| `04-entrepreneur-toolkit/` | 20 | 15 templates, 4 calculators |
 | `tests/` | 18 | 362 tests |
 | `assets/` | 13 | Banner, 4 videos with posters and transcripts, vendored `marked` |
 | `.github/` | 12 | CI, weekly link check, issue forms, PR template, Dependabot |
@@ -81,5 +81,5 @@ The reader's search box (`read.html`) still searches the titles and headings of 
 ## Catalog rules
 
 - `tools/build_catalog.py` finds resources on disk by rule, so a new template, lesson, case or card appears without editing the builder. Descriptions of tools and the vocabulary (pillars, audiences, questions, stages, evidence levels, topics) live in `tools/catalog_data.py`.
-- `tests/test_catalog.py` fails if a counted asset goes missing (28 lessons, 14 templates, 4 calculators, 12 agents, 5 workflows, 8 labs, 17 exercises, 15 cases, 12 domains, every library card), if an item claims an evidence level nothing has reached, or if the generated pages are stale.
+- `tests/test_catalog.py` fails if a counted asset goes missing (28 lessons, 15 templates, 4 calculators, 12 agents, 5 workflows, 8 labs, 17 exercises, 15 cases, 12 domains, every library card), if an item claims an evidence level nothing has reached, or if the generated pages are stale.
 - Where a framework page has a fuller Arabic twin (`*.ar.md`), the Arabic directory opens the twin and the English directory opens the main page.

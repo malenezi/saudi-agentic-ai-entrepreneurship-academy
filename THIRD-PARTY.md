@@ -17,6 +17,73 @@ One exception, outside teaching and testing: the builder of the video series in 
 | Academy brand assets | `assets/brand/` | Made for this repository; CC BY 4.0 with the rest of the content |
 | Video series | `assets/videos/*.mp4` | Made for this repository from `tools/video_series/`; CC BY 4.0. Three outside components are inside the rendered files: see the next table |
 
+## Adapted text
+
+Passages rewritten in Arabic for the Saudi context from two MIT-licensed courses. Nothing is copied verbatim; each adapted section carries a one-line credit, and the licences' notices are kept below as MIT requires. Read at the commits named on 5 December 2026.
+
+| Where in SAAEA | Adapted from | Licence |
+|---|---|---|
+| [`journey/gates.md`](journey/gates.md), "the four honest exits from Gate 1" | Panaversity, *The AI-Native Founders Academy*, `step-15-the-idea-gate/README.md` ([learn-ai-native-startup](https://github.com/panaversity/learn-ai-native-startup) at `b955303`) | MIT, © 2026 Panaversity |
+| [`04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md`](04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md), section 0 (sponsor and success agreement) | Same course, `step-26-first-users/README.md`, "The sponsor and the contract of success" | MIT, © 2026 Panaversity |
+| [`03-courses/01-opportunity/templates/interview-evidence-pack.md`](03-courses/01-opportunity/templates/interview-evidence-pack.md), section 9 (consent and where evidence is kept) | Same course, `docs/privacy-and-evidence.md` | MIT, © 2026 Panaversity |
+| [`04-entrepreneur-toolkit/15-founding-team-sheet.md`](04-entrepreneur-toolkit/15-founding-team-sheet.md) | Same course, `step-08-the-founding-pair/README.md` | MIT, © 2026 Panaversity |
+| [Lesson 2.2](03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md), section 7 (four context failures) | Microsoft, *AI Agents for Beginners*, `12-context-engineering/README.md` ([ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) at `aab2f40`) | MIT, © Microsoft Corporation |
+| [Lesson 2.5](03-courses/02-build/lessons/2-5-evaluation.md), section 8 (offline and online evaluation) | Same course, `10-ai-agents-production/README.md`, "Agent Evaluation" | MIT, © Microsoft Corporation |
+
+Panaversity's course builds on Anthropic's *The Founder's Playbook*, which its licence excludes; nothing from the playbook is adapted here. The SAAEA versions use SAAEA's own examples (Saudi online stores, SAAEA's gates and templates) and make no legal statement the sources did not.
+
+<details><summary>MIT licence notices of the adapted sources</summary>
+
+```text
+MIT License
+
+Copyright (c) 2026 Panaversity
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+```text
+MIT License
+
+Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE
+```
+
+</details>
+
 ## Inside the rendered videos
 
 | Component | How it is used | Terms |

@@ -18,7 +18,7 @@ For [Module 3.7](../lessons/3-7-setting-up-the-business.md). A map, not advice: 
 | 2 | الشكل النظامي وسبب اختياره · Legal form and the reason | | ● | [مسار التأسيس](../../../02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md) |
 | 3 | الشركاء: لا موظف حكومي بينهم، أو سُئل محامٍ · Partners: none is a government employee, or a lawyer was asked | | ● | مسار التأسيس، القسم 1 |
 | 4 | إن كان أحدهم غير سعودي: مسار تسجيل الاستثمار · A non-Saudi founder: the investment registration route | | ● | مسار التأسيس، القسم 4 |
-| 5 | اتفاق المؤسسين، ونقل ما بُني سابقاً إلى الشركة · Founders' agreement and assignment of earlier work | | ● | [الملكية الفكرية](../../../02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md) |
+| 5 | اتفاق المؤسسين، ونقل ما بُني سابقاً إلى الشركة · Founders' agreement and assignment of earlier work | | ● | [ورقة الفريق المؤسس](../../../04-entrepreneur-toolkit/15-founding-team-sheet.md) قبل المحامي، و[الملكية الفكرية](../../../02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md) |
 | 6 | ثلاثة إلى خمسة أسماء، وفحص العلامة التجارية لكل منها · Three to five names, each checked against trade marks | | | مسار التأسيس، القسم 2 |
 | 7 | النشاط، وهل يحتاج ترخيصاً من جهة تنظيمية · The activity, and whether a regulator's licence is needed | | ● | [هل أنا منظَّم؟](../../../02-saudi-market-knowledge-framework/10-sector-regulations/am-i-regulated.md) |
 

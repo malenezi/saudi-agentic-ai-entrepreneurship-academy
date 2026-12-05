@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-أربعة عشر قالباً ثنائي اللغة تغطي الرحلة من الفكرة إلى العرض الاستثماري. انسخ القالب، املأه، وعُد إليه كلما تعلّمت شيئاً جديداً من عملائك.
+خمسة عشر قالباً ثنائي اللغة تغطي الرحلة من الفكرة إلى العرض الاستثماري. انسخ القالب، املأه، وعُد إليه كلما تعلّمت شيئاً جديداً من عملائك.
 
 | # | القالب | الغرض | المقرر |
 |---|---|---|---|
@@ -20,6 +20,7 @@
 | 12 | [ملف الفحص التقني لمشروع وكيلي](12-agentic-due-diligence-pack.md) + [حاسبة التخفيف](round_dilution.py) | ما يفحصه مستثمر أو مشترٍ في منتج وكيلي، ودليل كل بند | 4 |
 | 13 | [ورقة التخطيط الهجين](13-hybrid-planning-sheet.md) | ما الثابت وما يُجرَّب: خريطة الافتراضات، وفرز القرارات، والبوابات، وثلاثة أسطر لكل اتفاق. شرحها في [دليل المؤسس للتخطيط](../03-courses/founder-planning-guide.md) | الكل |
 | 14 | [ورقة شروط التجربة المدفوعة](14-paid-pilot-terms-sheet.md) + [حاسبة العائد عند العميل](buyer_return.py) | ما يُملأ مع العميل بعد موافقته المبدئية: مراحل الوكيل من الظل إلى العيّنة، والحدود والإيقاف، ومن يتحمّل ماذا، والبيانات، وقاعدة القرار، والسعر بعد التجربة. وهي ما تسلّمه للمحامي | 3 |
+| 15 | [ورقة الفريق المؤسس](15-founding-team-sheet.md) | ما يتفاهم عليه المؤسسون قبل المحامي: من يملك أي نصف من المشروع، والوقت، وكيف تُتخذ القرارات، وما بُني قبل التأسيس، وماذا يحدث إن تغيّر شيء. بلا أي حكم نظامي | 3، الكل |
 
 </div>
 
@@ -45,14 +46,15 @@
 | [12 ملف الفحص التقني](12-agentic-due-diligence-pack.md) | منتج يعمل | ستة أسئلة يفحصها المستثمر، ودليل كل منها أو «مفتوح» | نصف يوم | [حاسبة التخفيف](../tools.html#dilution) |
 | [13 ورقة التخطيط الهجين](13-hybrid-planning-sheet.md) | اتجاه المشروع | الثابت والمُجرَّب، والبوابات، وإيقاع المراجعة | ساعة | |
 | [14 ورقة شروط التجربة المدفوعة](14-paid-pilot-terms-sheet.md) | موافقة مبدئية من عميل | المراحل، والحدود والإيقاف، والبيانات، والسعر بعد التجربة، لتسلّمها للمحامي | ساعة مع العميل | [حاسبة العائد](../tools.html#return) |
+| [15 ورقة الفريق المؤسس](15-founding-team-sheet.md) | شريك أو خبير ملتزم، أو نية ضم أحد | الأدوار والوقت وقواعد القرار وأسئلة للمحامي | ساعة مع الشريك | |
 
 </div>
 
-Fourteen bilingual templates covering the journey from idea to investor pitch, with four small calculators (cost per resolved task, the customer's return, first-customers funnel, dilution across rounds; Python standard library, no installation). The calculators and the opportunity assessment also run in the [browser](../tools.html), tested to give the same figures as the scripts. The table above gives, for each template, what you need first, what you get, and a planning estimate of the time. Copy, fill in and revisit each time you learn something from customers.
+Fifteen bilingual templates covering the journey from idea to investor pitch, with four small calculators (cost per resolved task, the customer's return, first-customers funnel, dilution across rounds; Python standard library, no installation). The calculators and the opportunity assessment also run in the [browser](../tools.html), tested to give the same figures as the scripts. The table above gives, for each template, what you need first, what you get, and a planning estimate of the time. Copy, fill in and revisit each time you learn something from customers.
 
 **How to use them with an AI assistant.** Fill in template 10 first and give it to your assistant. Then ask it to interview you through any other template, one question at a time, and to challenge weak answers. The [skills](../05-agentic-ai-lab/skills/README.md) do this for you.
 
-**Legal note.** Templates 9 and 14 and section 6 of template 13 are outlines for discussion and have not been reviewed by a lawyer. Have a licensed Saudi lawyer review any document before you sign it.
+**Legal note.** Templates 9, 14 and 15 and section 6 of template 13 are outlines for discussion and have not been reviewed by a lawyer. Have a licensed Saudi lawyer review any document before you sign it.
 
 ## Related templates in Riyada · قوالب ذات صلة في «ريادة»
 

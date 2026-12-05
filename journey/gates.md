@@ -22,6 +22,21 @@
 
 **أو قرار بالتوقف:** إن أسقط الدليل الفكرة، فاكتب صفحة واحدة تقول ما الذي افترضته، وما الذي وجدته، ولماذا تتوقف. هذه نتيجة معتبرة، ويتخرج بها المشارك في مستوى «متحقِّق».
 
+### المخارج الأربعة الصادقة من البوابة 1
+
+البوابة لا تُختم بنعم أو لا فقط. أيّ مخرج من الأربعة يُقبل إن دافع عنه صاحبه بدليله:
+
+| المخرج | متى يصح | ما يُكتب |
+|---|---|---|
+| **المضي** إلى بناء الوكيل | المشكلة حقيقية ومتكررة ومكلفة بكلام أصحابها، وثمة منشأة فعلت شيئاً: قبلت الاستضافة، أو أعطت وقتاً، أو عرّفت بصاحب قرار | الأطروحة كما في الشروط أعلاه |
+| **التحويل** إلى مشكلة أخرى | ظهرت في المقابلات مشكلة أقوى من التي بدأت بها، أو شريحة أخرى تعاني أكثر | الفرضية الجديدة بكلمات من قابلتهم، والعودة إلى الأسبوع الثاني بها |
+| **البدء خدمةً** قبل المنتج | هناك من يريد النتيجة الآن ولا ينتظر وكيلاً جاهزاً | العرض: تنجز العمل بنفسك بمساعدة أدوات الذكاء الاصطناعي لمنشأة تدفع، وتبني الوكيل من هذا العمل نفسه. كثيراً ما يكون أقصر الطرق إلى أول إيراد، وأصدقها في معرفة العمل |
+| **التوقف** | لم يثبت الدليل المشكلة، أو أثبت أن أصحابها راضون بما لديهم | صفحة القرار بالتوقف أعلاه |
+
+في كل مخرج اكتب أيضاً **ما الذي يقلب قرارك**: أي دليل لو ظهر لاخترت مخرجاً آخر. والمجاملة («فكرة رائعة»، «أكيد بنستخدمه») ليست دليلاً على أي مخرج؛ ما يُحتسب هو ما فعله الشخص لا ما قاله، كما في مستويات الدليل في [حزمة أدلة المقابلات](../03-courses/01-opportunity/templates/interview-evidence-pack.md).
+
+<sub>مقتبس بتصرف من الخطوة 15 «The Idea Gate» في أكاديمية Panaversity للمؤسسين، رخصة MIT. التفاصيل في [THIRD-PARTY.md](../THIRD-PARTY.md).</sub>
+
 ## البوابة 2: وكيل في وضع الظل
 
 نهاية الأسبوع الثامن، قرابة اليوم 60.
@@ -79,6 +94,17 @@ A gate is a decision made on evidence the assessor can see. What has no evidence
 - [ ] An opportunity thesis with a price hypothesis
 
 **Or a no-go:** one page on what you assumed, what you found and why you stop. This is a legitimate result and graduates as *Validated*.
+
+**The four honest exits from Gate 1.** Any of the four passes when it is argued from evidence:
+
+- **Proceed** to building the agent: the problem is real, frequent and costly in its owners' words, and a business did something (agreed to host, gave time, introduced a decision-maker).
+- **Pivot** to another problem: the interviews revealed a stronger problem or a segment that suffers more. Write the new hypothesis in the interviewees' words and return to week 2 with it.
+- **Start as a service first:** someone wants the result now. Do the work yourself, with AI tools, for a business that pays, and build the agent from that work. Often the shortest route to first revenue and the most honest way to learn the work.
+- **Stop:** the evidence did not establish the problem, or showed its owners are content with what they have. Use the no-go page above.
+
+For each exit, also write **what would reverse it**. A compliment ("great idea", "we'd definitely use it") is evidence for none of them: what counts is what people did, as in the evidence levels of the [interview evidence pack](../03-courses/01-opportunity/templates/interview-evidence-pack.md).
+
+<sub>Adapted from step 15, "The Idea Gate", of Panaversity's AI-Native Founders Academy (MIT). See [THIRD-PARTY.md](../THIRD-PARTY.md).</sub>
 
 ### Gate 2: agent in shadow mode (end of week 8, about day 60)
 
