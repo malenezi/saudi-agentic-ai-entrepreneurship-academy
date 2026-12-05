@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Platform-first entry, prototype session, tamper-evident audit log, three threats (5 December 2026)
+
+The second set from the open-source review, at the owner's request. Adapted from the same two MIT courses, nothing linked out; credits in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).
+
+- **Methodology card 87, [platform-first market entry](09-methodology-library/cards/platform-first-entry.md):** reaching Saudi online stores from inside Salla or Zid: a private app for the pilot store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers. Written at the owner's request under the content policy. Linked from Lesson 3.5, guide 10 and the online-store recipe.
+- **Salla and Zid facts, [SOURCES.md](SOURCES.md) A268 to A273**, read on 5 December 2026: app store pricing models and trials, the private-app route on each platform, Zid's review and payout terms. Neither platform's pages state a revenue share SAAEA can quote: Zid's help page shows a 20% figure without saying whose share it is, so the card quotes none. The platforms' merchant counts are labelled as their own marketing figures.
+- **Exercise A4, [prototype session](05-agentic-ai-lab/exercises/a4-prototype-session.md):** one core interaction on invented data, five people from the segment, behavior logged rather than opinions, and one change to the solution concept, between Modules 1.5 and 1.7. Eighteen exercises now.
+- **Tamper-evident audit log:** `tools/reality_run.py` (runner version 2) chains every line to the one before it with SHA-256, prints the head, and adds `verify [--head]` and `approve --n --by --decision`, which binds a person's decision to the exact line. Standard library only; it shows that a file changed, not who changed it. Eight tests in `tests/test_audit_chain.py` and one in `tests/test_reality_run.py`. The two logs in `audit-logs/` predate it and have no chain.
+- **Threats:** Lesson 4.4 adds knowledge-base poisoning and cascading errors; exercise R7 adds those two and resource exhaustion as test families.
+- **Evidence level:** the card, the exercise and the lesson text are documented; the audit chain is technically tested. Nothing was tried with founders, Salla or Zid.
+
 ### Adapted founder instruments and build lessons (5 December 2026)
 
 From a review of five open-source courses against SAAEA, the six passages that fill a gap SAAEA had, adapted in Arabic for the Saudi context from MIT-licensed sources (Panaversity's AI-Native Founders Academy and Microsoft's AI Agents for Beginners). Nothing is copied verbatim and nothing is linked out; credits and licence notices are in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).

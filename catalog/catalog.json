@@ -3070,6 +3070,30 @@
    "href": "pages/05-agentic-ai-lab/exercises/a3-sourced-case.html"
   },
   {
+   "id": "05-agentic-ai-lab-exercises-a4-prototype-session",
+   "p": "05-agentic-ai-lab/exercises/a4-prototype-session.md",
+   "pillar": "lab",
+   "type": "exercise",
+   "t_ar": "A4: جلسة النموذج الأولي",
+   "t_en": "A4: Prototype session",
+   "d_ar": "",
+   "d_en": "",
+   "stages": [
+    "build"
+   ],
+   "aud": [
+    "student",
+    "developer",
+    "founder"
+   ],
+   "tasks": [
+    "opportunity"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/05-agentic-ai-lab/exercises/a4-prototype-session.html"
+  },
+  {
    "id": "05-agentic-ai-lab-exercises-b1-agent-messages-in-arabic",
    "p": "05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md",
    "pillar": "lab",
@@ -5440,6 +5464,32 @@
    "ev": "documented",
    "nature": "",
    "href": "pages/09-methodology-library/cards/go-to-market.html"
+  },
+  {
+   "id": "09-methodology-library-cards-platform-first-entry",
+   "p": "09-methodology-library/cards/platform-first-entry.md",
+   "pillar": "methods",
+   "type": "method",
+   "t_ar": "الدخول عبر منصات المتاجر",
+   "t_en": "Platform-First Market Entry",
+   "d_ar": "ابدأ من داخل المنصة التي يعمل عليها التاجر، سلة أو زد، بتطبيق خاص لمتجر واحد ثم نشر عام، بعقد داخلي واحد ومحوّل لكل منصة، وشروط تحوّل بأرقام.",
+   "d_en": "Start inside the platform the merchant runs, Salla or Zid: a private app for one store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers.",
+   "stages": [
+    "commercialise",
+    "operate",
+    "scale"
+   ],
+   "aud": [
+    "researcher",
+    "consultant",
+    "student",
+    "founder",
+    "trainer"
+   ],
+   "tasks": [],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/09-methodology-library/cards/platform-first-entry.html"
   },
   {
    "id": "09-methodology-library-cards-agent-opportunity-assessment",

@@ -1,10 +1,10 @@
 # تمارين المختبر · Lab exercises
 
-Last reviewed: 19 November 2026
+Last reviewed: 5 December 2026
 
 <div dir="rtl">
 
-سبعة عشر تمريناً عملياً. أربعة عشر تستخدم أدوات المستودعين المرافقين: [«ريادة»](https://github.com/malenezi/riyada) (الرمز R) و[«بيان»](https://github.com/malenezi/bayan) (الرمز B). وثلاثة تستخدم مهارات الأكاديمية نفسها في أي مساعد (الرمز A). كل تمرين يأخذ مخرجاً من مقرر ويحوّله إلى شيء يُفحص: ملف يمر من مدقق، أو نموذج يُبنى بلا تحذير مانع. لماذا هذه الأدوات وكيف ترتبط بالمنهج: [المستودعات المرافقة](../../07-resources/companion-repositories.md).
+ثمانية عشر تمريناً عملياً. أربعة عشر تستخدم أدوات المستودعين المرافقين: [«ريادة»](https://github.com/malenezi/riyada) (الرمز R) و[«بيان»](https://github.com/malenezi/bayan) (الرمز B). وأربعة تستخدم مهارات الأكاديمية وأدواتها (الرمز A)، آخرها جلسة النموذج الأولي A4 مع أشخاص حقيقيين. كل تمرين يأخذ مخرجاً من مقرر ويحوّله إلى شيء يُفحص: ملف يمر من مدقق، أو نموذج يُبنى بلا تحذير مانع. لماذا هذه الأدوات وكيف ترتبط بالمنهج: [المستودعات المرافقة](../../07-resources/companion-repositories.md).
 
 | # | التمرين | الأداة | المقرر والوحدة | الزمن | معيار الإنجاز |
 |---|---|---|---|---|---|
@@ -24,11 +24,12 @@ Last reviewed: 19 November 2026
 | A1 | [غرفة العرض](a1-pitch-room.md) | مهارة الأكاديمية 10 | 4 · 4.5 و4.6 | 90 دقيقة | جولتان، وكل إجابة ضعيفة لها دليل ناقص وتاريخ |
 | A2 | [بروفة المقابلة](a2-interview-rehearsal.md) | مهارة الأكاديمية 11 | 1 · 1.5 | 60 دقيقة | أسئلة الوقائع أكثر من النصف، ولا إجابة من المساعد في سجل الأدلة |
 | A3 | [حالة موثّقة من مصادر مفتوحة](a3-sourced-case.md) | مهارة الأكاديمية 12 وبرنامجها | 3 · 3.2 و3.5، و4 · 4.5 | ساعتان إلى ثلاث | `case_lint.py --strict` بلا ملاحظات، وكل رابط فُتح |
+| A4 | [جلسة النموذج الأولي](a4-prototype-session.md) | «بيان» ومتجر الأكاديمية المختلق | 1 · بين 1.5 و1.7 | نصف يوم، ثم خمس جلسات | خمس جلسات بالسلوك لا بالآراء، وتغيير واحد على الأقل في مفهوم الحل |
 | B6 | [مسرد المنشأة واتساق المصطلحات](b6-terminology.md) | برنامج الأكاديمية و«بيان» | 2 · 2.2، و3 · 3.1 | 90 دقيقة | `terminology_lint.py --strict` بلا ملاحظات |
 
 ## ترتيب مقترح
 
-R1 ثم A2 ثم R5 في المقرر 1. R2 ثم R3 ثم B1 ثم B6 ثم R8 ثم R6 ثم R7 في المقرر 2. R4 و B2 في المقرر 3. A3 في المقرر 3 أو 4. B5 و B3 ثم A1 في المقرر 4، و B4 للمسار العميق. تمارين أخرى اقتُرحت وأُجّلت أو لم تُعتمد، وأسبابها في [ما لم يُعتمد](not-adopted.md).
+R1 ثم A2 ثم R5 ثم A4 في المقرر 1. R2 ثم R3 ثم B1 ثم B6 ثم R8 ثم R6 ثم R7 في المقرر 2. R4 و B2 في المقرر 3. A3 في المقرر 3 أو 4. B5 و B3 ثم A1 في المقرر 4، و B4 للمسار العميق. تمارين أخرى اقتُرحت وأُجّلت أو لم تُعتمد، وأسبابها في [ما لم يُعتمد](not-adopted.md).
 
 ## قبل أن تبدأ
 
@@ -56,4 +57,4 @@ python3 --version   # 3.9 or newer
 
 ---
 
-**English.** Fourteen hands-on exercises that use the two companion repositories: eight coded R (R1 to R8) and six coded B (B1 to B6). Added in v0.4: market intelligence with a claim register (R5), agent evaluation over repeated runs (R6), red teaming (R7), a data quality and governance check (R8), a venture dashboard computed from synthetic data (B5), a venture glossary with a terminology linter (B6), and a source check for decks in B3. Proposals that were deferred or not adopted are listed in [not-adopted.md](not-adopted.md). Each takes a course deliverable and turns it into something a script can check. All of them work without an agent, by filling templates by hand and running the scripts. The commands were run on the review date; the exercises have not been tried with learners yet.
+**English.** Fourteen hands-on exercises that use the two companion repositories: eight coded R (R1 to R8) and six coded B (B1 to B6). Added in v0.4: market intelligence with a claim register (R5), agent evaluation over repeated runs (R6), red teaming (R7), a data quality and governance check (R8), a venture dashboard computed from synthetic data (B5), a venture glossary with a terminology linter (B6), and a source check for decks in B3. A4, added on 5 December 2026, has five people from the segment use a one-interaction prop on invented data before the thesis, adapted from step 14 of Panaversity's AI-Native Founders Academy (MIT). Proposals that were deferred or not adopted are listed in [not-adopted.md](not-adopted.md). Each takes a course deliverable and turns it into something a script can check. All of them work without an agent, by filling templates by hand and running the scripts. The commands were run on the review date; the exercises have not been tried with learners yet.

@@ -331,6 +331,35 @@
       "summary_en": "The plan for reaching customers and convincing them to buy: who first, through which channel, with what offer, measured how."
     },
     {
+      "id": "platform-first-entry",
+      "ar": "الدخول عبر منصات المتاجر",
+      "en": "Platform-First Market Entry",
+      "domain": "governance-scale",
+      "type": "method",
+      "tier": "practitioner",
+      "origin": "global",
+      "stages": [
+        3,
+        4
+      ],
+      "sources": [
+        "A268",
+        "A269",
+        "A270",
+        "A271",
+        "A272",
+        "A273"
+      ],
+      "licence": "Selling through platform app marketplaces is a widely known practice; the three moves, four questions and pivot triggers are adapted from Panaversity's Piggyback Protocol Pivot strategy (MIT); Salla and Zid facts from their pages.",
+      "used_in": [
+        "03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md",
+        "guides/10-take-an-agentic-product-to-market.md",
+        "05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md"
+      ],
+      "summary_ar": "ابدأ من داخل المنصة التي يعمل عليها التاجر، سلة أو زد، بتطبيق خاص لمتجر واحد ثم نشر عام، بعقد داخلي واحد ومحوّل لكل منصة، وشروط تحوّل بأرقام.",
+      "summary_en": "Start inside the platform the merchant runs, Salla or Zid: a private app for one store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers."
+    },
+    {
       "id": "agent-opportunity-assessment",
       "ar": "تقييم فرص الوكلاء",
       "en": "Agent Opportunity Assessment",

@@ -45,7 +45,7 @@ class Catalog(unittest.TestCase):
         n = self.counts
         library = json.loads(read("09-methodology-library", "library.json"))
         expected = {"lesson": 28, "course": 4, "templates": 15, "calculator": 4, "agent": 12, "workflow": 5,
-                    "labs": 8, "exercise": 17, "cases": 15, "saudi_cases": 8, "domains": 12, "question": 10,
+                    "labs": 8, "exercise": 18, "cases": 15, "saudi_cases": 8, "domains": 12, "question": 10,
                     "method": len(library["cards"])}
         for key, value in expected.items():
             self.assertGreaterEqual(n.get(key, 0), value, key)

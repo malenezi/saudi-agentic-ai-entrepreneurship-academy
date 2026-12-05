@@ -5,6 +5,8 @@
 
     python3 tools/reality_run.py run URL --requests FILE --log run.jsonl [--token T] [--expect store|failures] [--config-file FILE]
     python3 tools/reality_run.py report run.jsonl
+    python3 tools/reality_run.py verify run.jsonl [--head HASH]
+    python3 tools/reality_run.py approve run.jsonl --n 12 --by ROLE --decision approved|edited|rejected
     python3 tools/reality_run.py serve WORKFLOW.n8n.json [--port 5679] [--config FILE] [--token T]
 
 `run` posts each request to the webhook, one at a time, and writes one line per request: when it was sent,
@@ -19,6 +21,15 @@ the agent acted alone anywhere, or a request failed.
 `serve` is a stand-in for n8n, for learning and for the tests: it answers each request with the workflow's
 own Code nodes through tools/n8n_harness.js (Node.js needed). It is not n8n: no HTTP model node, and nothing
 is kept between requests. A run against it shows the runner and the log; a run against n8n shows the workflow.
+
+Since runner version 2 the log is a hash chain: every line carries `prev`, the SHA-256 of the line before it,
+so changing, removing or reordering a line breaks every check after it. `verify` checks the chain and prints the
+head, the hash of the last line; keep the head somewhere the log's holder cannot change it (send it to the
+business owner, or note it in the pilot's weekly report), and `verify --head` then also catches lines cut from
+the end or a chain rebuilt from scratch. `approve` adds a line that records a person's decision, by role, on
+one request line, bound to that line's exact hash: if the line is changed afterwards, the approval no longer
+matches. The chain shows that the file changed, not who changed it; `by` is what the approver typed, not a
+signature. Logs written before version 2 have no chain.
 
 What the log cannot show: token counts and cost (the webhook does not return them), anything the workflow
 did not put in its answer, and whether a real customer would have been satisfied.
@@ -46,7 +57,9 @@ from build_n8n_workflows import TOKEN_HEADER  # noqa: E402
 from shadow_report import would_outcome  # noqa: E402
 
 HARNESS = os.path.join(ROOT, "tools", "n8n_harness.js")
-VERSION = 1
+VERSION = 2
+CHAIN_START = "0" * 64
+DECISIONS = ("approved", "edited", "rejected")
 
 
 def sha(text):
@@ -60,6 +73,43 @@ def file_sha(path):
 
 def now():
     return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="milliseconds")
+
+
+def canonical(line):
+    return json.dumps(line, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+
+
+def line_hash(line):
+    """The SHA-256 of a log line in one fixed form, its `prev` included."""
+    return hashlib.sha256(canonical(line).encode("utf-8")).hexdigest()
+
+
+def chain(lines, prev=CHAIN_START):
+    """Give each line the hash of the one before it; return the head, the hash of the last line."""
+    for line in lines:
+        line["prev"] = prev
+        prev = line_hash(line)
+    return prev
+
+
+def check_chain(lines, head=None):
+    """Problems in a chained log, as (line number counted from 1, text). An empty list means the chain holds."""
+    problems, prev, seen = [], CHAIN_START, {}
+    for number, line in enumerate(lines, 1):
+        if line.get("prev") != prev:
+            problems.append((number, "does not follow the line before it: a line was changed, removed or moved at or before this point"))
+        if line.get("kind") == "approval":
+            target = seen.get(line.get("n_of"))
+            if target is None:
+                problems.append((number, "approves request line %s, which is not in the log before it" % line.get("n_of")))
+            elif line.get("of") != target:
+                problems.append((number, "approves a different version of request line %s than the one in the log" % line.get("n_of")))
+        elif "n" in line:
+            seen[line["n"]] = line_hash(line)
+        prev = line_hash(line)
+    if head and head != prev:
+        problems.append((len(lines), "the last line's hash is not the head you recorded: lines were cut from the end, or the chain was rebuilt"))
+    return problems, prev
 
 
 def gates(did):
@@ -143,7 +193,7 @@ def run(args):
     header = collections.OrderedDict(run=run_id, kind="run", started=now(), runner_version=VERSION, target=args.url.split("?")[0],
                                      requests=len(requests), requests_sha256=file_sha(args.requests), expect=args.expect,
                                      config_sha256=file_sha(args.config_file) if args.config_file else None, label=args.label,
-                                     text_kept=bool(args.keep_text), token_sent=bool(token))
+                                     text_kept=bool(args.keep_text), token_sent=bool(token), chained=True)
     lines, answers = [], []
     for number, request in enumerate(requests, 1):
         body = {key: value for key, value in request.items() if not key.startswith("_") and key != "expect"}
@@ -158,17 +208,24 @@ def run(args):
         else:
             for line, verdict in zip(lines, verdicts(args.expect, answers)):
                 line["verdict"] = verdict
+    head = chain([header] + lines)
     with open(args.log, "w", encoding="utf-8") as f:
         for line in [header] + lines:
             f.write(json.dumps(line, ensure_ascii=False) + "\n")
     print("%d requests sent to %s; log written to %s" % (len(lines), header["target"], args.log))
+    print("head %s: keep it outside the log, then check with: verify %s --head %s" % (head, args.log, head))
     return report(args)
 
 
-def read_log(path):
+def read_all(path):
     with open(path, encoding="utf-8") as f:
-        lines = [json.loads(line) for line in f if line.strip()]
-    return lines[0], lines[1:]
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def read_log(path):
+    """The run's first line and its request lines; approval lines are left out."""
+    lines = read_all(path)
+    return lines[0], [line for line in lines[1:] if line.get("kind") != "approval"]
 
 
 def percentile(values, share):
@@ -199,6 +256,42 @@ def report(args):
     print("  gates         %s" % show(figures["gates"]))
     print("  latency (ms)  p50 %(p50)s, p95 %(p95)s, max %(max)s" % figures["latency_ms"])
     return 1 if figures["errors"] or figures["acted_alone"] else 0
+
+
+def verify(args):
+    lines = read_all(args.log)
+    if not lines or not lines[0].get("chained"):
+        print("%s has no chain: it was written before runner version 2, so it cannot be verified" % args.log)
+        return 2
+    problems, head = check_chain(lines, args.head)
+    approvals = sum(1 for line in lines if line.get("kind") == "approval")
+    for number, text in problems:
+        print("line %d %s" % (number, text))
+    print("%s: %d lines, %d approval(s), %s; head %s" % (args.log, len(lines), approvals,
+                                                      "chain broken" if problems else "chain holds", head))
+    return 1 if problems else 0
+
+
+def approve(args):
+    lines = read_all(args.log)
+    if not lines or not lines[0].get("chained"):
+        print("%s has no chain: approvals can only be added to a log written by runner version 2 or later" % args.log)
+        return 2
+    problems, head = check_chain(lines)
+    if problems:
+        print("the chain is already broken at line %d; not adding an approval" % problems[0][0])
+        return 1
+    target = next((line for line in lines if line.get("n") == args.n and line.get("kind") != "approval"), None)
+    if target is None:
+        print("no request line %d in %s" % (args.n, args.log))
+        return 1
+    approval = collections.OrderedDict(run=lines[0]["run"], kind="approval", ts=now(), n_of=args.n, ref=target.get("ref"),
+                                       of=line_hash(target), by=args.by, decision=args.decision)
+    head = chain([approval], head)
+    with open(args.log, "a", encoding="utf-8") as f:
+        f.write(json.dumps(approval, ensure_ascii=False) + "\n")
+    print("request line %d %s by %s; new head %s" % (args.n, args.decision, args.by, head))
+    return 0
 
 
 class StandIn(http.server.BaseHTTPRequestHandler):
@@ -273,6 +366,16 @@ def main(argv=None):
     reader = commands.add_parser("report", help="print the figures of a log")
     reader.add_argument("log")
     reader.set_defaults(go=report)
+    checker = commands.add_parser("verify", help="check the log's hash chain and print its head")
+    checker.add_argument("log")
+    checker.add_argument("--head", help="the head recorded when the log was written, to catch lines cut from the end")
+    checker.set_defaults(go=verify)
+    approver = commands.add_parser("approve", help="add a person's decision on one request line, bound to that line's hash")
+    approver.add_argument("log")
+    approver.add_argument("--n", type=int, required=True, help="the request line's number (its `n` field)")
+    approver.add_argument("--by", required=True, help="the approver's role, never a name, for example store-staff")
+    approver.add_argument("--decision", choices=DECISIONS, required=True)
+    approver.set_defaults(go=approve)
     server = commands.add_parser("serve", help="a stand-in for n8n that runs the workflow's Code nodes")
     server.add_argument("workflow")
     server.add_argument("--port", type=int, default=5679)

@@ -19,7 +19,7 @@ One exception, outside teaching and testing: the builder of the video series in 
 
 ## Adapted text
 
-Passages rewritten in Arabic for the Saudi context from two MIT-licensed courses. Nothing is copied verbatim; each adapted section carries a one-line credit, and the licences' notices are kept below as MIT requires. Read at the commits named on 5 December 2026.
+Passages rewritten in Arabic for the Saudi context, and one idea recreated in code, from two MIT-licensed courses. Nothing is copied verbatim; each adapted section carries a one-line credit, and the licences' notices are kept below as MIT requires. Read at the commits named on 5 December 2026.
 
 | Where in SAAEA | Adapted from | Licence |
 |---|---|---|
@@ -29,6 +29,10 @@ Passages rewritten in Arabic for the Saudi context from two MIT-licensed courses
 | [`04-entrepreneur-toolkit/15-founding-team-sheet.md`](04-entrepreneur-toolkit/15-founding-team-sheet.md) | Same course, `step-08-the-founding-pair/README.md` | MIT, © 2026 Panaversity |
 | [Lesson 2.2](03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md), section 7 (four context failures) | Microsoft, *AI Agents for Beginners*, `12-context-engineering/README.md` ([ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) at `aab2f40`) | MIT, © Microsoft Corporation |
 | [Lesson 2.5](03-courses/02-build/lessons/2-5-evaluation.md), section 8 (offline and online evaluation) | Same course, `10-ai-agents-production/README.md`, "Agent Evaluation" | MIT, © Microsoft Corporation |
+| [Methodology card: platform-first market entry](09-methodology-library/cards/platform-first-entry.md): the three moves, four questions and pivot triggers | Panaversity, `docs/piggyback-protocol-pivot.md` (at `b955303`) | MIT, © 2026 Panaversity |
+| [Exercise A4: prototype session](05-agentic-ai-lab/exercises/a4-prototype-session.md) | Panaversity, `step-14-the-prototype-as-a-prop/README.md` | MIT, © 2026 Panaversity |
+| [Lesson 4.4](03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md), knowledge-base poisoning and cascading errors; [exercise R7](05-agentic-ai-lab/exercises/r7-agent-red-teaming.md), three added families | Microsoft, `06-building-trustworthy-agents/README.md`, "Understanding Threats" | MIT, © Microsoft Corporation |
+| Hash chain, `verify` and `approve` in [`tools/reality_run.py`](tools/reality_run.py) | The idea of tamper-evident receipts and an approval bound to the exact action, from Microsoft, `18-securing-ai-agents/` (at `aab2f40`). Recreated with the standard library: no code copied; the lesson's Ed25519 signatures (`pynacl`, `jcs`) are not used | MIT, © Microsoft Corporation |
 
 Panaversity's course builds on Anthropic's *The Founder's Playbook*, which its licence excludes; nothing from the playbook is adapted here. The SAAEA versions use SAAEA's own examples (Saudi online stores, SAAEA's gates and templates) and make no legal statement the sources did not.
 

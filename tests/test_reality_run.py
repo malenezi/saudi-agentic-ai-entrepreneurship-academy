@@ -76,6 +76,13 @@ class RunnerAndAuditLog(unittest.TestCase):
         self.assertEqual((code, header["text_kept"], lines[0]["message"], lines[0]["action"]), (0, True, "الغوا طلبي S-2002", "handover_staff_action"))
         self.assertTrue(lines[0]["reply"])
 
+    def test_a_new_log_is_chained_and_verifies_against_the_printed_head(self):
+        _, (header, lines), printed = self.run_log("chained.jsonl", "--requests", pack.path("failure-requests.json"), "--token", TOKEN)
+        head = next(word for word in printed.split() if len(word) == 64 and word != "0" * 64)
+        self.assertEqual((header["runner_version"], header["chained"], header["prev"]), (2, True, "0" * 64))
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(reality_run.main(["verify", os.path.join(self.tmp, "chained.jsonl"), "--head", head]), 0)
+
     def test_a_refused_request_is_an_error_in_the_log_not_a_verdict(self):
         code, (header, lines), printed = self.run_log("refused.jsonl", "--requests", pack.path("failure-requests.json"), "--token", "wrong", "--expect", "failures")
         self.assertEqual((code, {line["status"] for line in lines}, {line["error"] for line in lines}), (1, {403}, {"HTTP 403"}))

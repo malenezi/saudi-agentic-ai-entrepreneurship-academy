@@ -8,7 +8,7 @@
 
 > **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به. والمكتبة مغلقة عند عددها الحالي إلى أن يُنجَز أول فوج. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Closed at its current count until a first cohort has run.*
 
-**في المكتبة الآن 86 بطاقة، و39 نموذجاً مسمّى لم تُكتب بطاقته.** تصفّحها في [صفحة المكتبة](../library.html) بحسب المرحلة والمجال والمستوى.
+**في المكتبة الآن 87 بطاقة، و39 نموذجاً مسمّى لم تُكتب بطاقته.** تصفّحها في [صفحة المكتبة](../library.html) بحسب المرحلة والمجال والمستوى.
 
 **ثلاث قواعد:**
 
@@ -44,6 +44,7 @@
 
 | النموذج | النوع | المرحلة | المنشأ | خلاصته |
 |---|---|---|---|---|
+| [الدخول عبر منصات المتاجر](cards/platform-first-entry.md) (Platform-First Market Entry) | منهجية | 3، 4 | معروف عالمياً | ابدأ من داخل المنصة التي يعمل عليها التاجر، سلة أو زد، بتطبيق خاص لمتجر واحد ثم نشر عام، بعقد داخلي واحد ومحوّل لكل منصة، وشروط تحوّل بأرقام. |
 | [مصفوفة قدرات الوكيل](cards/agent-capability-matrix.md) (Agent Capability Matrix) | أداة أو قالب | 2 | من تطوير الأكاديمية | ما الذي يجب أن يُحسنه الوكيل ليؤدي المهمة، ومن أين تأتي كل قدرة، وما الدليل على أنها تعمل. |
 | [مصفوفة وصول الوكيل إلى الأدوات](cards/agent-tool-access-matrix.md) (Agent Tool-Access Matrix) | أداة أو قالب | 2، 4 | من تطوير الأكاديمية | صفحة واحدة بكل ما يصل إليه الوكيل: أي نظام، وبأي حساب، قراءة أم كتابة، وبأي مستوى إشراف. |
 | [العائد عند العميل](cards/buyer-return.md) (Agent ROI Calculator) | أداة أو قالب | 3 | من تطوير الأكاديمية | ما يوفّره العميل فعلاً بعد حساب ما يبقى على موظفيه: التوفير الحقيقي لا الظاهر. |
@@ -173,7 +174,7 @@
 
 One standard card per framework, method or model a founder needs on the way from an opportunity to a growing venture: purpose, when to use it and when not to, steps, a blank template, an illustrative example, how an AI agent helps apply it, and where the Academy's courses and tools use it. Cards are written in Arabic with English terms.
 
-**86 cards so far; 39 more are listed by name and are written in batches.** Browse them on the [library page](../library.html).
+**87 cards so far; 39 more are listed by name and are written in batches.** Browse them on the [library page](../library.html).
 
 Three rules: no card for a known model without a source in the [source register](../SOURCES.md); other people's canvases are described and linked, never copied; a model developed by the Academy is labelled as such and is not presented as a standard. No card has been tried with learners. What was left out of the original proposal is in [not-adopted.md](not-adopted.md).
 
@@ -193,6 +194,7 @@ Three rules: no card for a known model without a source in the [source register]
 | [Agent Evaluation](cards/agent-evaluation.md) | Method | Essential | 2, 4 | A set of cases with known right outcomes, run after every change, so that improvement or regression shows in numbers. |
 | [Unit Economics](cards/unit-economics.md) | Model | Essential | 1, 3 | Does the venture earn on one unit? In an agentic venture the unit is the resolved task. |
 | [Go-to-Market Strategy (GTM)](cards/go-to-market.md) | Framework | Essential | 3, 4 | The plan for reaching customers and convincing them to buy: who first, through which channel, with what offer, measured how. |
+| [Platform-First Market Entry](cards/platform-first-entry.md) | Method | Practitioner | 3, 4 | Start inside the platform the merchant runs, Salla or Zid: a private app for one store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers. |
 | [Agent Opportunity Assessment](cards/agent-opportunity-assessment.md) | Tool or template | Essential | 1 | Compare candidate tasks on nine weighted criteria and four stop checks, then ask whether an agent is needed at all. |
 | [Agent Business Model Canvas](cards/agent-business-model-canvas.md) | Tool or template | Essential | 3 | A business model template with what is specific to agentic ventures: division of labour, task economics, trust and governance, pricing model. |
 | [Agent Capability Matrix](cards/agent-capability-matrix.md) | Tool or template | Practitioner | 2 | What the agent must be able to do for the task, where each capability comes from, and the evidence that it works. |
