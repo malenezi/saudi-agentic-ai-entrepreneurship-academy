@@ -17,7 +17,7 @@
 | `03-courses/` | 249 | 4 courses, 28 lessons, 29 decks (one per lesson and the planning guide), 28 quizzes, 9 labs (8 Course 2 labs and the n8n lab), the reference order agent, practice interviews, sector briefs, trainer and learner guides, validation and pilot protocols |
 | `05-agentic-ai-lab/` | 161 | 5 agent templates with n8n workflows, shadow mode, audit logs, real-model runs, the online-store recipe, 18 exercises, the evaluation template, the invented store dataset, the founder agents runner, skills |
 | `09-methodology-library/` | 110 | 87 cards, card template, diagrams, templates, `library.json` |
-| `06-case-studies/` | 91 | 8 Saudi and 7 global operating cases, 22 company paths, illustrative scenarios, the reference venture (code, data, evaluation, business, pilot, capstone) |
+| `06-case-studies/` | 92 | 8 Saudi and 7 global operating cases, 22 company paths, illustrative scenarios, the reference venture (code, data, evaluation, business, pilot, capstone) |
 | `02-saudi-market-knowledge-framework/` | 78 | 12 domains, regulatory register, official directory, funding directory (JSON and page), 5 compliance tools, compliance checklist, 12 founder agents with recorded runs |
 | `tools/` | 28 | Site, library, slide, diagram and workflow builders; checkers; run harnesses |
 | root | 23 | README (Arabic, English), START-HERE, ROADMAP, CHANGELOG, RELEASE-READINESS, SOURCES, licences, CITATION.cff, SECURITY, CONTRIBUTING, landing pages, reader, library page, site index |

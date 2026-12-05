@@ -75,6 +75,7 @@
 - [الدرس 3.6: التجارب وخطابات النوايا](../../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md) (3-6-pilots-and-letters-of-intent.md).
 - [الدرس 4.5: مسارات النمو والتمويل والتخارج](../../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md) (4-5-growth-paths-and-funding.md).
 - [خطة أول عشرة عملاء](../../04-entrepreneur-toolkit/11-first-ten-customers-plan.md) (11-first-ten-customers-plan.md).
+- [حكم الملاءمة في ورقة المؤشرات الأسبوعية](../../03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md) (weekly-kpi-sheet-and-change-log.md): أهداف قبل التشغيل، وسؤال التوقف، واختبار الجهد، والحجة المضادة، والقرار.
 
 [فهرس المكتبة](../README.md)
 

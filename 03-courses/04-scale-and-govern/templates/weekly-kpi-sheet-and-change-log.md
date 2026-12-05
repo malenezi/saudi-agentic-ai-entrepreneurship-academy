@@ -54,4 +54,46 @@ Model, instructions and tools. One change at a time. Changes you did not decide 
 
 **نقطة التعادل · Break-even:** ______ مهمة منجزة شهرياً، أي ______ عميلاً. **أين تمتلئ ساعات الإنسان · Where human hours run out:** ______
 
-**Rules.** Every rate is written with its counts. Pilot or synthetic data is labelled as such. No week is deleted.
+## 6. حكم الملاءمة · The fit verdict
+
+<div dir="rtl">
+
+يُكتب بعد أربعة أسابيع من التشغيل على الأقل، وفي متابعة اليوم 180 من [رحلة المشروع](../../../journey/gates.md). سؤاله واحد: هل يسحب العملاء المنتج، أم ما زلت تدفعه إليهم؟ **الأهداف تُكتب في العمود الثاني قبل التشغيل، بتاريخها، ولا تُغيَّر بعد رؤية النتائج.** تغيير الهدف بعد النتيجة يُسقط الحكم كله. ومعنى كل مقياس في [بطاقة الملاءمة بين المنتج والسوق](../../../09-methodology-library/cards/product-market-fit.md).
+
+</div>
+
+| المقياس · Measure | الهدف وتاريخ كتابته · Target, and the date it was written | النتيجة، عدد من عدد · Result, a count out of a count | تحقق؟ · Met? |
+|---|---|---|---|
+| عملاء جدّدوا أو دفعوا بعد التجربة · Customers who renewed or paid after the pilot | | | |
+| عملاء استخدموه في أغلب أسابيع الفترة · Customers who used it in most weeks of the period | | | |
+| عملاء جاؤوا بتعريف لا بسعيك · Customers who came through a referral, not your outreach | | | |
+| نسبة النجاح مقابل خط أساس التجربة · Success rate against the pilot's baseline | | | |
+| دقائق الإنسان للمهمة: اتجاهها · Human minutes per task: its direction | | | |
+
+<div dir="rtl">
+
+**سؤال التوقف.** اسأل من استخدم الخدمة مرتين على الأقل: «لو توقفت غداً، كيف يكون حالك؟ مستاء جداً، مستاء قليلاً، لا يهمني». اكتب العدد في كل جواب، والعدد الكلي. ولا نسبة مئوية دون عشرين جواباً؛ خمسة أجوبة تُكتب خمسة أجوبة.
+
+**اختبار الجهد.** ما الذي ما زلت تفعله بيدك لتُبقي كل عميل: متابعة، أو تذكير، أو تعديل ردود، أو اتصال؟ هل يقل من أسبوع إلى أسبوع؟ إن لم يقل فأنت تدفع المنتج، ولو كانت الأرقام جيدة.
+
+**الحجة المضادة.** اكتب أقوى حجة على أنك **لم** تبلغ الملاءمة، من أدلتك أنت، كما يكتبها مستثمر متشكك، ثم ردّك عليها. يستطيع مساعدك أن يكتبها عنك؛ والرد ردّك.
+
+**إن أخفقت الأرقام،** فأجب قبل أن تقرر:
+
+1. هل تستجيب شريحة بعينها على نحو مختلف؟ قد يسحب نوع واحد من المنشآت ولا يسحب غيره.
+2. هل المشكلة في التموضع أم في المنتج؟ أي: هل لم يفهموا ما يفعله، أم لا يفعل ما يكفي؟
+3. ما الذي يجب أن يكون صحيحاً لتبلغ الدورات القادمة الأهداف؟ وهل هو معقول؟
+
+</div>
+
+| القرار · Decision | اختر واحداً · Choose one |
+|---|---|
+| التوسّع: حملة اكتساب، وعميل ثانٍ وثالث · Expand: acquisition, a second and third customer | |
+| التعديل ودورات أخرى بالأهداف نفسها · Adjust and run more cycles against the same targets | |
+| تغيير الشريحة أو المشكلة · Change the segment or the problem | |
+| العودة إلى المقرر 1 · Return to Course 1 | |
+| **ما الذي يقلب هذا القرار · What would reverse it** | |
+
+<sub>القسم 6 مقتبس بتصرف من الخطوة 27 «The PMF Verdict» في أكاديمية Panaversity للمؤسسين، رخصة MIT · Section 6 adapted from step 27, "The PMF Verdict", of Panaversity's AI-Native Founders Academy (MIT). See [THIRD-PARTY.md](../../../THIRD-PARTY.md).</sub>
+
+**Rules.** Every rate is written with its counts. Pilot or synthetic data is labelled as such. No week is deleted. Targets in section 6 are written before the period and never changed after the results.

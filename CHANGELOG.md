@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Fit verdict, small local models, switching sectors (5 December 2026)
+
+The last three items from the open-source review. Adapted from the same two MIT courses, nothing linked out; credits in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).
+
+- **The fit verdict:** section 6 of the [weekly KPI sheet](03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md): targets written before the period and never changed, the stop question with its counts (no percentage below twenty answers), the effort test, the case against, three diagnostic questions if the numbers miss, and a decision with what would reverse it. Linked from the journey's day-180 follow-up and the product-market fit card.
+- **Lesson 2.4, a small model on your own laptop:** when it fits and when it does not, what the Academy's three qwen2.5:3b runs showed (38, then 43 of 47 template cases; invalid JSON, a value filled against the rule, a second request never named in 115 messages), why the burden moves to code, and the hybrid pattern.
+- **The reference venture, [switching to another sector](06-case-studies/reference-ventures/saudi-sme-order-operations/switch-sector.md):** what to keep, what to rewrite with an assistant and what to redo with real people; the four other runnable templates as seeds for clinics, real estate, accounting and government buyers; five stages; and the rule that invented evidence never carries over.
+- **Not built, by the roadmap's gate:** the auto-scored agent challenge, runnable prompts per card in Riyada and simulated paths wait for Horizon 4.
+- **Evidence level:** documented. Nothing tried with founders.
+
 ### Platform-first entry, prototype session, tamper-evident audit log, three threats (5 December 2026)
 
 The second set from the open-source review, at the owner's request. Adapted from the same two MIT courses, nothing linked out; credits in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).

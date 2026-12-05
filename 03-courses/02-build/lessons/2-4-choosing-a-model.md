@@ -31,6 +31,24 @@
 
 نمط شائع: نموذج مستضاف قوي للتخطيط والخطوات الصعبة، ونموذج صغير للتصنيف والاستخراج والتوجيه.
 
+### نموذج صغير على جهازك: متى يصلح؟
+
+النموذج اللغوي الصغير (Small language model) يعمل على حاسب محمول عادي، بلا مفتاح ولا فاتورة لكل استدعاء. يصلح حين:
+
+- **لا تريد أن تخرج البيانات من جهازك** وأنت تطوّر وتختبر، أو حين تُعالَج رسائل حساسة قبل حجب ما يعرّف بأصحابها.
+- **المهمة قصيرة ومحددة:** تصنيف رسالة، أو استخراج حقول، أو توجيه إلى قالب.
+- **تتعلم أو تجرّب بلا تكلفة،** أو تعمل بلا اتصال.
+
+ولا يصلح وحده حين تحتاج تفكيراً طويلاً، أو حين يكون الخطأ النادر مكلفاً، أو حين يكبر الحجم على جهاز واحد.
+
+**ما رأيناه بأنفسنا.** شُغّل نموذج من ثلاثة مليارات معامل (qwen2.5:3b، تنزيله 1.9 غيغابايت) ثلاث مرات على حاسب محمول بذاكرة 8 غيغابايت وبلا بطاقة رسوميات ([التشغيلات](../../../05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.md)). أجاب عن التصنيف القصير في ثانيتين إلى ثماني ثوانٍ، وأصاب في 38 من 47 حالة من حالات القوالب، ثم في 43 بعد أن أُضيف إلى الكود إصلاح الجواب المشوّه وطلبه مرة ثانية. وكانت أخطاؤه من ثلاثة أنواع: جواب ليس JSON صحيحاً، وقيمة ملأها والتعليمات تطلب تركها فارغة، وطلب ثانٍ في الرسالة لم يذكره قط في 115 رسالة. وأعطى المدخلات نفسها أجوبة مختلفة في تشغيلين بدرجة حرارة صفر.
+
+والدرس منها: **مع النموذج الصغير ينتقل العبء إلى الكود.** اطلب من الخادم مخرجات JSON إن أتاحها، وأصلح ما يُصلَح دون تغيير معنى، واطلب الجواب مرة ثانية قبل الإحالة، وتحقق من كل قيمة مقابل القائمة المسموح بها، ولا تعتمد عليه في اكتشاف ما يحتاج إلى قاعدة في الكود.
+
+**النمط الهجين.** نموذج صغير على جهازك أو خادمك للتصنيف والاستخراج والتوجيه، ونموذج مستضاف للخطوات الصعبة بعد حجب البيانات الشخصية. أو نموذج محلي في التطوير، ثم مستضاف في التشغيل بعد اتفاق البيانات. وفي كل الحالات يبقى التشغيل المحلي قرار مكان معالجة، لا جواباً عن الخصوصية والأمن، كما في التنبيهات أعلاه.
+
+<sub>الفكرة العامة والنمط الهجين مستوحيان من الدرس 17 «Creating Local AI Agents» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT؛ والأرقام من تشغيلات الأكاديمية نفسها. التفاصيل في [THIRD-PARTY.md](../../../THIRD-PARTY.md).</sub>
+
 ## 2. معايير الاختيار
 
 | المعيار | ماذا تختبر |
@@ -139,4 +157,4 @@ Cost per successful task = total run cost ÷ number of tasks that passed
 
 ---
 
-**English summary.** Hosted versus open-weight models and what "open weights" does not mean; selection criteria including tool-calling reliability; why Arabic costs more tokens and why the ratio must be measured per model (published ratios range from about 1.6 to 3.9 times English); data location as a PDPL transfer question; a controlled comparison of two models on ten cases; cost per successful task with a worked example, and its relation to the Academy's cost-per-resolved-task formula; the selection memo. The detailed reference is the [Arabic model guide](../../../05-agentic-ai-lab/arabic-models.md). Next: [Module 2.5](2-5-evaluation.md).
+**English summary.** Hosted versus open-weight models and what "open weights" does not mean; when a small model on your own laptop fits, what the Academy's three runs of qwen2.5:3b showed (38 then 43 of 47 template cases, failures that move the burden to code), and the hybrid pattern (general idea from lesson 17 of Microsoft's "AI Agents for Beginners", MIT); selection criteria including tool-calling reliability; why Arabic costs more tokens and why the ratio must be measured per model (published ratios range from about 1.6 to 3.9 times English); data location as a PDPL transfer question; a controlled comparison of two models on ten cases; cost per successful task with a worked example, and its relation to the Academy's cost-per-resolved-task formula; the selection memo. The detailed reference is the [Arabic model guide](../../../05-agentic-ai-lab/arabic-models.md). Next: [Module 2.5](2-5-evaluation.md).

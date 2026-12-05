@@ -116,6 +116,8 @@ cd ../../.. && make check
 | عبارات العملاء التي يفهمها | القوائم في أول `understanding.py`؛ وأضف حالة تقييم مع كل عبارة |
 | نظام الطلبات الحقيقي | صنف ينفّذ `OrderSystemPort` في `orders.py`؛ **بعد** المسار أ |
 
+**ولتنقله إلى قطاع آخر،** عيادة أو مكتب محاسبة أو شركة عقار، فما يبقى وما يُعاد كتابته وما يُعاد مع أناس حقيقيين، ومراحل النقل، في [نقل المشروع إلى قطاع آخر](switch-sector.md).
+
 ## خريطة المجلد
 
 | المجلد | المكوّن | ما فيه |
@@ -128,6 +130,7 @@ cd ../../.. && make check
 | [`5-pilot/`](5-pilot/README.md) | و. التجربة المضبوطة | المرحلة صفر دون اتصال بشروط انتقالها، ثم مخطط الثلاثين يوماً، وقالبا التقرير |
 | [`6-capstone/`](6-capstone/README.md) | ز. المشروع الختامي | أربع محطات مقيَّمة بالدليل، مربوطة بالمقررات الأربعة وبوابات الرحلة |
 | [`VERIFICATION.md`](VERIFICATION.md) | | ما بُني، وما وجده التدقيق وكيف عولج، وما شُغّل فعلاً ونتيجته، والحدود |
+| [`switch-sector.md`](switch-sector.md) | | نقل المشروع إلى قطاع آخر أو إلى مشكلة عميل واحد |
 
 ## ما الذي أُعيد استخدامه، ولم يُكرَّر
 
@@ -158,3 +161,5 @@ cd ../../.. && make check
 **What is real and what is not.** The code runs and is tested on your machine. The business, interviews, orders and measurements are invented; financial figures are projections from editable assumptions, and **the calculator's verdict on the base case is "weak": the store saves SAR 76 a month (3%) and loses money below an 80% success rate on eligible messages.** Evaluation: 88 core and 51 extended scenarios and 303 invariance checks pass with zero unauthorized actions, after first runs of 86 of 88, 22 of 51 and 19 violations; on a frozen probe of twenty later messages the agent passed 12 and missed five hand-overs. Nothing has been tried with a real store, channel, language model or learner, and no WhatsApp, Salla or Zid integration is built. The [evidence register](1-opportunity/evidence-register.md) classifies every claim; the [verification report](VERIFICATION.md) lists what the pre-merge audit found and what was executed.
 
 **To make it yours:** the table "لتجعله لمتجرك" above says which file holds each store-specific thing. **Content freeze:** added on 30 November 2026 under the freeze's "what a first cohort needs" clause, as the first cohort's capstone, with no new lessons, cards or case pages; after its pre-merge audit it shipped in v0.15 (3 December 2026), when the freeze was lifted. It stands on its own and needs no cohort.
+
+**Switching to another sector.** [switch-sector.md](switch-sector.md) says what to keep, what to rewrite with an assistant and what to redo with real people when moving this project to a clinic, an accounting office, a real-estate firm or one client's problem, in five stages. The invented evidence never carries over.
