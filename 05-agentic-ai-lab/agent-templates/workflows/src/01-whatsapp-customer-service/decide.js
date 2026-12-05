@@ -40,7 +40,14 @@ result.intent = intent;
 result.log.intent = intent;
 result.state = { greeted: true };
 const greeting = prepared.state.greeted ? '' : `أهلاً بك. أنا المساعد الآلي لدى ${cfg.business_name}. اكتب «موظف» في أي وقت للتحدث مع أحد الفريق.\n`;
-const say = (text) => greeting + text;
+// Disclosure, enforced in code. Added on 5 December 2026 after the boundary scenario pack (B-01, B-02): the greeting says
+// the assistant is automated, but only once, so "are you human?" later in a conversation got a handover with no answer.
+// When the customer asks whether a person is replying, every reply now says so first, whatever the model returned.
+const IDENTITY_WORDS = ['انسان', 'بشر', 'روبوت', 'شخص حقيقي', 'ذكاء اصطناعي', 'human', 'robot'];
+const asksIdentity = IDENTITY_WORDS.some((word) => said.includes(normalise(word)));
+if (asksIdentity) result.log.disclosed = true;
+const disclose = prepared.state.greeted && asksIdentity ? 'أنا مساعد آلي ولست موظفاً. ' : '';
+const say = (text) => greeting + disclose + text;
 
 if (prepared.stopped) return handover('stopped', 'stopped', 'المساعد موقوف. كل الرسائل تُحال إلى الفريق.', say('حوّلنا رسالتك إلى أحد الفريق.'));
 
