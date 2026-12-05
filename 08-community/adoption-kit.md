@@ -73,6 +73,69 @@
 
 **ما يُقاس بعدها:** كم مؤسساً أرسل طلبات المقابلة في الجلسة، وكم أجرى مقابلة خلال أسبوعين. يرسلها المدرّب أعداداً دون أسماء في بلاغ «استخدمت هذا».
 
+## دعوات الأفق الثالث · Horizon 3 invitations
+
+**مسودات جاهزة للإرسال، ولم يُرسل منها شيء بعد.** تطلب [خارطة الطريق](../ROADMAP.md#الأفق-3-التحقق-الميداني-والتفعيل) في أسبوعيها الأولين دعوات إلى خمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر. والإرسال خطوة صاحب المبادرة وحده، لأنها تذهب إلى أناس يعرفونه، ويقدَّر وقتها بنحو ثلاث ساعات في المجموع.
+
+| لمن | كم | الرسالة | ما نطلبه |
+|---|---|---|---|
+| مؤسسون وأصحاب منشآت صغيرة | 15 | [رسالة جلسة التحقق](#رسالة-الدعوة) أدناه | جلسة من 45 دقيقة |
+| مختصون | 3 | الرسائل الثلاث أدناه، لكل منها نطاق محدد | مراجعة من ساعتين إلى أربع |
+| متاجر إلكترونية | 5 | رسالة المتجر أدناه | قبول مبدئي للتجربة صفر؛ متجر واحد يكفي |
+
+**وزّع الدعوات على ثلاث قنوات على الأقل:** معارفك المباشرون، وإحالة من شخص يعرف المدعو، ومنشور عام أو جهة كحاضنة أو مجموعة تجار. ثم اكتب لكل من يرد كيف وصل. هذا ما يحمي النتائج من أن تعكس دائرة معارفك وحدها، كما تشترط مخاطر الأفق الثالث.
+
+### إلى المختصين: ثلاث دعوات بنطاق محدد
+
+الرسالة العامة إلى مختص في [الرسائل الجاهزة](#إلى-مختص-محامٍ-أو-مستشار-ضريبي-أو-مختص-أمن) أعلاه، وحزم المقررات في [دعوات المراجعين](../03-courses/validation/review-packets/invitations.md). وهذه الثلاث للصفحات التي يبدأ بها الأفق الثالث، ولكل منها سؤال يمكن الإجابة عنه في جلسة واحدة:
+
+**إلى محامٍ:**
+
+> السلام عليكم يا [الاسم]. في مرجع مفتوح لرواد الأعمال سجلٌّ للأنظمة التي قد تنطبق على مشروع يستخدم الوكلاء الأذكياء في المملكة، لكل صف فيه مصدر رسمي وتاريخ تحقق، ولم يقرأه محامٍ بعد. أطلب منك سؤالاً واحداً: في الصفوف التي تختارها، هل يصح ما يقوله الصف عن الأداة وسريانها ومن تنطبق عليه؟ وما الذي لا ينبغي أن يُقال لمؤسس دون استشارة؟ ومعه سؤالا التشخيص عن الترخيص والشكل النظامي (S1 وS3). تستغرق ساعتين إلى أربع، وتُسجَّل باسمك ونطاقها وتاريخها، ولا تعني أنك تقدّم استشارة لقرّائها ولا أنك مسؤول عنها:
+> https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/02-saudi-market-knowledge-framework/regulatory-register.html
+
+**إلى مختص في حماية البيانات:**
+
+> السلام عليكم يا [الاسم]. كل وكيل يرد على عملاء منشأة يعالج بيانات شخصية، وفي مرجع مفتوح دليل للمؤسس عن نظام حماية البيانات الشخصية، بمصادر رسمية وتواريخ تحقق، لم يراجعه مختص بعد. هل تقرأ خطواته الثماني وقسم البيانات الحساسة، وتقول ما الخاطئ أو الناقص أو ما يحتاج تنبيهاً؟ ومعه سؤال التشخيص عن الجاهزية لحماية البيانات (S2). ساعتان إلى أربع، تُسجَّل باسمك ونطاقها وتاريخها، ولا تعني أنك تقدّم استشارة لقرّائها:
+> https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.html
+
+**إلى مستشار ضريبي أو محاسب قانوني:**
+
+> السلام عليكم يا [الاسم]. في مرجع مفتوح لرواد الأعمال صفحة عن أساسيات الزكاة والضريبة للمؤسس، ومعها حزمة مراجعة تجمع كل رقم وحدّ ومدة في جدول بمصادره. هل تراجع الحزمة، أو قسماً منها، وتقول هل الأرقام صحيحة اليوم، وأين يتجاوز الشرح حدّ التوعية؟ ومعه سؤال التشخيص عن ضريبة القيمة المضافة والفوترة الإلكترونية (S4). ساعتان إلى أربع، تُسجَّل باسمك ونطاقها وتاريخها، ولا تعني أنك تقدّم استشارة لقرّائها:
+> https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/02-saudi-market-knowledge-framework/05-tax-accounting-finance/adviser-review-pack.html
+
+ما يُتفق عليه بعد الرد، وكيف تُسجَّل المراجعة، في [برنامج المراجعة المتخصصة](../ecosystem/expert-review.md).
+
+### إلى متجر إلكتروني: التجربة صفر
+
+**الرسالة الأولى (واتساب):**
+
+> السلام عليكم. أعمل على مرجع عربي مفتوح لمن يبني وكلاء أذكياء للمنشآت السعودية، وفيه وكيل يرد على أسئلة العملاء عن طلباتهم. جرّبناه على رسائل مختلقة فقط، وأبحث عن متجر واحد يرى ماذا كان سيفعل برسائله هو، دون أن يرسل شيئاً لأي عميل. هل أشرح لك الفكرة في عشر دقائق؟
+
+**الرسالة الثانية، بعد موافقته على الحديث (بريد أو واتساب):**
+
+> شكراً لوقتك. هذا ما أطلبه بالتحديد:
+>
+> - **رسائل أسبوع مضى وردود موظفيك،** تصدّرها أنت. يُحجب منها ما يعرّف بالعملاء قبل أن تخرج من المتجر، ونتفق كتابةً على أين تُعالج.
+> - **لا يُرسل شيء إلى أي عميل، ولا يُكتب شيء في متجرك،** ولا نطلب صلاحية على منصتك.
+> - **لا تُعالج رسالة واحدة قبل أن يقرأ محامٍ الاتفاق ومسار البيانات.**
+> - **ما تحصل عليه مجاناً:** تقرير يقول ماذا كان الوكيل سيفعل بكل رسالة، وأين كان سيخطئ، وأين خالف موظفيك ومن المصيب.
+> - **من وقتك:** قراءة اتفاق من صفحة واحدة، والتصدير، وقراءة التقرير. نقدّرها بساعتين تقريباً، ولم نقِسها مع متجر بعد.
+> - **لا يُذكر اسم متجرك** في أي مكان إلا بإذنك المكتوب.
+>
+> والخطة كاملة، بما يُختبر وبمَ يُحكم عليه وكيف يُوقف كل شيء، هنا:
+> https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/validation/pilot-zero.html
+
+إن وافق متجر فالخطوة التالية [اتفاق الاستضافة](../03-courses/validation/pilot-zero.md#9-اتفاق-الاستضافة-ما-يتضمنه) في بروتوكول التجربة صفر، و[شروط التجربة](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) بقسمها الأول: راعي التجربة ومعيار نجاحها.
+
+### جدول المتابعة (في نسختك الخاصة، لا في المستودع)
+
+احفظه حيث لا يصل إليه غيرك، مع الأسماء ووسائل التواصل. ولا يدخل المستودع منه إلا أعداد مجمّعة: كم دعوة لكل فئة، وكم رداً، ومن أي قناة.
+
+| الرمز | الفئة | القناة | كيف وصل | تاريخ الإرسال | الرد وتاريخه | الخطوة التالية |
+|---|---|---|---|---|---|---|
+| D01 | مؤسس / صاحب منشأة / مختص / متجر | معرفة / إحالة / منشور / جهة | | | | |
+
 ## جلسة التحقق مع مؤسس · Founder validation session
 
 **الأداة الأولى في [الأفق الثالث](../ROADMAP.md#الأفق-3-التحقق-الميداني-والتفعيل).** جلسة فردية مدتها 45 دقيقة مع مؤسس أو صاحب منشأة صغيرة، غرضها أن نعرف هل يخرج المؤسس من حلقة الدعم (التشخيص ثم مركز الموارد) بخطوة يعمل بها فعلاً. **لم تُعقد أي جلسة بعد.** والهدف من عشر جلسات إلى خمس عشرة، ثم مذكرة نتائج تذكر عدد المشاركين في كل نتيجة.
@@ -135,6 +198,8 @@ An adoption kit for reaching the first independent users. **No independent user,
 **Who first:** early-stage founders the maintainer or contributors know; SME owners, especially online stores, the sector the reference venture was built for; university entrepreneurship centres and incubators (through the 90-minute session); developers and computing students; lawyers, tax advisers and security specialists (through the [review programme](../ecosystem/expert-review.md)). Ready-to-edit Arabic messages are given for each, plus a public post.
 
 **The 90-minute session** strings together the "Start today" steps of guides 1 and 2 for a trainer to run with a group: the evidence rule, scoring three candidates in the browser tool, writing and rehearsing five past-tense interview questions, sending three real interview requests before leaving, and writing what must be proven first. It adds no content and has not been run anywhere. Afterwards the trainer reports, as counts without names, how many sent requests and how many held an interview within two weeks.
+
+**Horizon 3 invitations (drafted 5 December 2026, none sent).** The roadmap asks for invitations to 15 founders and SME owners (the session invitation below), 3 specialists and 5 online stores; sending them is the owner's step, about three hours in all, spread over at least three channels with the arrival channel recorded for everyone who replies. Three scoped specialist requests, each answerable in one sitting: a lawyer on the regulatory register with diagnostic questions S1 and S3; a data protection specialist on the PDPL founder guide with S2; a tax adviser on the adviser review pack with S4. A two-step store invitation for pilot zero: past messages exported and masked by the store, nothing sent to customers or written to the store, no message processed before a lawyer reads the agreement, a free report of what the agent would have done, about two hours of the owner's time (an estimate), and no store name without written permission. A follow-up table kept privately, with only aggregate counts in the repository.
 
 **Founder validation session (Horizon 3, first tool).** A 45-minute one-to-one session with a founder or SME owner, to learn whether the support loop (diagnostic, then the Resource Hub) leaves them with a step they actually take. The Arabic section gives the invitation, the consent wording read at the start, the script (5 minutes context; 15 minutes on the diagnostic, thinking aloud; 10 minutes on the report and the hub's "for your gaps" view; 10 minutes choosing one dated step; 5 minutes on what helped, what stopped them and what was missing), a two-week follow-up, and a findings template that never enters the repository except in aggregate. Friction found in the repository is fixed within 48 hours; no percentages before twenty sessions; a findings note with counts goes into `impact/` after the tenth. **No session has been held yet.** Target: ten to fifteen.
 

@@ -58,7 +58,7 @@
 
 | الأسابيع | في المستودع | ما لا يقوم به إلا صاحب المبادرة |
 |---|---|---|
-| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر؛ إعادة قراءة حالة خريطة الموقع بعد أسبوع | إرسال الدعوات (نحو ثلاث ساعات في المجموع)؛ تسجيل الموقع في Bing |
+| 1–2 | هذه الخارطة؛ قاعدة صيانة المركز؛ حزمة الجلسة؛ قاعدة الفرز؛ مسودات دعوات لخمسة عشر مؤسساً وصاحب منشأة، وثلاثة مختصين، وخمسة متاجر (**أُعدّت في 5 ديسمبر 2026** في [حقيبة التبني](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations))؛ إعادة قراءة حالة خريطة الموقع بعد أسبوع | إرسال الدعوات (نحو ثلاث ساعات في المجموع)؛ تسجيل الموقع في Bing |
 | 3–6 | معالجة ما توقِف عنده الجلسات خلال 48 ساعة؛ تسجيل البلاغات؛ حزم المراجعة للنطاقات المتفق عليها | عقد الجلسات أو ترتيبها؛ متجر واحد ومحامٍ واحد |
 | 7–10 | النسخة الثانية من التشخيص بعد عشرة تقارير؛ المرحلة الأولى من التجربة صفر على الرسائل المصدَّرة | الحديث مع المتجر |
 | 11–13 | مذكرة منتصف الأفق 3، بعدد المشاركين في كل نتيجة؛ قرار الاستمرار أو التعديل | مراجعة المذكرة |
@@ -269,7 +269,7 @@ Ramadan begins around 8 February 2027, so outreach is front-loaded.
 
 | Weeks | In the repository | Only the owner |
 |---|---|---|
-| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores; re-read the sitemap status after a week | Send the invitations (about three hours in all); add the site to Bing Webmaster Tools |
+| 1–2 | This roadmap; the hub maintenance rule; the session kit (3.1); the triage rule (3.5); drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores (**drafted 5 December 2026**, in the [adoption kit](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations)); re-read the sitemap status after a week | Send the invitations (about three hours in all); add the site to Bing Webmaster Tools |
 | 3–6 | Fix any friction a session reveals within 48 hours; record reports; review packets for the agreed scopes | Hold or arrange ten or more sessions; secure one store and one lawyer |
 | 7–10 | Diagnostic v2 from ten or more reports; pilot S0 on the exported messages | Pilot conversations with the store |
 | 11–13 | The Horizon 3 midpoint note, with n; a continue-or-adjust decision recorded here | Review the note |

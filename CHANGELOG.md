@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Horizon 3 invitations drafted (5 December 2026)
+
+- **[Adoption kit](08-community/adoption-kit.md#دعوات-الأفق-الثالث--horizon-3-invitations), "Horizon 3 invitations":** the roadmap's weeks 1 and 2 ask for drafted invitations to 15 founders and SME owners, 3 specialists and 5 stores. The founder session invitation already existed; added three scoped specialist requests (a lawyer on the regulatory register with diagnostic questions S1 and S3, a data protection specialist on the PDPL founder guide with S2, a tax adviser on the adviser review pack with S4), a two-step invitation to an online store for pilot zero, the rule to use at least three channels and record how each person arrived, and a follow-up table kept outside the repository.
+- **ROADMAP:** the item is marked drafted in both languages. **Nothing has been sent;** sending is the owner's step.
+
 ### Fit verdict, small local models, switching sectors (5 December 2026)
 
 The last three items from the open-source review. Adapted from the same two MIT courses, nothing linked out; credits in [THIRD-PARTY.md](THIRD-PARTY.md#adapted-text).
