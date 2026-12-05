@@ -33,6 +33,9 @@ Passages rewritten in Arabic for the Saudi context, and one idea recreated in co
 | [Exercise A4: prototype session](05-agentic-ai-lab/exercises/a4-prototype-session.md) | Panaversity, `step-14-the-prototype-as-a-prop/README.md` | MIT, © 2026 Panaversity |
 | [Lesson 4.4](03-courses/04-scale-and-govern/lessons/4-4-security-for-agentic-systems.md), knowledge-base poisoning and cascading errors; [exercise R7](05-agentic-ai-lab/exercises/r7-agent-red-teaming.md), three added families | Microsoft, `06-building-trustworthy-agents/README.md`, "Understanding Threats" | MIT, © Microsoft Corporation |
 | Hash chain, `verify` and `approve` in [`tools/reality_run.py`](tools/reality_run.py) | The idea of tamper-evident receipts and an approval bound to the exact action, from Microsoft, `18-securing-ai-agents/` (at `aab2f40`). Recreated with the standard library: no code copied; the lesson's Ed25519 signatures (`pynacl`, `jcs`) are not used | MIT, © Microsoft Corporation |
+| [Weekly KPI sheet](03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md), section 6 (the fit verdict) | Panaversity, `step-27-the-pmf-verdict/README.md` | MIT, © 2026 Panaversity |
+| [Reference venture: switching to another sector](06-case-studies/reference-ventures/saudi-sme-order-operations/switch-sector.md) | Panaversity, `docs/domain-switch-fork.md` | MIT, © 2026 Panaversity |
+| [Lesson 2.4](03-courses/02-build/lessons/2-4-choosing-a-model.md), "a small model on your own laptop": the general idea and the hybrid pattern; the figures are SAAEA's own runs | Microsoft, `17-creating-local-ai-agents/README.md` | MIT, © Microsoft Corporation |
 
 Panaversity's course builds on Anthropic's *The Founder's Playbook*, which its licence excludes; nothing from the playbook is adapted here. The SAAEA versions use SAAEA's own examples (Saudi online stores, SAAEA's gates and templates) and make no legal statement the sources did not.
 

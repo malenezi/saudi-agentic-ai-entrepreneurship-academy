@@ -72,7 +72,7 @@
 | فئة الإيراد منذ البوابة 3 | الفواتير، يراها المقيِّم |
 | هل من عميل ثانٍ؟ | شروط موقّعة |
 | الوفر المَقيس، في مسار المنشأة المتبنّية | سجلات المنشأة |
-| حالة المشروع: مستمر، متمهّل، متوقف | مذكرة القرار |
+| حالة المشروع: مستمر، متمهّل، متوقف | مذكرة القرار، و[حكم الملاءمة](../03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md#6-حكم-الملاءمة--the-fit-verdict) بأهداف كُتبت قبل التشغيل |
 | ما الذي كنت ستغيّره في الرحلة؟ | يُسجَّل بنصّه، ويُفتح به بلاغ `friction` |
 
 </div>
@@ -125,4 +125,4 @@ For each exit, also write **what would reverse it**. A compliment ("great idea",
 
 ### Day-180 follow-up
 
-A twenty-minute call with the cohort lead: is the customer still paying or using; revenue band since Gate 3; a second customer; the measured saving on the adopter route; venture status (continuing, holding, stopped); and what the participant would change in the journey, recorded verbatim and opened as a `friction` issue.
+A twenty-minute call with the cohort lead: is the customer still paying or using; revenue band since Gate 3; a second customer; the measured saving on the adopter route; venture status (continuing, holding, stopped), with the [fit verdict](../03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md#6-حكم-الملاءمة--the-fit-verdict) against targets written before the period; and what the participant would change in the journey, recorded verbatim and opened as a `friction` issue.

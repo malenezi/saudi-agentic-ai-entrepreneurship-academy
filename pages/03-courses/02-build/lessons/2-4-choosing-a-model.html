@@ -114,6 +114,18 @@
 <li dir="auto">أسماء النماذج وإصداراتها تتغير كل بضعة أشهر. لهذا لا يسمّي هذا الدرس «أفضل» نموذج، ويعلّمك طريقة تعيدها كلما ظهر جديد.</li>
 </ul>
 <p dir="auto">نمط شائع: نموذج مستضاف قوي للتخطيط والخطوات الصعبة، ونموذج صغير للتصنيف والاستخراج والتوجيه.</p>
+<h3 id="نموذج-صغير-على-جهازك-متى-يصلح" dir="auto">نموذج صغير على جهازك: متى يصلح؟</h3>
+<p dir="auto">النموذج اللغوي الصغير (Small language model) يعمل على حاسب محمول عادي، بلا مفتاح ولا فاتورة لكل استدعاء. يصلح حين:</p>
+<ul>
+<li dir="auto"><strong>لا تريد أن تخرج البيانات من جهازك</strong> وأنت تطوّر وتختبر، أو حين تُعالَج رسائل حساسة قبل حجب ما يعرّف بأصحابها.</li>
+<li dir="auto"><strong>المهمة قصيرة ومحددة:</strong> تصنيف رسالة، أو استخراج حقول، أو توجيه إلى قالب.</li>
+<li dir="auto"><strong>تتعلم أو تجرّب بلا تكلفة،</strong> أو تعمل بلا اتصال.</li>
+</ul>
+<p dir="auto">ولا يصلح وحده حين تحتاج تفكيراً طويلاً، أو حين يكون الخطأ النادر مكلفاً، أو حين يكبر الحجم على جهاز واحد.</p>
+<p dir="auto"><strong>ما رأيناه بأنفسنا.</strong> شُغّل نموذج من ثلاثة مليارات معامل (qwen2.5:3b، تنزيله 1.9 غيغابايت) ثلاث مرات على حاسب محمول بذاكرة 8 غيغابايت وبلا بطاقة رسوميات (<a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.html">التشغيلات</a>). أجاب عن التصنيف القصير في ثانيتين إلى ثماني ثوانٍ، وأصاب في 38 من 47 حالة من حالات القوالب، ثم في 43 بعد أن أُضيف إلى الكود إصلاح الجواب المشوّه وطلبه مرة ثانية. وكانت أخطاؤه من ثلاثة أنواع: جواب ليس JSON صحيحاً، وقيمة ملأها والتعليمات تطلب تركها فارغة، وطلب ثانٍ في الرسالة لم يذكره قط في 115 رسالة. وأعطى المدخلات نفسها أجوبة مختلفة في تشغيلين بدرجة حرارة صفر.</p>
+<p dir="auto">والدرس منها: <strong>مع النموذج الصغير ينتقل العبء إلى الكود.</strong> اطلب من الخادم مخرجات JSON إن أتاحها، وأصلح ما يُصلَح دون تغيير معنى، واطلب الجواب مرة ثانية قبل الإحالة، وتحقق من كل قيمة مقابل القائمة المسموح بها، ولا تعتمد عليه في اكتشاف ما يحتاج إلى قاعدة في الكود.</p>
+<p dir="auto"><strong>النمط الهجين.</strong> نموذج صغير على جهازك أو خادمك للتصنيف والاستخراج والتوجيه، ونموذج مستضاف للخطوات الصعبة بعد حجب البيانات الشخصية. أو نموذج محلي في التطوير، ثم مستضاف في التشغيل بعد اتفاق البيانات. وفي كل الحالات يبقى التشغيل المحلي قرار مكان معالجة، لا جواباً عن الخصوصية والأمن، كما في التنبيهات أعلاه.</p>
+<p dir="auto"><sub>الفكرة العامة والنمط الهجين مستوحيان من الدرس 17 «Creating Local AI Agents» في مقرر Microsoft «AI Agents for Beginners»، رخصة MIT؛ والأرقام من تشغيلات الأكاديمية نفسها. التفاصيل في <a href="../../../../pages/THIRD-PARTY.html">THIRD-PARTY.md</a>.</sub></p>
 <h2 id="2-معايير-الاختيار" dir="auto">2. معايير الاختيار</h2>
 <div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
 <thead>
@@ -283,7 +295,7 @@
 </div>
 
 <hr>
-<p dir="auto"><strong>English summary.</strong> Hosted versus open-weight models and what &quot;open weights&quot; does not mean; selection criteria including tool-calling reliability; why Arabic costs more tokens and why the ratio must be measured per model (published ratios range from about 1.6 to 3.9 times English); data location as a PDPL transfer question; a controlled comparison of two models on ten cases; cost per successful task with a worked example, and its relation to the Academy&#39;s cost-per-resolved-task formula; the selection memo. The detailed reference is the <a href="../../../../pages/05-agentic-ai-lab/arabic-models.html">Arabic model guide</a>. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-5-evaluation.html">Module 2.5</a>.</p>
+<p dir="auto"><strong>English summary.</strong> Hosted versus open-weight models and what &quot;open weights&quot; does not mean; when a small model on your own laptop fits, what the Academy&#39;s three runs of qwen2.5:3b showed (38 then 43 of 47 template cases, failures that move the burden to code), and the hybrid pattern (general idea from lesson 17 of Microsoft&#39;s &quot;AI Agents for Beginners&quot;, MIT); selection criteria including tool-calling reliability; why Arabic costs more tokens and why the ratio must be measured per model (published ratios range from about 1.6 to 3.9 times English); data location as a PDPL transfer question; a controlled comparison of two models on ten cases; cost per successful task with a worked example, and its relation to the Academy&#39;s cost-per-resolved-task formula; the selection memo. The detailed reference is the <a href="../../../../pages/05-agentic-ai-lab/arabic-models.html">Arabic model guide</a>. Next: <a href="../../../../pages/03-courses/02-build/lessons/2-5-evaluation.html">Module 2.5</a>.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=03-courses/02-build/lessons/2-4-choosing-a-model.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2003-courses/02-build/lessons/2-4-choosing-a-model.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2003-courses/02-build/lessons/2-4-choosing-a-model.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>
