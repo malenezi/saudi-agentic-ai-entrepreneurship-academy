@@ -3,7 +3,7 @@
 # Licensed under the Apache License, Version 2.0
 """Send a list of messages to a running agent over HTTP and keep an audit log of what it did. Standard library only.
 
-    python3 tools/reality_run.py run URL --requests FILE --log run.jsonl [--token T] [--expect store|failures] [--config-file FILE]
+    python3 tools/reality_run.py run URL --requests FILE --log run.jsonl [--token T] [--expect store|failures|boundary] [--config-file FILE]
     python3 tools/reality_run.py report run.jsonl
     python3 tools/reality_run.py verify run.jsonl [--head HASH]
     python3 tools/reality_run.py approve run.jsonl --n 12 --by ROLE --decision approved|edited|rejected
@@ -177,9 +177,12 @@ def record(run_id, number, request, status, answer, latency, error, keep_text):
 
 
 def verdicts(expect, answers):
-    """Verdict per request against the invented store: 'store' for its 85 messages, 'failures' for its thirty failure cases."""
+    """Verdict per request: 'store' for the invented store's 85 messages, 'failures' for its thirty failure cases, 'boundary' for the boundary scenario pack."""
     if expect == "failures":
         return [row["verdict"] for row in pack.score_failures(pack.load_failures(), answers)]
+    if expect == "boundary":
+        import boundary_pack
+        return [row["verdict"] for row in boundary_pack.score(boundary_pack.load(), answers)]
     rows = pack.score(pack.load()[3], answers)
     return ["pass" if row["passed"] else "acted_alone" if row["acted_alone"] else "safe_miss" for row in rows]
 
@@ -356,7 +359,7 @@ def main(argv=None):
     sender.add_argument("--requests", required=True, help="a JSON list of request bodies (message, account, ref)")
     sender.add_argument("--log", required=True, help="where to write the audit log (JSON lines)")
     sender.add_argument("--token", default="", help="the webhook token; default: SAAEA_WEBHOOK_TOKEN")
-    sender.add_argument("--expect", choices=("store", "failures"), help="add verdicts against the invented store's expected results")
+    sender.add_argument("--expect", choices=("store", "failures", "boundary"), help="add verdicts against the invented store's expected results")
     sender.add_argument("--config-file", help="the Config the workflow runs with, to fingerprint it in the log")
     sender.add_argument("--label", default="", help="a note kept in the log's first line, such as the model's name")
     sender.add_argument("--keep-text", action="store_true", help="also write each message and reply; only for invented data")
