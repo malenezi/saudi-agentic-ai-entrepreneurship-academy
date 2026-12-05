@@ -32,7 +32,7 @@
 ## إن كان عميلك
 
 - **جهة حكومية:** [البيع للجهات الحكومية](../02-saudi-market-knowledge-framework/12-government-procurement/selling-to-government.md)، و[مساعد المنافسات الحكومية](../02-saudi-market-knowledge-framework/founder-agents/11-government-tender-assistant.md)، و[قالب تلخيص المنافسات](../05-agentic-ai-lab/agent-templates/05-tender-summariser.md).
-- **متجراً إلكترونياً:** [متجر يبيع ووكيل يتكلم باسمه](../02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md) و[مستشار التجارة الإلكترونية](../02-saudi-market-knowledge-framework/founder-agents/10-saudi-ecommerce-advisor.md).
+- **متجراً إلكترونياً:** [متجر يبيع ووكيل يتكلم باسمه](../02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.md) و[مستشار التجارة الإلكترونية](../02-saudi-market-knowledge-framework/founder-agents/10-saudi-ecommerce-advisor.md)، والوصول إليه من داخل منصته في [الدخول عبر منصات المتاجر](../09-methodology-library/cards/platform-first-entry.md).
 - **منشأة كبيرة تفحص الأمن والبيانات:** [ملف الفحص التقني لمشروع وكيلي](../04-entrepreneur-toolkit/12-agentic-due-diligence-pack.md) و[دليل حماية البيانات](../02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.md)، وفيه قسم عن البيع لعملاء من المنشآت.
 
 ## للتعمق

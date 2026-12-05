@@ -177,7 +177,7 @@ def collect():
                           d_ar="يعمل دون مفتاح API ودون تكلفة، على بيانات مختلقة.", d_en="Runs without an API key or cost, on invented data."))
     for rel in rels("05-agentic-ai-lab/exercises/[abr][0-9]-*.md"):
         tasks = {"r6": ["evaluate"], "r7": ["evaluate"], "r8": ["regulations"], "r4": ["economics"], "r5": ["opportunity"],
-                 "r1": ["opportunity"], "a2": ["opportunity"], "a1": ["company"], "b3": ["company"], "b2": ["sell"],
+                 "r1": ["opportunity"], "a2": ["opportunity"], "a4": ["opportunity"], "a1": ["company"], "b3": ["company"], "b2": ["sell"],
                  "r2": ["first-agent"], "r3": ["integrate"], "b1": ["first-agent"], "b5": ["company"]}.get(rel.split("/")[-1][:2], [])
         items.append(item(rel, "lab", "exercise", stages=["build"], aud=["student", "developer", "founder"], tasks=tasks))
     items.append(item("06-case-studies/reference-ventures/saudi-sme-order-operations/README.md", "lab", "venture",

@@ -108,7 +108,7 @@ SAAEA is **an open, Arabic-first reference for building agentic AI businesses in
 | | |
 |---|---|
 | **Entry points, live** | Readiness diagnostic (30 questions, six dimensions, four stages, a 30-day plan), connected to the hub; five browser tools; ten question guides, each opening with "Start today"; a filterable directory of 288 resources by role, question, pillar and evidence level; the [Founder Resource Hub](hub.en.html) of 121 external resources (102 verified at their sources, 19 partly verified) in eight founder journeys; a static, indexable page for every Markdown file, each with a readiness line and feedback links |
-| **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fifteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; seventeen exercises; case studies and venture pages; a methodology library of 86 cards; one reference venture; four courses (28 lessons) and the optional journey |
+| **Reference content** | A twelve-domain Saudi Market Knowledge Framework with a regulatory register; fifteen bilingual templates and four calculators; twelve founder agents; five runnable n8n templates and eight labs; eighteen exercises; case studies and venture pages; a methodology library of 87 cards; one reference venture; four courses (28 lessons) and the optional journey |
 | **Evidence** | Technically tested where code can be tested (tests, link and twin checks in CI). **Nothing specialist-reviewed, nothing tried with users, no business pilot** |
 | **Content policy** | New content admitted under the [policy below](#content-policy-from-v015); the Resource Hub in maintenance mode from v0.16 |
 | **Built, waiting for real inputs** | Opportunity Exchange (empty registry), Venture Challenge (not open), pilot zero (no store chosen), first cohort (no date) |
@@ -308,7 +308,7 @@ The content freeze ended with v0.15 on 3 December 2026. New content is admitted 
 
 **The Resource Hub is in maintenance mode from v0.16.** Rechecks continue as [`hub/maintenance.md`](hub/maintenance.md) sets out; a new record is admitted only for a gap a founder or the diagnostic has shown.
 
-**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may be written one at a time under this policy, when a user asks for one; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
+**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may be written one at a time under this policy, when a user asks for one; card 87, platform-first market entry, was written at the owner's request on 5 December 2026; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
 
 ## Content freeze (26 November 2026)
 
