@@ -112,13 +112,14 @@ git clone https://github.com/malenezi/bayan
 | `context_lint.py` على القوالب الفارغة | 149 خطأً ورمز خروج غير صفري، وهو المتوقع قبل التعبئة (424 خطأً في 1.1 بعد قواعد البيانات الوصفية، 6 ديسمبر 2026) |
 | `make check` في «ريادة» 1.1.0 (6 ديسمبر 2026، Python 3.13) | نجح: 11 مهارة و44 زوجاً عربياً وإنجليزياً، وحزمتا «موجة» وسجلا قراراتها بلا ملاحظات |
 | `eval_runner.py probes` على الطبقة السادسة العربية لـ«موجة» | 16 حالة من 7 إجراءات |
+| `eval_runner.py run` على القالب 1 بمحاكي الكلمات المفتاحية («ريادة» عند `30d4290`، 6 ديسمبر 2026) | 129 حالة: 110 نجحت، و11 خطأً جسيماً، والقرار «غير جاهز». اتفق مع أدوات الأكاديمية حالةً بحالة ([التقرير](../05-agentic-ai-lab/evaluation/riyada-eval-runner/README.md)) |
 | `route.py` بهدف عربي («أريد اختبار وكيل خدمة العملاء قبل تشغيله في متجري») | اقترح `agent-operations` والمسار 04، لا `agent-evaluation`؛ وظهر وصف النتيجة بالإنجليزية في مخرج عربي. أُبلغ بهما في «ريادة» |
 | `bidi_lint.py` على محتوى المقرر 1 في الأكاديمية | 23 ملفاً بلا ملاحظات |
 | `bidi_lint.py --strict` و`i18n_parity.py` على هيكل لوحة B5 («بيان» عند الإيداع `b77fbac`) | بلا ملاحظات |
 | برامج الأكاديمية في تمارين R8 و B6 و B3 و B5 على أمثلتها، بـPython 3.11 و3.12 و3.13 | النتائج كما في التمارين: 13 خطأً وتحذيران (R8)، أربعة أخطاء وتحذير (B6)، ملاحظة واحدة على مثال عرض «بيان» (B3) |
 | `context_lint.py` على حزمة «موجة» بعد إضافة جملة تناقض جدول الأسعار | مرّ بلا ملاحظات، وهو ما يبني عليه التحدي الإضافي في R2 |
 
-**ما لم نتحقق منه:** لم نشغّل `eval_runner.py run` على قالب من قوالب الأكاديمية. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.
+**ما لم نتحقق منه:** شُغّل `eval_runner.py run` على القالب 1 بالمحاكي وحده، لا بنموذج لغوي ولا في منشأة. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.
 
 ## الصيانة
 
@@ -147,4 +148,4 @@ The Academy, [Riyada](https://github.com/malenezi/riyada) and [Bayan](https://gi
 
 **Where they plug in.** Riyada's four workflows (plus the lifecycle map, workflow 00, since 1.1) map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight [lab exercises](../05-agentic-ai-lab/exercises/README.md) put both to work, and the [learning pathways](../01-academy/learning-pathways.md) show the combined route for each kind of learner.
 
-**Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run. Plugin installation, app uploads and the exercises themselves have not been tried with learners.
+**Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run; `eval_runner.py run` scored template 1's three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA's tools ([report](../05-agentic-ai-lab/evaluation/riyada-eval-runner/README.md)). Plugin installation, app uploads and the exercises themselves have not been tried with learners.

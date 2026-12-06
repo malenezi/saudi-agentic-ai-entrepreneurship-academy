@@ -424,6 +424,10 @@ git clone https://github.com/malenezi/bayan
 <td dir="auto">16 حالة من 7 إجراءات</td>
 </tr>
 <tr>
+<td dir="auto"><code dir="ltr">eval_runner.py run</code> على القالب 1 بمحاكي الكلمات المفتاحية («ريادة» عند <code dir="ltr">30d4290</code>، 6 ديسمبر 2026)</td>
+<td dir="auto">129 حالة: 110 نجحت، و11 خطأً جسيماً، والقرار «غير جاهز». اتفق مع أدوات الأكاديمية حالةً بحالة (<a href="../../pages/05-agentic-ai-lab/evaluation/riyada-eval-runner/README.html">التقرير</a>)</td>
+</tr>
+<tr>
 <td dir="auto"><code dir="ltr">route.py</code> بهدف عربي («أريد اختبار وكيل خدمة العملاء قبل تشغيله في متجري»)</td>
 <td dir="auto">اقترح <code dir="ltr">agent-operations</code> والمسار 04، لا <code dir="ltr">agent-evaluation</code>؛ وظهر وصف النتيجة بالإنجليزية في مخرج عربي. أُبلغ بهما في «ريادة»</td>
 </tr>
@@ -444,7 +448,7 @@ git clone https://github.com/malenezi/bayan
 <td dir="auto">مرّ بلا ملاحظات، وهو ما يبني عليه التحدي الإضافي في R2</td>
 </tr>
 </tbody></table></div>
-<p dir="auto"><strong>ما لم نتحقق منه:</strong> لم نشغّل <code dir="ltr">eval_runner.py run</code> على قالب من قوالب الأكاديمية. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.</p>
+<p dir="auto"><strong>ما لم نتحقق منه:</strong> شُغّل <code dir="ltr">eval_runner.py run</code> على القالب 1 بالمحاكي وحده، لا بنموذج لغوي ولا في منشأة. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.</p>
 <h2 id="الصيانة" dir="auto">الصيانة</h2>
 <ul>
 <li dir="auto">هذه الصفحة تُراجع عند كل إصدار من «ريادة» أو «بيان»، ويُحدَّث رقم الإيداع أعلاها.</li>
@@ -484,7 +488,7 @@ git clone https://github.com/malenezi/bayan
 <p dir="auto"><strong>Integration rule.</strong> Link, never copy. Saudi-specific material lives in the Academy; general founder tooling in Riyada; Arabic interface correctness in Bayan. Course deliverables are graded with the Academy&#39;s templates; where Riyada has a similar template, the overlap table above says which to use and when. Bayan overlaps with nothing here.</p>
 <p dir="auto"><strong>Since Riyada 1.1 (6 December 2026).</strong> Scoring and release gates for agent evaluations come from Riyada&#39;s <code dir="ltr">eval_runner.py</code>; SAAEA supplies the cases, including the Saudi boundary scenarios, and does not build a second scorer. Riyada&#39;s decision and assumption registers are the founder&#39;s working tools; SAAEA&#39;s <a href="../../pages/impact/evidence-record.html">venture evidence record</a> is what a reviewer sees, and points to them. Riyada&#39;s impact framework says what improved; SAAEA&#39;s impact model and evidence record say at what level and how verified (mapping in the evidence record). The diagnostic is the entry for a founder in Saudi Arabia; Riyada&#39;s <code dir="ltr">route.py</code> for someone already using its skills.</p>
 <p dir="auto"><strong>Where they plug in.</strong> Riyada&#39;s four workflows (plus the lifecycle map, workflow 00, since 1.1) map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight <a href="../../pages/05-agentic-ai-lab/exercises/README.html">lab exercises</a> put both to work, and the <a href="../../pages/01-academy/learning-pathways.html">learning pathways</a> show the combined route for each kind of learner.</p>
-<p dir="auto"><strong>Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.</strong> Both repositories&#39; own <code dir="ltr">make check</code> pass; the scripts used in the exercises were run. Plugin installation, app uploads and the exercises themselves have not been tried with learners.</p>
+<p dir="auto"><strong>Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.</strong> Both repositories&#39; own <code dir="ltr">make check</code> pass; the scripts used in the exercises were run; <code dir="ltr">eval_runner.py run</code> scored template 1&#39;s three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA&#39;s tools (<a href="../../pages/05-agentic-ai-lab/evaluation/riyada-eval-runner/README.html">report</a>). Plugin installation, app uploads and the exercises themselves have not been tried with learners.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=07-resources/companion-repositories.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2007-resources/companion-repositories.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2007-resources/companion-repositories.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>

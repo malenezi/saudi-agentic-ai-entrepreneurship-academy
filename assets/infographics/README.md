@@ -12,10 +12,10 @@
 
 **الأرقام:** طوبقت كلها مع المستودع في الإصدار 0.16 (6 ديسمبر 2026): 12 مجالاً، و12 وكيلاً، و15 قالباً، و4 حاسبات، و8 مختبرات، و121 مورداً في مركز الموارد، و87 بطاقة منهجية، و15 حالة تشغيل، و4 مقررات في 76 ساعة و28 درساً. وتُظهر الصورة أن مستويين فقط من مستويات الدليل الستة متحققان اليوم، وأن رحلة المشروع لم يسلكها فوج بعد، وأن محور الفرص والمجتمع لم يُفعَّل.
 
-**حين يتغير رقم:** عدّل النص في ملف SVG مباشرة، ثم صدّر منه PNG بمقاس 3840 × 2160 وWebP بمقاس 1920 × 1080، وحدّث الأسطر أعلاه. لا تغيّر الشعار.
+**حين يتغير رقم:** يفشل [`tools/check_figures.py`](../../tools/check_figures.py) في `make check` وفي CI، ويسمّي الملف والرقم. عدّل النص في ملف SVG مباشرة، ثم صدّر منه PNG بمقاس 3840 × 2160 وWebP بمقاس 1920 × 1080، وحدّث الأسطر أعلاه. لا تغيّر الشعار.
 
 **الخطوط:** IBM Plex Sans وIBM Plex Sans Arabic وNoto Kufi Arabic (رخصة SIL Open Font License)، وهي خطوط الموقع نفسها. ثبّتها لتحرير ملف SVG؛ يستدعيها الملف من Google Fonts عند فتحه في المتصفح.
 
 </div>
 
-**English.** Shown on both landing pages, both READMEs and the identity page, Arabic on Arabic pages and English on English ones. Every figure was checked against the repository at v0.16 (6 December 2026). The image shows that two of the six evidence levels are reached today, that no cohort has taken the venture journey, and that the opportunities and community pillar is not active. To update a figure, edit the SVG text, re-export the PNG (3840 × 2160) and WebP (1920 × 1080), and update this page. Do not alter the logo. Licensed with the rest of the content under [CC BY 4.0](../../LICENSE-CONTENT.md).
+**English.** Shown on both landing pages, both READMEs and the identity page, Arabic on Arabic pages and English on English ones. Every figure was checked against the repository at v0.16 (6 December 2026). The image shows that two of the six evidence levels are reached today, that no cohort has taken the venture journey, and that the opportunities and community pillar is not active. When a count changes, `tools/check_figures.py` fails in `make check` and CI and names the file. Edit the SVG text, re-export the PNG (3840 × 2160) and WebP (1920 × 1080), and update this page. Do not alter the logo. Licensed with the rest of the content under [CC BY 4.0](../../LICENSE-CONTENT.md).

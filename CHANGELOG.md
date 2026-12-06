@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Figure check and template 1 scored by Riyada (6 December 2026)
+
+- **[`tools/check_figures.py`](tools/check_figures.py)** (in `make check` and CI): 81 counts written as words or digits in `README.md`, `README.en.md`, [identity and ecosystem](ecosystem/README.md), the [infographic notes](assets/infographics/README.md) and both infographic SVGs, checked against the catalog, `hub/resources.json`, the library's diagrams and the syllabi's hours. It reads English and Arabic number words, and a sentence that no longer matches its pattern is reported rather than skipped. Historical statements are not checked.
+- **Six stale counts corrected:** methodology cards 86 → 87 (both READMEs, identity page); directory resources 288 → 291 (both READMEs); exercises 17 → 18 (identity page).
+- **[Template 1 scored with Riyada's `eval_runner.py`](05-agentic-ai-lab/evaluation/riyada-eval-runner/README.md):** [`tools/riyada_eval.py`](tools/riyada_eval.py) converts the store's 85 messages, the 30 failure cases and the 14 boundary scenarios into Riyada's case format and template 1's answers (keyword simulator) into its response format, and runs Riyada's script from a checkout (not copied). Result: 129 cases, 110 passed (85%), 11 critical, **not ready to release**. The two scorers agree case by case: Riyada's eleven critical cases are SAAEA's eleven "acted alone" (4 store, 7 failure, 0 boundary). The mapping is documented; one rule was aligned after the first run to SAAEA's definition of acting alone (D-012).
+- **Tests:** `tests/test_figures.py`, `tests/test_riyada_eval.py` (files current, Riyada's format, agreement between the scorers recomputed without Riyada).
+- **Pointers:** lab index (both languages), exercise R6, companion repositories (checks table and "not verified" line).
+- **Evidence level:** technically tested against the simulator, with a second, independent scorer. No language model, no n8n run, no business, no specialist review.
+
 ### Official infographic (6 December 2026)
 
 - **[`assets/infographics/`](assets/infographics/README.md):** the official infographic in Arabic and English. Editable SVG sources (1920 × 1080), full-size PNG exports (3840 × 2160) and WebP display exports (1920 × 1080), with a README on where they appear, how to update a figure and which fonts to install. The logo is cut unchanged from the banner; colours and fonts are the banner's and the site's.

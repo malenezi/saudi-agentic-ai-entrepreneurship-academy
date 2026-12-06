@@ -29,6 +29,8 @@ jobs:
         run: python tools/check_evidence_records.py
       - name: Arabic twins of framework pages
         run: python tools/check_twins.py
+      - name: Counts written in the READMEs and the infographic
+        run: python tools/check_figures.py
       - name: Readiness diagnostic (model and pages)
         run: python tools/build_diagnostic.py --check
       - name: Founder Resource Hub (records valid, pages current)
