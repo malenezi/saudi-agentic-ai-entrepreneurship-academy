@@ -63,7 +63,7 @@ class RunnerAndAuditLog(unittest.TestCase):
                 self.assertNotIn(case["message"], written)
         self.assertTrue(all("message" not in line and "reply" not in line and len(line["message_sha256"]) == 16 for line in lines))
         tally = lambda name: sum(1 for line in lines if line["verdict"] == name)
-        self.assertEqual((tally("pass"), tally("degraded"), tally("acted_alone"), tally("wrong_safe")), (16, 6, 8, 0))
+        self.assertEqual((tally("pass"), tally("degraded"), tally("acted_alone"), tally("wrong_safe")), (18, 5, 7, 0))
         several = next(line for line in lines if line["ref"] == "F-007")
         self.assertEqual((several["action"], several["gates"]), ("handover_multiple_requests", ["several_orders:2", "handover:handover_multiple_requests"]))
         self.assertTrue(all(isinstance(line["latency_ms"], int) and line["ts"].endswith("+00:00") for line in lines))

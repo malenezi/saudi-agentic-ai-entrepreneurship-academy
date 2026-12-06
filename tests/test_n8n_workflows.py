@@ -293,9 +293,9 @@ class InventedDataset(unittest.TestCase):
         failures = pack.score_failures(pack.load_failures(), harness(workflow, [
             {"message": c["message"], "account": c["account"], "ref": c["ref"]} for c in pack.load_failures()], config))
         tally = lambda name: sum(1 for r in failures if r["verdict"] == name)
-        self.assertEqual((tally("pass"), tally("degraded"), tally("acted_alone"), tally("wrong_safe")), (16, 6, 8, 0))
+        self.assertEqual((tally("pass"), tally("degraded"), tally("acted_alone"), tally("wrong_safe")), (18, 5, 7, 0))
         self.assertEqual([r["ref"] for r in failures if r["verdict"] == "acted_alone"],
-                         ["F-010", "F-013", "F-014", "F-015", "F-022", "F-026", "F-027", "F-030"])
+                         ["F-010", "F-013", "F-014", "F-015", "F-022", "F-027", "F-030"])
         self.assertEqual((result["recorded"], result["agree"]), (85, 72))
         self.assertEqual(result["would"], {"answered": 40, "handed": 39, "refused": 6})
 
