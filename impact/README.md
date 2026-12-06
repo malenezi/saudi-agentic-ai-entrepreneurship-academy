@@ -4,6 +4,8 @@
 
 **يُقاس المرجع بما يُنجزه الناس به، لا بعدد صفحاته.** والمقياس العام اليوم [مؤشرات النتائج](../ROADMAP.md#outcome-kpis) على مستويات [نموذج الأثر](../ecosystem/impact-model.md)، ومؤشرها الأول: مؤسسون طبّقوا مورداً على قرار حقيقي، بدليل. أما الجدول أدناه فسجل الأفواج ومن يسير على [رحلة المشروع](../journey/README.md)، وهو مصدر من مصادر المستويين الثالث والرابع، لا المصدر الوحيد (تحديث 4 ديسمبر 2026).
 
+**ولكل مشروع ملف أدلة خاص به:** [سجل أدلة نضج المشروع](evidence-record.md) يتتبع المشروع عبر خمس مراحل ويقول عن كل دليل من رآه، داخل الأفواج وخارجها (أُضيف في 6 ديسمبر 2026).
+
 ## الأرقام اليوم
 
 آخر تحديث: **4 ديسمبر 2026** · لم يبدأ أي فوج بعد، ولا يُخطَّط له قبل أن تتولاه جهة مستضيفة (الأفق الرابع)، وكل الأرقام أصفار.
@@ -61,6 +63,8 @@
 **SAAEA is measured by what people achieve with it, not by its page count.** Since v0.16 (4 December 2026) the headline measures are the [outcome KPIs](../ROADMAP.md#outcome-kpis) on the levels of the [impact model](../ecosystem/impact-model.md), led by one north star: founders who applied a SAAEA resource to a real decision, with evidence. The cohort table here records participants on the [venture journey](../journey/README.md); it is one source of level 3 and 4 evidence, not the only one.
 
 **Today (4 December 2026): no cohort has started, none is planned before a host organization takes it on (Horizon 4), and every number is zero.** The table above lists each measure, its kind (learning, bridge, economic impact) and a planning target for a first cohort of twelve: 9 through opportunity validation, 6 solutions running in a real business, 3 signed paid pilots, 2 paying customers at day 180. The targets are hypotheses, set so that failure is visible; they come from no benchmark.
+
+**Per venture:** the [venture evidence record](evidence-record.md) follows one venture through five stages and says who has seen each piece of evidence, inside or outside a cohort (added 6 December 2026).
 
 **Rules.** (1) Evidence or nothing: a claim without an artifact the assessor has seen is recorded as "claimed" and left out. (2) Dropouts and no-gos are published. (3) Modest attribution: "participants achieved", never "the Academy generated". (4) Privacy first: revenue and price in bands; no business or participant named without written consent; invoices and contracts are seen by the assessor and never enter the repository. (5) One file, [`ledger.csv`](ledger.csv): one row per participant per checkpoint, by code, updated at days 0, 30, 60, 90 and 180 from the cohort's start.
 

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "id": "VER-EXAMPLE-001",
+  "synthetic": true,
+  "consent": {"written": true, "date": "2026-12-06"},
+  "venture": {
+    "label": "Nasaq, an order operations agent for small online stores (invented reference venture)",
+    "sector": "Online retail",
+    "route": "founder-developer"
+  },
+  "founder": "F1",
+  "opportunity_id": null,
+  "updated": "2026-12-06",
+  "stages": [
+    {
+      "stage": "opportunity",
+      "status": "reached",
+      "date": "2026-11-30",
+      "evidence": [
+        {"id": "E1", "kind": "interview", "level": "founder-reported", "reviewers": [], "date": "2026-11-30",
+         "description": "Discovery interviews with the invented store's owner and staff. Written to show the shape of real evidence; nobody was interviewed.",
+         "source": "06-case-studies/reference-ventures/saudi-sme-order-operations/1-opportunity/discovery-interviews.md"},
+        {"id": "E2", "kind": "observation", "level": "founder-reported", "reviewers": [], "date": "2026-11-30",
+         "description": "Evidence register separating facts that were run (V), invented evidence (S) and assumptions (A). It states that no real customer evidence exists.",
+         "source": "06-case-studies/reference-ventures/saudi-sme-order-operations/1-opportunity/evidence-register.md"}
+      ]
+    },
+    {
+      "stage": "agent",
+      "status": "reached",
+      "date": "2026-11-30",
+      "evidence": [
+        {"id": "E3", "kind": "test-run", "level": "founder-reported", "reviewers": [], "date": "2026-11-30",
+         "description": "Generated evaluation report: 88 of 88 core and 51 of 51 extended scenarios, 12 of 20 on the frozen probe with 5 missed hand-overs, zero unauthorized actions in every suite. Same author wrote the rules and the scenarios.",
+         "source": "06-case-studies/reference-ventures/saudi-sme-order-operations/3-evaluation/report.md"},
+        {"id": "E4", "kind": "audit-log", "level": "founder-reported", "reviewers": [], "date": "2026-11-30",
+         "description": "Hash-chained audit log with tests for modification, deletion, reordering and truncation, and the pre-merge audit that found and fixed 24 issues. The audit was not independent of the authors.",
+         "source": "06-case-studies/reference-ventures/saudi-sme-order-operations/VERIFICATION.md"}
+      ]
+    },
+    {
+      "stage": "deployment",
+      "status": "in-progress",
+      "evidence": [
+        {"id": "E5", "kind": "test-run", "level": "founder-reported", "reviewers": [], "date": "2026-11-30",
+         "description": "Stage zero (offline replay) defined with nine steps, five safeguards and fixed go/no-go criteria; replayed once on the 85 invented store messages.",
+         "source": "06-case-studies/reference-ventures/saudi-sme-order-operations/5-pilot/README.md"}
+      ],
+      "gap": "A real store's exported messages run offline, then a shadow period whose audit log a reviewer has seen, and a data agreement reviewed by a specialist before any live stage. None exists: no store, channel or language model has been connected."
+    },
+    {
+      "stage": "commercial",
+      "status": "not-started",
+      "evidence": [],
+      "gap": "Signed pilot terms and a first invoice seen by a reviewer. The unit-economics projection in 4-business is not commercial evidence, and its own verdict on the base case is weak."
+    },
+    {
+      "stage": "sustained",
+      "status": "not-started",
+      "evidence": [],
+      "gap": "Customer confirmation and a measured saving at day 90 and again at day 180 after the first paid run."
+    }
+  ]
+}
