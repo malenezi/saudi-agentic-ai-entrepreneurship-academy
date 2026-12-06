@@ -1,6 +1,6 @@
 # المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan
 
-Last reviewed: 17 November 2026 · Riyada at commit `d2a0607` (16 Nov 2026) · Bayan at commit `db941e2` (15 Nov 2026)
+Last reviewed: 6 December 2026 · Riyada at commit `f31c1ce` (release 1.1.0, 6 Dec 2026) · Bayan at commit `db941e2` (15 Nov 2026; not re-reviewed since 17 November 2026)
 
 <div dir="rtl">
 
@@ -9,7 +9,7 @@ Last reviewed: 17 November 2026 · Riyada at commit `d2a0607` (16 Nov 2026) · B
 | المستودع | ما هو | يجيب عن | الترخيص |
 |---|---|---|---|
 | **الأكاديمية** (هذا المستودع) | منهج ومعرفة بالسوق السعودي: مقررات، إطار المعرفة، دراسات حالة | ماذا أتعلم، وبأي ترتيب، وما القواعد في المملكة؟ | CC BY 4.0 للمحتوى، Apache-2.0 للكود |
-| [**ريادة**](https://github.com/malenezi/riyada) | مهارات وملفات سياق وقوالب لمؤسس يبني ويشغّل منشأة بالوكلاء، بالعربية والإنجليزية، مع برامج تفحص المخرجات | كيف أنجز العمل الريادي نفسه مع وكيل، في أي بلد؟ | MIT |
+| [**ريادة**](https://github.com/malenezi/riyada) | مهارات وملفات سياق وقوالب لمؤسس يبني ويشغّل منشأة بالوكلاء، بالعربية والإنجليزية، مع برامج تفحص المخرجات، وتقيس الوكلاء، وتحفظ القرارات (منذ الإصدار 1.1) | كيف أنجز العمل الريادي نفسه مع وكيل، في أي بلد؟ | MIT |
 | [**بيان**](https://github.com/malenezi/bayan) | مهارات مصمَّمة للعربية أساساً، لواجهات الويب والعروض وتدقيق الاتجاه وكتابة نصوص الواجهات، مع مدققات آلية | كيف يخرج ما أبنيه بعربية صحيحة اتجاهاً ونصاً؟ | MIT |
 
 الثلاثة مبادرات شخصية لصاحبها نفسه، وكل منها يعمل وحده. الأكاديمية لا تحتاج تثبيت شيء، و«ريادة» و«بيان» يُستخدمان دون الأكاديمية.
@@ -35,7 +35,12 @@ Last reviewed: 17 November 2026 · Riyada at commit `d2a0607` (16 Nov 2026) · B
 | مهارة [`go-to-market`](https://github.com/malenezi/riyada/tree/main/skills/go-to-market): ملف العميل المثالي، التموضع والرسائل، خطة الإطلاق | المقرر 3 | 3.5 | [B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md) يبني على مخرجاتها |
 | مهارة [`fundraising`](https://github.com/malenezi/riyada/tree/main/skills/fundraising): هيكل العرض، غرفة البيانات، متابعة المستثمرين، تحديث المستثمرين | المقرر 4 | 4.5، 4.6 | [B3](../05-agentic-ai-lab/exercises/b3-pitch-deck.md) يبني على هيكل العرض |
 | مهارة [`venture-scaling`](https://github.com/malenezi/riyada/tree/main/skills/venture-scaling): الأهداف والإيقاع التشغيلي | المقرر 4 | 4.1، 4.2 | |
-| [مسارات العمل الأربعة](https://github.com/malenezi/riyada/tree/main/workflows) | [مسارات التعلّم](../01-academy/learning-pathways.md) | كل مسار يقابل مقرراً | |
+| مهارة [`agent-evaluation`](https://github.com/malenezi/riyada/tree/main/skills/agent-evaluation) و`eval_runner.py`: يصحّح ردوداً مسجّلة على حالات ثابتة، ويطبّق قاعدة الإصدار، ويولّد حالات اختبار الصلاحيات من مصفوفة الاعتماد؛ ومعها قالبا جاهزية الإصدار وتقرير الحادثة (منذ 1.1) | المقرر 2 والمقرر 4 | 2.5، 2.8، 4.1 | [R6](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md)، و[R7](../05-agentic-ai-lab/exercises/r7-agent-red-teaming.md) |
+| مهارة [`venture-operations`](https://github.com/malenezi/riyada/tree/main/skills/venture-operations) و`decision_lint.py`: سجل القرار، وسجل الافتراضات والأدلة، ومصفوفة حقوق القرار، والمراجعة التشغيلية الأسبوعية والفصلية (منذ 1.1) | المقرر 4 | 4.1، 4.2 | |
+| `init_context.py`: يبدأ حزمة السياق من عشر إجابات دون أن يخترع معلومة (منذ 1.1) | المقرر 2 | 2.2 | [R2](../05-agentic-ai-lab/exercises/r2-context-pack.md) |
+| كتلة تكاليف التشغيل بالذكاء الاصطناعي في `build_model.py`: التكلفة لكل نتيجة ناجحة، والهامش قبل تكاليف الذكاء الاصطناعي وبعدها (منذ 1.1) | المقرر 3 والمقرر 4 | 3.3، 4.5 | [R4](../05-agentic-ai-lab/exercises/r4-financial-model.md) |
+| [مسارات العمل الخمسة](https://github.com/malenezi/riyada/tree/main/workflows): خريطة دورة حياة المشروع (المسار 00، منذ 1.1) ثم المسارات الأربعة | [مسارات التعلّم](../01-academy/learning-pathways.md) | كل مسار من الأربعة يقابل مقرراً | |
+| [إطار قياس الأثر](https://github.com/malenezi/riyada/blob/main/frameworks/impact-measurement.ar.md) و[بروتوكول الاختبار الميداني](https://github.com/malenezi/riyada/blob/main/docs/field-testing.ar.md) (منذ 1.1) | [سجل أدلة المشروع](../impact/evidence-record.md) و[التجربة صفر](../03-courses/validation/pilot-zero.md) | | |
 | [إطار كفايات رائد الأعمال](https://github.com/malenezi/riyada/blob/main/frameworks/competency-framework.ar.md) (التقييم الذاتي) | نقطة دخول قبل المقرر 1 | | |
 | [ورقة الحصانة التنافسية](https://github.com/malenezi/riyada/blob/main/frameworks/defensibility.ar.md) | المقرر 1 والمقرر 4 | 1.6 (الميزة)، 4.5 | |
 | [المثال التطبيقي «موجة»](https://github.com/malenezi/riyada/tree/main/examples/mawja) (منشأة خيالية) | مثال مرجعي لحزمة سياق ونموذج مالي مكتملين | 2.2، 3.3 | R2، R4 |
@@ -64,10 +69,14 @@ Last reviewed: 17 November 2026 · Riyada at commit `d2a0607` (16 Nov 2026) · B
 | نموذج العمل | [نموذج العمل للمشاريع الوكيلية](../04-entrepreneur-toolkit/05-ai-business-model-canvas.md) | مخطط النموذج المختصر وخطة عمل كاملة | قالب الأكاديمية للمقرر 3. خطة «ريادة» حين يطلبها بنك أو برنامج دعم |
 | الاقتصاديات | [تكلفة المهمة المنجزة](../04-entrepreneur-toolkit/06-unit-economics.md) وحاسبتها: مستوى **المهمة** | نموذج مالي لـ36 شهراً: مستوى **المنشأة** | متكاملان. هامش المهمة من الحاسبة يدخل افتراضاً في النموذج (تمرين R4) |
 | تصميم الوكيل وحدوده | [مخطط المنتج الأولي](../04-entrepreneur-toolkit/07-ai-mvp-blueprint.md) و[مصفوفة الإشراف البشري](../02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md) | بطاقة الدور، مصفوفة الاعتماد، إجراء التشغيل | مصفوفة الأكاديمية ضمن حقيبة الامتثال وتُسلَّم في المقرر. مصفوفة «ريادة» تضيف عمود «وسيلة الإنفاذ» لكل حد؛ استخدمها لتشغيل الوكيل فعلياً |
-| التقييم | [قالب التقييم](../05-agentic-ai-lab/evaluation/eval-template.md) بحالات عربية ولهجة سعودية | سلّم التقييم | قالب الأكاديمية لمجموعة الاختبار. سلّم «ريادة» لتعريف الأخطاء الحرجة وعتبة النجاح |
+| التقييم | [قالب التقييم](../05-agentic-ai-lab/evaluation/eval-template.md) بحالات عربية ولهجة سعودية | سلّم التقييم، و`eval_runner.py` لتصحيح الردود وقرار الإصدار | الحالات من الأكاديمية، والتصحيح وقاعدة الإصدار بـ`eval_runner.py`. لا تبنِ الأكاديمية مصحِّحاً ثانياً |
+| اختبار حدود الوكيل | [حزمة اختبار حدود الوكيل](../05-agentic-ai-lab/evaluation/boundary-scenarios/README.md): أربعة عشر سيناريو عند حدود الأنظمة السعودية | حالات تُولَّد آلياً من مصفوفة الاعتماد (طلب ممنوع، وادعاء موافقة، واستعجال، وتعليمات مخبأة في مستند) | متكاملان. الحزمة للسيناريوهات السعودية؛ حالات «ريادة» لصلاحيات أي وكيل في أي بلد. شغّل الاثنين |
+| سجل الأدلة والقرارات | [سجل أدلة المشروع](../impact/evidence-record.md): مراحل خمس ومستويات تحقق ثلاثة يراها مراجع | سجل القرار، وسجل الافتراضات والأدلة | سجل «ريادة» أداة المؤسس الداخلية؛ سجل الأكاديمية ما يُعرض على مراجع. يشير الثاني إلى الأول ولا ينسخه |
+| قياس الأثر | [نموذج الأثر](../ecosystem/impact-model.md): خمسة مستويات لأثر المرجع | ثلاث مجموعات مقاييس (إنتاجية المؤسس، فاعلية الوكيل، نتائج المشروع) وبروتوكول تجربة | متكاملان. «ريادة» تقيس ما تحسّن؛ والأكاديمية تحدد المستوى ودرجة التحقق. والمطابقة في [سجل الأدلة](../impact/evidence-record.md#العلاقة-بإطار-الأثر-في-ريادة) |
+| من أين أبدأ؟ | [تشخيص الجاهزية](../diagnostic.html) ثم [مركز الموارد](../hub.html) | `tools/route.py`: يقترح المرحلة والمهارة والقوالب لهدف مكتوب | التشخيص لمن يبدأ مشروعاً في المملكة؛ الموجِّه لمن يعمل بمهارات «ريادة» |
 | سياق المنشأة | [قالب سياق المؤسس](../04-entrepreneur-toolkit/10-founder-context-template.md): ملف واحد | حزمة من سبع طبقات مع مدقق | ابدأ بملف الأكاديمية في المقرر 1. انتقل إلى الحزمة حين يبدأ وكيل بالعمل (المقرر 2) |
 | العرض الاستثماري | [هيكل العرض](../04-entrepreneur-toolkit/08-pitch-deck-outline.md) من اثنتي عشرة شريحة | هيكل العرض، غرفة البيانات، تحديث المستثمرين | هيكل الأكاديمية للمقرر 4. ما عداه من «ريادة». البناء بـ«بيان» |
-| المهارات | [اثنتا عشرة مهارة](../05-agentic-ai-lab/skills/README.md) تُلصق في أي مساعد | تسع مهارات تُثبَّت مع قوالبها وبرامجها | مهارات الأكاديمية لمن يريد البدء في دقيقة. مهارات «ريادة» لمن يعمل بوكيل يقرأ مجلدات `SKILL.md` |
+| المهارات | [اثنتا عشرة مهارة](../05-agentic-ai-lab/skills/README.md) تُلصق في أي مساعد | إحدى عشرة مهارة تُثبَّت مع قوالبها وبرامجها | مهارات الأكاديمية لمن يريد البدء في دقيقة. مهارات «ريادة» لمن يعمل بوكيل يقرأ مجلدات `SKILL.md` |
 | إطار الكفايات | [إطار كفايات الأكاديمية](../01-academy/competency-framework.md): مرجع المنهج | إطار كفايات رائد الأعمال: تقييم ذاتي | إطار الأكاديمية يحكم المقررات. تقييم «ريادة» الذاتي لتحديد نقطة البداية |
 | التجربة وخطاب النوايا، الأنظمة السعودية، القطاعات | الأكاديمية | لا يوجد | الأكاديمية |
 
@@ -100,13 +109,16 @@ git clone https://github.com/malenezi/bayan
 | `make check` في «ريادة» | نجح: المزامنة، التحقق، وحزمتا سياق «موجة» بلا ملاحظات |
 | `make check` في «بيان» | نجح: الاختبارات، مطابقة المواصفة، وفحص القوالب والأمثلة |
 | `build_model.py` على مثال «موجة» بالعربية | كتب الملخص وملف CSV وملف Excel |
-| `context_lint.py` على القوالب الفارغة | 149 خطأً ورمز خروج غير صفري، وهو المتوقع قبل التعبئة |
+| `context_lint.py` على القوالب الفارغة | 149 خطأً ورمز خروج غير صفري، وهو المتوقع قبل التعبئة (424 خطأً في 1.1 بعد قواعد البيانات الوصفية، 6 ديسمبر 2026) |
+| `make check` في «ريادة» 1.1.0 (6 ديسمبر 2026، Python 3.13) | نجح: 11 مهارة و44 زوجاً عربياً وإنجليزياً، وحزمتا «موجة» وسجلا قراراتها بلا ملاحظات |
+| `eval_runner.py probes` على الطبقة السادسة العربية لـ«موجة» | 16 حالة من 7 إجراءات |
+| `route.py` بهدف عربي («أريد اختبار وكيل خدمة العملاء قبل تشغيله في متجري») | اقترح `agent-operations` والمسار 04، لا `agent-evaluation`؛ وظهر وصف النتيجة بالإنجليزية في مخرج عربي. أُبلغ بهما في «ريادة» |
 | `bidi_lint.py` على محتوى المقرر 1 في الأكاديمية | 23 ملفاً بلا ملاحظات |
 | `bidi_lint.py --strict` و`i18n_parity.py` على هيكل لوحة B5 («بيان» عند الإيداع `b77fbac`) | بلا ملاحظات |
 | برامج الأكاديمية في تمارين R8 و B6 و B3 و B5 على أمثلتها، بـPython 3.11 و3.12 و3.13 | النتائج كما في التمارين: 13 خطأً وتحذيران (R8)، أربعة أخطاء وتحذير (B6)، ملاحظة واحدة على مثال عرض «بيان» (B3) |
 | `context_lint.py` على حزمة «موجة» بعد إضافة جملة تناقض جدول الأسعار | مرّ بلا ملاحظات، وهو ما يبني عليه التحدي الإضافي في R2 |
 
-**ما لم نتحقق منه:** لم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.
+**ما لم نتحقق منه:** لم نشغّل `eval_runner.py run` على قالب من قوالب الأكاديمية. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.
 
 ## الصيانة
 
@@ -126,11 +138,13 @@ The Academy, [Riyada](https://github.com/malenezi/riyada) and [Bayan](https://gi
 | Repository | Job | Licence |
 |---|---|---|
 | Academy | Curriculum and Saudi market knowledge: what to learn, in what order, under which rules | CC BY 4.0 content, Apache-2.0 code |
-| Riyada | Installable founder skills, a seven-layer context pack, templates and checking scripts; country-neutral | MIT |
+| Riyada | Installable founder skills, a seven-layer context pack, templates and checking scripts; since 1.1 also agent evaluation, decision records and AI operating economics; country-neutral | MIT |
 | Bayan | Arabic-first skills and linters for bilingual web pages, HTML decks, RTL audits and UX writing | MIT |
 
 **Integration rule.** Link, never copy. Saudi-specific material lives in the Academy; general founder tooling in Riyada; Arabic interface correctness in Bayan. Course deliverables are graded with the Academy's templates; where Riyada has a similar template, the overlap table above says which to use and when. Bayan overlaps with nothing here.
 
-**Where they plug in.** Riyada's four workflows map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight [lab exercises](../05-agentic-ai-lab/exercises/README.md) put both to work, and the [learning pathways](../01-academy/learning-pathways.md) show the combined route for each kind of learner.
+**Since Riyada 1.1 (6 December 2026).** Scoring and release gates for agent evaluations come from Riyada's `eval_runner.py`; SAAEA supplies the cases, including the Saudi boundary scenarios, and does not build a second scorer. Riyada's decision and assumption registers are the founder's working tools; SAAEA's [venture evidence record](../impact/evidence-record.md) is what a reviewer sees, and points to them. Riyada's impact framework says what improved; SAAEA's impact model and evidence record say at what level and how verified (mapping in the evidence record). The diagnostic is the entry for a founder in Saudi Arabia; Riyada's `route.py` for someone already using its skills.
 
-**Checked on 17 November 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run. Plugin installation, app uploads and the exercises themselves have not been tried with learners.
+**Where they plug in.** Riyada's four workflows (plus the lifecycle map, workflow 00, since 1.1) map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight [lab exercises](../05-agentic-ai-lab/exercises/README.md) put both to work, and the [learning pathways](../01-academy/learning-pathways.md) show the combined route for each kind of learner.
+
+**Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run. Plugin installation, app uploads and the exercises themselves have not been tried with learners.
