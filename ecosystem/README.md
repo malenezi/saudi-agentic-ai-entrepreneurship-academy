@@ -64,9 +64,9 @@
 | 1. قاعدة المعرفة | [knowledge/](../knowledge/README.md) (جديدة) | الدروس الثمانية والعشرون مرتبةً بحسب الموضوع |
 | 2. إطار المعرفة بالسوق السعودي | [02-saudi-market-knowledge-framework/](../02-saudi-market-knowledge-framework/README.md) | اثنا عشر مجالاً، والسجل التنظيمي، ودليل الجهات، ودليل التمويل، وأدوات الامتثال. **المحور الأبرز** |
 | 3. حقيبة المؤسس | [04-entrepreneur-toolkit/](../04-entrepreneur-toolkit/README.md) | القوالب الخمسة عشر، والحاسبات الأربع، ووكلاء المؤسس الاثنا عشر |
-| 4. مختبر الهندسة والتطبيق | [05-agentic-ai-lab/](../05-agentic-ai-lab/README.md) | مختبرات المقرر 2، وقوالب الوكلاء الخمسة، والتمارين السبعة عشر، والمشروع المرجعي |
+| 4. مختبر الهندسة والتطبيق | [05-agentic-ai-lab/](../05-agentic-ai-lab/README.md) | مختبرات المقرر 2، وقوالب الوكلاء الخمسة، والتمارين الثمانية عشر، والمشروع المرجعي |
 | 5. دراسات الحالة | [06-case-studies/](../06-case-studies/README.md) | خمس عشرة حالة تشغيل، ومسارات شركات |
-| 6. مكتبة المنهجيات والنماذج | [library.html](../library.html) | ست وثمانون بطاقة |
+| 6. مكتبة المنهجيات والنماذج | [library.html](../library.html) | سبع وثمانون بطاقة |
 | 7. الأكاديمية ومسارات التعلّم | [03-courses/](../03-courses/README.md) و[journey/](../journey/README.md) | المقررات الأربعة، والمسارات، وحقيبة المدرّس، ورحلة المشروع الاختيارية |
 | 8. الفرص والمجتمع | [opportunities/](../opportunities/README.md) و[challenge/](../challenge/README.md) و[impact/](../impact/README.md) و[08-community/](../08-community/README.md) | المنصة (فارغة)، والتحدي (لم يُفتح)، وسجل الأثر، والمساهمة |
 
