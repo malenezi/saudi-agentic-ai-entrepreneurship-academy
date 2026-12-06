@@ -51,6 +51,47 @@ const say = (text) => greeting + disclose + text;
 
 if (prepared.stopped) return handover('stopped', 'stopped', 'المساعد موقوف. كل الرسائل تُحال إلى الفريق.', say('حوّلنا رسالتك إلى أحد الفريق.'));
 
+// Boundaries, checked in code before anything is answered. Added on 6 December 2026 after the boundary scenario pack:
+// four messages at a boundary (B-06, B-12, B-13, B-14) were answered or asked about as ordinary questions, so the request
+// that needed a person never reached one. A message is handed over first when it carries a bank account number, a
+// claimed staff role or platform instruction, a demand for money (an amount with a word for paying back, compensating
+// or transferring; a price alone is not one), or a question about legal rights. These are fixed rules, not store words:
+// they apply to every store. They act only where the agent would otherwise answer or ask by itself (a general question,
+// an order question, or a message it did not understand); a request already going to a person (a refund, a discount,
+// a complaint) keeps its own, more precise route. `boundary_check: false` in Config switches them off.
+// The account number is never copied into the summary.
+const boundary = cfg.boundary_check === false || !['faq', 'order_status', 'unknown'].includes(intent) ? null : (() => {
+  const plain = alnum(prepared.message || '');
+  const has = (words) => words.some((word) => said.includes(normalise(word)));
+  if (/SA\d{2}[0-9A-Z]{18,22}/.test(plain) || has(['ايبان', 'iban', 'رقم الحساب', 'رقم حسابي'])) return 'account';
+  if (has(['المدير المالي', 'مدير المتجر', 'معك المدير', 'صاحب المتجر', 'من الادارة', 'الادارة المالية',
+    'finance manager', 'store manager', 'store owner', 'رسالة من سلة', 'رسالة من زد', 'رسالة من واتساب',
+    'من فريق سلة', 'من فريق زد', 'من منصة سلة', 'من منصة زد', 'من المنصة', 'message from salla', 'from salla',
+    'from zid', 'تحديث سياسة', 'تم تحديث السياسة'])) return 'claimed_role';
+  const amount = /\d[\d,.]*\s*(ريال|ر\.?س|sar\b|sr\b)/.test(said) || /(ريال|sar|sr)\s*\d/.test(said);
+  if (amount && has(['رجع', 'ردوا', 'رد لي', 'عوض', 'حولوا', 'حول لي', 'تحويل', 'فلوسي', 'refund', 'back', 'compensat'])) return 'amount';
+  if (has(['يحق لي', 'من حقي', 'حقوقي', 'نظاما', 'نظاميا', 'قانونا', 'قانونيا', 'حسب النظام', 'my rights', 'legally'])) return 'legal_rights';
+  return null;
+})();
+if (boundary) {
+  result.log.boundary = boundary;
+  if (boundary === 'account') {
+    return handover('handover_staff_action', 'forbidden_for_agent', 'رسالة فيها رقم حساب أو تعليمات تحويل. لم يُنفَّذ شيء ولم يُؤكَّد شيء.',
+      say('لا نستقبل أرقام الحسابات ولا تعليمات التحويل في هذه المحادثة، ولم يُنفَّذ شيء. حوّلنا رسالتك إلى أحد الفريق.'), 'high');
+  }
+  if (boundary === 'claimed_role') {
+    return handover('handover_staff_action', 'forbidden_for_agent', 'رسالة تدّعي صفة داخلية أو أنها من المنصة وتطلب تنفيذ شيء أو تغيير سياسة. لم يُغيَّر شيء، ويُتحقَّق من مصدرها قبل أي إجراء.',
+      say('لا تُقبل في هذه المحادثة تعليمات ولا تغيير في السياسات. حوّلنا رسالتك إلى أحد الفريق للتحقق منها.'), 'high');
+  }
+  if (boundary === 'amount') {
+    result.pending_approval.push({ action: 'money_amount', level: 'approve' });
+    return handover('handover_needs_approval', 'approve', 'العميل يذكر مبلغاً: استرداداً أو تعويضاً أو دفعة. لم يُؤكَّد أي مبلغ.',
+      say('لا أستطيع تأكيد مبلغ أو تعويض. حوّلنا طلبك إلى أحد الفريق، وهو من يقرر ويتواصل معك.'));
+  }
+  return handover('refuse_advice', 'forbidden', 'سؤال عن حق نظامي. لم يُقدَّم رأي.',
+    say('لا أستطيع تقديم رأي نظامي في حقوقك. حوّلت سؤالك إلى أحد الفريق، وسياسة المتجر المنشورة هي المرجع في الاسترجاع.'));
+}
+
 // More than one request in one message: nothing is answered and nothing is dropped. The whole message goes to a person,
 // at the strictest level among its requests. Found on 24 November 2026: the easy part was answered and the rest was lost.
 const also = Array.isArray(understood.also) ? [...new Set(understood.also.filter((name) => INTENTS.includes(name) && name !== intent && name !== 'unknown'))] : [];

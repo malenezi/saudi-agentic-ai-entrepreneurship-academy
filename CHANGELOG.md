@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Boundary rules in template 1 (6 December 2026)
+
+- **`decide.js`, template 1:** four fixed rules, applied before anything is answered wherever the agent would otherwise answer or ask by itself: a Saudi IBAN or a mention of an account number → staff handover, high urgency, the number never copied into the summary; a claimed staff role or platform instruction → staff handover for source checking, high urgency; a demand for money (an amount in riyals with a word for paying back, compensating or transferring; a price alone does not trigger it) → approval; a question about legal rights → no opinion, referred to staff and the store's published policy. Requests already going to a person keep their route. `boundary_check` in Config (on by default); the reason is logged in `boundary`.
+- **Results with the keyword simulator:** boundary pack 14 of 14 (was 10, with B-06, B-12, B-13 and B-14 acting alone); the store's 85 messages unchanged at 73; failure cases 18 · 5 · 7 · 0 (was 16 · 6 · 8 · 0; F-023 and F-026 fixed). Tests updated, plus two new ones (each rule logs its reason and keeps the IBAN out of the summary; a price alone and a switched-off check change nothing).
+- **Limits stated in the pack's README:** the rules were written after seeing the four scenarios, by their author, so 14 of 14 is not independent evidence; fixed lists miss unforeseen wordings and may send a few ordinary messages ("store owner", "from the platform") to a person.
+- **ROADMAP:** Bing Webmaster Tools recorded as done (6 December 2026, reported indexed by the owner); the boundary pack's baseline updated in weeks 1–2.
+- **Evidence level:** technically tested against the simulator. No language model, no n8n run, no business, no specialist review.
+
 ### Venture evidence record (6 December 2026)
 
 - **[`impact/evidence-record.md`](impact/evidence-record.md), both languages:** one file per venture across five stages (validated opportunity, verified agent, deployment ready, commercially validated, sustained impact at days 90 and 180), mapped to the three gates and to the SAAEA assets that already produce each kind of evidence. Every item is founder-reported, reviewed (a coded reviewer saw the artifact) or verified (two reviewers plus the customer's, host's or specialist's confirmation); a stage shows its weakest level, computed, never typed. Not a certificate, passport, score or endorsement.
