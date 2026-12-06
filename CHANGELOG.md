@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Official infographic (6 December 2026)
+
+- **[`assets/infographics/`](assets/infographics/README.md):** the official infographic in Arabic and English. Editable SVG sources (1920 × 1080), full-size PNG exports (3840 × 2160) and WebP display exports (1920 × 1080), with a README on where they appear, how to update a figure and which fonts to install. The logo is cut unchanged from the banner; colours and fonts are the banner's and the site's.
+- **Landing pages ([`index.html`](index.html), [`index.en.html`](index.en.html)):** a new section after the independence note, «المرجع في صورة واحدة» / "SAAEA at a glance", with a short lead, the matching-language image (WebP with PNG fallback, fixed dimensions, lazy loading, descriptive alt text), a link to full size, the SVG and the other language, and a subnav entry. Below 720 px the image keeps a readable width and scrolls sideways instead of shrinking.
+- **READMEs:** the Arabic image in [`README.md`](README.md) and the English one in [`README.en.md`](README.en.md), after the positioning paragraph, each with a caption; both images in [identity and ecosystem](ecosystem/README.md), one in each language section. All relative paths to the one central copy; nothing duplicated or inlined.
+- **Correction:** the Arabic landing page's hub card said 72 external resources; the hub holds 121.
+- **Figures:** every number in the image was checked against the repository: 12 domains, 12 founder agents, 15 templates, 4 calculators, 8 labs, 121 hub resources, 87 methodology cards, 15 operating cases, 4 courses, 76 hours, 28 lessons. The image states that two of six evidence levels are reached, that no cohort has taken the journey, and that pillar 8 is not active.
+- **Evidence level:** documentation. No new claim, figure or capability.
+
 ### Riyada 1.1 integration (6 December 2026)
 
 - **[Companion repositories](07-resources/companion-repositories.md):** reviewed against Riyada 1.1.0 (`f31c1ce`). New reuse rows for `agent-evaluation` and `eval_runner.py`, `venture-operations` and `decision_lint.py`, `init_context.py`, the AI operating economics block in `build_model.py`, workflow 00 and Riyada's impact framework and field-testing protocol; five new overlap rows (scoring, agent boundaries, evidence and decision records, impact measurement, where to start); skill count 9 → 11; checks rerun (Riyada `make check` passes; 16 probes from Mawja's Arabic layer 6; the router sent an Arabic evaluation objective to `agent-operations`, reported to Riyada). Bayan not re-reviewed.

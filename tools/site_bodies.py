@@ -40,6 +40,7 @@ BODY_AR = r'''<body>
   </div>
   <nav class="subnav" aria-label="أقسام الصفحة">
     <div class="wrap">
+      <a href="#h-overview">المرجع في صورة</a>
       <a href="#h-today">ابدأ اليوم</a>
       <a href="#h-do">ماذا تريد أن تنجز؟</a>
       <a href="#h-who">من أنت؟</a>
@@ -57,6 +58,23 @@ BODY_AR = r'''<body>
 <main class="wrap" id="main">
   <p class="note">مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي. ليست جهة حكومية، ولا تمثل أي جهة، ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
 
+  <section class="overview" aria-labelledby="h-overview">
+    <h2 id="h-overview">المرجع في صورة واحدة</h2>
+    <p>اكتشف منظومة الأكاديمية: من تحديد الفرصة التجارية في المملكة إلى بناء مشروع قائم على الذكاء الاصطناعي الوكيلي وإطلاقه وتنميته.</p>
+    <figure>
+      <div class="frame" tabindex="0" role="region" aria-label="الإنفوجرافيك، ويُمرَّر أفقياً على الشاشات الصغيرة">
+        <a href="assets/infographics/saaea-infographic-ar.png" aria-label="اعرض الإنفوجرافيك بالحجم الكامل">
+          <picture>
+            <source type="image/webp" srcset="assets/infographics/saaea-infographic-ar.webp">
+            <img src="assets/infographics/saaea-infographic-ar.png" width="1920" height="1080" loading="lazy" decoding="async" alt="إنفوجرافيك الأكاديمية: رحلة من المعرفة إلى الفرصة ثم الوكيل الذكي ثم العميل الذي يدفع ثم المشروع المستدام، في أربع مراحل (اكتشف، ابنِ، بِع، شغّل) تفصل بينها بوابات تُجتاز بالدليل؛ والمحاور الثمانية؛ وأربعة مقررات في 76 ساعة و28 درساً بمسارين؛ وستة فروق عن تعليم الذكاء الاصطناعي المعتاد؛ وأرقام المرجع؛ ومستويات الجاهزية، وقد تحقق منها اليوم اثنان من ستة.">
+          </picture>
+        </a>
+      </div>
+      <p class="hint">اسحب الصورة أفقياً، أو افتحها بالحجم الكامل.</p>
+      <figcaption>المراحل الأربع وبواباتها، والمحاور الثمانية، والمقررات، وما يميّز المرجع، ومستويات الجاهزية كما هي في الإصدار <bdi dir="ltr">0.16</bdi>.<span class="links"><a href="assets/infographics/saaea-infographic-ar.png">الحجم الكامل</a> · <a href="assets/infographics/saaea-infographic-ar.svg">الملف المصدري <bdi dir="ltr" lang="en">(SVG)</bdi></a> · <bdi><a href="index.en.html#h-overview" lang="en" dir="ltr" hreflang="en">English version</a></bdi></span></figcaption>
+    </figure>
+  </section>
+
   <section aria-labelledby="h-today">
     <h2 id="h-today">اخرج بنتيجة اليوم، في جلسة واحدة</h2>
     <p>خمس رحلات لخمس حاجات تتكرر. كل رحلة تبدأ بثلاث خطوات تنجزها في نحو ساعة، وتنتهي بمخرج ملموس تبني عليه غداً. لا تسجيل، ولا فوج، ولا مقرر سابق.</p>
@@ -67,7 +85,7 @@ BODY_AR = r'''<body>
       <li><a href="pages/guides/03-build-your-first-agent.html"><span class="meta">تبني</span><span class="t">شغّل أول وكيل على جهازك</span><span class="d">تخرج بوكيل يعمل دون مفتاح <bdi dir="ltr" lang="en">API</bdi>، وملاحظات أول اختبار، وورقة تصميم لوكيلك.</span></a></li>
       <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">تسأل عن الأنظمة</span><span class="t">اعرف ما يلزمك نظامياً في المملكة</span><span class="d">تخرج بمذكرة موضع تنظيمي مبدئية، ومصدر كل ما يلزمك وتاريخ التحقق منه، وأسئلة جاهزة لمحاميك.</span></a></li>
       <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">تبيع</span><span class="t">ابدأ الوصول إلى أول عملائك</span><span class="d">تخرج بعشرة أسماء محددة، وثلاث رسائل مرسلة، وأضعف خطوة في قمعك.</span></a></li>
-      <li><a href="hub.html"><span class="meta">تبحث عن جهة أو برنامج</span><span class="t">مركز موارد المؤسس السعودي</span><span class="d">اثنان وسبعون مورداً خارجياً موثّقاً بتاريخ: أين تؤسس، ومن يموّل، وأي منصة للتوظيف والضريبة والمنافسات، بثماني رحلات بحسب حاجتك.</span></a></li>
+      <li><a href="hub.html"><span class="meta">تبحث عن جهة أو برنامج</span><span class="t">مركز موارد المؤسس السعودي</span><span class="d"><bdi dir="ltr">{N_HUB}</bdi> مورداً خارجياً موثّقاً بتاريخ: أين تؤسس، ومن يموّل، وأي منصة للتوظيف والضريبة والمنافسات، بثماني رحلات بحسب حاجتك.</span></a></li>
       <li><a href="tools.html"><span class="meta">تحسب</span><span class="t">أدوات تعمل في متصفحك</span><span class="d">تقييم الفرص، وتكلفة المهمة المنجزة، والعائد عند العميل، وقمع العملاء، وتخفيف الملكية. لا يُرسل أي رقم تدخله.</span></a></li>
     </ul>
     <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه الرحلات لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
@@ -295,6 +313,7 @@ BODY_EN = r'''<body>
   </div>
   <nav class="subnav" aria-label="Sections">
     <div class="wrap">
+      <a href="#h-overview">At a glance</a>
       <a href="#h-today">Start today</a>
       <a href="#h-do">What do you want to do?</a>
       <a href="#h-who">Who are you?</a>
@@ -311,6 +330,23 @@ BODY_EN = r'''<body>
 </header>
 <main class="wrap" id="main">
   <p class="note">An independent personal initiative, founded and maintained by Prof. Mamdouh Alenezi. It is not a government body and represents none. The content is educational, not legal, tax or financial advice. Most pages are written in Arabic with English terms; syllabi, the trainer guide, the framework's domain pages and the lab code are in English or in both.</p>
+
+  <section class="overview" aria-labelledby="h-overview">
+    <h2 id="h-overview">SAAEA at a glance</h2>
+    <p>Explore the SAAEA ecosystem: from discovering a Saudi business opportunity to building, commercializing, and scaling an agentic AI venture.</p>
+    <figure>
+      <div class="frame" tabindex="0" role="region" aria-label="Infographic; scrolls sideways on small screens">
+        <a href="assets/infographics/saaea-infographic-en.png" aria-label="View the infographic at full size">
+          <picture>
+            <source type="image/webp" srcset="assets/infographics/saaea-infographic-en.webp">
+            <img src="assets/infographics/saaea-infographic-en.png" width="1920" height="1080" loading="lazy" decoding="async" alt="SAAEA infographic: a path from knowledge to an opportunity, an AI agent, a paying customer and a sustainable venture, in four stages (Find, Build, Sell, Operate) separated by evidence gates; the eight pillars; four courses of 76 hours and 28 lessons on two tracks; six differences from conventional AI education; the reference in numbers; and readiness levels, two of six reached today.">
+          </picture>
+        </a>
+      </div>
+      <p class="hint">Swipe the image sideways, or open it at full size.</p>
+      <figcaption>The four stages and their gates, the eight pillars, the courses, what sets the reference apart, and its readiness levels as of v0.16.<span class="links"><a href="assets/infographics/saaea-infographic-en.png">Full size</a> · <a href="assets/infographics/saaea-infographic-en.svg">Source file (SVG)</a> · <bdi><a href="index.html#h-overview" lang="ar" dir="rtl" hreflang="ar">النسخة العربية</a></bdi></span></figcaption>
+    </figure>
+  </section>
 
   <section aria-labelledby="h-today">
     <h2 id="h-today">Get a result today, in one sitting</h2>

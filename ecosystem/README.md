@@ -10,6 +10,10 @@
 
 كان الخطأ أن تحدد وسيلةُ التقديم (الأكاديمية وأفواجها) هويةَ المبادرة كلها، فيظن الزائر أنه لا ينتفع بها إلا إن سجّل في فوج، وأن تأجيل الفوج يعني توقف المبادرة. والصحيح أن تنفع المبادرة زائرها اليوم ولو لم يُعقد فوج آخر قط.
 
+<p align="center"><a href="../assets/infographics/saaea-infographic-ar.png"><img src="../assets/infographics/saaea-infographic-ar.webp" alt="إنفوجرافيك الأكاديمية: رحلة من المعرفة إلى الفرصة ثم الوكيل الذكي ثم العميل الذي يدفع ثم المشروع المستدام في أربع مراحل تفصل بينها بوابات بالدليل، والمحاور الثمانية، والمقررات الأربعة، وستة فروق عن تعليم الذكاء الاصطناعي المعتاد، ومستويات الجاهزية المتحققة اليوم" width="100%"></a></p>
+
+<p align="center"><sub>المرجع في صورة واحدة: من المعرفة إلى مشروع مستدام، بمراحله الأربع وبواباتها، ومحاوره الثمانية، ومقرراته، وما يميّزه، ومستويات جاهزيته كما هي في الإصدار 0.16. اضغط الصورة لعرضها بالحجم الكامل · <a href="../assets/infographics/saaea-infographic-ar.svg">الملف المصدري (SVG)</a></sub></p>
+
 ## الاسم والوصف
 
 **الاسم باقٍ:** الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA). له رصيد معروف منذ الإعلان، والمستودع والروابط المنشورة مبنية عليه، ولا مسوّغ لتغييره.
@@ -102,6 +106,10 @@
 </div>
 
 ## In English
+
+<p align="center"><a href="../assets/infographics/saaea-infographic-en.png"><img src="../assets/infographics/saaea-infographic-en.webp" alt="SAAEA infographic: a path from knowledge to an opportunity, an AI agent, a paying customer and a sustainable venture in four stages separated by evidence gates, the eight pillars, the four courses, six differences from conventional AI education, and the readiness levels reached today" width="100%"></a></p>
+
+<p align="center"><sub>SAAEA at a glance: from knowledge to a sustainable venture, with the four stages and their gates, the eight pillars, the courses, what sets the reference apart, and its readiness levels as of v0.16. Select the image for full size · <a href="../assets/infographics/saaea-infographic-en.svg">Source file (SVG)</a></sub></p>
 
 **Positioning.** SAAEA keeps its name, acronym, repository and licences. It is repositioned from "an academy that runs a programme" to **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**: something a founder, SME owner, developer, researcher, trainer or institution can use today, without enrolling. "Reference" was preferred over "ecosystem", "hub", "platform" and "commons" because it matches the reference-before-instruction principle and claims no activity that has not happened; "ecosystem" is kept for the three repositories together.
 
