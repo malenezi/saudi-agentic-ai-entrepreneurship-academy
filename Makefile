@@ -1,13 +1,16 @@
-.PHONY: check links opportunities twins diagnostic hub pages test
+.PHONY: check links opportunities evidence twins diagnostic hub pages test
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities twins diagnostic hub pages test
+check: links opportunities evidence twins diagnostic hub pages test
 
 links:
 	python3 tools/check_repo.py
 
 opportunities:
 	python3 tools/check_opportunities.py
+
+evidence:
+	python3 tools/check_evidence_records.py
 
 twins:
 	python3 tools/check_twins.py
