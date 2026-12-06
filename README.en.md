@@ -8,6 +8,10 @@
 
 Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA closes that gap for free: it takes a founder, an SME owner or a developer from a real problem inside a Saudi business to a working agent and a paying customer, and it is there to come back to at every step.
 
+<p align="center"><a href="assets/infographics/saaea-infographic-en.png"><img src="assets/infographics/saaea-infographic-en.webp" alt="SAAEA infographic: a path from knowledge to an opportunity, an AI agent, a paying customer and a sustainable venture in four stages separated by evidence gates, the eight pillars, the four courses, six differences from conventional AI education, and the readiness levels reached today" width="100%"></a></p>
+
+<p align="center"><sub>SAAEA at a glance: from knowledge to a sustainable venture, with the four stages and their gates, the eight pillars, the courses, what sets the reference apart, and its readiness levels as of v0.16. Select the image for full size · <a href="assets/infographics/saaea-infographic-en.svg">Source file (SVG)</a></sub></p>
+
 ## Start here
 
 | | Entry point | What you leave with |

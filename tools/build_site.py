@@ -132,6 +132,15 @@ h3 { font-size: 21px; margin-block-start: 36px; }
 .levels th, .levels td { text-align: start; padding: 10px 14px; border-block-end: 1px solid var(--line); vertical-align: top; }
 .levels th { background: #f1f5f9; font-size: 15px; }
 .levels td:last-child { color: var(--muted); white-space: nowrap; }
+.overview figure { margin: 24px 0 0; }
+.overview .frame { border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 10px 28px rgb(15 23 42 / .08); overflow: hidden; }
+.overview .frame a { display: block; }
+.overview .frame a:focus-visible { outline-offset: -3px; }
+.overview img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; }
+.overview figcaption { font-size: 15px; line-height: 1.8; color: var(--muted); margin-block-start: 12px; }
+.overview figcaption .links { display: block; font-weight: 600; }
+.overview .hint { display: none; }
+@media (max-width: 720px) { .overview .frame { overflow-x: auto; overscroll-behavior-x: contain; } .overview .frame a { inline-size: max-content; } .overview img { inline-size: 960px; max-inline-size: none; } .overview .hint { display: block; font-size: 14px; color: var(--muted); margin: 8px 0 0; } }
 @media (max-width: 640px) { .levels td:last-child { white-space: normal; } .levels th, .levels td { padding: 9px 10px; overflow-wrap: anywhere; } }
 .more { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
 footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); padding-block: 28px 48px; color: var(--muted); font-size: 15px; }
@@ -299,7 +308,8 @@ def fill(page, make, lang):
         page = page.replace(key, value)
     numbers = {"{N_DOMAINS}": n["domains"], "{N_TEMPLATES}": n["templates"], "{N_CALC}": n.get("calculator", 0),
                "{N_AGENTS}": n.get("agent", 0), "{N_LABS}": n["labs"], "{N_CARDS}": n.get("method", 0),
-               "{N_LESSONS}": n.get("lesson", 0), "{N_CASES}": n["cases"], "{N_SAUDI}": n["saudi_cases"]}
+               "{N_LESSONS}": n.get("lesson", 0), "{N_CASES}": n["cases"], "{N_SAUDI}": n["saudi_cases"],
+               "{N_HUB}": len(json.loads((ROOT / "hub" / "resources.json").read_text(encoding="utf-8"))["resources"])}
     for key, value in numbers.items():
         page = page.replace(key, str(value))
     for key in ("1", "2", "3", "4", "G"):
