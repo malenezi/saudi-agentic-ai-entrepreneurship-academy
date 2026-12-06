@@ -168,6 +168,38 @@
 </tbody></table></div>
 <h2 id="ما-يُقاس-به" dir="auto">ما يُقاس به</h2>
 <p dir="auto">ثلاثة أرقام فقط في السنة الأولى: <strong>عدد السجلات الحقيقية</strong>، و<strong>حصة الأدلة في كل مستوى تحقق</strong>، و<strong>نسبة من بلغ المرحلة الرابعة ممن بلغ الثالثة</strong>. أما البقاء بعد 180 يوماً والعائد المتحقَّق منه للعميل فغايتان معلنتان، لا مؤشران، إلى أن توجد سجلات حقيقية تكفي لحسابهما.</p>
+<h2 id="العلاقة-بإطار-الأثر-في-ريادة" dir="auto">العلاقة بإطار الأثر في «ريادة»</h2>
+<p dir="auto">أضافت «ريادة» في إصدارها 1.1 (6 ديسمبر 2026) <a href="https://github.com/malenezi/riyada/blob/main/frameworks/impact-measurement.ar.md">إطاراً لقياس الأثر</a> بثلاث مجموعات من المقاييس، وأدوات تُخرج بعض أدلة هذا السجل. الإطاران لا يتنافسان: «ريادة» تقيس ما الذي تحسّن، وهذا السجل يحدد في أي مرحلة يقع الدليل ومن رآه. ولا يُنشأ سلّم دليل ثانٍ.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">في «ريادة»</th>
+<th dir="auto">يدخل هذا السجل بوصفه</th>
+<th dir="auto">بشرط</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">تقرير <code dir="ltr">eval_runner.py</code> (نسبة النجاح، والامتثال للصلاحيات، والتكلفة لكل نتيجة ناجحة، وقرار الإصدار)</td>
+<td dir="auto">دليلاً على المرحلة 2</td>
+<td dir="auto">أن تُكتب قاعدة الإصدار قبل التشغيل، وأن تكون الحالات حالات المشروع نفسه</td>
+</tr>
+<tr>
+<td dir="auto">سجل القرار وسجل الافتراضات والأدلة</td>
+<td dir="auto">مصدراً يُحال إليه في أي مرحلة</td>
+<td dir="auto">يبقى عند المؤسس؛ يشير السجل إليه ولا ينسخه</td>
+</tr>
+<tr>
+<td dir="auto">مقاييس نتائج المشروع (المدة حتى أول عميل يدفع، والهامش بعد تكاليف الذكاء الاصطناعي، والاحتفاظ بالعملاء)</td>
+<td dir="auto">دليلاً على المرحلتين 4 و5</td>
+<td dir="auto">من فاتورة أو كشف حساب أو تأكيد العميل، لا من النموذج المالي</td>
+</tr>
+<tr>
+<td dir="auto">مقاييس إنتاجية المؤسس وبروتوكول التجربة</td>
+<td dir="auto">لا مرحلة لها هنا</td>
+<td dir="auto">تُحسب في المستوى 3 أو 4 من <a href="../../pages/ecosystem/impact-model.html">نموذج الأثر</a> حين يُنشر تقرير التجربة</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>قاعدة العدد:</strong> تجربة بأقل من عشرة مؤسسين مجموعة حالات لا يُدّعى منها أثر (قاعدة «ريادة»)، ولا تُذكر نسبة مئوية بأقل من عشرين (قاعدة المرجع). تنطبق القاعدتان معاً. <strong>وتجربة واحدة تخدم المستودعين:</strong> التجربة صفر هي أيضاً أول تجربة ميدانية لـ«ريادة»، لا تجربتان منفصلتان.</p>
 <h2 id="قرار-6-ديسمبر-2026" dir="auto">قرار 6 ديسمبر 2026</h2>
 <p dir="auto">دُرس مقترح «جواز موثوقية ونضج المشاريع والوكلاء الأذكياء (Saudi Agentic AI Venture Passport)»، فاعتُمدت فكرته الجوهرية: سجل أدلة واحد متصل لكل مشروع، بمستويات تحقق ثلاثة، ومتابعة عند اليوم 90 واليوم 180. <strong>ولم يُعتمد منه:</strong></p>
 <ul>
@@ -268,6 +300,38 @@
 <p dir="auto"><a href="../../impact/examples/VER-EXAMPLE-001.json"><code dir="ltr">examples/VER-EXAMPLE-001.json</code></a> records the <a href="../../pages/06-case-studies/reference-ventures/saudi-sme-order-operations/README.html">reference venture</a>: opportunity and agent reached on invented or self-produced evidence, deployment in progress, commercial and sustained not started. <a href="../../pages/impact/records/README.html"><code dir="ltr">records/</code></a> holds real ventures and is <strong>empty today</strong>. <code dir="ltr">python3 tools/check_evidence_records.py</code> runs in CI (<code dir="ltr">--summary</code> counts real records by highest stage and evidence by level); <code dir="ltr">tests/test_evidence_records.py</code> has 19 tests of its rules.</p>
 <h3 id="what-is-measured" dir="auto">What is measured</h3>
 <p dir="auto">In the first year, three numbers only: <strong>real records</strong>, <strong>the share of evidence at each verification level</strong>, and <strong>stage 3 to stage 4 conversion</strong>. Survival at day 180 and verified customer ROI stay stated goals, not KPIs, until enough real records exist to compute them.</p>
+<h3 id="relation-to-riyadas-impact-framework" dir="auto">Relation to Riyada&#39;s impact framework</h3>
+<p dir="auto">Riyada 1.1 (6 December 2026) added an <a href="https://github.com/malenezi/riyada/blob/main/frameworks/impact-measurement.en.md">impact framework</a> with three groups of measures, and tools that produce some of this record&#39;s evidence. The two do not compete: Riyada measures what improved; this record says at which stage the evidence sits and who saw it. No second evidence ladder is created.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">In Riyada</th>
+<th dir="auto">Enters this record as</th>
+<th dir="auto">Provided that</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">An <code dir="ltr">eval_runner.py</code> report (pass rate, authority compliance, cost per successful outcome, release decision)</td>
+<td dir="auto">Evidence for stage 2</td>
+<td dir="auto">The release rule was written before the run, and the cases are the venture&#39;s own</td>
+</tr>
+<tr>
+<td dir="auto">Decision record, assumption and evidence register</td>
+<td dir="auto">A source cited at any stage</td>
+<td dir="auto">It stays with the founder; the record points to it and does not copy it</td>
+</tr>
+<tr>
+<td dir="auto">Venture outcome measures (time to first paying customer, gross margin after AI costs, retention)</td>
+<td dir="auto">Evidence for stages 4 and 5</td>
+<td dir="auto">Taken from an invoice, a statement or the customer&#39;s confirmation, not from the financial model</td>
+</tr>
+<tr>
+<td dir="auto">Founder productivity measures and the pilot protocol</td>
+<td dir="auto">No stage here</td>
+<td dir="auto">Counted at level 3 or 4 of the <a href="../../pages/ecosystem/impact-model.html">impact model</a> once a pilot report is published</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Sample rule:</strong> a pilot with fewer than ten founders is a set of cases from which no effect is claimed (Riyada&#39;s rule), and no percentage is given below twenty (SAAEA&#39;s rule). Both apply. <strong>One pilot serves both repositories:</strong> pilot zero is also Riyada&#39;s first field test, not a separate one.</p>
 <h3 id="decision-record-6-december-2026" dir="auto">Decision record (6 December 2026)</h3>
 <p dir="auto">A proposal for a &quot;Saudi Agentic AI Venture Passport&quot; (جواز موثوقية ونضج المشاريع والوكلاء الأذكياء) was reviewed. Its core is adopted: one continuous evidence record per venture, three verification levels, and day-90 and day-180 follow-up. <strong>Not adopted:</strong> the name &quot;passport&quot;, which suggests an official document from an issuing authority SAAEA is not; a &quot;ninth strategic pillar&quot;, since this is a layer across the existing pillars; six separate dimensions, which would clash with the diagnostic&#39;s six; presenting the record to government entities and investors as trusted evidence before any independent reviewer exists; and a pilot with five to ten ventures within ninety days, when SAAEA has no users or reviewers yet. Instead, the first real record comes from the pilot zero store (Horizon 3), and the reviewed and verified levels come with the reviewer roles (Horizon 4).</p>
     </article>

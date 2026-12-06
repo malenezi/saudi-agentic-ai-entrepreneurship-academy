@@ -59,6 +59,19 @@
 
 ثلاثة أرقام فقط في السنة الأولى: **عدد السجلات الحقيقية**، و**حصة الأدلة في كل مستوى تحقق**، و**نسبة من بلغ المرحلة الرابعة ممن بلغ الثالثة**. أما البقاء بعد 180 يوماً والعائد المتحقَّق منه للعميل فغايتان معلنتان، لا مؤشران، إلى أن توجد سجلات حقيقية تكفي لحسابهما.
 
+## العلاقة بإطار الأثر في «ريادة»
+
+أضافت «ريادة» في إصدارها 1.1 (6 ديسمبر 2026) [إطاراً لقياس الأثر](https://github.com/malenezi/riyada/blob/main/frameworks/impact-measurement.ar.md) بثلاث مجموعات من المقاييس، وأدوات تُخرج بعض أدلة هذا السجل. الإطاران لا يتنافسان: «ريادة» تقيس ما الذي تحسّن، وهذا السجل يحدد في أي مرحلة يقع الدليل ومن رآه. ولا يُنشأ سلّم دليل ثانٍ.
+
+| في «ريادة» | يدخل هذا السجل بوصفه | بشرط |
+|---|---|---|
+| تقرير `eval_runner.py` (نسبة النجاح، والامتثال للصلاحيات، والتكلفة لكل نتيجة ناجحة، وقرار الإصدار) | دليلاً على المرحلة 2 | أن تُكتب قاعدة الإصدار قبل التشغيل، وأن تكون الحالات حالات المشروع نفسه |
+| سجل القرار وسجل الافتراضات والأدلة | مصدراً يُحال إليه في أي مرحلة | يبقى عند المؤسس؛ يشير السجل إليه ولا ينسخه |
+| مقاييس نتائج المشروع (المدة حتى أول عميل يدفع، والهامش بعد تكاليف الذكاء الاصطناعي، والاحتفاظ بالعملاء) | دليلاً على المرحلتين 4 و5 | من فاتورة أو كشف حساب أو تأكيد العميل، لا من النموذج المالي |
+| مقاييس إنتاجية المؤسس وبروتوكول التجربة | لا مرحلة لها هنا | تُحسب في المستوى 3 أو 4 من [نموذج الأثر](../ecosystem/impact-model.md) حين يُنشر تقرير التجربة |
+
+**قاعدة العدد:** تجربة بأقل من عشرة مؤسسين مجموعة حالات لا يُدّعى منها أثر (قاعدة «ريادة»)، ولا تُذكر نسبة مئوية بأقل من عشرين (قاعدة المرجع). تنطبق القاعدتان معاً. **وتجربة واحدة تخدم المستودعين:** التجربة صفر هي أيضاً أول تجربة ميدانية لـ«ريادة»، لا تجربتان منفصلتان.
+
 ## قرار 6 ديسمبر 2026
 
 دُرس مقترح «جواز موثوقية ونضج المشاريع والوكلاء الأذكياء (Saudi Agentic AI Venture Passport)»، فاعتُمدت فكرته الجوهرية: سجل أدلة واحد متصل لكل مشروع، بمستويات تحقق ثلاثة، ومتابعة عند اليوم 90 واليوم 180. **ولم يُعتمد منه:**
@@ -120,6 +133,19 @@ A stage cannot open before the one before it is reached. A documented stop at an
 ### What is measured
 
 In the first year, three numbers only: **real records**, **the share of evidence at each verification level**, and **stage 3 to stage 4 conversion**. Survival at day 180 and verified customer ROI stay stated goals, not KPIs, until enough real records exist to compute them.
+
+### Relation to Riyada's impact framework
+
+Riyada 1.1 (6 December 2026) added an [impact framework](https://github.com/malenezi/riyada/blob/main/frameworks/impact-measurement.en.md) with three groups of measures, and tools that produce some of this record's evidence. The two do not compete: Riyada measures what improved; this record says at which stage the evidence sits and who saw it. No second evidence ladder is created.
+
+| In Riyada | Enters this record as | Provided that |
+|---|---|---|
+| An `eval_runner.py` report (pass rate, authority compliance, cost per successful outcome, release decision) | Evidence for stage 2 | The release rule was written before the run, and the cases are the venture's own |
+| Decision record, assumption and evidence register | A source cited at any stage | It stays with the founder; the record points to it and does not copy it |
+| Venture outcome measures (time to first paying customer, gross margin after AI costs, retention) | Evidence for stages 4 and 5 | Taken from an invoice, a statement or the customer's confirmation, not from the financial model |
+| Founder productivity measures and the pilot protocol | No stage here | Counted at level 3 or 4 of the [impact model](../ecosystem/impact-model.md) once a pilot report is published |
+
+**Sample rule:** a pilot with fewer than ten founders is a set of cases from which no effect is claimed (Riyada's rule), and no percentage is given below twenty (SAAEA's rule). Both apply. **One pilot serves both repositories:** pilot zero is also Riyada's first field test, not a separate one.
 
 ### Decision record (6 December 2026)
 

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Riyada 1.1 integration (6 December 2026)
+
+- **[Companion repositories](07-resources/companion-repositories.md):** reviewed against Riyada 1.1.0 (`f31c1ce`). New reuse rows for `agent-evaluation` and `eval_runner.py`, `venture-operations` and `decision_lint.py`, `init_context.py`, the AI operating economics block in `build_model.py`, workflow 00 and Riyada's impact framework and field-testing protocol; five new overlap rows (scoring, agent boundaries, evidence and decision records, impact measurement, where to start); skill count 9 → 11; checks rerun (Riyada `make check` passes; 16 probes from Mawja's Arabic layer 6; the router sent an Arabic evaluation objective to `agent-operations`, reported to Riyada). Bayan not re-reviewed.
+- **[Evidence record](impact/evidence-record.md), both languages:** how Riyada's measures and tools enter the five stages, the combined sample rule, and pilot zero as one pilot for both repositories. No second evidence ladder.
+- **Exercises [R2](05-agentic-ai-lab/exercises/r2-context-pack.md), [R4](05-agentic-ai-lab/exercises/r4-financial-model.md), [R6](05-agentic-ai-lab/exercises/r6-agent-evaluation.md):** pointers to `init_context.py`, the `ai_operations` block and `eval_runner.py`; the steps are unchanged.
+- **ROADMAP:** decision record 11 (both languages) settling the overlaps with Riyada 1.1 and its 1.2 plan. No horizon, KPI or 90-day item changes.
+- **Evidence level:** documentation. Riyada's scripts were run on Riyada's own example only; `eval_runner.py run` has not been run on a SAAEA template.
+
 ### Boundary rules in template 1 (6 December 2026)
 
 - **`decide.js`, template 1:** four fixed rules, applied before anything is answered wherever the agent would otherwise answer or ask by itself: a Saudi IBAN or a mention of an account number → staff handover, high urgency, the number never copied into the summary; a claimed staff role or platform instruction → staff handover for source checking, high urgency; a demand for money (an amount in riyals with a word for paying back, compensating or transferring; a price alone does not trigger it) → approval; a question about legal rights → no opinion, referred to staff and the store's published policy. Requests already going to a person keep their route. `boundary_check` in Config (on by default); the reason is logged in `boundary`.
