@@ -3,7 +3,7 @@
 **Scope:** [Saudi Agentic AI Entrepreneurship Academy (SAAEA)](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy), [Riyada](https://github.com/malenezi/riyada) and [Bayan](https://github.com/malenezi/bayan)
 **Date:** 7 December 2026 · **Baseline:** SAAEA `2772d56` (v0.16 + #123), Riyada `30d4290` (1.1.0 in the repository), Bayan `a3e11da` (1.0.1)
 **Environment:** Python 3.13, Node 22, Linux. Every result below was produced by running the command named; nothing is estimated.
-**Changes:** one branch per repository, `ecosystem-audit-2026-12`, each opened as a pull request. Nothing was merged, tagged or released.
+**Changes:** one branch per repository, `ecosystem-audit-2026-12`, each reviewed as a pull request (Bayan #5, Riyada #7, SAAEA #124) and merged on the owner's instruction, Bayan first. Bayan's version bump to 1.0.2 went in as Bayan #6. Publishing the Riyada v1.1.0 and Bayan v1.0.2 releases is blocked in this working environment (section 11).
 
 <div dir="rtl">
 
@@ -170,7 +170,7 @@ Remaining friction: a founder who downloads Riyada from the releases page gets 1
 - CI permissions are `contents: read` everywhere; only Riyada's release workflow writes, and only on a tag that matches `plugin.json`.
 - The new CI job reads two public repositories by name; it adds no secret and no write permission.
 - Generated outputs are all `--check`ed in CI, so a hand edit to a generated page fails the build.
-- **Reliability caveat:** the `companions` job follows Bayan's and Riyada's `main`, so a change there can fail SAAEA's CI. That is intended as an early warning within one owner's ecosystem, but the job should be pinned to tags once Bayan tags the BD107 fix.
+- **Reliability:** the `companions` job pins Bayan to the 1.0.2 commit (`5ed67ca`), so a later Bayan change cannot fail SAAEA's CI until the pin is moved on purpose. Riyada follows `main`, because the integration rule is to link to `main`, and a rename there should fail SAAEA's link check.
 
 ## 10. Integration and documentation improvements
 
@@ -178,18 +178,18 @@ Hand-offs where the founder needs them (Riyada skills and workflows, SAAEA journ
 
 ## 11. Outstanding risks and limitations
 
-- **H3 is open.** Until Riyada tags 1.1.0, its release page and README disagree with its contents.
-- The `companions` CI job follows `main` of the companions (see section 9).
+- **H3 is open.** The owner authorised publishing Riyada v1.1.0 (on `f31c1ce`, the commit the changelog describes) and Bayan v1.0.2 (on `5ed67ca`), but this environment refuses both tag pushes and the releases API. Until the tags exist, Riyada's release page and README disagree with its contents.
 - None of the three repositories has been used by real founders; their own readiness notes say so, and this audit does not change that.
 - Arabic was checked by linters and by reading the changed text; no independent Arabic editor has reviewed it.
 
 ## 12. Recommended next steps
 
-1. **Authorise and publish Riyada v1.1.0** (push the tag; the release workflow builds the bundles and notes).
-2. **Release Bayan 1.0.2** with the BD107 fix, then pin SAAEA's `companions` job to `v1.0.2` and Riyada's next tag.
-3. Add the `skills-ref` reference validator to Riyada's CI, as in Bayan's (L8).
-4. Align GitHub Actions versions across the three repositories (L9).
-5. Ask an Arabic editor to review the new Arabic text in Riyada's registry and workflows.
+1. **Publish Riyada v1.1.0** on `f31c1ce`: pushing the tag runs `release.yml`, which builds the bundles and notes.
+2. **Publish Bayan v1.0.2** on `5ed67ca` (changelog section ready).
+3. Release Riyada 1.1.1 for what is now under *Unreleased*: the Academy alignment, the Bayan hand-offs and the Arabic router.
+4. Add the `skills-ref` reference validator to Riyada's CI, as in Bayan's (L8).
+5. Align GitHub Actions versions across the three repositories (L9).
+6. Ask an Arabic editor to review the new Arabic text in Riyada's registry and workflows.
 
 ## Remediation log
 
@@ -197,7 +197,7 @@ Hand-offs where the founder needs them (Riyada skills and workflows, SAAEA journ
 |---|---|---|---|---|
 | H1 Hub dates and names without direction | SAAEA | High | `build_hub.py` isolates dates, adds `dir` | **Fixed and verified:** lint 0 warnings; `HubDirection` test |
 | H2 No Arabic check on SAAEA output | SAAEA | High | `make rtl` in `make check` and CI | **Fixed and verified locally:** strict pass on 534 files + 29 decks; CI run pending on the PR |
-| H3 Riyada 1.1.0 untagged | Riyada | High | None: publishing a release needs authorisation | **Blocked by permissions** |
+| H3 Riyada 1.1.0 untagged | Riyada | High | Authorised by the owner; the tag and release could not be created from this environment | **Blocked by permissions** |
 | M1 English in Arabic router output | Riyada | Medium | Arabic registry fields, router, validator rule | **Fixed and verified:** router test; manual run |
 | M2 No hand-off to Bayan | Riyada | Medium | Skills and workflows 2 and 3, en and ar | **Fixed and verified:** 2 tests; `validate.py` pairs pass |
 | M3 Signed numbers and URLs reorder | SAAEA | Medium | `bidi_fixes()` in the page builder | **Fixed and verified:** tests; lint 0 warnings |

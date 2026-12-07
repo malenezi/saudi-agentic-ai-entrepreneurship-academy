@@ -56,7 +56,7 @@
 <p dir="auto"><strong>Scope:</strong> <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy">Saudi Agentic AI Entrepreneurship Academy (SAAEA)</a>, <a href="https://github.com/malenezi/riyada">Riyada</a> and <a href="https://github.com/malenezi/bayan">Bayan</a>
 <strong>Date:</strong> 7 December 2026 · <strong>Baseline:</strong> SAAEA <code dir="ltr">2772d56</code> (v0.16 + #123), Riyada <code dir="ltr">30d4290</code> (1.1.0 in the repository), Bayan <code dir="ltr">a3e11da</code> (1.0.1)
 <strong>Environment:</strong> Python 3.13, Node 22, Linux. Every result below was produced by running the command named; nothing is estimated.
-<strong>Changes:</strong> one branch per repository, <code dir="ltr">ecosystem-audit-2026-12</code>, each opened as a pull request. Nothing was merged, tagged or released.</p>
+<strong>Changes:</strong> one branch per repository, <code dir="ltr">ecosystem-audit-2026-12</code>, each reviewed as a pull request (Bayan #5, Riyada #7, SAAEA #124) and merged on the owner&#39;s instruction, Bayan first. Bayan&#39;s version bump to 1.0.2 went in as Bayan #6. Publishing the Riyada v1.1.0 and Bayan v1.0.2 releases is blocked in this working environment (section 11).</p>
 <div dir="rtl">
 
 <h2 id="الخلاصة-التنفيذية" dir="auto">الخلاصة التنفيذية</h2>
@@ -497,21 +497,21 @@
 <li dir="auto">CI permissions are <code dir="ltr">contents: read</code> everywhere; only Riyada&#39;s release workflow writes, and only on a tag that matches <code dir="ltr">plugin.json</code>.</li>
 <li dir="auto">The new CI job reads two public repositories by name; it adds no secret and no write permission.</li>
 <li dir="auto">Generated outputs are all <code dir="ltr">--check</code>ed in CI, so a hand edit to a generated page fails the build.</li>
-<li dir="auto"><strong>Reliability caveat:</strong> the <code dir="ltr">companions</code> job follows Bayan&#39;s and Riyada&#39;s <code dir="ltr">main</code>, so a change there can fail SAAEA&#39;s CI. That is intended as an early warning within one owner&#39;s ecosystem, but the job should be pinned to tags once Bayan tags the BD107 fix.</li>
+<li dir="auto"><strong>Reliability:</strong> the <code dir="ltr">companions</code> job pins Bayan to the 1.0.2 commit (<code dir="ltr">5ed67ca</code>), so a later Bayan change cannot fail SAAEA&#39;s CI until the pin is moved on purpose. Riyada follows <code dir="ltr">main</code>, because the integration rule is to link to <code dir="ltr">main</code>, and a rename there should fail SAAEA&#39;s link check.</li>
 </ul>
 <h2 id="10-integration-and-documentation-improvements" dir="auto">10. Integration and documentation improvements</h2>
 <p dir="auto">Hand-offs where the founder needs them (Riyada skills and workflows, SAAEA journey); one linter enforced on the Academy instead of being recommended; one link checker across the boundary; Bayan&#39;s description of the Academy corrected and made count-free; the companion page re-reviewed with dated checks; contributor guide explains the two new targets.</p>
 <h2 id="11-outstanding-risks-and-limitations" dir="auto">11. Outstanding risks and limitations</h2>
 <ul>
-<li dir="auto"><strong>H3 is open.</strong> Until Riyada tags 1.1.0, its release page and README disagree with its contents.</li>
-<li dir="auto">The <code dir="ltr">companions</code> CI job follows <code dir="ltr">main</code> of the companions (see section 9).</li>
+<li dir="auto"><strong>H3 is open.</strong> The owner authorised publishing Riyada v1.1.0 (on <code dir="ltr">f31c1ce</code>, the commit the changelog describes) and Bayan v1.0.2 (on <code dir="ltr">5ed67ca</code>), but this environment refuses both tag pushes and the releases API. Until the tags exist, Riyada&#39;s release page and README disagree with its contents.</li>
 <li dir="auto">None of the three repositories has been used by real founders; their own readiness notes say so, and this audit does not change that.</li>
 <li dir="auto">Arabic was checked by linters and by reading the changed text; no independent Arabic editor has reviewed it.</li>
 </ul>
 <h2 id="12-recommended-next-steps" dir="auto">12. Recommended next steps</h2>
 <ol>
-<li dir="auto"><strong>Authorise and publish Riyada v1.1.0</strong> (push the tag; the release workflow builds the bundles and notes).</li>
-<li dir="auto"><strong>Release Bayan 1.0.2</strong> with the BD107 fix, then pin SAAEA&#39;s <code dir="ltr">companions</code> job to <code dir="ltr">v1.0.2</code> and Riyada&#39;s next tag.</li>
+<li dir="auto"><strong>Publish Riyada v1.1.0</strong> on <code dir="ltr">f31c1ce</code>: pushing the tag runs <code dir="ltr">release.yml</code>, which builds the bundles and notes.</li>
+<li dir="auto"><strong>Publish Bayan v1.0.2</strong> on <code dir="ltr">5ed67ca</code> (changelog section ready).</li>
+<li dir="auto">Release Riyada 1.1.1 for what is now under <em>Unreleased</em>: the Academy alignment, the Bayan hand-offs and the Arabic router.</li>
 <li dir="auto">Add the <code dir="ltr">skills-ref</code> reference validator to Riyada&#39;s CI, as in Bayan&#39;s (L8).</li>
 <li dir="auto">Align GitHub Actions versions across the three repositories (L9).</li>
 <li dir="auto">Ask an Arabic editor to review the new Arabic text in Riyada&#39;s registry and workflows.</li>
@@ -545,7 +545,7 @@
 <td dir="auto">H3 Riyada 1.1.0 untagged</td>
 <td dir="auto">Riyada</td>
 <td dir="auto">High</td>
-<td dir="auto">None: publishing a release needs authorisation</td>
+<td dir="auto">Authorised by the owner; the tag and release could not be created from this environment</td>
 <td dir="auto"><strong>Blocked by permissions</strong></td>
 </tr>
 <tr>

@@ -43,15 +43,15 @@ jobs:
   companions:
     # Checks that need the companion repositories, which are checked out beside this one, not copied:
     # Bayan's bidi_lint on every page a visitor sees and on the decks (`make rtl`), and every link into
-    # Riyada or Bayan (`make companions`). They follow main; pin `ref` to release tags once Bayan tags the
-    # BD107 Latin-run fix (it is on Bayan's main, not yet in v1.0.1).
+    # Riyada or Bayan (`make companions`). Bayan is pinned to the 1.0.2 commit (BD107 Latin-run fix); move the pin
+    # deliberately when Bayan changes. Riyada follows main, because the links are checked against main by rule.
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
         with:
           repository: malenezi/bayan
-          ref: main
+          ref: 5ed67caa121b4e988966dd5087c6f707aad881ae  # Bayan 1.0.2
           path: .bayan
       - uses: actions/checkout@v7
         with:
