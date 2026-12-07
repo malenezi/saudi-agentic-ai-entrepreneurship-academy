@@ -1,7 +1,7 @@
-.PHONY: check links opportunities evidence twins figures diagnostic hub pages test rtl companions
+.PHONY: check links opportunities evidence twins figures diagnostic hub venture pages test rtl companions
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities evidence twins figures diagnostic hub pages test rtl companions
+check: links opportunities evidence twins figures diagnostic hub venture pages test rtl companions
 
 links:
 	python3 tools/check_repo.py
@@ -24,6 +24,9 @@ diagnostic:
 hub:
 	python3 tools/build_hub.py --check
 
+venture:
+	python3 tools/build_venture.py --check
+
 pages:
 	python3 tools/build_pages.py --check
 
@@ -35,7 +38,7 @@ test:
 # copied here; CI checks it out beside this repository. Locally: clone Bayan next to this folder, or pass BAYAN=path.
 BAYAN ?= ../bayan
 RTL_PAGES = index.html index.en.html diagnostic.html diagnostic.en.html hub.html hub.en.html explore.html explore.en.html \
-	tools.html library.html read.html workbook pages
+	tools.html library.html read.html workbook pages venture
 
 rtl:
 	@if [ -f "$(BAYAN)/shared/scripts/bidi_lint.py" ]; then \

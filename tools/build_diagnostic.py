@@ -72,7 +72,7 @@ UI = {
                    "المستويات المتوقعة لكل مرحلة وأوزان الأسئلة اجتهاد من المرجع، مبني على بوابات رحلة المشروع ومعاييرها، ولم تُعايَر بعد على مشاريع حقيقية.",
                    "النسب المئوية تصف ما أجبت به، لا احتمال النجاح، ولا تُقارَن بين مشاريع.",
                    "المعلومات النظامية مأخوذة من صفحات المرجع بمصادرها وتواريخ التحقق منها، ولم يراجعها محامٍ أو مستشار ضريبي. إن خالف النص الرسمي ما هنا، فالعبرة بالنص الرسمي."],
-        "skip": "انتقل إلى المحتوى", "home": "الرئيسية", "guides": "أدلة الأسئلة", "tools": "أدوات المتصفح", "explore": "استكشف الموارد",
+        "skip": "انتقل إلى المحتوى", "home": "الرئيسية", "guides": "أدلة الأسئلة", "venture": "رحلة المشروع", "venture_href": "venture/index.html", "tools": "أدوات المتصفح", "explore": "استكشف الموارد",
         "other_label": "English", "footer": "المحتوى برخصة CC BY 4.0، والبرامج برخصة Apache-2.0. مبادرة شخصية مستقلة، لا تمثل أي جهة. التشخيص تقدير ذاتي، وليس استشارة نظامية أو ضريبية أو مالية أو استثمارية.",
     },
     "en": {
@@ -121,7 +121,7 @@ UI = {
                    "The expected levels per stage and the question weights are the reference's judgement, built on the venture journey's gates and criteria; they have not yet been calibrated on real ventures.",
                    "Percentages describe your answers, not a probability of success, and are not for comparing ventures.",
                    "Regulatory information comes from the reference's pages with their sources and check dates and has not been reviewed by a lawyer or tax adviser. Where the official text differs, the official text governs."],
-        "skip": "Skip to content", "home": "Home", "guides": "Question guides", "tools": "Browser tools", "explore": "Explore resources",
+        "skip": "Skip to content", "home": "Home", "guides": "Question guides", "venture": "Venture journey", "venture_href": "venture/index.en.html", "tools": "Browser tools", "explore": "Explore resources",
         "other_label": "العربية", "footer": "Content CC BY 4.0, code Apache-2.0. An independent personal initiative that represents no organization. The diagnostic is a self-assessment, not legal, tax, financial or investment advice.",
     },
 }
@@ -160,6 +160,7 @@ PAGE = '''<!doctype html>
       <a href="{home_href}">{home}</a>
       <a href="pages/guides/README.html">{guides}</a>
       <a href="diagnostic.html" aria-current="true">{h1}</a>
+      <a href="{venture_href}">{venture}</a>
       <a href="tools.html">{tools}</a>
       <a href="{explore_href}">{explore}</a>
       <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>

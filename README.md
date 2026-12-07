@@ -19,7 +19,7 @@
 | | المدخل | ما تخرج به |
 |---|---|---|
 | **1** | [**شخّص جاهزية مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً مرتبطة بموارد المرجع. نحو عشرين دقيقة، ولا يُرسَل شيء مما تكتبه |
-| **2** | [**أدوات المتصفح**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | تقييم فرصة الوكيل، وتكلفة المهمة المنجزة، وعائد العميل، وقمع أول العملاء، وتخفيف الملكية؛ دون تثبيت |
+| **2** | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
 | **3** | [**أدلة الأسئلة العشرة**](guides/README.md) | كل دليل يبدأ بقسم «ابدأ اليوم»: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس |
 | **4** | [**دليل الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | موارد المرجع كلها (291 مورداً) مصفّاةً بحسب دورك وسؤالك ومحورها ومستوى الدليل عليها |
 | **5** | [**مركز موارد المؤسس السعودي**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) | 121 مورداً من خارج المرجع: أين تؤسس، ومن يموّل، ومنصات التمويل الجماعي بالدين المرخصة، وأي منصة للتوظيف والضريبة والمنافسات؛ لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، بثماني رحلات بحسب حاجتك |
@@ -262,6 +262,7 @@ flowchart LR
 |---|---|
 | `diagnostic.html`، [`diagnostic/`](diagnostic/README.md) | تشخيص جاهزية المشروع: الصفحة، ونموذج الأسئلة ومنهجيته |
 | `tools.html` | أدوات المتصفح الخمس |
+| `venture/`، [`04-entrepreneur-toolkit/venture-tools/`](04-entrepreneur-toolkit/venture-tools/README.md) | رحلة المشروع: اثنتا عشرة أداة في ست مراحل، وملف المشروع المحلي، وبيانات فحص الامتثال المبنية من السجل التنظيمي (مولَّدة بـ`tools/build_venture.py`)، وتوثيق كل أداة |
 | `hub.html`، [`hub/`](hub/README.md) | مركز موارد المؤسس: الصفحة، وسجلات الموارد ورحلاتها، والمنهجية، وتقرير التحقق، وسياسة التحديث، والثغرات |
 | [`guides/`](guides/README.md) | أدلة الأسئلة العشرة: من سؤال عملي إلى الموارد التي تجيب عنه |
 | [`knowledge/`](knowledge/README.md) | قاعدة المعرفة: الدروس الثمانية والعشرون مرتبةً بحسب الموضوع (مولَّدة) |

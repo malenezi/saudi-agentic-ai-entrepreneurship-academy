@@ -56,6 +56,16 @@ Fifteen bilingual templates covering the journey from idea to investor pitch, wi
 
 **Legal note.** Templates 9, 14 and 15 and section 6 of template 13 are outlines for discussion and have not been reviewed by a lawyer. Have a licensed Saudi lawyer review any document before you sign it.
 
+## أدوات رحلة المشروع · Venture Toolkit
+
+<div dir="rtl">
+
+اثنتا عشرة أداة في المتصفح تكمل هذه القوالب وتحسب ما فيها: التحقق من المشكلة، ووكيل أم أتمتة، ونطاق المنتج الأولي، والجاهزية التنظيمية، وجودة الوكيل، وحجم السوق، والتسعير، والتوقع المالي، والتجربة المدفوعة، وتكلفة البنية التحتية، والبناء أم الشراء، والاحتفاظ بالعملاء. مرتّبة في ست مراحل (اكتشف، صمّم، ابنِ، أطلق، شغّل، توسّع)، ومعها ملف مشروع اختياري في متصفحك يُصدَّر Markdown أو PDF. [افتح الرحلة](../venture/index.html) · [التوثيق](venture-tools/README.md)
+
+</div>
+
+Twelve browser tools that compute what these templates ask for, in six stages, with an optional private venture workspace. [Open the journey](../venture/index.en.html) · [documentation](venture-tools/README.md).
+
 ## Related templates in Riyada · قوالب ذات صلة في «ريادة»
 
 <div dir="rtl">

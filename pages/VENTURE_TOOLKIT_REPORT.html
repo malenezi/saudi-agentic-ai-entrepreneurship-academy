@@ -1,0 +1,309 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from VENTURE_TOOLKIT_REPORT.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venture Toolkit: audit, design and implementation report · SAAEA</title>
+<meta name="description" content="7 December 2026 · Status: technically tested, not tried with users, no specialist review">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/VENTURE_TOOLKIT_REPORT.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="Venture Toolkit: audit, design and implementation report">
+<meta property="og:description" content="7 December 2026 · Status: technically tested, not tried with users, no specialist review">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/VENTURE_TOOLKIT_REPORT.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Venture Toolkit: audit, design and implementation report", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/VENTURE_TOOLKIT_REPORT.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "Venture Toolkit: audit, design and implementation report", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/VENTURE_TOOLKIT_REPORT.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../index.html">الرئيسية</a>
+      <a href="../pages/guides/README.html">أدلة الأسئلة</a>
+      <a href="../diagnostic.html">تشخيص الجاهزية</a>
+      <a href="../venture/index.html">رحلة المشروع</a>
+      <a href="../tools.html">أدوات المتصفح</a>
+      <a href="../hub.html">موارد المؤسس</a>
+      <a href="../explore.html">استكشف الموارد</a>
+      <a href="../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
+      <a href="../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
+      <a href="../pages/05-agentic-ai-lab/README.html">المختبر</a>
+      <a href="../pages/06-case-studies/README.html">دراسات الحالة</a>
+      <a href="../library.html">المنهجيات</a>
+      <a href="../pages/03-courses/README.html">المقررات</a>
+      <a href="../pages/08-community/README.html">المجتمع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">VENTURE_TOOLKIT_REPORT.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/VENTURE_TOOLKIT_REPORT.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
+    <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
+<h1 id="venture-toolkit-audit-design-and-implementation-report" dir="auto">Venture Toolkit: audit, design and implementation report</h1>
+<p dir="auto">7 December 2026 · Status: technically tested, not tried with users, no specialist review</p>
+<div dir="rtl">
+
+<p dir="auto"><strong>ملخص بالعربية.</strong> طوّرنا حقيبة المؤسس إلى «رحلة المشروع»: اثنتا عشرة أداة جديدة في المتصفح مرتّبة في ست مراحل (اكتشف، صمّم، ابنِ، أطلق، شغّل، توسّع)، مع الحاسبات الخمس القديمة في مواضعها دون إعادة بناء، و«ملف مشروع» اختياري في المتصفح يُصدَّر Markdown أو PDF. أداة الامتثال لا تعرض إلا وثائق السجل التنظيمي بمصادرها وتواريخ التحقق منها. لم نبنِ ثلاث أدوات مقترحة لأن في الأكاديمية ما يغطيها، والأسباب أدناه. كل الحسابات مختبرة آلياً، ولم يستخدم الأدوات مؤسس حقيقي بعد.</p>
+</div>
+
+<h2 id="1-audit-of-the-existing-ecosystem" dir="auto">1. Audit of the existing ecosystem</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Area</th>
+<th dir="auto">What exists</th>
+<th dir="auto">Bearing on this work</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Browser tools (<code dir="ltr">tools.html</code>)</td>
+<td dir="auto">Five tools: opportunity assessment, cost per resolved task, the customer&#39;s return, first-customers funnel, dilution. Arithmetic in <code dir="ltr">tools-core.js</code>, line-for-line ports of four Python scripts, with parity tests</td>
+<td dir="auto">Kept untouched, tests included. Placed in the journey instead of rebuilt</td>
+</tr>
+<tr>
+<td dir="auto">Toolkit templates (<code dir="ltr">04-entrepreneur-toolkit/</code>)</td>
+<td dir="auto">Fifteen bilingual templates</td>
+<td dir="auto">Discovery (3), opportunity (2), MVP blueprint (7), pilot terms (14) define the logic several new tools compute</td>
+</tr>
+<tr>
+<td dir="auto">Readiness diagnostic (SSRD)</td>
+<td dir="auto">Thirty questions, six dimensions, 30-day plan</td>
+<td dir="auto">Answers &quot;where am I&quot;; the journey answers &quot;what do I do next&quot;. Investor readiness left to it</td>
+</tr>
+<tr>
+<td dir="auto">Regulatory register and <code dir="ltr">SOURCES.md</code></td>
+<td dir="auto">Verified-only rows; each claim has a numbered source</td>
+<td dir="auto">The only allowed input for the compliance screen</td>
+</tr>
+<tr>
+<td dir="auto">Compliance toolkit</td>
+<td dir="auto">Checklist with seven artefacts, PDPL self-assessment, security assessment, risk register, oversight matrix</td>
+<td dir="auto">Artefacts reused as the readiness measure; security tool not duplicated</td>
+</tr>
+<tr>
+<td dir="auto">Methodology library</td>
+<td dir="auto">Cards for RICE, TAM/SAM/SOM, pricing models, agent evaluation, shadow mode</td>
+<td dir="auto">Formulas and rules taken from the cards, cited on each tool</td>
+</tr>
+<tr>
+<td dir="auto">Course 3 worked example</td>
+<td dir="auto">Invented founder Reem, invented store Miska, worked numbers</td>
+<td dir="auto">Used as the default example across all tools, so figures agree with the course</td>
+</tr>
+<tr>
+<td dir="auto">12-week journey</td>
+<td dir="auto">Four stages: find, build, sell, operate</td>
+<td dir="auto">Kept. The six toolkit stages map onto it</td>
+</tr>
+<tr>
+<td dir="auto">Venture evidence record</td>
+<td dir="auto">Evidence kinds and levels per stage</td>
+<td dir="auto">The workspace keeps the basis of each result (assumption, estimate, measured) and links to it</td>
+</tr>
+<tr>
+<td dir="auto">Conventions</td>
+<td dir="auto">Arabic-first RTL, <code dir="ltr">page.css</code> design, generators with <code dir="ltr">--check</code>, Bayan&#39;s strict <code dir="ltr">bidi_lint</code>, standard-library Python, Node for JS tests</td>
+<td dir="auto">All followed; no dependency added</td>
+</tr>
+</tbody></table></div>
+<h3 id="gaps-found" dir="auto">Gaps found</h3>
+<ol>
+<li dir="auto">No tool for the Discover-stage evidence itself (interview scoring) or for Design (agent vs automation, MVP scope).</li>
+<li dir="auto">No tool for agent quality beyond prose guidance; no gate tied to the shadow-mode rule.</li>
+<li dir="auto">Nothing for Operate: no forecast, runway or retention arithmetic.</li>
+<li dir="auto">Pricing guidance compared models only in prose.</li>
+<li dir="auto">Tools did not link to one another; no notion of &quot;next step&quot; across them; nothing kept between visits.</li>
+<li dir="auto">The compliance checklist was static; no screen that maps a venture&#39;s facts to register rows.</li>
+</ol>
+<h2 id="2-architecture" dir="auto">2. Architecture</h2>
+<ul>
+<li dir="auto"><strong>One spec, two outputs.</strong> <code dir="ltr">tools/venture_data.py</code> holds every tool&#39;s fields, documentation and example, the six stages, the deferred tools and the compliance screen. <code dir="ltr">tools/build_venture.py</code> writes <code dir="ltr">venture/*.html</code>, <code dir="ltr">venture/compliance.json</code> and <code dir="ltr">04-entrepreneur-toolkit/venture-tools/*.md</code>, with <code dir="ltr">--check</code> in <code dir="ltr">make check</code> and CI.</li>
+<li dir="auto"><strong>Pure arithmetic.</strong> <code dir="ltr">assets/site/venture-core.js</code> (UMD; runs in the page and in Node) has one function per tool, deterministic, with Arabic and English error messages. Formulas are documented on the page and in the tool&#39;s documentation.</li>
+<li dir="auto"><strong>Forms.</strong> <code dir="ltr">assets/site/venture.js</code> reads the generated form, calls the core, draws the result and says what the workspace may keep. No request, no storage.</li>
+<li dir="auto"><strong>Workspace.</strong> <code dir="ltr">assets/site/workspace.js</code>, the only file that touches storage, off by default. Modes: off, session, device. Exports are built in the browser (Blob download, print view); no network.</li>
+<li dir="auto"><strong>Compliance data.</strong> Built from the register and <code dir="ltr">SOURCES.md</code> at build time: the source&#39;s first link, and the date the Academy read it (a dated reading in the notes, else the date its batch was added). A test pins that content dates (for example a consultation end date) are never taken as verification dates.</li>
+</ul>
+<h2 id="3-prioritization-and-what-was-delivered" dir="auto">3. Prioritization and what was delivered</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">#</th>
+<th dir="auto">Tool</th>
+<th dir="auto">Priority</th>
+<th dir="auto">Stage</th>
+<th dir="auto">Delivered</th>
+<th dir="auto">Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">1</td>
+<td dir="auto">Customer discovery &amp; problem validation</td>
+<td dir="auto">P0</td>
+<td dir="auto">Discover</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Thresholds from template 3 (five interviews, three recurring signals); weights are an Academy heuristic</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">Agent vs automation vs human</td>
+<td dir="auto">P0</td>
+<td dir="auto">Design</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Shapes match template 2</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">MVP scope &amp; RICE</td>
+<td dir="auto">P0</td>
+<td dir="auto">Design</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Scales from the RICE card</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td dir="auto">Saudi regulatory &amp; compliance readiness</td>
+<td dir="auto">P0</td>
+<td dir="auto">Scale</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Register-only; 30 instruments</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td dir="auto">Agent quality &amp; reliability</td>
+<td dir="auto">P0</td>
+<td dir="auto">Build</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Never says &quot;production ready&quot;; highest outcome is limited live with a written stop rule</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td dir="auto">Saudi market sizing</td>
+<td dir="auto">P1</td>
+<td dir="auto">Discover</td>
+<td dir="auto">Yes</td>
+<td dir="auto">No market figures supplied; unsourced counts labeled assumptions</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td dir="auto">Pricing &amp; revenue model</td>
+<td dir="auto">P1</td>
+<td dir="auto">Launch</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Four of the card&#39;s five models</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td dir="auto">Financial forecast</td>
+<td dir="auto">P1</td>
+<td dir="auto">Operate</td>
+<td dir="auto">Yes</td>
+<td dir="auto">No tax, zakat or collection delay</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td dir="auto">Paid pilot designer</td>
+<td dir="auto">P1</td>
+<td dir="auto">Launch</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Summary for discussion, handed to a lawyer with template 14</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td dir="auto">Partnership &amp; ecosystem mapping</td>
+<td dir="auto">P2</td>
+<td dir="auto">Scale</td>
+<td dir="auto"><strong>Deferred</strong></td>
+<td dir="auto">Qualitative; hub and official directory cover it; a map without verified partners would be invented</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td dir="auto">Infrastructure &amp; deployment cost</td>
+<td dir="auto">P2</td>
+<td dir="auto">Build</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Adds fixed costs to the per-task calculator</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td dir="auto">AI security &amp; risk</td>
+<td dir="auto">P2</td>
+<td dir="auto">Scale</td>
+<td dir="auto"><strong>Deferred</strong></td>
+<td dir="auto">Duplicates the agent security assessment, risk register and threat-modeling card</td>
+</tr>
+<tr>
+<td dir="auto">13</td>
+<td dir="auto">Build vs buy</td>
+<td dir="auto">P2</td>
+<td dir="auto">Build</td>
+<td dir="auto">Yes</td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto">14</td>
+<td dir="auto">Investor readiness</td>
+<td dir="auto">P2</td>
+<td dir="auto">Scale</td>
+<td dir="auto"><strong>Deferred</strong></td>
+<td dir="auto">Readiness diagnostic, due-diligence pack and dilution cover it</td>
+</tr>
+<tr>
+<td dir="auto">15</td>
+<td dir="auto">Retention &amp; churn</td>
+<td dir="auto">P2</td>
+<td dir="auto">Operate</td>
+<td dir="auto">Yes</td>
+<td dir="auto">Fills the empty Operate stage</td>
+</tr>
+</tbody></table></div>
+<h2 id="4-files" dir="auto">4. Files</h2>
+<p dir="auto"><strong>New:</strong> <code dir="ltr">venture/</code> (12 tool pages, <code dir="ltr">index.html</code>, <code dir="ltr">index.en.html</code>, <code dir="ltr">workspace.html</code>, <code dir="ltr">compliance.json</code>), <code dir="ltr">04-entrepreneur-toolkit/venture-tools/</code> (README and 12 tool documents), <code dir="ltr">assets/site/venture-core.js</code>, <code dir="ltr">venture.js</code>, <code dir="ltr">workspace.js</code>, <code dir="ltr">venture.css</code>, <code dir="ltr">tools/venture_data.py</code>, <code dir="ltr">tools/build_venture.py</code>, <code dir="ltr">tests/test_venture_tools.py</code>, this report, and the static pages of the new documents.</p>
+<p dir="auto"><strong>Changed:</strong> <code dir="ltr">tools.html</code> (navigation, pointer to the journey), <code dir="ltr">tools/build_pages.py</code>, <code dir="ltr">tools/build_hub.py</code>, <code dir="ltr">tools/build_diagnostic.py</code> (navigation), <code dir="ltr">tools/site_bodies.py</code> and <code dir="ltr">tools/build_site.py</code> (landing pages, sitemap), regenerated <code dir="ltr">index*.html</code>, <code dir="ltr">diagnostic*.html</code>, <code dir="ltr">hub*.html</code>, <code dir="ltr">sitemap.xml</code>, <code dir="ltr">site-index.json</code> and <code dir="ltr">pages/</code>, <code dir="ltr">04-entrepreneur-toolkit/README.md</code>, <code dir="ltr">README.md</code>, <code dir="ltr">README.en.md</code>, <code dir="ltr">CHANGELOG.md</code>, <code dir="ltr">Makefile</code>, <code dir="ltr">.github/workflows/ci.yml</code>.</p>
+<h2 id="5-validation" dir="auto">5. Validation</h2>
+<ul>
+<li dir="auto"><code dir="ltr">make check</code>: links, opportunities, evidence records, twins, figures, diagnostic, hub, venture, pages, 526 unit tests (486 before plus 40 new), Bayan <code dir="ltr">bidi_lint --strict</code> on every page including <code dir="ltr">venture/</code>, companion links. All pass.</li>
+<li dir="auto">Headless Chrome: all 15 pages load with no script error and compute on their defaults; the workspace flow was exercised end to end (consent prompt, save, fill a linked field in another tool, next-tool recommendation, profile, assumptions, Markdown export).</li>
+<li dir="auto">Every documented example is recomputed from the page defaults by a test, so the documentation cannot drift from the arithmetic.</li>
+</ul>
+<h2 id="6-limitations" dir="auto">6. Limitations</h2>
+<ul>
+<li dir="auto">Not tried with real founders. Weights and thresholds marked &quot;Academy heuristic&quot; are planning rules from the author, not standards.</li>
+<li dir="auto">The compliance screen knows only what the register knows; the register is short on purpose. It is not legal advice and not a certification.</li>
+<li dir="auto">No market statistics are provided anywhere; founders must source their counts.</li>
+<li dir="auto">Tool pages are Arabic with English labels; the English journey page and each tool&#39;s English documentation section are summaries.</li>
+<li dir="auto">The five classic calculators cannot save into the workspace; the founder marks them as used on the workspace page.</li>
+<li dir="auto">Arabic text has not had an independent editor&#39;s review.</li>
+</ul>
+<h2 id="7-remaining-work" dir="auto">7. Remaining work</h2>
+<ol>
+<li dir="auto">First real users: two founders through Discover and Design, results recorded under the governance levels.</li>
+<li dir="auto">Workspace capture for the five classic calculators (needs a change to <code dir="ltr">tools.js</code> and its privacy test).</li>
+<li dir="auto">Specialist review of the compliance screen&#39;s wording by a licensed Saudi lawyer.</li>
+<li dir="auto">Arabic editorial review of the new pages.</li>
+<li dir="auto">Reconsider the three deferred tools only if users ask for them and the underlying assets prove insufficient.</li>
+</ol>
+    </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=VENTURE_TOOLKIT_REPORT.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20VENTURE_TOOLKIT_REPORT.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20VENTURE_TOOLKIT_REPORT.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../assets/site/page.js" defer></script>
+</body>
+</html>
