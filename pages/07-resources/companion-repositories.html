@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan · SAAEA</title>
-<meta name="description" content="Last reviewed: 6 December 2026 · Riyada at commit f31c1ce (release 1.1.0, 6 Dec 2026) · Bayan at commit db941e2 (15 Nov 2026; not re-reviewed since 17 November 2026)">
+<meta name="description" content="Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit 30d4290 (version 1.1.0 in the repository; the latest tagged release is still v1.0.1) · Bayan at commit a3e11da (release 1.0.1)">
 <link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/07-resources/companion-repositories.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
 <meta property="og:title" content="المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan">
-<meta property="og:description" content="Last reviewed: 6 December 2026 · Riyada at commit f31c1ce (release 1.1.0, 6 Dec 2026) · Bayan at commit db941e2 (15 Nov 2026; not re-reviewed since 17 November 2026)">
+<meta property="og:description" content="Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit 30d4290 (version 1.1.0 in the repository; the latest tagged release is still v1.0.1) · Bayan at commit a3e11da (release 1.0.1)">
 <meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/07-resources/companion-repositories.html">
 <meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
 <link rel="icon" href="data:,">
@@ -53,7 +53,7 @@
     <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="المستودعات-المرافقة-ريادة-وبيان--companion-repositories-riyada-and-bayan" dir="auto">المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan</h1>
-<p dir="auto">Last reviewed: 6 December 2026 · Riyada at commit <code dir="ltr">f31c1ce</code> (release 1.1.0, 6 Dec 2026) · Bayan at commit <code dir="ltr">db941e2</code> (15 Nov 2026; not re-reviewed since 17 November 2026)</p>
+<p dir="auto">Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit <code dir="ltr">30d4290</code> (version 1.1.0 in the repository; the latest tagged release is still v1.0.1) · Bayan at commit <code dir="ltr">a3e11da</code> (release 1.0.1)</p>
 <div dir="rtl">
 
 <h2 id="ثلاثة-مستودعات-لكل-منها-عمل-واحد" dir="auto">ثلاثة مستودعات، لكل منها عمل واحد</h2>
@@ -68,8 +68,8 @@
 </thead>
 <tbody><tr>
 <td dir="auto"><strong>الأكاديمية</strong> (هذا المستودع)</td>
-<td dir="auto">منهج ومعرفة بالسوق السعودي: مقررات، إطار المعرفة، دراسات حالة</td>
-<td dir="auto">ماذا أتعلم، وبأي ترتيب، وما القواعد في المملكة؟</td>
+<td dir="auto">مرجع مفتوح، باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي القائم على الوكلاء في المملكة: تشخيص الجاهزية، ومركز موارد المؤسس، وإطار المعرفة بالسوق السعودي، وسيناريوهات حدود الوكيل، وسجل أدلة المشروع؛ والمقررات مسار اختياري</td>
+<td dir="auto">كيف أبدأ مشروعاً بالوكلاء في المملكة وأديره، وما القواعد فيها؟</td>
 <td dir="auto">CC BY 4.0 للمحتوى، Apache-2.0 للكود</td>
 </tr>
 <tr>
@@ -447,6 +447,22 @@ git clone https://github.com/malenezi/bayan
 <td dir="auto"><code dir="ltr">context_lint.py</code> على حزمة «موجة» بعد إضافة جملة تناقض جدول الأسعار</td>
 <td dir="auto">مرّ بلا ملاحظات، وهو ما يبني عليه التحدي الإضافي في R2</td>
 </tr>
+<tr>
+<td dir="auto">مراجعة المنظومة، 7 ديسمبر 2026: <code dir="ltr">make check</code> في المستودعات الثلاثة (Python 3.13، Node 22)</td>
+<td dir="auto">نجحت كلها قبل التعديلات وبعدها؛ والتفاصيل في <a href="../../pages/ECOSYSTEM_AUDIT_REPORT.html">تقرير مراجعة المنظومة</a></td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">bidi_lint.py</code> من «بيان» على صفحات الأكاديمية الرئيسية وأداة التشخيص ومركز الموارد وصفحاتها الثابتة الـ521</td>
+<td dir="auto">وجد 374 تحذيراً في الصفحات الرئيسية و239 في الصفحات الثابتة، منها 122 تاريخاً غير معزول في مركز الموارد العربي. أُصلحت في المولّدات، وصار الفحص جزءاً من <code dir="ltr">make check</code> والتكامل المستمر</td>
+</tr>
+<tr>
+<td dir="auto">روابط الأكاديمية إلى «ريادة» و«بيان» (<code dir="ltr">tools/check_companion_links.py</code>)</td>
+<td dir="auto">104 روابط، كلها تشير إلى ملف موجود على الفرع الرئيس</td>
+</tr>
+<tr>
+<td dir="auto"><code dir="ltr">route.py</code> بالهدف العربي نفسه بعد إصلاحات «ريادة»</td>
+<td dir="auto">يقترح <code dir="ltr">agent-evaluation</code>. أما ظهور النص الإنجليزي في المخرج العربي فأُصلح في طلب دمج مراجعة المنظومة في «ريادة»</td>
+</tr>
 </tbody></table></div>
 <p dir="auto"><strong>ما لم نتحقق منه:</strong> شُغّل <code dir="ltr">eval_runner.py run</code> على القالب 1 بالمحاكي وحده، لا بنموذج لغوي ولا في منشأة. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.</p>
 <h2 id="الصيانة" dir="auto">الصيانة</h2>
@@ -471,7 +487,7 @@ git clone https://github.com/malenezi/bayan
 </thead>
 <tbody><tr>
 <td dir="auto">Academy</td>
-<td dir="auto">Curriculum and Saudi market knowledge: what to learn, in what order, under which rules</td>
+<td dir="auto">An open, Arabic-first reference for agentic AI ventures in Saudi Arabia: readiness diagnostic, founder resource hub, Saudi market and regulatory knowledge, agent boundary scenarios and the venture evidence record; the courses are an optional path</td>
 <td dir="auto">CC BY 4.0 content, Apache-2.0 code</td>
 </tr>
 <tr>
@@ -488,7 +504,7 @@ git clone https://github.com/malenezi/bayan
 <p dir="auto"><strong>Integration rule.</strong> Link, never copy. Saudi-specific material lives in the Academy; general founder tooling in Riyada; Arabic interface correctness in Bayan. Course deliverables are graded with the Academy&#39;s templates; where Riyada has a similar template, the overlap table above says which to use and when. Bayan overlaps with nothing here.</p>
 <p dir="auto"><strong>Since Riyada 1.1 (6 December 2026).</strong> Scoring and release gates for agent evaluations come from Riyada&#39;s <code dir="ltr">eval_runner.py</code>; SAAEA supplies the cases, including the Saudi boundary scenarios, and does not build a second scorer. Riyada&#39;s decision and assumption registers are the founder&#39;s working tools; SAAEA&#39;s <a href="../../pages/impact/evidence-record.html">venture evidence record</a> is what a reviewer sees, and points to them. Riyada&#39;s impact framework says what improved; SAAEA&#39;s impact model and evidence record say at what level and how verified (mapping in the evidence record). The diagnostic is the entry for a founder in Saudi Arabia; Riyada&#39;s <code dir="ltr">route.py</code> for someone already using its skills.</p>
 <p dir="auto"><strong>Where they plug in.</strong> Riyada&#39;s four workflows (plus the lifecycle map, workflow 00, since 1.1) map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight <a href="../../pages/05-agentic-ai-lab/exercises/README.html">lab exercises</a> put both to work, and the <a href="../../pages/01-academy/learning-pathways.html">learning pathways</a> show the combined route for each kind of learner.</p>
-<p dir="auto"><strong>Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.</strong> Both repositories&#39; own <code dir="ltr">make check</code> pass; the scripts used in the exercises were run; <code dir="ltr">eval_runner.py run</code> scored template 1&#39;s three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA&#39;s tools (<a href="../../pages/05-agentic-ai-lab/evaluation/riyada-eval-runner/README.html">report</a>). Plugin installation, app uploads and the exercises themselves have not been tried with learners.</p>
+<p dir="auto"><strong>Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.</strong> Both repositories&#39; own <code dir="ltr">make check</code> pass; the scripts used in the exercises were run; <code dir="ltr">eval_runner.py run</code> scored template 1&#39;s three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA&#39;s tools (<a href="../../pages/05-agentic-ai-lab/evaluation/riyada-eval-runner/README.html">report</a>). Plugin installation, app uploads and the exercises themselves have not been tried with learners. <strong>Rechecked on 7 December 2026 (ecosystem audit):</strong> all three repositories&#39; <code dir="ltr">make check</code> pass; Bayan&#39;s <code dir="ltr">bidi_lint</code> now runs on SAAEA&#39;s landing pages, diagnostic, hub and 521 static pages in <code dir="ltr">make check</code> and CI (it found 613 warnings, fixed at the generators); all 104 links into Riyada and Bayan resolve (<code dir="ltr">tools/check_companion_links.py</code>). See the <a href="../../pages/ECOSYSTEM_AUDIT_REPORT.html">ecosystem audit report</a>.</p>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=07-resources/companion-repositories.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2007-resources/companion-repositories.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2007-resources/companion-repositories.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
   </main>

@@ -61,6 +61,8 @@ main { padding-block: 8px 72px; min-block-size: 60vh; }
 .doc tr:last-child td { border-block-end: 0; }
 .doc [dir="ltr"] { font-family: var(--font-en); }
 .doc :is(h1, h2, h3, h4, p, li, td, th)[dir="auto"] { text-align: start; }
+.doc :is(td, th)[data-align="end"] { text-align: end; }
+.doc :is(td, th)[data-align="center"] { text-align: center; }
 .state { padding-block: 60px; color: var(--muted); text-align: center; }
 .state a { font-weight: 600; }
 

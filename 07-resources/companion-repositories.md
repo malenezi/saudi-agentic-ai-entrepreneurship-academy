@@ -1,6 +1,6 @@
 # المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan
 
-Last reviewed: 6 December 2026 · Riyada at commit `f31c1ce` (release 1.1.0, 6 Dec 2026) · Bayan at commit `db941e2` (15 Nov 2026; not re-reviewed since 17 November 2026)
+Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit `30d4290` (version 1.1.0 in the repository; the latest tagged release is still v1.0.1) · Bayan at commit `a3e11da` (release 1.0.1)
 
 <div dir="rtl">
 
@@ -8,7 +8,7 @@ Last reviewed: 6 December 2026 · Riyada at commit `f31c1ce` (release 1.1.0, 6 D
 
 | المستودع | ما هو | يجيب عن | الترخيص |
 |---|---|---|---|
-| **الأكاديمية** (هذا المستودع) | منهج ومعرفة بالسوق السعودي: مقررات، إطار المعرفة، دراسات حالة | ماذا أتعلم، وبأي ترتيب، وما القواعد في المملكة؟ | CC BY 4.0 للمحتوى، Apache-2.0 للكود |
+| **الأكاديمية** (هذا المستودع) | مرجع مفتوح، باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي القائم على الوكلاء في المملكة: تشخيص الجاهزية، ومركز موارد المؤسس، وإطار المعرفة بالسوق السعودي، وسيناريوهات حدود الوكيل، وسجل أدلة المشروع؛ والمقررات مسار اختياري | كيف أبدأ مشروعاً بالوكلاء في المملكة وأديره، وما القواعد فيها؟ | CC BY 4.0 للمحتوى، Apache-2.0 للكود |
 | [**ريادة**](https://github.com/malenezi/riyada) | مهارات وملفات سياق وقوالب لمؤسس يبني ويشغّل منشأة بالوكلاء، بالعربية والإنجليزية، مع برامج تفحص المخرجات، وتقيس الوكلاء، وتحفظ القرارات (منذ الإصدار 1.1) | كيف أنجز العمل الريادي نفسه مع وكيل، في أي بلد؟ | MIT |
 | [**بيان**](https://github.com/malenezi/bayan) | مهارات مصمَّمة للعربية أساساً، لواجهات الويب والعروض وتدقيق الاتجاه وكتابة نصوص الواجهات، مع مدققات آلية | كيف يخرج ما أبنيه بعربية صحيحة اتجاهاً ونصاً؟ | MIT |
 
@@ -118,6 +118,10 @@ git clone https://github.com/malenezi/bayan
 | `bidi_lint.py --strict` و`i18n_parity.py` على هيكل لوحة B5 («بيان» عند الإيداع `b77fbac`) | بلا ملاحظات |
 | برامج الأكاديمية في تمارين R8 و B6 و B3 و B5 على أمثلتها، بـPython 3.11 و3.12 و3.13 | النتائج كما في التمارين: 13 خطأً وتحذيران (R8)، أربعة أخطاء وتحذير (B6)، ملاحظة واحدة على مثال عرض «بيان» (B3) |
 | `context_lint.py` على حزمة «موجة» بعد إضافة جملة تناقض جدول الأسعار | مرّ بلا ملاحظات، وهو ما يبني عليه التحدي الإضافي في R2 |
+| مراجعة المنظومة، 7 ديسمبر 2026: `make check` في المستودعات الثلاثة (Python 3.13، Node 22) | نجحت كلها قبل التعديلات وبعدها؛ والتفاصيل في [تقرير مراجعة المنظومة](../ECOSYSTEM_AUDIT_REPORT.md) |
+| `bidi_lint.py` من «بيان» على صفحات الأكاديمية الرئيسية وأداة التشخيص ومركز الموارد وصفحاتها الثابتة الـ521 | وجد 374 تحذيراً في الصفحات الرئيسية و239 في الصفحات الثابتة، منها 122 تاريخاً غير معزول في مركز الموارد العربي. أُصلحت في المولّدات، وصار الفحص جزءاً من `make check` والتكامل المستمر |
+| روابط الأكاديمية إلى «ريادة» و«بيان» (`tools/check_companion_links.py`) | 104 روابط، كلها تشير إلى ملف موجود على الفرع الرئيس |
+| `route.py` بالهدف العربي نفسه بعد إصلاحات «ريادة» | يقترح `agent-evaluation`. أما ظهور النص الإنجليزي في المخرج العربي فأُصلح في طلب دمج مراجعة المنظومة في «ريادة» |
 
 **ما لم نتحقق منه:** شُغّل `eval_runner.py run` على القالب 1 بالمحاكي وحده، لا بنموذج لغوي ولا في منشأة. ولم نجرّب تثبيت الإضافات في Claude Code ولا رفع المهارات إلى تطبيقات Claude. ولم يُجرَّب أي من التمارين مع متعلمين. و«ريادة» تذكر أن مهاراتها لم تُقيَّم بعد مع مؤسسين حقيقيين وأن عربيتها لم يراجعها محرر مستقل.
 
@@ -138,7 +142,7 @@ The Academy, [Riyada](https://github.com/malenezi/riyada) and [Bayan](https://gi
 
 | Repository | Job | Licence |
 |---|---|---|
-| Academy | Curriculum and Saudi market knowledge: what to learn, in what order, under which rules | CC BY 4.0 content, Apache-2.0 code |
+| Academy | An open, Arabic-first reference for agentic AI ventures in Saudi Arabia: readiness diagnostic, founder resource hub, Saudi market and regulatory knowledge, agent boundary scenarios and the venture evidence record; the courses are an optional path | CC BY 4.0 content, Apache-2.0 code |
 | Riyada | Installable founder skills, a seven-layer context pack, templates and checking scripts; since 1.1 also agent evaluation, decision records and AI operating economics; country-neutral | MIT |
 | Bayan | Arabic-first skills and linters for bilingual web pages, HTML decks, RTL audits and UX writing | MIT |
 
@@ -148,4 +152,4 @@ The Academy, [Riyada](https://github.com/malenezi/riyada) and [Bayan](https://gi
 
 **Where they plug in.** Riyada's four workflows (plus the lifecycle map, workflow 00, since 1.1) map one-to-one onto the four courses (idea to validation, first agent in 30 days, launch to traction, plan to funding). Bayan supplies the Arabic craft for agent messages (Course 2), the pilot landing page (Course 3) and the pitch deck (Course 4). Eight [lab exercises](../05-agentic-ai-lab/exercises/README.md) put both to work, and the [learning pathways](../01-academy/learning-pathways.md) show the combined route for each kind of learner.
 
-**Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run; `eval_runner.py run` scored template 1's three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA's tools ([report](../05-agentic-ai-lab/evaluation/riyada-eval-runner/README.md)). Plugin installation, app uploads and the exercises themselves have not been tried with learners.
+**Checked on 17 November 2026; Riyada rechecked at 1.1.0 on 6 December 2026.** Both repositories' own `make check` pass; the scripts used in the exercises were run; `eval_runner.py run` scored template 1's three sets (129 cases, simulator only: 110 passed, 11 critical, not ready), agreeing case by case with SAAEA's tools ([report](../05-agentic-ai-lab/evaluation/riyada-eval-runner/README.md)). Plugin installation, app uploads and the exercises themselves have not been tried with learners. **Rechecked on 7 December 2026 (ecosystem audit):** all three repositories' `make check` pass; Bayan's `bidi_lint` now runs on SAAEA's landing pages, diagnostic, hub and 521 static pages in `make check` and CI (it found 613 warnings, fixed at the generators); all 104 links into Riyada and Bayan resolve (`tools/check_companion_links.py`). See the [ecosystem audit report](../ECOSYSTEM_AUDIT_REPORT.md).

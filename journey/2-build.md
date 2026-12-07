@@ -30,6 +30,10 @@
 - إن كانت البيانات لا يجوز أن تغادر المنشأة أو المملكة، فشغّل نموذجاً محلياً، واقرأ [نتائج تشغيله](../05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.md) لتعرف ما تتنازل عنه من جودة.
 - اتفاق مكتوب مع المنشأة قبل أي معالجة. ما ينص عليه نظام حماية البيانات الشخصية في حالتك **يحتاج إلى تحقق من مختص**؛ والبداية من [قائمة الامتثال للمؤسس](../02-saudi-market-knowledge-framework/founder-compliance-checklist.md).
 
+## من المستودعين المرافقين
+
+مسار [أول وكيل خلال 30 يوماً](https://github.com/malenezi/riyada/blob/main/workflows/04-first-agent-in-30-days.ar.md) في «ريادة» يسير مع الأسابيع 5 إلى 8، ومهارة [`founder-context`](https://github.com/malenezi/riyada/tree/main/skills/founder-context) فيها تبني حزمة سياق المنشأة في الأسبوع 6، وأداة `eval_runner.py` تصحّح مجموعة تقييم الأسبوع 7 كما في [R6](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md). ورسائل الوكيل بالعربية تراجعها مهارة [`arabic-ux-writing`](https://github.com/malenezi/bayan/tree/main/skills/arabic-ux-writing) في «بيان». المستودعان مستقلان واختياريان؛ وحالات التقييم وبيانات المنشأة تبقى من الأكاديمية ومن المنشأة.
+
 الدرس [2.7](../03-courses/02-build/lessons/2-7-from-one-agent-to-several.md) عن تعدد الوكلاء اختياري: أول عميل يدفع لا يحتاج إلى أكثر من وكيل واحد.
 
 </div>
@@ -48,3 +52,5 @@ Weeks 5 to 8, ending at Gate 2. You leave with an agent doing the real work in t
 **Two paths.** Low-code: n8n template 1, then your own variant. Coding: the Python reference order agent and the HTTP runner with its audit log.
 
 **Host data.** Mask before anything leaves the business; use a local model where data may not leave; sign a written agreement before any processing. What the Personal Data Protection Law requires in your case needs a specialist's confirmation. Lesson 2.7 on multi-agent systems is optional.
+
+**From the companion repositories (optional):** Riyada's [first agent in 30 days workflow](https://github.com/malenezi/riyada/blob/main/workflows/04-first-agent-in-30-days.en.md) runs alongside weeks 5 to 8, its [`founder-context`](https://github.com/malenezi/riyada/tree/main/skills/founder-context) skill builds the host's context pack in week 6, and its `eval_runner.py` scores the week 7 evaluation set as in [R6](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md). Bayan's [`arabic-ux-writing`](https://github.com/malenezi/bayan/tree/main/skills/arabic-ux-writing) reviews the agent's Arabic messages. The evaluation cases and the host's data still come from the Academy and the host.

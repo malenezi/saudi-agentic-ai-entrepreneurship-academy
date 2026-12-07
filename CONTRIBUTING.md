@@ -74,7 +74,7 @@
 
 ## قبل فتح طلب الدمج
 
-`make check` يفحص الروابط الداخلية والمراسي والجداول ويشغّل الاختبارات. ما بعد البند 5 لا يفحصه برنامج، فافحصه أنت. وإن تعذّر عليك بند فأرسل طلبك واذكره، ونكمله معك.
+`make check` يفحص الروابط الداخلية والمراسي والجداول ويشغّل الاختبارات. ويفحص كذلك اتجاه العربية بمدقق «بيان»، وروابط الأكاديمية إلى «ريادة» و«بيان»، إن وجد نسختيهما بجوار هذا المجلد (`git clone https://github.com/malenezi/bayan ../bayan`، ومثله لـ«ريادة»)؛ وإلا تخطاهما وقال ذلك، ويشغّلهما التكامل المستمر على كل طلب. ما بعد البند 5 لا يفحصه برنامج، فافحصه أنت. وإن تعذّر عليك بند فأرسل طلبك واذكره، ونكمله معك.
 
 1. `make check` ينتهي بلا مشكلة، وكل الاختبارات ناجحة.
 2. `python3 tools/build_site.py` بعد أي صفحة جديدة أو عنوان تغيّر، و`python3 tools/build_pages.py` بعد أي تعديل في ملف Markdown، والملفات المولَّدة ضمن التغيير.
@@ -174,7 +174,7 @@ These are not barriers. If you cannot meet one, send your contribution anyway an
 
 ## Before you open a pull request
 
-`make check` covers internal links, anchors, tables and the tests. Nothing after item 5 is checked by a program. If you cannot meet an item, send the pull request anyway and say which.
+`make check` covers internal links, anchors, tables and the tests. It also runs Bayan's Arabic direction linter and checks every link into Riyada and Bayan when their checkouts sit beside this folder (`git clone https://github.com/malenezi/bayan ../bayan`, and the same for Riyada); otherwise it skips them and says so, and CI runs them on every pull request. Nothing after item 5 is checked by a program. If you cannot meet an item, send the pull request anyway and say which.
 
 1. `make check` ends with no problem and every test passing.
 2. `python3 tools/build_site.py` after any new page or changed heading, and `python3 tools/build_pages.py` after any Markdown change; the generated files are part of the change.

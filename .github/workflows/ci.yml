@@ -39,3 +39,29 @@ jobs:
         run: node --version && python tools/build_pages.py --check
       - name: Script tests
         run: python -m unittest discover -s tests -v
+
+  companions:
+    # Checks that need the companion repositories, which are checked out beside this one, not copied:
+    # Bayan's bidi_lint on every page a visitor sees and on the decks (`make rtl`), and every link into
+    # Riyada or Bayan (`make companions`). They follow main; pin `ref` to release tags once Bayan tags the
+    # BD107 Latin-run fix (it is on Bayan's main, not yet in v1.0.1).
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: malenezi/bayan
+          ref: main
+          path: .bayan
+      - uses: actions/checkout@v7
+        with:
+          repository: malenezi/riyada
+          ref: main
+          path: .riyada
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Arabic direction (Bayan bidi_lint, strict)
+        run: make rtl BAYAN=.bayan
+      - name: Links into Riyada and Bayan resolve
+        run: make companions BAYAN=.bayan RIYADA=.riyada

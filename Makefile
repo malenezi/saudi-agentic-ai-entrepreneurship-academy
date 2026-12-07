@@ -1,7 +1,7 @@
-.PHONY: check links opportunities evidence twins figures diagnostic hub pages test
+.PHONY: check links opportunities evidence twins figures diagnostic hub pages test rtl companions
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities evidence twins figures diagnostic hub pages test
+check: links opportunities evidence twins figures diagnostic hub pages test rtl companions
 
 links:
 	python3 tools/check_repo.py
@@ -29,3 +29,22 @@ pages:
 
 test:
 	python3 -m unittest discover -s tests
+
+# Arabic direction, checked with Bayan's bidi_lint (github.com/malenezi/bayan): the landing pages, diagnostic,
+# resource hub, catalogue, workbook and every static page, then the decks with its deck profile. Bayan is not
+# copied here; CI checks it out beside this repository. Locally: clone Bayan next to this folder, or pass BAYAN=path.
+BAYAN ?= ../bayan
+RTL_PAGES = index.html index.en.html diagnostic.html diagnostic.en.html hub.html hub.en.html explore.html explore.en.html \
+	tools.html library.html read.html workbook pages
+
+rtl:
+	@if [ -f "$(BAYAN)/shared/scripts/bidi_lint.py" ]; then \
+	  python3 $(BAYAN)/shared/scripts/bidi_lint.py --strict $(RTL_PAGES) && \
+	  python3 $(BAYAN)/shared/scripts/bidi_lint.py --strict --profile deck 03-courses/*/slides/*.html; \
+	else echo "rtl: skipped, Bayan not found at $(BAYAN) (git clone https://github.com/malenezi/bayan $(BAYAN), or make rtl BAYAN=path)"; fi
+
+# Every link into Riyada or Bayan points to a file that exists there (the Academy links, never copies).
+RIYADA ?= ../riyada
+
+companions:
+	python3 tools/check_companion_links.py --riyada $(RIYADA) --bayan $(BAYAN)

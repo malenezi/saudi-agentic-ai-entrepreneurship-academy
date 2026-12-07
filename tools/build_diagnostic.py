@@ -162,7 +162,7 @@ PAGE = '''<!doctype html>
       <a href="diagnostic.html" aria-current="true">{h1}</a>
       <a href="tools.html">{tools}</a>
       <a href="{explore_href}">{explore}</a>
-      <a href="{other_href}" lang="{other}" hreflang="{other}">{other_label}</a>
+      <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
     </nav>
   </div>
 </div>
@@ -296,7 +296,7 @@ def page(model, scenarios, lang):
     values = {k: v for k, v in ui.items() if isinstance(v, str)}
     values.update({"canonical": canonical, "site": SITE, "home_href": "index.html" if lang == "ar" else "index.en.html",
                    "explore_href": "explore.html" if lang == "ar" else "explore.en.html",
-                   "other_href": "diagnostic.en.html" if lang == "ar" else "diagnostic.html",
+                   "other_href": "diagnostic.en.html" if lang == "ar" else "diagnostic.html", "other_dir": "ltr" if lang == "ar" else "rtl",
                    "tested": "مختبَر تقنياً" if lang == "ar" else "Technically tested"})
     out = PAGE
     for key, value in values.items():

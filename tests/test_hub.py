@@ -214,3 +214,17 @@ process.stdout.write(JSON.stringify([S.markdown(model, r, 'en', 'https://x/', in
         self.assertIn("&stage=idea", with_hub)
         self.assertNotIn("External resources", without)
         self.assertNotIn("hub.en.html", without)
+
+
+class HubDirection(unittest.TestCase):
+    """Found by Bayan's bidi_lint: the other-language name needs its own direction, and an ISO date inside
+    Arabic text is drawn end-first unless it is isolated."""
+
+    def test_alternate_names_carry_direction_and_dates_are_isolated(self):
+        for page, alt in (("hub.html", '<p class="alt" lang="en" dir="ltr">'), ("hub.en.html", '<p class="alt" lang="ar" dir="rtl">')):
+            with open(os.path.join(ROOT, page), encoding="utf-8") as f:
+                text = f.read()
+            self.assertNotIn('<p class="alt" lang="en">', text)
+            self.assertNotIn('<p class="alt" lang="ar">', text)
+            self.assertIn(alt, text)
+            self.assertEqual(text.count("<time "), text.count('<bdi dir="ltr"><time '), page)

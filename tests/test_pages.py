@@ -78,3 +78,33 @@ class StaticPages(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DirectionFixes(unittest.TestCase):
+    """build_pages.bidi_fixes: what Bayan's bidi_lint found on marked's output (BD113, BD107), fixed at the renderer."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import build_pages
+        cls.fix = staticmethod(build_pages.bidi_fixes)
+
+    def test_column_alignment_becomes_logical(self):
+        out = self.fix('<th align="right">a</th><td align="left">b</td><td align="center">c</td>')
+        self.assertEqual(out, '<th data-align="end">a</th><td data-align="start">b</td><td data-align="center">c</td>')
+
+    def test_signed_number_is_isolated_in_text_only(self):
+        self.assertEqual(self.fix("<td>−572 ريالاً (−32%)</td>"),
+                         '<td><bdi dir="ltr">−572</bdi> ريالاً (<bdi dir="ltr">−32%</bdi>)</td>')
+        code = "<pre><code>x = −5</code></pre><code>−1</code>"
+        self.assertEqual(self.fix(code), code)
+        self.assertEqual(self.fix('<a title="−5">t</a>'), '<a title="−5">t</a>')
+        self.assertEqual(self.fix("<p>2−1 and 10-20</p>"), "<p>2−1 and 10-20</p>")
+
+    def test_bare_url_gets_ltr_but_named_links_do_not(self):
+        self.assertEqual(self.fix('<a href="https://x.sa/a">https://x.sa/a</a>'), '<a href="https://x.sa/a" dir="ltr">https://x.sa/a</a>')
+        self.assertEqual(self.fix('<a href="https://x.sa/a">الموقع</a>'), '<a href="https://x.sa/a">الموقع</a>')
+
+    def test_no_presentational_alignment_left_in_pages(self):
+        for path in glob.glob(os.path.join(PAGES, "**", "*.html"), recursive=True):
+            self.assertNotIn(' align="', read(path), path)

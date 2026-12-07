@@ -331,11 +331,11 @@ def card(rec, lang, ui):
   <article>
     <p class="chips">%s</p>
     <h3><a href="%s" rel="noopener external">%s</a></h3>
-    <p class="alt" lang="%s">%s · <span class="id">%s</span></p>
+    <p class="alt" lang="%s" dir="%s">%s · <span class="id">%s</span></p>
     <p>%s</p>
     <p><b>%s:</b> %s</p>
     <p><b>%s:</b> %s</p>
-    <p class="ver %s"><span class="st">%s</span> · %s <time datetime="%s">%s</time> <span class="fresh" hidden></span></p>
+    <p class="ver %s"><span class="st">%s</span> · %s <bdi dir="ltr"><time datetime="%s">%s</time></bdi> <span class="fresh" hidden></span></p>
     <details>
       <summary>%s</summary>
       <dl>%s</dl>
@@ -345,7 +345,7 @@ def card(rec, lang, ui):
     </details>
     <p class="go"><a class="btn" href="%s" rel="noopener external">%s</a></p>
   </article>
-</li>""" % (attrs, "".join(chips), e(page_url(rec, L)), e(name), "en" if L == "ar" else "ar", e(other), e(rec["id"]),
+</li>""" % (attrs, "".join(chips), e(page_url(rec, L)), e(name), "en" if L == "ar" else "ar", "ltr" if L == "ar" else "rtl", e(other), e(rec["id"]),
             e(rec["desc_" + L]), e(ui["problem"]), e(rec["problem_" + L]), e(ui["use"]), e(rec["use_" + L]),
             e(v["status"]), e(status), e(ui["checked"]), e(v["date"]), e(v["date"]), e(ui["more"]),
             "".join("<dt>%s</dt><dd%s>%s</dd>" % (e(row[0]), ' lang="en" dir="ltr"' if len(row) > 2 and L == "ar" else "", e(row[1])) for row in rows),
@@ -421,7 +421,7 @@ def page(res, jour, lang):
       <a href="tools.html">{tools}</a>
       <a href="{me}" aria-current="page">{title}</a>
       <a href="{explore_href}">{explore}</a>
-      <a href="{other_href}" lang="{other}" hreflang="{other}">{other_label}</a>
+      <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
     </nav>
   </div>
 </div>
@@ -484,7 +484,7 @@ def page(res, jour, lang):
 
 def fmt(ui, lang, me, other):
     d = {k: e(v) for k, v in ui.items() if isinstance(v, str)}
-    d.update({"lang": lang, "dir": "rtl" if lang == "ar" else "ltr", "site": SITE, "me": me, "other_href": other,
+    d.update({"lang": lang, "dir": "rtl" if lang == "ar" else "ltr", "site": SITE, "me": me, "other_href": other, "other_dir": "ltr" if lang == "ar" else "rtl",
               "home_href": "index.html" if lang == "ar" else "index.en.html", "diag_href": "diagnostic.html" if lang == "ar" else "diagnostic.en.html",
               "explore_href": "explore.html" if lang == "ar" else "explore.en.html"})
     return d

@@ -412,7 +412,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
   <a href="{home_href}">{home}</a>
   <a href="{guides_href}">{guides}</a>
   <a href="library.html">{library}</a>
-  <a href="{other_href}" lang="{other_lang}" hreflang="{other_lang}">{other}</a>
+  <a href="{other_href}" lang="{other_lang}" dir="{other_dir}" hreflang="{other_lang}">{other}</a>
 </div></nav>
 <header class="page"><div class="wrap">
   <h1>{h1}</h1>
@@ -524,7 +524,7 @@ def explore(data, lang):
     values = dict(ui)
     values.update({"site": SITE, "canonical": SITE + ("explore.html" if lang == "ar" else "explore.en.html"),
                    "font": '"IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif' if lang == "ar" else '"IBM Plex Sans", "Segoe UI", system-ui, sans-serif',
-                   "library": "مكتبة المنهجيات" if lang == "ar" else "Method library", "other_lang": "en" if lang == "ar" else "ar"})
+                   "library": "مكتبة المنهجيات" if lang == "ar" else "Method library", "other_lang": "en" if lang == "ar" else "ar", "other_dir": "ltr" if lang == "ar" else "rtl"})
     for key, value in values.items():
         safe = value if key in ("font",) else html.escape(value, quote=True)
         page = page.replace("{%s}" % key, safe)
