@@ -15,6 +15,7 @@ read.html keeps working: it now sends a visitor to the static page.
 import html
 import json
 import pathlib
+import re
 import shutil
 import subprocess
 import sys
@@ -163,7 +164,34 @@ def render(mds):
     request = {"pages": [{"path": p, "text": (ROOT / p).read_text(encoding="utf-8")} for p in mds], "known": mds, "repo": REPO}
     result = subprocess.run([node, str(ROOT / "tools" / "render_markdown.js")], input=json.dumps(request),
                             capture_output=True, text=True, encoding="utf-8", check=True)
-    return json.loads(result.stdout)
+    pages = json.loads(result.stdout)
+    for page in pages.values():
+        page["html"] = bidi_fixes(page["html"])
+    return pages
+
+
+ALIGN = re.compile(r' align="(left|right|center)"')
+# A number written with the minus sign U+2212, outside a tag. In an Arabic paragraph or table cell the sign is a
+# neutral character and is drawn after the digits (572−); isolating the run keeps it in front (−572).
+SIGNED = re.compile(r'(?<![\w\u2212])(\u2212[\d٠-٩][\d٠-٩.,٫٬]*%?)(?![^<>]*>)')
+# A link whose text is its own address (marked's autolink). Inside Arabic text its slashes and dots reorder.
+BARE_URL = re.compile(r'<a href="(https?://[^"]+)">\1</a>')
+CODE = re.compile(r'(<pre[\s\S]*?</pre>|<code[\s\S]*?</code>)')
+
+
+def bidi_fixes(body):
+    """Direction fixes on marked's output, checked by Bayan's bidi_lint in CI (make rtl).
+
+    - marked writes a table column's alignment as align="left|right"; page.css sets text-align: start on cells,
+      which overrides that attribute, and bidi_lint flags it (BD113). A logical alignment is written instead, so
+      the column is aligned as the author asked and mirrors correctly in Arabic.
+    - signed numbers and bare URLs are isolated as left-to-right runs (BD107). Code is left as it is."""
+    body = ALIGN.sub(lambda m: ' data-align="%s"' % {"left": "start", "right": "end", "center": "center"}[m.group(1)], body)
+    parts = CODE.split(body)
+    for i in range(0, len(parts), 2):
+        parts[i] = SIGNED.sub(r'<bdi dir="ltr">\1</bdi>', parts[i])
+        parts[i] = BARE_URL.sub(r'<a href="\1" dir="ltr">\1</a>', parts[i])
+    return "".join(parts)
 
 
 def esc(text):

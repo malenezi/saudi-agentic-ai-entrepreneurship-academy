@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Ecosystem audit: Arabic direction checked by Bayan, companion links checked, journey hand-offs (7 December 2026)
+
+- **Bayan's `bidi_lint` now runs on what visitors see** (`make rtl`, in `make check` and a new CI job that checks Bayan out beside this repository rather than copying it): the landing pages, diagnostic, resource hub, catalogue, workbook and all 521 static pages, strict, plus the decks with the deck profile. Its first run found 374 warnings on the landing pages and 239 on the static pages; all are fixed at the generators.
+- **Resource hub:** each record's name in the other language now carries its direction, and the 122 check dates (`2026-12-03`) are isolated, so they no longer draw end-first in Arabic (`tools/build_hub.py`).
+- **Static pages:** table column alignment is written as a logical `data-align` that `page.css` honours (before, `align="right"` was overridden by the stylesheet and lost); numbers with a minus sign (`−572`) and bare URLs are isolated as left-to-right runs, outside code (`tools/build_pages.py`).
+- **Language switchers** on the diagnostic, hub and catalogue pages carry `dir`; the English landing page no longer marks its videos `lang="ar"` while their labels are English, which made screen readers read English with an Arabic voice.
+- **`tools/check_companion_links.py`** (`make companions`, in CI): every link into Riyada or Bayan must point to a file that exists on their main branch. 104 links, all resolving.
+- **Venture journey, stages 2 and 3:** an optional pointer to the matching Riyada workflow and skills and the Bayan skills for the offer deck, landing page and agent messages (Arabic, with the English summaries).
+- **[Companion repositories](07-resources/companion-repositories.md):** reviewed again (Riyada `30d4290`, Bayan `a3e11da`); the Academy's own row describes it as the open reference it is now.
+- **[ECOSYSTEM_AUDIT_REPORT.md](ECOSYSTEM_AUDIT_REPORT.md):** the audit of the three repositories, with what was fixed, how it was verified, and what is left.
+
 ### Figure check and template 1 scored by Riyada (6 December 2026)
 
 - **[`tools/check_figures.py`](tools/check_figures.py)** (in `make check` and CI): 81 counts written as words or digits in `README.md`, `README.en.md`, [identity and ecosystem](ecosystem/README.md), the [infographic notes](assets/infographics/README.md) and both infographic SVGs, checked against the catalog, `hub/resources.json`, the library's diagrams and the syllabi's hours. It reads English and Arabic number words, and a sentence that no longer matches its pattern is reported rather than skipped. Historical statements are not checked.
@@ -494,7 +505,7 @@ From template to a first paid pilot: shadow mode, a token on the webhooks, repai
 
 - **Arabic landing page (`index.html`, from `tools/build_site.py`) rewritten.** The opening says what the Academy is, whom it serves, the problem (GASTAT 2025, entry A1, with its check date) and what a learner builds. New sections: the four courses with hours, level and deliverable; a starting point for six kinds of reader; readiness in three columns (available, in development, not yet tested); one "contribute" section. The decks are now under one heading with a sub-heading per course. Every figure was already in the repository; none is new.
 - **Arabic wording revised** in `README.md`, the Arabic half of `START-HERE.md` and the reader (`read.html`). The Academy's name, the course titles and the lab's name are unchanged. In running text: «الذكاء الاصطناعي القائم على الوكلاء», «منشأة في المملكة», «التطوير منخفض البرمجة (Low-Code)», «جارٍ تطويره», «لم يخضع للاختبار حتى الآن», «الجاهزية والشفافية», and principle 5 reads «لا معلومة رقمية دون مصدر موثوق وتاريخ تحقق». All disclosures about piloting and legal review are kept. The README section "مستوى الجاهزية" is now "الجاهزية والشفافية"; no other anchor changed.
-- **RTL and layout:** the hero puts the text first and the banner beside it (below it on a phone); card grids no longer overflow under 350 px; a skip link; slide counts follow Arabic number agreement (10 شرائح, 11 شريحة); primary buttons meet AA contrast. The English page takes the same layout with its text unchanged.
+- **RTL and layout:** the hero puts the text first and the banner beside it (below it on a phone); card grids no longer overflow under 350 px; a skip link; slide counts follow Arabic number agreement (10 شرائح / 11 شريحة); primary buttons meet AA contrast. The English page takes the same layout with its text unchanged.
 - **Discoverability:** Arabic title, description and Open Graph text; canonical address, `hreflang` pairs, absolute preview image with dimensions and alternative text, and a `WebSite` JSON-LD block on both landing pages.
 - Not changed: `README.en.md` and the English page's text.
 

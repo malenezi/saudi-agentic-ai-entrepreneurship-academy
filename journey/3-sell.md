@@ -26,6 +26,10 @@
 
 الدرسان 3.4 و3.7 ملخصان تعليميان لم يراجعهما مختص حتى الآن؛ استعملهما قائمة أسئلة لجلسة الأسبوع العاشر، لا مرجعاً تتصرف بموجبه.
 
+## من المستودعين المرافقين
+
+مستودعان مستقلان يكمّلان هذه المرحلة، ولا تحتاج إليهما لإتمامها: مهارة [`go-to-market`](https://github.com/malenezi/riyada/tree/main/skills/go-to-market) في «ريادة» ومسارها [من الإطلاق إلى الجذب](https://github.com/malenezi/riyada/blob/main/workflows/03-launch-to-traction.ar.md) لتعريف العميل المثالي والتموضع وخطة الإطلاق قبل الأسبوع 11؛ ومهارتا [`arabic-html-slides`](https://github.com/malenezi/bayan/tree/main/skills/arabic-html-slides) و[`arabic-rtl-web`](https://github.com/malenezi/bayan/tree/main/skills/arabic-rtl-web) في «بيان» لإخراج العرض المختصر أو صفحة الهبوط بعربية سليمة الاتجاه. ويبقى العرض قائماً على أرقام المنشأة نفسها من فترة الظل.
+
 ## التمويل والعرض الاستثماري
 
 ليسا في هذه الرحلة. الدروس [4.5](../03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.md) و[4.6](../03-courses/04-scale-and-govern/lessons/4-6-pitch-and-demo-day.md) لمن صار له عميل يدفع.
@@ -44,5 +48,7 @@ Weeks 9 to 12, ending at Gate 3. You leave with a paid pilot on signed terms and
 - **Week 12, Gate 3:** move from shadow to supervised live operation and issue the first invoice.
 
 **To verify officially before a first invoice:** the legal form you invoice under; whether e-invoicing and VAT apply to you and from when; your obligations for the host's customer data, including transfer outside the Kingdom when a hosted model is used; and the terms of the channel the agent listens on. Lessons 3.4 and 3.7 are unreviewed teaching summaries: use them as questions for the week 10 session.
+
+**From the companion repositories (optional):** Riyada's [`go-to-market`](https://github.com/malenezi/riyada/tree/main/skills/go-to-market) skill and its [launch-to-traction workflow](https://github.com/malenezi/riyada/blob/main/workflows/03-launch-to-traction.en.md) for the customer profile, positioning and launch plan before week 11; Bayan's [`arabic-html-slides`](https://github.com/malenezi/bayan/tree/main/skills/arabic-html-slides) and [`arabic-rtl-web`](https://github.com/malenezi/bayan/tree/main/skills/arabic-rtl-web) to produce the offer deck or landing page in correct Arabic. The offer still rests on the host's own shadow-period numbers.
 
 Funding and the investor pitch are not part of this journey; they are for ventures with a paying customer.

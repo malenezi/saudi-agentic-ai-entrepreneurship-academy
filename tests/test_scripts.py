@@ -6,7 +6,9 @@ Each test runs a script the way a learner would and checks the figures that
 the exercises quote, so the text and the code cannot drift apart unnoticed.
 """
 
+import contextlib
 import filecmp
+import io
 import json
 import os
 import subprocess
@@ -269,3 +271,23 @@ class DeckEvidenceCheck(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CompanionLinks(unittest.TestCase):
+    """tools/check_companion_links.py: a link into Riyada or Bayan that no longer resolves is reported."""
+
+    def test_missing_target_and_non_main_ref_are_reported(self):
+        import tempfile, pathlib
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import check_companion_links as ccl
+        with tempfile.TemporaryDirectory() as tmp:
+            fake = pathlib.Path(tmp)
+            (fake / "README.md").write_text("x", encoding="utf-8")
+            found = list(ccl.links())
+            self.assertTrue(any(repo == "riyada" for _, _, repo, _, _ in found))
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                code = ccl.main(["--riyada", str(fake)])
+            self.assertEqual(code, 1)
+            self.assertIn("riyada has no", buf.getvalue())
+            self.assertIn("bayan: skipped", buf.getvalue())

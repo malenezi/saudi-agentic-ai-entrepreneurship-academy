@@ -161,7 +161,7 @@
 <li dir="auto"><strong>تعدّل معيار الإتمام أو سلّماً؟</strong> غيّر رقم إصدار المعيار، وحدّث <code dir="ltr">tools/score_submission.py</code> واختباراته معه.</li>
 </ul>
 <h2 id="قبل-فتح-طلب-الدمج" dir="auto">قبل فتح طلب الدمج</h2>
-<p dir="auto"><code dir="ltr">make check</code> يفحص الروابط الداخلية والمراسي والجداول ويشغّل الاختبارات. ما بعد البند 5 لا يفحصه برنامج، فافحصه أنت. وإن تعذّر عليك بند فأرسل طلبك واذكره، ونكمله معك.</p>
+<p dir="auto"><code dir="ltr">make check</code> يفحص الروابط الداخلية والمراسي والجداول ويشغّل الاختبارات. ويفحص كذلك اتجاه العربية بمدقق «بيان»، وروابط الأكاديمية إلى «ريادة» و«بيان»، إن وجد نسختيهما بجوار هذا المجلد (<code dir="ltr">git clone https://github.com/malenezi/bayan ../bayan</code>، ومثله لـ«ريادة»)؛ وإلا تخطاهما وقال ذلك، ويشغّلهما التكامل المستمر على كل طلب. ما بعد البند 5 لا يفحصه برنامج، فافحصه أنت. وإن تعذّر عليك بند فأرسل طلبك واذكره، ونكمله معك.</p>
 <ol>
 <li dir="auto"><code dir="ltr">make check</code> ينتهي بلا مشكلة، وكل الاختبارات ناجحة.</li>
 <li dir="auto"><code dir="ltr">python3 tools/build_site.py</code> بعد أي صفحة جديدة أو عنوان تغيّر، و<code dir="ltr">python3 tools/build_pages.py</code> بعد أي تعديل في ملف Markdown، والملفات المولَّدة ضمن التغيير.</li>
@@ -290,7 +290,7 @@
 <li dir="auto">Third-party components and their terms are listed in <a href="../pages/THIRD-PARTY.html">THIRD-PARTY.md</a>.</li>
 </ul>
 <h2 id="before-you-open-a-pull-request" dir="auto">Before you open a pull request</h2>
-<p dir="auto"><code dir="ltr">make check</code> covers internal links, anchors, tables and the tests. Nothing after item 5 is checked by a program. If you cannot meet an item, send the pull request anyway and say which.</p>
+<p dir="auto"><code dir="ltr">make check</code> covers internal links, anchors, tables and the tests. It also runs Bayan&#39;s Arabic direction linter and checks every link into Riyada and Bayan when their checkouts sit beside this folder (<code dir="ltr">git clone https://github.com/malenezi/bayan ../bayan</code>, and the same for Riyada); otherwise it skips them and says so, and CI runs them on every pull request. Nothing after item 5 is checked by a program. If you cannot meet an item, send the pull request anyway and say which.</p>
 <ol>
 <li dir="auto"><code dir="ltr">make check</code> ends with no problem and every test passing.</li>
 <li dir="auto"><code dir="ltr">python3 tools/build_site.py</code> after any new page or changed heading, and <code dir="ltr">python3 tools/build_pages.py</code> after any Markdown change; the generated files are part of the change.</li>
