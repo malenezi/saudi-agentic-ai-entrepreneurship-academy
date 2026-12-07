@@ -250,7 +250,7 @@ UI = {
            "docs": [("hub/README.md", "المنهجية ومعايير التقييم"), ("hub/research-inventory.md", "قائمة البحث وما استُبعد"), ("hub/qa-report.md", "تقرير التحقق"), ("hub/maintenance.md", "سياسة التحديث"), ("hub/gaps.md", "الثغرات"), ("hub/catalogue.md", "الفهرس كاملاً في صفحة"), ("hub/coverage.md", "تغطية فجوات التشخيص")],
            "report": "رابط معطّل أو معلومة تغيّرت؟", "report_link": "أبلغنا",
            "footer": "المحتوى برخصة CC BY 4.0، والبرامج برخصة Apache-2.0. مبادرة شخصية مستقلة، لا تمثل أي جهة ولا تحمل اعتمادها. ذكر مورد هنا ليس توصية ولا ضماناً لأهليتك.",
-           "skip": "انتقل إلى المحتوى", "home": "الرئيسية", "guides": "أدلة الأسئلة", "diag": "تشخيص الجاهزية", "tools": "أدوات المتصفح", "explore": "موارد المرجع",
+           "skip": "انتقل إلى المحتوى", "home": "الرئيسية", "guides": "أدلة الأسئلة", "diag": "تشخيص الجاهزية", "venture": "رحلة المشروع", "venture_href": "venture/index.html", "tools": "أدوات المتصفح", "explore": "موارد المرجع",
            "other_label": "English", "other": "en",
            "gaps_label": "يسدّ فجوات التشخيص", "for_you": "موارد لفجواتك في التشخيص", "for_you_d": "مرتبة بأولوية تقريرك. هذه الفجوات:",
            "for_you_clear": "اعرض كل الموارد", "dims_label": "يخدم أبعاد التشخيص", "diag_cta": "لم تشخّص مشروعك بعد؟ ابدأ بالتشخيص لتعرف فجواتك، ثم ارجع إلى هنا من تقريرك.",
@@ -271,7 +271,7 @@ UI = {
            "docs": [("hub/README.md", "Method and scoring"), ("hub/research-inventory.md", "Research inventory and exclusions"), ("hub/qa-report.md", "Verification report"), ("hub/maintenance.md", "Update policy"), ("hub/gaps.md", "Gaps"), ("hub/catalogue.md", "The full catalogue on one page"), ("hub/coverage.md", "Coverage of the diagnostic's gaps")],
            "report": "Broken link or changed facts?", "report_link": "Tell us",
            "footer": "Content CC BY 4.0, code Apache-2.0. An independent personal initiative that represents, and is endorsed by, no organization. A listing is neither a recommendation nor a promise that you qualify.",
-           "skip": "Skip to content", "home": "Home", "guides": "Question guides", "diag": "Readiness diagnostic", "tools": "Browser tools", "explore": "SAAEA resources",
+           "skip": "Skip to content", "home": "Home", "guides": "Question guides", "diag": "Readiness diagnostic", "venture": "Venture journey", "venture_href": "venture/index.en.html", "tools": "Browser tools", "explore": "SAAEA resources",
            "other_label": "العربية", "other": "ar",
            "gaps_label": "Closes diagnostic gaps", "for_you": "Resources for your diagnostic gaps", "for_you_d": "Ordered by your report's priority. These gaps:",
            "for_you_clear": "Show all resources", "dims_label": "Serves diagnostic dimensions", "diag_cta": "Not diagnosed yet? Start with the diagnostic to find your gaps, then come back here from your report.",
@@ -418,6 +418,7 @@ def page(res, jour, lang):
       <a href="{home_href}">{home}</a>
       <a href="pages/guides/README.html">{guides}</a>
       <a href="{diag_href}">{diag}</a>
+      <a href="{venture_href}">{venture}</a>
       <a href="tools.html">{tools}</a>
       <a href="{me}" aria-current="page">{title}</a>
       <a href="{explore_href}">{explore}</a>
