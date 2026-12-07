@@ -1,6 +1,6 @@
 # المستودعات المرافقة: ريادة وبيان · Companion repositories: Riyada and Bayan
 
-Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit `30d4290` (version 1.1.0 in the repository; the latest tagged release is still v1.0.1) · Bayan at commit `a3e11da` (release 1.0.1)
+Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit `30d4290` (release [v1.1.0](https://github.com/malenezi/riyada/releases/tag/v1.1.0), published 7 Dec 2026) · Bayan at commit `a3e11da`, now [v1.0.2](https://github.com/malenezi/bayan/releases/tag/v1.0.2) (7 Dec 2026)
 
 <div dir="rtl">
 

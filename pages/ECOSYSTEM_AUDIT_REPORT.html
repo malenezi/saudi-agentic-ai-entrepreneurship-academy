@@ -56,7 +56,7 @@
 <p dir="auto"><strong>Scope:</strong> <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy">Saudi Agentic AI Entrepreneurship Academy (SAAEA)</a>, <a href="https://github.com/malenezi/riyada">Riyada</a> and <a href="https://github.com/malenezi/bayan">Bayan</a>
 <strong>Date:</strong> 7 December 2026 · <strong>Baseline:</strong> SAAEA <code dir="ltr">2772d56</code> (v0.16 + #123), Riyada <code dir="ltr">30d4290</code> (1.1.0 in the repository), Bayan <code dir="ltr">a3e11da</code> (1.0.1)
 <strong>Environment:</strong> Python 3.13, Node 22, Linux. Every result below was produced by running the command named; nothing is estimated.
-<strong>Changes:</strong> one branch per repository, <code dir="ltr">ecosystem-audit-2026-12</code>, each reviewed as a pull request (Bayan #5, Riyada #7, SAAEA #124) and merged on the owner&#39;s instruction, Bayan first. Bayan&#39;s version bump to 1.0.2 went in as Bayan #6. Publishing the Riyada v1.1.0 and Bayan v1.0.2 releases is blocked in this working environment (section 11).</p>
+<strong>Changes:</strong> one branch per repository, <code dir="ltr">ecosystem-audit-2026-12</code>, each reviewed as a pull request (Bayan #5, Riyada #7, SAAEA #124) and merged on the owner&#39;s instruction, Bayan first. Bayan&#39;s version bump to 1.0.2 went in as Bayan #6. Riyada v1.1.0 (on <code dir="ltr">f31c1ce</code>, published by its release workflow with 12 skill bundles and checksums) and Bayan v1.0.2 (on <code dir="ltr">5ed67ca</code>) were published on 7 December 2026.</p>
 <div dir="rtl">
 
 <h2 id="الخلاصة-التنفيذية" dir="auto">الخلاصة التنفيذية</h2>
@@ -65,7 +65,7 @@
 <li dir="auto"><strong>لم تكن الأكاديمية تفحص عربيتها بأداة «بيان».</strong> فلما شُغّل مدقق الاتجاه على صفحاتها وجد 613 تحذيراً، أبرزها 122 تاريخاً في مركز موارد المؤسس العربي تظهر معكوسة، وأرقام سالبة في الحالة المرجعية تظهر بإشارتها في غير موضعها. أُصلحت كلها في المولّدات لا في الصفحات، وصار الفحص جزءاً من <code dir="ltr">make check</code> والتكامل المستمر.</li>
 <li dir="auto"><strong>لم تكن «ريادة» تُحيل إلى «بيان» حيث يحتاج المؤسس إليه.</strong> مهارتا التسويق والتمويل تخططان لصفحة الهبوط والعرض الاستثماري، ولا تذكران من يبنيهما بعربية سليمة. أُضيفت الإحالة بالعربية والإنجليزية، مع بقاء «بيان» مستقلاً واختيارياً.</li>
 <li dir="auto"><strong>موجّه «ريادة» كان يجيب الهدف العربي بنص إنجليزي</strong> في النتيجة المطلوبة وقرارات المؤسس. صار عربياً كله، ويمنع المدقق تكرار ذلك.</li>
-<li dir="auto"><strong>«ريادة» 1.1.0 موصوف بأنه صدر، ولم يُصدَر.</strong> آخر إصدار منشور هو v1.0.1، والصفحة الرئيسية تحيل المؤسس إلى «آخر إصدار» لتنزيل أدوات لا توجد فيه. هذا يحتاج إلى قرار صاحب المستودع، ولم يُنفَّذ.</li>
+<li dir="auto"><strong>«ريادة» 1.1.0 موصوف بأنه صدر، ولم يُصدَر.</strong> آخر إصدار منشور هو v1.0.1، والصفحة الرئيسية تحيل المؤسس إلى «آخر إصدار» لتنزيل أدوات لا توجد فيه. وقد نُشر الإصدار v1.1.0 بحزمه في 7 ديسمبر 2026، ونُشر معه «بيان» v1.0.2.</li>
 </ul>
 <p dir="auto">وصار للمنظومة فحصان مشتركان دائمان: مدقق «بيان» على كل صفحة في الأكاديمية، وفحص كل رابط من الأكاديمية إلى المستودعين المرافقين (104 روابط، كلها سليمة).</p>
 </div>
@@ -76,7 +76,7 @@
 <li dir="auto"><strong>SAAEA never ran Bayan on itself.</strong> Bayan&#39;s <code dir="ltr">bidi_lint</code>, run on the Academy&#39;s landing pages, diagnostic, resource hub and 521 static pages, reported <strong>613 warnings</strong>: 122 ISO dates in the Arabic resource hub that draw end-first in RTL, 250 language switches without <code dir="ltr">dir</code>, signed figures in the reference venture&#39;s economics that render as <code dir="ltr">572−</code>, and 225 table alignments that the stylesheet silently overrode. All were fixed at the generators; the linter now runs strict in <code dir="ltr">make check</code> and CI.</li>
 <li dir="auto"><strong>Riyada never handed off to Bayan where a founder needs it.</strong> The go-to-market and fundraising skills plan landing pages and pitch decks; only the README mentioned Bayan. The hand-off is now in both skills and in workflows 2 and 3, in both languages.</li>
 <li dir="auto"><strong>Riyada&#39;s router answered Arabic objectives partly in English</strong> (outcome, founder decisions, stage). It now answers in Arabic throughout, and its validator requires the Arabic twin of every entry.</li>
-<li dir="auto"><strong>Riyada 1.1.0 is documented as released on 6 December but was never tagged.</strong> The latest release is v1.0.1, and the README sends founders to &quot;the latest release&quot; for 1.1 features it does not contain. <strong>Blocked: publishing a release needs the owner&#39;s authorisation.</strong></li>
+<li dir="auto"><strong>Riyada 1.1.0 is documented as released on 6 December but was never tagged.</strong> The latest release is v1.0.1, and the README sends founders to &quot;the latest release&quot; for 1.1 features it does not contain. <strong>Fixed on 7 December 2026:</strong> v1.1.0 is now published, with its bundles.</li>
 <li dir="auto"><strong>Two permanent ecosystem checks now exist:</strong> Bayan&#39;s linter on everything SAAEA publishes, and <code dir="ltr">tools/check_companion_links.py</code>, which fails CI if any of SAAEA&#39;s 104 links into Riyada or Bayan stops resolving.</li>
 </ol>
 <h2 id="2-repository-by-repository-assessment" dir="auto">2. Repository-by-repository assessment</h2>
@@ -361,7 +361,7 @@
 <p dir="auto"><strong>SAAEA</strong> (<code dir="ltr">ecosystem-audit-2026-12</code>)</p>
 <ul>
 <li dir="auto"><code dir="ltr">tools/build_hub.py</code>: <code dir="ltr">dir</code> on other-language names; dates wrapped in <code dir="ltr">&lt;bdi dir=&quot;ltr&quot;&gt;</code>; <code dir="ltr">dir</code> on the language switcher. Regenerated <code dir="ltr">hub.html</code>, <code dir="ltr">hub.en.html</code>. (H1, L5)</li>
-<li dir="auto"><code dir="ltr">tools/build_pages.py</code>, <code dir="ltr">assets/site/page.css</code>: <code dir="ltr">bidi_fixes()</code> turns <code dir="ltr">align=</code> into a logical <code dir="ltr">data-align</code> that the stylesheet honours, and isolates U+2212 signed numbers and bare URLs outside code. Regenerated <code dir="ltr">pages/</code>. (M3, M6)</li>
+<li dir="auto"><code dir="ltr">tools/build_pages.py</code>, <code dir="ltr">assets/site/page.css</code>: <code dir="ltr">bidi_fixes()</code> turns <code dir="ltr">align=</code> into a logical <code dir="ltr">data-align</code> that the stylesheet honors, and isolates U+2212 signed numbers and bare URLs outside code. Regenerated <code dir="ltr">pages/</code>. (M3, M6)</li>
 <li dir="auto"><code dir="ltr">tools/build_diagnostic.py</code>, <code dir="ltr">tools/build_catalog.py</code>: <code dir="ltr">dir</code> on language switchers. <code dir="ltr">tools/site_bodies.py</code>: <code dir="ltr">lang=&quot;ar&quot;</code> removed from English-labelled videos. Regenerated pages. (M4, L5)</li>
 <li dir="auto"><code dir="ltr">Makefile</code>, <code dir="ltr">.github/workflows/ci.yml</code>: <code dir="ltr">make rtl</code> (Bayan <code dir="ltr">bidi_lint --strict</code> on 534 files plus decks with the deck profile) and <code dir="ltr">make companions</code>, both in <code dir="ltr">make check</code>; new CI job <code dir="ltr">companions</code>. (H2)</li>
 <li dir="auto"><code dir="ltr">tools/check_companion_links.py</code> (new): verifies every link into Riyada or Bayan against a checkout. (Assignment §4.8)</li>
@@ -503,14 +503,12 @@
 <p dir="auto">Hand-offs where the founder needs them (Riyada skills and workflows, SAAEA journey); one linter enforced on the Academy instead of being recommended; one link checker across the boundary; Bayan&#39;s description of the Academy corrected and made count-free; the companion page re-reviewed with dated checks; contributor guide explains the two new targets.</p>
 <h2 id="11-outstanding-risks-and-limitations" dir="auto">11. Outstanding risks and limitations</h2>
 <ul>
-<li dir="auto"><strong>H3 is open.</strong> The owner authorised publishing Riyada v1.1.0 (on <code dir="ltr">f31c1ce</code>, the commit the changelog describes) and Bayan v1.0.2 (on <code dir="ltr">5ed67ca</code>), but this environment refuses both tag pushes and the releases API. Until the tags exist, Riyada&#39;s release page and README disagree with its contents.</li>
+<li dir="auto"><strong>H3 is closed.</strong> Riyada v1.1.0 and Bayan v1.0.2 are published. Riyada&#39;s later changes (Academy alignment, Bayan hand-offs, Arabic router) are under <em>Unreleased</em> and need 1.1.1.</li>
 <li dir="auto">None of the three repositories has been used by real founders; their own readiness notes say so, and this audit does not change that.</li>
 <li dir="auto">Arabic was checked by linters and by reading the changed text; no independent Arabic editor has reviewed it.</li>
 </ul>
 <h2 id="12-recommended-next-steps" dir="auto">12. Recommended next steps</h2>
 <ol>
-<li dir="auto"><strong>Publish Riyada v1.1.0</strong> on <code dir="ltr">f31c1ce</code>: pushing the tag runs <code dir="ltr">release.yml</code>, which builds the bundles and notes.</li>
-<li dir="auto"><strong>Publish Bayan v1.0.2</strong> on <code dir="ltr">5ed67ca</code> (changelog section ready).</li>
 <li dir="auto">Release Riyada 1.1.1 for what is now under <em>Unreleased</em>: the Academy alignment, the Bayan hand-offs and the Arabic router.</li>
 <li dir="auto">Add the <code dir="ltr">skills-ref</code> reference validator to Riyada&#39;s CI, as in Bayan&#39;s (L8).</li>
 <li dir="auto">Align GitHub Actions versions across the three repositories (L9).</li>
@@ -545,8 +543,8 @@
 <td dir="auto">H3 Riyada 1.1.0 untagged</td>
 <td dir="auto">Riyada</td>
 <td dir="auto">High</td>
-<td dir="auto">Authorised by the owner; the tag and release could not be created from this environment</td>
-<td dir="auto"><strong>Blocked by permissions</strong></td>
+<td dir="auto">v1.1.0 published on <code dir="ltr">f31c1ce</code> by <code dir="ltr">release.yml</code> (12 bundles, checksums)</td>
+<td dir="auto"><strong>Fixed and verified:</strong> release page, 13 assets</td>
 </tr>
 <tr>
 <td dir="auto">M1 English in Arabic router output</td>
