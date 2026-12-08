@@ -46,7 +46,7 @@ Question 6 is not answered by this sheet: it goes to the PDPL self-assessment an
 
 <div dir="rtl">
 
-إن كان القرار تجربة، فالخطوة التالية [ورقة شروط التجربة المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md).
+إن كان القرار تجربة، فالخطوة التالية [ورقة شروط التجربة التشغيلية المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md).
 
 </div>
 

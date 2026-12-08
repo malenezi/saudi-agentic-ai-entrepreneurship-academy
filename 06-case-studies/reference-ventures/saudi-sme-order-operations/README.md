@@ -142,7 +142,7 @@ cd ../../.. && make check
 | [تقرير وضع الظل](../../../tools/shadow_report.py) | يقارن مخرجات إعادة التشغيل بسجل الموظف؛ `order_ops.replay` يكتب بصيغته ولا يكرره |
 | [قواعد استقبال المتجر](../../../tools/store_adapter.py) و[وصفة الربط](../../../05-agentic-ai-lab/agent-templates/workflows/recipes/online-store.md) | الطبقة التي تسبق هذا الوكيل عند ربطه بقناة حقيقية؛ لم تُكرَّر ولم تُوصل |
 | [وضع الظل](../../../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md)، و[بروتوكول التجربة صفر](../../../03-courses/validation/pilot-zero.md)، و[ورقة شروط التجربة](../../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) | مخطط التجربة يحيل إليها ويضيف ما يخص هذا المشروع |
-| [البوابات الثلاث](../../../journey/gates.md) و[سجل الأثر](../../../impact/README.md) | محطات المشروع الختامي تقابلها، وأدلتها هي أدلة البوابات |
+| [بوابات الاجتياز الثلاث](../../../journey/gates.md) و[سجل الأثر](../../../impact/README.md) | محطات المشروع الختامي تقابلها، وأدلتها هي أدلة البوابات |
 
 ## موقعه من تجميد المحتوى
 

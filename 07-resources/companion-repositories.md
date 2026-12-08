@@ -50,7 +50,7 @@ Last reviewed: 7 December 2026 (ecosystem audit) · Riyada at commit `30d4290` (
 | الأصل في «بيان» | يُستخدم في | الوحدة | التمرين |
 |---|---|---|---|
 | مهارة [`arabic-ux-writing`](https://github.com/malenezi/bayan/tree/main/skills/arabic-ux-writing): دليل الأسلوب، المسرد، الأخطاء الشائعة | المقرر 2 والمقرر 3 | 2.2 (رسائل الوكيل بالعربية)، 3.1 (نصوص الإعداد والمساعدة) | [B1](../05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md) |
-| مهارة [`arabic-rtl-web`](https://github.com/malenezi/bayan/tree/main/skills/arabic-rtl-web) والقالب ثنائي اللغة | المقرر 3 | 3.1، 3.5 (صفحة هبوط للتجربة المدفوعة) | [B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md) |
+| مهارة [`arabic-rtl-web`](https://github.com/malenezi/bayan/tree/main/skills/arabic-rtl-web) والقالب ثنائي اللغة | المقرر 3 | 3.1، 3.5 (صفحة هبوط للتجربة التشغيلية المدفوعة) | [B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md) |
 | مهارة [`arabic-html-slides`](https://github.com/malenezi/bayan/tree/main/skills/arabic-html-slides) ومحرك العروض | المقرر 4، واختيارياً المقرر 1 | 4.6 (يوم العروض)، 1.7 (العرض المختصر) | [B3](../05-agentic-ai-lab/exercises/b3-pitch-deck.md) |
 | مهارة [`rtl-audit`](https://github.com/malenezi/bayan/tree/main/skills/rtl-audit) و`bidi_lint.py` و`i18n_parity.py` | المسار العميق في المقررين 3 و4، ومساهمو الأكاديمية | 3.1، 4.2 | [B4](../05-agentic-ai-lab/exercises/b4-rtl-audit.md) |
 | القالب ثنائي اللغة ومرجع الأرقام والتواريخ في `arabic-rtl-web`، مع بيانات الأكاديمية المصطنعة | المقرر 4 والمقرر 3 | 4.2، 3.3 | [B5](../05-agentic-ai-lab/exercises/b5-venture-dashboard.md) |

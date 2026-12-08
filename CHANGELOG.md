@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Arabic terminology standardized across the Academy (8 December 2026)
+
+- **Ten adopted terms of the venture journey applied everywhere they appear:** «المخرج الرئيس», «يُقاس التقدم», «بوابة الاجتياز» for the journey's three numbered gates and «بوابة القرار» for the funding and quality decision gates, «دليل مثبت على المشكلة», «تشغيل الوكيل في وضع الظل داخل منشأة حقيقية», «إثبات سداد المنشأة مقابل التجربة», «تجربة تشغيلية مدفوعة باتفاق موثّق وموقّع», «وفورات تشغيلية مقاسة وموثّقة», «وكيل ذكي ينفّذ عملاً فعلياً بالتوازي مع الموظفين» and «تقييم الاستمرارية وقياس النتائج في اليوم 180». Sources were edited and every generated page, deck and data file rebuilt from them.
+- **Links kept.** Four headings in [`journey/gates.md`](journey/gates.md) changed; the 24 internal links to them were updated and the earlier anchors stay as hidden ids.
+- **Arabic infographic** edited in the SVG and re-exported to PNG and WebP with the same fonts. Two gate names are shortened there to fit the card.
+- **Not changed:** English text, historical records (this changelog's earlier entries, audit and readiness reports, recorded runs, real-model runs, datasets, not-adopted registers, the roadmap's release history), approval gates, course verification gates, and the course gates in the instructor kit and workbook, which await a decision.
+- **New test** [`tests/test_terminology.py`](tests/test_terminology.py) fails on any retired phrase in current content. Counts, exceptions and eight open decisions are in [`reports/terminology-standardization-report-ar.md`](reports/terminology-standardization-report-ar.md).
+- No course hours, deliverable, gate criterion or evidence level changed.
+
 ### Reference article: From Builder to Founder Closer (8 December 2026)
 
 - **[`03-courses/founder-closer-guide.md`](03-courses/founder-closer-guide.md):** a standalone Arabic reference article built from a complete draft supplied by the Academy's author (verify, then build). Seventeen sections kept in full: product versus company, the five Founder Closer capabilities (commercial validation, distribution, closing, learning from the market, the commercial system), lessons from three companies, selling before the product is finished, application to AI products and agents with five permission levels, a 14-day plan, the five working documents (Customer Discovery Log, Sales Pipeline, Objection Log, Product Learning Log, Experiment Card), eleven metrics, nine common mistakes, the path to an organizational capability, and a 25-item checklist. Added for the Academy: learning objectives, a reading route for three audiences, a glossary, eight exercises, measurable outcomes, references and an English summary.

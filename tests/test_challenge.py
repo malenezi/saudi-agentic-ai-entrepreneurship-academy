@@ -64,10 +64,10 @@ class StepTable(unittest.TestCase):
 
     def test_steps_that_sit_on_gates_link_to_the_journey_gates(self):
         gates = read("journey", "gates.md")
-        for number, anchor in ((1, "البوابة-1-دليل-المشكلة"), (2, "البوابة-2-وكيل-في-وضع-الظل"),
-                               (3, "البوابة-3-منشأة-دفعت")):
+        for number, anchor in ((1, "بوابة-الاجتياز-1-دليل-مثبت-على-المشكلة"), (2, "بوابة-الاجتياز-2-تشغيل-الوكيل-في-وضع-الظل-داخل-منشأة-حقيقية"),
+                               (3, "بوابة-الاجتياز-3-إثبات-سداد-المنشأة-مقابل-التجربة")):
             self.assertTrue(("../journey/gates.md#" + anchor) in self.TEXT, anchor)
-            self.assertTrue(("## البوابة %d:" % number) in gates, number)
+            self.assertTrue(("## بوابة الاجتياز %d:" % number) in gates, number)
 
     def test_the_completion_is_declared_as_such_in_both_languages(self):
         self.assertIn("استكمال لم يرد في النص المتاح", self.TEXT)

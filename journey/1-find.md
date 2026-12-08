@@ -2,9 +2,9 @@
 
 <div dir="rtl">
 
-[رحلة المشروع](README.md) · الأسابيع 1 إلى 4 · تنتهي بـ[البوابة 1](gates.md#البوابة-1-دليل-المشكلة)
+[رحلة المشروع](README.md) · الأسابيع 1 إلى 4 · تنتهي بـ[بوابة الاجتياز 1](gates.md#بوابة-الاجتياز-1-دليل-مثبت-على-المشكلة)
 
-**ما تخرج به:** مشكلة تقبل منشأة بعينها أن تدفع لحلها، ومنشأة تستضيف تجربتك.
+**المخرج الرئيس:** مشكلة تقبل منشأة بعينها أن تدفع لحلها، ومنشأة تستضيف تجربتك.
 
 > لم تخضع هذه المرحلة للاختبار حتى الآن.
 
@@ -14,7 +14,7 @@
 | 1 | أين يوجع العمل | تلازم مسار عمل واحداً في منشأة مستضيفة نصف يوم | خريطة مسار العمل بأحجامه ونقاط تسليمه | أرقام مرصودة في الموقع، لا مفترضة | [1.3](../03-courses/01-opportunity/lessons/1-3-where-to-look.md)، [1.4](../03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md)، [خريطة مسار العمل](../03-courses/01-opportunity/templates/workflow-map.md) |
 | 2 | اسأل دون أن توحي | تتمرّن مع الوكيل، ثم تجري أربع مقابلات | ملاحظات مقابلات مؤرخة | سلوك سابق وتكاليف فعلية، دون عرض لحلّك | [1.5](../03-courses/01-opportunity/lessons/1-5-customer-discovery.md)، [التمرين A2](../05-agentic-ai-lab/exercises/a2-interview-rehearsal.md) |
 | 3 | كم تساوي المشكلة | أربع مقابلات أخرى فيها سؤال السعر، ثم تقيّم الفرصة | حزمة أدلة المقابلات، وورقة اقتصاديات الوحدة | استعداد للدفع صرّحت به منشأتان على الأقل | [1.6](../03-courses/01-opportunity/lessons/1-6-scoring-and-economics.md)، [3.2](../03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.md)، [3.3](../03-courses/03-launch/lessons/3-3-unit-economics.md)، [حزمة الأدلة](../03-courses/01-opportunity/templates/interview-evidence-pack.md) |
-| 4 | البوابة 1: الأطروحة | تكتب الأطروحة وتدافع عنها، وتطلب من منشأة أن تستضيف تجربة | أطروحة الفرصة، واتفاق الاستضافة | شروط البوابة 1 | [1.7](../03-courses/01-opportunity/lessons/1-7-writing-the-thesis.md)، [قالب الأطروحة](../03-courses/01-opportunity/templates/thesis-template.md)، [3.6](../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md) |
+| 4 | بوابة الاجتياز 1: الأطروحة | تكتب الأطروحة وتدافع عنها، وتطلب من منشأة أن تستضيف تجربة | أطروحة الفرصة، واتفاق الاستضافة | شروط بوابة الاجتياز 1 | [1.7](../03-courses/01-opportunity/lessons/1-7-writing-the-thesis.md)، [قالب الأطروحة](../03-courses/01-opportunity/templates/thesis-template.md)، [3.6](../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md) |
 
 ## سؤال السعر
 

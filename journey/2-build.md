@@ -2,9 +2,9 @@
 
 <div dir="rtl">
 
-[رحلة المشروع](README.md) · الأسابيع 5 إلى 8 · تنتهي بـ[البوابة 2](gates.md#البوابة-2-وكيل-في-وضع-الظل)
+[رحلة المشروع](README.md) · الأسابيع 5 إلى 8 · تنتهي بـ[بوابة الاجتياز 2](gates.md#بوابة-الاجتياز-2-تشغيل-الوكيل-في-وضع-الظل-داخل-منشأة-حقيقية)
 
-**ما تخرج به:** وكيل يؤدي العمل الفعلي في المنشأة المستضيفة إلى جانب موظفيها، دون أن يتصرف.
+**المخرج الرئيس:** وكيل ذكي ينفّذ عملاً فعلياً في المنشأة المستضيفة بالتوازي مع موظفيها، دون أن يتصرف.
 
 > لم تخضع هذه المرحلة للاختبار حتى الآن. ولم يُوصَل أي قالب في المستودع بقناة حقيقية أو نظام حقيقي بعد. ما يسبق الفوج: [التجربة صفر](../03-courses/validation/pilot-zero.md) في متجر واحد.
 
@@ -13,7 +13,7 @@
 | 5 | صمّم المهمة | تحدد ما يجوز للوكيل وما لا يجوز في مسار عمل المنشأة | ورقة التصميم، وجدول الإشراف البشري | لكل إجراء ذي أثر صاحب موافقة مسمّى | [2.1](../03-courses/02-build/lessons/2-1-agent-anatomy.md)، [2.6](../03-courses/02-build/lessons/2-6-guardrails-and-human-approval.md)، [مصفوفة الإشراف البشري](../02-saudi-market-knowledge-framework/compliance-toolkit/human-oversight-matrix.md) |
 | 6 | السياق والأدوات | تبني السياق والمسرد وعقود الأدوات، وتشغّل الوكيل أول مرة | وكيل يعمل على بيانات نموذجية | يُتم عشرين رسالة واقعية من أولها إلى آخرها | [2.2](../03-courses/02-build/lessons/2-2-context-engineering-in-arabic.md)، [2.3](../03-courses/02-build/lessons/2-3-tools-and-integrations.md)، [2.4](../03-courses/02-build/lessons/2-4-choosing-a-model.md)، [عقد الأداة](../03-courses/02-build/templates/tool-contract.md) |
 | 7 | أثبت أنه يعمل | تبني مجموعة تقييم من رسائل المنشأة بعد حجب بياناتها، وتهاجم وكيلك | خط الأساس للتقييم، وسجل الإخفاقات | حدّ النجاح يوضع قبل التشغيل، والنتيجة تُذكر كما هي | [2.5](../03-courses/02-build/lessons/2-5-evaluation.md)، [2.8](../03-courses/02-build/lessons/2-8-failure-analysis-and-iteration.md)، [R6](../05-agentic-ai-lab/exercises/r6-agent-evaluation.md)، [R7](../05-agentic-ai-lab/exercises/r7-agent-red-teaming.md) |
-| 8 | البوابة 2: وضع الظل | خمسة أيام عمل في وضع الظل، ثم مقارنة بردود الموظفين | تقرير فترة الظل، وسجل التدقيق | شروط البوابة 2 | [وضع الظل](../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md)، [تقرير فترة الظل](../03-courses/03-launch/templates/shadow-period-report.md) |
+| 8 | بوابة الاجتياز 2: وضع الظل | خمسة أيام عمل في وضع الظل، ثم مقارنة بردود الموظفين | تقرير فترة الظل، وسجل التدقيق | شروط بوابة الاجتياز 2 | [وضع الظل](../05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md)، [تقرير فترة الظل](../03-courses/03-launch/templates/shadow-period-report.md) |
 
 ## مساران للبناء
 

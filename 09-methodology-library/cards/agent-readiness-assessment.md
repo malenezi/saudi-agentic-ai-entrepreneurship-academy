@@ -68,7 +68,7 @@
 ## في الأكاديمية
 
 - [القالب](../templates/agent-readiness-assessment.md) (agent-readiness-assessment.md).
-- [ورقة شروط التجربة المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) (14-paid-pilot-terms-sheet.md).
+- [ورقة شروط التجربة التشغيلية المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) (14-paid-pilot-terms-sheet.md).
 - [الدرس 3.6: التجارب وخطابات النوايا](../../03-courses/03-launch/lessons/3-6-pilots-and-letters-of-intent.md).
 
 [فهرس المكتبة](../README.md)

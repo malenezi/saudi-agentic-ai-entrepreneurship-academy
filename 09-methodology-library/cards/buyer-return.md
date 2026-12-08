@@ -77,7 +77,7 @@
 ## في الأكاديمية
 
 - [حاسبة العائد عند العميل](../../04-entrepreneur-toolkit/buyer_return.py) (buyer_return.py).
-- [ورقة شروط التجربة المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) (14-paid-pilot-terms-sheet.md).
+- [ورقة شروط التجربة التشغيلية المدفوعة](../../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md) (14-paid-pilot-terms-sheet.md).
 - [الدرس 3.3: اقتصاديات الوحدة](../../03-courses/03-launch/lessons/3-3-unit-economics.md).
 
 [فهرس المكتبة](../README.md)

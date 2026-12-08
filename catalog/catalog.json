@@ -282,7 +282,7 @@
    "id": "commercial",
    "ar": "نتيجة تجارية مثبتة",
    "en": "Commercial outcome shown",
-   "d_ar": "دفع عميل، أو وفر مَقيس بخط أساس.",
+   "d_ar": "دفع عميل، أو وفورات تشغيلية مقاسة وموثّقة بخط أساس.",
    "d_en": "A customer paid, or a saving was measured against a baseline."
   }
  ],
@@ -845,7 +845,7 @@
    "type": "template",
    "t_ar": "التجربة وخطاب النوايا",
    "t_en": "Pilot Offer and Letter of Intent Outline",
-   "d_ar": "حوّل اهتمام العميل إلى عرض تجربة مدفوعة وخطاب نوايا.",
+   "d_ar": "حوّل اهتمام العميل إلى عرض تجربة تشغيلية مدفوعة وخطاب نوايا.",
    "d_en": "Turn a customer's interest into a paid pilot offer and a letter of intent.",
    "stages": [
     "commercialise"
@@ -941,7 +941,7 @@
    "type": "template",
    "t_ar": "ورقة التخطيط الهجين",
    "t_en": "Hybrid Planning Sheet",
-   "d_ar": "افصل الثابت عمّا يُجرَّب: خريطة الافتراضات، وفرز القرارات، والبوابات.",
+   "d_ar": "افصل الثابت عمّا يُجرَّب: خريطة الافتراضات، وفرز القرارات، وبوابات القرار.",
    "d_en": "Separate what is fixed from what is tried: an assumption map, decision triage and gates.",
    "stages": [
     "validate",
@@ -963,9 +963,9 @@
    "p": "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md",
    "pillar": "toolkit",
    "type": "template",
-   "t_ar": "ورقة شروط التجربة المدفوعة",
+   "t_ar": "ورقة شروط التجربة التشغيلية المدفوعة",
    "t_en": "Paid pilot terms sheet",
-   "d_ar": "ما يُتفق عليه مع العميل في تجربة مدفوعة، وهو ما تسلّمه للمحامي.",
+   "d_ar": "ما يُتفق عليه مع العميل في تجربة تشغيلية مدفوعة، وهو ما تسلّمه للمحامي.",
    "d_en": "What is agreed with the customer for a paid pilot; the sheet you hand to a lawyer.",
    "stages": [
     "commercialise"
@@ -7339,7 +7339,7 @@
    "p": "journey/gates.md",
    "pillar": "academy",
    "type": "pathway",
-   "t_ar": "البوابات الثلاث",
+   "t_ar": "بوابات الاجتياز الثلاث",
    "t_en": "The three gates",
    "d_ar": "",
    "d_en": "",
