@@ -38,6 +38,7 @@
 ## للتعمق
 
 - صفحة هبوط ثنائية اللغة للتجربة: [تمرين B2](../05-agentic-ai-lab/exercises/b2-bilingual-landing-page.md).
+- مقال مرجعي: [من Builder إلى Founder Closer](../03-courses/founder-closer-guide.md)، وفيه قنوات التوزيع، ومحادثة البيع من التشخيص إلى طلب القرار، وسجل الاعتراضات.
 - منهجيات: [الوصول إلى السوق](../09-methodology-library/cards/go-to-market.md)، و[رحلة العميل](../09-methodology-library/cards/customer-journey-map.md)، و[مؤشر النجم الشمالي](../09-methodology-library/cards/north-star-metric.md).
 - مسار موجَّه بالكامل: [البوابة 3 في رحلة المشروع](../journey/gates.md)، منشأة دفعت.
 

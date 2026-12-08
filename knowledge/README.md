@@ -86,6 +86,7 @@
 
 - [إطار المعرفة بالسوق السعودي](../02-saudi-market-knowledge-framework/README.md): الأنظمة والجهات والتمويل والقطاعات.
 - [مكتبة المنهجيات والنماذج](../library.html): بطاقة لكل منهجية تستخدمها الدروس.
+- [من Builder إلى Founder Closer](../03-courses/founder-closer-guide.md): مقال مرجعي في التحقق التجاري والتوزيع وإغلاق القرار، يحيل إلى دروس المقررين 1 و3.
 - [مسرد المقرر 1](../03-courses/01-opportunity/glossary.md) و[مسرد المقرر 2](../03-courses/02-build/glossary.md).
 
 </div>

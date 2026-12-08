@@ -7511,6 +7511,34 @@
    "href": "pages/03-courses/assessment-standard.html"
   },
   {
+   "id": "03-courses-founder-closer-guide",
+   "p": "03-courses/founder-closer-guide.md",
+   "pillar": "academy",
+   "type": "pathway",
+   "t_ar": "من Builder إلى Founder Closer: كيف تنتقل من بناء المنتجات إلى بناء أعمال يدفع العملاء مقابلها؟",
+   "t_en": "From Builder to Founder Closer: from building products to building businesses customers pay for",
+   "d_ar": "مقال مرجعي: القدرات الخمس لتحويل المنتج إلى عملاء يدفعون، وخطة تحقق تجاري في 14 يوماً.",
+   "d_en": "Reference article: five capabilities for turning a product into paying customers, with a 14-day validation plan.",
+   "stages": [
+    "validate",
+    "commercialise"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "developer",
+    "incubator",
+    "trainer"
+   ],
+   "tasks": [
+    "opportunity",
+    "sell"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/03-courses/founder-closer-guide.html"
+  },
+  {
    "id": "03-courses-01-opportunity-syllabus",
    "p": "03-courses/01-opportunity/syllabus.md",
    "pillar": "academy",

@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Reference article: From Builder to Founder Closer (8 December 2026)
+
+- **[`03-courses/founder-closer-guide.md`](03-courses/founder-closer-guide.md):** a standalone Arabic reference article built from a complete draft supplied by the Academy's author (verify, then build). Seventeen sections kept in full: product versus company, the five Founder Closer capabilities (commercial validation, distribution, closing, learning from the market, the commercial system), lessons from three companies, selling before the product is finished, application to AI products and agents with five permission levels, a 14-day plan, the five working documents (Customer Discovery Log, Sales Pipeline, Objection Log, Product Learning Log, Experiment Card), eleven metrics, nine common mistakes, the path to an organizational capability, and a 25-item checklist. Added for the Academy: learning objectives, a reading route for three audiences, a glossary, eight exercises, measurable outcomes, references and an English summary.
+- **Not a module.** It changes no course hours, deliverable or pathway step. Each section links to the lesson, template, browser tool or methodology card that carries the practice, so course content is not repeated.
+- **Evidence.** The three company examples are tied to the source register: Dropbox to A150, Airbnb and Stripe to the new entry A274 (Paul Graham, "Do Things that Don't Scale"), and The Mom Test to A212. The draft's Airbnb and Stripe wording was narrowed to what the source states. Every other example is labeled hypothetical and every number illustrative; the article says which of its terms and classifications have no cited source.
+- **Discoverability:** the courses index (Arabic and English), the knowledge base's reference list, the resource catalogue (validate and commercialise stages; opportunity and go-to-market questions), question guides 1 and 10, lessons 1.5, 3.1, 3.2, 3.5 and 3.6 (one companion line each), the first-time and technical founder routes in the learning pathways (as companion reading, not a step), the toolkit index, a static page, the search index and the sitemap.
+- **Evidence level:** documented; not tried with learners; no sales specialist review.
+
 ### Venture Toolkit: twelve browser tools in six stages, and a private venture workspace (7 December 2026)
 
 - **[`venture/`](venture/index.html):** a journey hub in Arabic and [English](venture/index.en.html) that organizes the toolkit in six stages (Discover, Design, Build, Launch, Operate, Scale), mapped onto the four-stage 12-week journey, which is unchanged. Each tool page says when to use it, shows its formulas, assumptions and limits, and names the next tool.
