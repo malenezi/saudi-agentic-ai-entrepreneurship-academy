@@ -34,6 +34,7 @@
 ## للتعمق
 
 - المنهج كاملاً: [المقرر 1: اكتشاف الفرصة الوكيلية](../03-courses/01-opportunity/syllabus.md).
+- مقال مرجعي: [من Builder إلى Founder Closer](../03-courses/founder-closer-guide.md)، وفيه سلّم إشارات السوق من الإعجاب إلى الدفع، وخطة تحقق في 14 يوماً.
 - منهجيات: [تطوير العملاء](../09-methodology-library/cards/customer-development.md)، و[اختبار الأم](../09-methodology-library/cards/the-mom-test.md)، و[خريطة الافتراضات](../09-methodology-library/cards/assumption-mapping.md)، و[المهام المطلوب إنجازها](../09-methodology-library/cards/jobs-to-be-done.md).
 - تمارين: [R1 بطاقة الأدلة وبطاقة التجربة](../05-agentic-ai-lab/exercises/r1-evidence-scorecard-and-experiment.md)، و[A2 بروفة المقابلة](../05-agentic-ai-lab/exercises/a2-interview-rehearsal.md)، و[R5 استخبارات السوق](../05-agentic-ai-lab/exercises/r5-market-intelligence.md).
 - وكيل مساعد: [باحث السوق السعودي](../02-saudi-market-knowledge-framework/founder-agents/05-saudi-market-researcher.md).
