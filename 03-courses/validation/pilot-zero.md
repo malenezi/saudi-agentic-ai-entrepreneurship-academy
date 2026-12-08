@@ -1,4 +1,4 @@
-# بروتوكول التجربة صفر: وكيل في وضع الظل داخل متجر حقيقي
+# بروتوكول التجربة صفر: تشغيل الوكيل في وضع الظل داخل متجر حقيقي
 # Pilot zero protocol: an agent in shadow mode in one real store
 
 **Status:** written 26 November 2026 · **no pilot has been run** · no store has agreed · no lawyer has reviewed the host agreement or the data questions
@@ -19,7 +19,7 @@
 | أين يخالف الوكيل الموظف، ومن المصيب؟ | لا يُعرف دون سجل الموظفين |
 | ما الذي يحتاجه صاحب المتجر ليثق؟ | لا يُعرف دون صاحب متجر |
 
-**ما لا تجيب عنه:** هل يدفع أحد. ذلك للبوابة 3.
+**ما لا تجيب عنه:** هل يدفع أحد. ذلك لبوابة الاجتياز 3.
 
 ## 2. الحدود
 

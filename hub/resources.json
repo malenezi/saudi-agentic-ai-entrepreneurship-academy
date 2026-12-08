@@ -2970,9 +2970,9 @@
    "url": "https://www.sadr.org/?lang=en",
    "desc_ar": "قواعد التحكيم، وشروط نموذجية تضعها في عقودك، وحاسبة لرسوم التحكيم، وتسجيل القضايا، وأكاديمية.",
    "desc_en": "Arbitration rules, model clauses for your contracts, an arbitration fee calculator, case registration and an academy.",
-   "problem_ar": "توقّع أول عقد تجربة مدفوعة ولا تعرف كيف تُحسم الخلافات.",
+   "problem_ar": "توقّع أول عقد تجربة تشغيلية مدفوعة ولا تعرف كيف تُحسم الخلافات.",
    "problem_en": "You are signing a first paid pilot and do not know how disputes would be settled.",
-   "use_ar": "اعرض الشرط النموذجي على محاميك وأنت تجهّز ورقة شروط التجربة المدفوعة.",
+   "use_ar": "اعرض الشرط النموذجي على محاميك وأنت تجهّز ورقة شروط التجربة التشغيلية المدفوعة.",
    "use_en": "Show the model clause to your lawyer while preparing the paid pilot terms sheet.",
    "stages": [
     "launched",
@@ -3864,7 +3864,7 @@
    "desc_en": "Prepares tech companies to compete for large public and private technology projects, with grants of up to SAR 740,000 for a proof of concept.",
    "problem_ar": "عميل كبير يطلب إثبات جدوى قبل التعاقد.",
    "problem_en": "A large customer asks for a proof of concept before contracting.",
-   "use_ar": "اربطه بتجربتك المدفوعة: قد يغطي إثبات الجدوى الذي يطلبه العميل.",
+   "use_ar": "اربطه بتجربتك التشغيلية المدفوعة: قد يغطي إثبات الجدوى الذي يطلبه العميل.",
    "use_en": "Tie it to your paid pilot: it may cover the proof of concept the customer asks for.",
    "stages": [
     "launched",

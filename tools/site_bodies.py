@@ -67,12 +67,12 @@ BODY_AR = r'''<body>
         <a href="assets/infographics/saaea-infographic-ar.png" aria-label="اعرض الإنفوجرافيك بالحجم الكامل">
           <picture>
             <source type="image/webp" srcset="assets/infographics/saaea-infographic-ar.webp">
-            <img src="assets/infographics/saaea-infographic-ar.png" width="1920" height="1080" loading="lazy" decoding="async" alt="إنفوجرافيك الأكاديمية: رحلة من المعرفة إلى الفرصة ثم الوكيل الذكي ثم العميل الذي يدفع ثم المشروع المستدام، في أربع مراحل (اكتشف، ابنِ، بِع، شغّل) تفصل بينها بوابات تُجتاز بالدليل؛ والمحاور الثمانية؛ وأربعة مقررات في 76 ساعة و28 درساً بمسارين؛ وستة فروق عن تعليم الذكاء الاصطناعي المعتاد؛ وأرقام المرجع؛ ومستويات الجاهزية، وقد تحقق منها اليوم اثنان من ستة.">
+            <img src="assets/infographics/saaea-infographic-ar.png" width="1920" height="1080" loading="lazy" decoding="async" alt="إنفوجرافيك الأكاديمية: رحلة من المعرفة إلى الفرصة ثم الوكيل الذكي ثم العميل الذي يدفع ثم المشروع المستدام، في أربع مراحل (اكتشف، ابنِ، بِع، شغّل) تفصل بينها بوابات اجتياز تُعبَر بالدليل؛ والمحاور الثمانية؛ وأربعة مقررات في 76 ساعة و28 درساً بمسارين؛ وستة فروق عن تعليم الذكاء الاصطناعي المعتاد؛ وأرقام المرجع؛ ومستويات الجاهزية، وقد تحقق منها اليوم اثنان من ستة.">
           </picture>
         </a>
       </div>
       <p class="hint">اسحب الصورة أفقياً، أو افتحها بالحجم الكامل.</p>
-      <figcaption>المراحل الأربع وبواباتها، والمحاور الثمانية، والمقررات، وما يميّز المرجع، ومستويات الجاهزية كما هي في الإصدار <bdi dir="ltr">0.16</bdi>.<span class="links"><a href="assets/infographics/saaea-infographic-ar.png">الحجم الكامل</a> · <a href="assets/infographics/saaea-infographic-ar.svg">الملف المصدري <bdi dir="ltr" lang="en">(SVG)</bdi></a> · <bdi><a href="index.en.html#h-overview" lang="en" dir="ltr" hreflang="en">English version</a></bdi></span></figcaption>
+      <figcaption>المراحل الأربع وبوابات اجتيازها، والمحاور الثمانية، والمقررات، وما يميّز المرجع، ومستويات الجاهزية كما هي في الإصدار <bdi dir="ltr">0.16</bdi>.<span class="links"><a href="assets/infographics/saaea-infographic-ar.png">الحجم الكامل</a> · <a href="assets/infographics/saaea-infographic-ar.svg">الملف المصدري <bdi dir="ltr" lang="en">(SVG)</bdi></a> · <bdi><a href="index.en.html#h-overview" lang="en" dir="ltr" hreflang="en">English version</a></bdi></span></figcaption>
     </figure>
   </section>
 
@@ -87,7 +87,7 @@ BODY_AR = r'''<body>
       <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">تسأل عن الأنظمة</span><span class="t">اعرف ما يلزمك نظامياً في المملكة</span><span class="d">تخرج بمذكرة موضع تنظيمي مبدئية، ومصدر كل ما يلزمك وتاريخ التحقق منه، وأسئلة جاهزة لمحاميك.</span></a></li>
       <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="meta">تبيع</span><span class="t">ابدأ الوصول إلى أول عملائك</span><span class="d">تخرج بعشرة أسماء محددة، وثلاث رسائل مرسلة، وأضعف خطوة في قمعك.</span></a></li>
       <li><a href="hub.html"><span class="meta">تبحث عن جهة أو برنامج</span><span class="t">مركز موارد المؤسس السعودي</span><span class="d"><bdi dir="ltr">{N_HUB}</bdi> مورداً خارجياً موثّقاً بتاريخ: أين تؤسس، ومن يموّل، وأي منصة للتوظيف والضريبة والمنافسات، بثماني رحلات بحسب حاجتك.</span></a></li>
-      <li><a href="venture/index.html"><span class="meta">تبني مشروعاً</span><span class="t">رحلة المشروع: اثنتا عشرة أداة في ست مراحل</span><span class="d">من التحقق من المشكلة إلى التسعير والتجربة المدفوعة والتوقع المالي والجاهزية التنظيمية، مع ملف مشروع في متصفحك يُصدَّر Markdown أو PDF.</span></a></li>
+      <li><a href="venture/index.html"><span class="meta">تبني مشروعاً</span><span class="t">رحلة المشروع: اثنتا عشرة أداة في ست مراحل</span><span class="d">من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، مع ملف مشروع في متصفحك يُصدَّر Markdown أو PDF.</span></a></li>
       <li><a href="tools.html"><span class="meta">تحسب</span><span class="t">أدوات تعمل في متصفحك</span><span class="d">تقييم الفرص، وتكلفة المهمة المنجزة، والعائد عند العميل، وقمع العملاء، وتخفيف الملكية. لا يُرسل أي رقم تدخله.</span></a></li>
     </ul>
     <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه الرحلات لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
@@ -138,7 +138,7 @@ BODY_AR = r'''<body>
       <li><a href="read.html?p=03-courses/02-build/labs/README.md"><span class="meta">مختبرات · بالبرمجة</span><span class="t">ثمانية مختبرات لبناء وكيل</span><span class="d">من ورقة التصميم إلى دورات التحسين، بـ <bdi dir="ltr" lang="en">Python</bdi> فقط، دون مفتاح ودون تكلفة.</span></a></li>
       <li><a href="read.html?p=05-agentic-ai-lab/agent-templates/workflows/README.md"><span class="meta">قوالب قابلة للتشغيل · دون برمجة</span><span class="t">خمسة وكلاء جاهزة في <bdi dir="ltr" lang="en">n8n</bdi></span><span class="d">خدمة العملاء عبر واتساب، والحجوزات، وتأهيل العملاء المحتملين، ومطابقة الفواتير، وتلخيص المنافسات. مع وضع الظل وسجل التدقيق.</span></a></li>
       <li><a href="read.html?p=02-saudi-market-knowledge-framework/founder-agents/README.md"><span class="meta">وكلاء المؤسس</span><span class="t">اثنا عشر وكيلاً مساعداً</span><span class="d">من مرشد الأنظمة إلى مدرب العرض الاستثماري، يُضاف تعريف كل منها إلى أي مساعد ذكي. لم يستخدمها مؤسسون حتى الآن.</span></a></li>
-      <li><a href="read.html?p=04-entrepreneur-toolkit/README.md"><span class="meta">حقيبة المؤسس</span><span class="t">قوالب وحاسبات</span><span class="d">من لوحة فكرة المشروع إلى ورقة شروط التجربة المدفوعة، وحاسبات لتكلفة المهمة وعائد العميل وقمع المبيعات وتخفيف الملكية.</span></a></li>
+      <li><a href="read.html?p=04-entrepreneur-toolkit/README.md"><span class="meta">حقيبة المؤسس</span><span class="t">قوالب وحاسبات</span><span class="d">من لوحة فكرة المشروع إلى ورقة شروط التجربة التشغيلية المدفوعة، وحاسبات لتكلفة المهمة وعائد العميل وقمع المبيعات وتخفيف الملكية.</span></a></li>
       <li><a href="read.html?p=05-agentic-ai-lab/exercises/README.md"><span class="meta">تمارين</span><span class="t">ثمانية عشر تمريناً عملياً</span><span class="d">كل تمرين يحوّل مخرجاً إلى شيء يُفحص: ملف يمر من مدقق، أو نموذج يُبنى بلا تحذير مانع.</span></a></li>
       <li><a href="workbook/index.html"><span class="meta">دفتر المشروع</span><span class="t">بوابات المقررات في صفحة واحدة</span><span class="d">لكل بند دليله. يُحفظ في متصفحك، ويُصدَّر ملفاً نصياً.</span></a></li>
     </ul>
@@ -155,13 +155,13 @@ BODY_AR = r'''<body>
     </ul>
     <h3 id="h-ways">طرق أخرى للتعلّم</h3>
     <ul class="grid">
-      <li><a href="read.html?p=journey/README.md"><span class="meta">مسار موجَّه · اختياري</span><span class="t">رحلة المشروع في اثني عشر أسبوعاً</span><span class="d">أربع مراحل: اكتشف، ابنِ، بِع، شغّل. يُحسم التقدم عند ثلاث بوابات تُجتاز بالدليل، لا بإتمام الدروس.</span></a></li>
+      <li><a href="read.html?p=journey/README.md"><span class="meta">مسار موجَّه · اختياري</span><span class="t">رحلة المشروع في اثني عشر أسبوعاً</span><span class="d">أربع مراحل: اكتشف، ابنِ، بِع، شغّل. يُقاس التقدم عند ثلاث بوابات اجتياز تُعبَر بالدليل، لا بإتمام الدروس.</span></a></li>
       <li><a href="read.html?p=01-academy/learning-pathways.md"><span class="t">مسارات التعلّم</span><span class="d">المسار الكامل بمراحله، وما يقابله في «ريادة» و«بيان» وتمارين المختبر.</span></a></li>
       <li><a href="read.html?p=03-courses/TRAINER-GUIDE.md"><span class="t">دليل المدرب للبرنامج</span><span class="d">ما يحتاج إليه مدرب أو جهة لتقديم المقررات الأربعة: المتطلبات، والتقييم، والتحضير.</span></a></li>
       <li><a href="read.html?p=01-academy/instructor-kit/README.md"><span class="t">حقيبة المدرّس: خمسة عشر أسبوعاً</span><span class="d">برنامج فصلي كامل، أو فصلان، بمعايير الحكم على نجاح التقديم.</span></a></li>
       <li><a href="library.html"><span class="t">مكتبة المنهجيات والنماذج</span><span class="d">بطاقة موحّدة لكل نموذج يحتاج إليه المؤسس، بمصدره وقالبه ومثاله، تُصفّى بحسب المرحلة والمستوى.</span></a></li>
     </ul>
-    <p class="src">الإصدار الأول من محتوى المقررات الأربعة متاح، ولم يخضع أي مقرر منها لتجربة تدريبية مع فوج حتى الآن. ولم تُطبَّق الرحلة وبواباتها على أي مشارك.</p>
+    <p class="src">الإصدار الأول من محتوى المقررات الأربعة متاح، ولم يخضع أي مقرر منها لتجربة تدريبية مع فوج حتى الآن. ولم تُطبَّق الرحلة وبوابات اجتيازها على أي مشارك.</p>
   </section>
 
   <section aria-labelledby="h-videos">
@@ -555,7 +555,7 @@ LEVELS = [
      "2. Use", "Guides and lessons read, templates and calculators used", "Not yet measured"),
     ("3. التطبيق", "مشكلات قُيّمت، وفرص تحقّق منها أصحابها، ووكلاء بُنيت وقُيّمت", "<bdi dir=\"ltr\">0</bdi> فرصة مسجلة · <bdi dir=\"ltr\">0</bdi> بوابة اجتيزت",
      "3. Application", "Problems assessed, opportunities validated, agents built and evaluated", "0 opportunities recorded · 0 gates passed"),
-    ("4. النتيجة التجارية", "تجارب مدفوعة، وعملاء يدفعون، ووفر مَقيس بخط أساس", "<bdi dir=\"ltr\">0</bdi> في كل مقياس",
+    ("4. النتيجة التجارية", "تجارب تشغيلية مدفوعة، وعملاء يدفعون، ووفورات تشغيلية مقاسة وموثّقة بخط أساس", "<bdi dir=\"ltr\">0</bdi> في كل مقياس",
      "4. Commercial outcome", "Paid pilots, paying customers, savings measured against a baseline", "0 on every measure"),
     ("5. المساهمة في المنظومة", "مساهمون، ومراجعات مختصين، وحالات سعودية موثّقة، وجهات تعتمد المواد", "مساهم خارجي واحد · <bdi dir=\"ltr\">0</bdi> مراجعة مختص · <bdi dir=\"ltr\">0</bdi> جهة معتمِدة",
      "5. Ecosystem contribution", "Contributors, specialist reviews, verified Saudi cases, adopting institutions", "1 outside contributor · 0 specialist reviews · 0 adopters"),

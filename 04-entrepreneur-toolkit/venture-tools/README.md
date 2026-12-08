@@ -22,7 +22,7 @@
 | 3 ابنِ | [تكلفة البنية التحتية والتشغيل](11-infra.md) | P2 · [في المتصفح](../../venture/infra.html) | AI Infrastructure & Deployment Cost Estimator |
 | 3 ابنِ | [ابنِ أم اشترِ؟](13-build-buy.md) | P2 · [في المتصفح](../../venture/build-buy.html) | Build vs Buy Calculator |
 | 4 أطلق | [مصمم التسعير ونموذج الإيراد](07-pricing.md) | P1 · [في المتصفح](../../venture/pricing.html) | Pricing & Revenue Model Designer |
-| 4 أطلق | [مصمم التجربة المدفوعة](09-pilot.md) | P1 · [في المتصفح](../../venture/pilot.html) | Paid Pilot Designer |
+| 4 أطلق | [مصمم التجربة التشغيلية المدفوعة](09-pilot.md) | P1 · [في المتصفح](../../venture/pilot.html) | Paid Pilot Designer |
 | 4 أطلق | [العائد عند العميل](../../tools.html#return) | قائمة: من أدوات المتصفح الخمس | The customer's return |
 | 4 أطلق | [قمع العملاء الأوائل](../../tools.html#funnel) | قائمة: من أدوات المتصفح الخمس | First-customers funnel |
 | 5 شغّل | [التوقع المالي للمشروع](08-forecast.md) | P1 · [في المتصفح](../../venture/forecast.html) | Startup Financial Forecast |

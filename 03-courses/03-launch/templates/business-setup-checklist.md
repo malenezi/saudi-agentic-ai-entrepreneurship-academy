@@ -14,7 +14,7 @@ For [Module 3.7](../lessons/3-7-setting-up-the-business.md). A map, not advice: 
 
 | # | البند · Item | الحالة · Status | محامٍ أو محاسب · Lawyer or accountant | المرجع · Reference |
 |---|---|---|---|---|
-| 1 | هناك من سيدفع: تجربة مدفوعة أو عرض مقبول · Someone will pay: a paid pilot or an accepted offer | | | [3.6](../lessons/3-6-pilots-and-letters-of-intent.md) |
+| 1 | هناك من سيدفع: تجربة تشغيلية مدفوعة أو عرض مقبول · Someone will pay: a paid pilot or an accepted offer | | | [3.6](../lessons/3-6-pilots-and-letters-of-intent.md) |
 | 2 | الشكل النظامي وسبب اختياره · Legal form and the reason | | ● | [مسار التأسيس](../../../02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.md) |
 | 3 | الشركاء: لا موظف حكومي بينهم، أو سُئل محامٍ · Partners: none is a government employee, or a lawyer was asked | | ● | مسار التأسيس، القسم 1 |
 | 4 | إن كان أحدهم غير سعودي: مسار تسجيل الاستثمار · A non-Saudi founder: the investment registration route | | ● | مسار التأسيس، القسم 4 |

@@ -1,6 +1,6 @@
 ---
 name: Host a pilot · استضافة تجربة
-about: Your business is willing to run an agent in shadow mode beside its staff. · منشأتك مستعدة لتشغيل وكيل في وضع الظل إلى جانب موظفيها
+about: Your business is willing to run an agent in shadow mode beside its staff. · منشأتك مستعدة لتشغيل الوكيل في وضع الظل بالتوازي مع موظفيها
 labels: host-business
 ---
 

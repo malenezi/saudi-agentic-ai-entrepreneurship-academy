@@ -61,7 +61,7 @@ body:
         - مقابلات أو بيانات من الميدان · Interviews or field data
         - وكيل أو سير عمل يعمل · A working agent or workflow
         - تجربة مع منشأة أو عميل · A trial with a business or customer
-        - عميل دفع أو وفر مَقيس · A paying customer or a measured saving
+        - عميل دفع أو وفورات تشغيلية مقاسة وموثّقة · A paying customer or a measured saving
         - لم يفدني · It did not help
     validations:
       required: true

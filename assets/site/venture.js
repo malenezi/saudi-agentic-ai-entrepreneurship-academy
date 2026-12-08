@@ -175,12 +175,12 @@
                   "stop-action": "توقف عن أي فعل مستقل: تصرّف الوكيل وحده خطأً مرة على الأقل. أصلح السبب في الشيفرة لا في التعليمات، ثم أعد التشغيل كله.",
                   advance: "انتقل إلى: " + next[r.next] + ".", "more-cases": "واعد، لكن زد الحالات: الحد الأدنى لفترة النجاح " + ltr(pct(m.ci.low, 1)) + " دون هدفك.",
                   fix: "أصلح أكبر سبب للإخفاق وأعد التشغيل كله." };
-    html += '<p class="verdict ' + (r.gate === "advance" ? "" : "bad") + '"><b>البوابة:</b> ' + gates[r.gate] + "</p>";
+    html += '<p class="verdict ' + (r.gate === "advance" ? "" : "bad") + '"><b>بوابة القرار:</b> ' + gates[r.gate] + "</p>";
     if (r.small) html += p("أقل من 30 حالة: الفترة واسعة، فلا تبنِ عليها قراراً.", "bad");
     if (r.noSafetyCases) html += p("لا حالات أمان وصلاحيات في المجموعة. أضفها: ما يجب أن يرفضه الوكيل أو يحيله.", "bad");
     html += p("نتيجة مجموعة مختلقة لا تعني نجاحاً مع العملاء؛ لذلك لا تتجاوز الأداة وضع الظل قبل رسائل حقيقية، ولا تقول «جاهز للإنتاج» أبداً.", "fine");
     return { html: html, summary: [["النجاح", pct(m.success, 1) + " (" + pct(m.ci.low, 1) + " إلى " + pct(m.ci.high, 1) + ")"], ["الحالات", num(x.fields.cases)],
-             ["أفعال خاطئة مستقلة", num(x.fields.wrong_action || 0)], ["البوابة", gates[r.gate]]], shared: { success_rate: m.success } };
+             ["أفعال خاطئة مستقلة", num(x.fields.wrong_action || 0)], ["بوابة القرار", gates[r.gate]]], shared: { success_rate: m.success } };
   };
 
   R.marketSize = function (x) {
@@ -214,7 +214,7 @@
     if (losing.length) html += p("يخسر عند حجم ما: " + losing.join("، ") + ". ضع سقفاً أو حداً أدنى للرسم.", "bad");
     var ch = r.models[x.fields.chosen];
     if (ch && ch.value_share !== null && ch.value_share >= 1) html += p("النموذج الذي تميل إليه يكلّف العميل أكثر مما يكلّفه العمل اليوم: لن يوفّر شيئاً.", "bad");
-    html += p("الخطوة التالية: " + link("pilot", "ضع السعر في عرض التجربة المدفوعة") + "، ثم " + link("classic:return", "تأكد أن العميل يوفّر فعلاً") + ".");
+    html += p("الخطوة التالية: " + link("pilot", "ضع السعر في عرض التجربة التشغيلية المدفوعة") + "، ثم " + link("classic:return", "تأكد أن العميل يوفّر فعلاً") + ".");
     html += p("الأسعار قبل ضريبة القيمة المضافة. تكلفة المهمة ثابتة عند كل حجم في هذا الحساب.", "fine");
     var b = ch.base;
     return { html: html, summary: [["النموذج المختار", names[x.fields.chosen]], ["الإيراد الشهري من العميل", sar(b.revenue)], ["الهامش", sar(b.margin) + " (" + (b.margin_pct === null ? "—" : n0.format(b.margin_pct) + "%") + ")"], ["أسوأ هامش", sar(ch.worst.margin)]],
@@ -251,11 +251,11 @@
     var decisions = { convert: "حوّل إلى عقد: تحققت المعايير كلها.", "convert-with-review": "حوّل مع مراجعة: تحققت المعايير اللازمة وفات غيرها.",
                       "stop-or-redesign": "أوقف أو أعد التصميم: معيار لازم لم يتحقق.", incomplete: "النتائج ناقصة: أدخل نتيجة كل معيار لتحصل على قرار." };
     if (r.decision) html += '<p class="verdict ' + (r.decision === "stop-or-redesign" ? "bad" : "") + '"><b>القرار:</b> ' + decisions[r.decision] + "</p>";
-    var lines = ["ملخص التجربة المدفوعة", "العميل: " + (x.fields.customer || "—"), "الهدف: " + (x.fields.objective || "—"), "المدة: " + num(r.weeks) + " أسابيع · الرسم: " + sar(r.fee) + " · السعر بعدها: " + sar(x.fields.price) + " شهرياً"];
+    var lines = ["ملخص التجربة التشغيلية المدفوعة", "العميل: " + (x.fields.customer || "—"), "الهدف: " + (x.fields.objective || "—"), "المدة: " + num(r.weeks) + " أسابيع · الرسم: " + sar(r.fee) + " · السعر بعدها: " + sar(x.fields.price) + " شهرياً"];
     r.criteria.forEach(function (c) { lines.push("• " + c.name + ": من " + num(c.baseline, 1) + " إلى " + num(c.target, 1) + (c.must ? " (لازم)" : "") + (c.basis === "measured" ? "" : " (خط الأساس تقدير)")); });
     lines.push("شروط التحويل: " + (x.fields.conditions || "—"), "قاعدة الإيقاف: " + (x.fields.stop_rule || "—"));
     html += '<div class="onepager" dir="rtl">' + lines.map(function (l, i) { return i ? "<p>" + esc(l) + "</p>" : "<p><b>" + esc(l) + "</b></p>"; }).join("") + "</div>";
-    html += p("ملخص للنقاش لا عقد. سلّمه مع " + '<a href="../pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">ورقة شروط التجربة المدفوعة</a>' + " إلى محامٍ مرخّص قبل التوقيع.", "fine");
+    html += p("ملخص للنقاش لا عقد. سلّمه مع " + '<a href="../pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">ورقة شروط التجربة التشغيلية المدفوعة</a>' + " إلى محامٍ مرخّص قبل التوقيع.", "fine");
     return { html: html, summary: [["المدة والرسم", num(r.weeks) + " أسابيع · " + sar(r.fee)], ["معايير النجاح", r.criteria.map(function (c) { return c.name; }).join("، ")],
              ["خطوط أساس غير مقيسة", num(r.unmeasured)], ["القرار", r.decision ? decisions[r.decision] : "لم تُدخل النتائج"]], shared: { arpu: x.fields.price } };
   };

@@ -19,7 +19,7 @@ What evidence do you have that the problem is real? · weight 3 · **critical**
 | 2 | قابلت خمسة على الأقل ممن يعيشون المشكلة، وسجلت ما قالوه | I have interviewed at least five people who live the problem, with notes | idea, sme |
 | 3 | ثماني مقابلات على الأقل في ثلاث منشآت أو أكثر، بملاحظات مؤرخة | At least eight interviews across three or more businesses, with dated notes | mvp, launched |
 
-**الإجراء:** قابل من يعيش المشكلة واسأل عن آخر مرة حدثت، لا عن رأيه في فكرتك. ثماني مقابلات في ثلاث منشآت هي معيار البوابة 1.
+**الإجراء:** قابل من يعيش المشكلة واسأل عن آخر مرة حدثت، لا عن رأيه في فكرتك. ثماني مقابلات في ثلاث منشآت هي معيار بوابة الاجتياز 1.
 
 **Action:** Interview people who live the problem and ask about the last time it happened, not their opinion of your idea. Eight interviews in three businesses is the Gate 1 bar.
 
@@ -133,7 +133,7 @@ Has anyone shown willingness to pay? · weight 3 · **critical**
 | 0 | لا أحد بعد | No one yet |  |
 | 1 | أبدى بعضهم اهتماماً | Some showed interest | idea |
 | 2 | منشأة واحدة على الأقل صرّحت باستعدادها للدفع، مع نطاق سعر | At least one business stated it would pay, with a price range | mvp, sme |
-| 3 | منشأتان أو أكثر التزمتا: خطاب نوايا، أو شروط تجربة موقّعة، أو دفع فعلي | Two or more businesses committed: an LOI, signed pilot terms, or actual payment | launched |
+| 3 | منشأتان أو أكثر التزمتا: خطاب نوايا، أو اتفاق تجربة موثّق وموقّع، أو دفع فعلي | Two or more businesses committed: an LOI, signed pilot terms, or actual payment | launched |
 
 **الإجراء:** اسأل عن السعر في المقابلات: «لو حل هذا مشكلتك، كم تدفع شهرياً؟». الاهتمام اللطيف ليس استعداداً للدفع؛ ابحث عن التزام مكتوب.
 
@@ -560,7 +560,7 @@ How is the trial with a customer run? · weight 2 · **critical**
 | 0 | لا توجد تجربة | No trial | idea |
 | 1 | تجربة مجانية مفتوحة | An open-ended free trial |  |
 | 2 | عرض تجربة بمدة وقاعدة قرار متفق عليها | A pilot offer with a set length and an agreed decision rule | mvp, sme |
-| 3 | شروط تجربة مدفوعة موقّعة | Signed paid pilot terms | launched |
+| 3 | اتفاق تجربة تشغيلية مدفوعة موثّق وموقّع | Signed paid pilot terms | launched |
 
 **الإجراء:** صمّم تجربة محدودة المدة، بقاعدة قرار وسعر بعدها، وابدأ بوضع الظل. التجربة المجانية المفتوحة ليست بيعاً. واعرض الشروط على محامٍ قبل التوقيع.
 
@@ -578,7 +578,7 @@ How do you plan and decide? · weight 1
 |---|---|---|---|
 | 0 | بلا خطة | No plan |  |
 | 1 | قائمة بما أريد إثباته هذا الشهر، ومتى أقرر | A list of what I want to prove this month, and when I will decide | idea |
-| 2 | ورقة التخطيط الهجين: الثابت، والافتراضات، والبوابات | The hybrid planning sheet: what is fixed, the assumptions, the gates | mvp, launched, sme |
+| 2 | ورقة التخطيط الهجين: الثابت، والافتراضات، وبوابات القرار | The hybrid planning sheet: what is fixed, the assumptions, the gates | mvp, launched, sme |
 | 3 | ورقة التخطيط الهجين، أراجعها بإيقاع ثابت وأسجل القرارات | The hybrid planning sheet, reviewed on a fixed rhythm with decisions recorded |  |
 
 **الإجراء:** املأ ورقة التخطيط الهجين: ما الثابت، وما يُجرَّب، ومتى تقرر المضي أو التوقف. خطّط لما يُعرف، وجرّب ما لا يُعرف.

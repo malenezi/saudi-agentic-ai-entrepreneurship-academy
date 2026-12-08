@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-> خطّط لما يمكن معرفته، وجرّب ما لا يمكن معرفته، واكتب أيهما أيّ. هذه الورقة لذلك. شرحها في [دليل المؤسس للتخطيط](../03-courses/founder-planning-guide.md). املأها في بداية مشروعك، وأعد فتحها عند كل بوابة: ما تغيّر فيها هو ما تعلّمته.
+> خطّط لما يمكن معرفته، وجرّب ما لا يمكن معرفته، واكتب أيهما أيّ. هذه الورقة لذلك. شرحها في [دليل المؤسس للتخطيط](../03-courses/founder-planning-guide.md). املأها في بداية مشروعك، وأعد فتحها عند كل بوابة قرار: ما تغيّر فيها هو ما تعلّمته.
 
 </div>
 
@@ -13,8 +13,8 @@ Plan what you can know, test what you cannot, and write down which is which. The
 | السؤال · Question | إجابتك · Your answer |
 |---|---|
 | العميل والمشكلة في جملة واحدة · Customer and problem in one sentence | |
-| ما الذي لن يتغير حتى البوابة التالية · What will not change before the next gate | |
-| سقف الإنفاق حتى البوابة التالية (ريال) · Spending ceiling to the next gate (SAR) | |
+| ما الذي لن يتغير حتى بوابة القرار التالية · What will not change before the next gate | |
+| سقف الإنفاق حتى بوابة القرار التالية (ريال) · Spending ceiling to the next gate (SAR) | |
 | سقف المدة (تاريخ) · Time ceiling (date) | |
 | من يملك قرار تغيير الاتجاه · Who can change the direction | |
 
@@ -74,7 +74,7 @@ Four questions in order; stop at the first "yes": (1) imposed by law, licence or
 | | | | | |
 | | | | | |
 
-## 5. البوابات · Gates
+## 5. بوابات القرار · Decision gates
 
 <div dir="rtl">
 
@@ -84,7 +84,7 @@ Four questions in order; stop at the first "yes": (1) imposed by law, licence or
 
 Money follows evidence. Do not release a stage's spending before the evidence of the stage before it.
 
-| البوابة · Gate | الدليل المطلوب · Evidence required | ما يُفتح بعدها (ريال، وقت) · What it releases (SAR, time) | التاريخ · Date | القرار وسببه · Decision and reason |
+| بوابة القرار · Decision gate | الدليل المطلوب · Evidence required | ما يُفتح بعدها (ريال، وقت) · What it releases (SAR, time) | التاريخ · Date | القرار وسببه · Decision and reason |
 |---|---|---|---|---|
 | المشكلة موجودة · The problem exists | | | | استمر · عدّل · أوقف · توسّع |
 | الحل يعمل · The solution works | | | | |
@@ -117,5 +117,5 @@ Money follows evidence. Do not release a stage's spending before the evidence of
 | متى · When | ما يُراجَع · What is reviewed | ما لا يُراجَع · What is not |
 |---|---|---|
 | أسبوعياً · Weekly | نتائج التجارب، والافتراضات التي حُسمت · Experiment results, assumptions settled | الاتجاه والسقف · Direction and ceiling |
-| عند كل بوابة · At each gate | الاتجاه، والمال، والمسار الثابت · Direction, money, the fixed track | — |
+| عند كل بوابة قرار · At each decision gate | الاتجاه، والمال، والمسار الثابت · Direction, money, the fixed track | — |
 | عند أي تغيير نظامي أو تعاقدي · On any regulatory or contractual change | المسار الثابت كله · The whole fixed track | — |

@@ -45,7 +45,7 @@
 <text x="1514.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >أن تدفع لحلّها</text>
 <line x1="1514.0" y1="384" x2="1242.0" y2="384" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
 <polyline points="1514.0,403.0 1508.0,397.0 1502.0,403.0 1508.0,409.0 1514.0,403.0" fill="#1e8e99" stroke="#1e8e99" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="1494.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">البوابة 1 · </tspan><tspan fill="#061b36" font-weight="600">دليل المشكلة</tspan></text>
+<text x="1494.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">بوابة الاجتياز 1 · </tspan><tspan fill="#061b36" font-weight="600">دليل مثبت على المشكلة</tspan></text>
 <line x1="1210.0" y1="337.0" x2="1182.0" y2="337.0" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
 <polyline points="1190.0,330.0 1181.0,337.0 1190.0,344.0" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="852.0" y="254.0" width="316.0" height="166.0" rx="16" fill="#ffffff" />
@@ -53,11 +53,11 @@
 <text x="1096.0" y="294.0" font-family="Noto Kufi Arabic, IBM Plex Sans Arabic, sans-serif" font-size="25" font-weight="700" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" >ابنِ</text>
 <text x="872.0" y="292.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="end" direction="rtl" unicode-bidi="embed" >الأسابيع 5 إلى 8</text>
 <text x="1146.0" y="326.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15" font-weight="700" fill="#1e8e99" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#d97706" font-weight="700">← </tspan><tspan fill="#1e8e99" font-weight="700">الوكيل الذكي</tspan></text>
-<text x="1146.0" y="352.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >وكيل يؤدي العمل الفعلي</text>
-<text x="1146.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >إلى جانب الموظفين</text>
+<text x="1146.0" y="352.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >وكيل ذكي ينفّذ عملاً فعلياً</text>
+<text x="1146.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >بالتوازي مع الموظفين</text>
 <line x1="1146.0" y1="384" x2="874.0" y2="384" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
 <polyline points="1146.0,403.0 1140.0,397.0 1134.0,403.0 1140.0,409.0 1146.0,403.0" fill="#1e8e99" stroke="#1e8e99" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="1126.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">البوابة 2 · </tspan><tspan fill="#061b36" font-weight="600">وكيل في وضع الظل</tspan></text>
+<text x="1126.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">بوابة الاجتياز 2 · </tspan><tspan fill="#061b36" font-weight="600">تشغيل الوكيل في وضع الظل</tspan></text>
 <line x1="842.0" y1="337.0" x2="814.0" y2="337.0" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
 <polyline points="822.0,330.0 813.0,337.0 822.0,344.0" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="484.0" y="254.0" width="316.0" height="166.0" rx="16" fill="#ffffff" />
@@ -65,11 +65,11 @@
 <text x="728.0" y="294.0" font-family="Noto Kufi Arabic, IBM Plex Sans Arabic, sans-serif" font-size="25" font-weight="700" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" >بِع</text>
 <text x="504.0" y="292.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="end" direction="rtl" unicode-bidi="embed" >الأسابيع 9 إلى 12</text>
 <text x="778.0" y="326.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15" font-weight="700" fill="#1e8e99" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#d97706" font-weight="700">← </tspan><tspan fill="#1e8e99" font-weight="700">العميل الذي يدفع</tspan></text>
-<text x="778.0" y="352.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >تجربة مدفوعة</text>
-<text x="778.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >بشروط موقّعة</text>
+<text x="778.0" y="352.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >تجربة تشغيلية مدفوعة</text>
+<text x="778.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >باتفاق موثّق وموقّع</text>
 <line x1="778.0" y1="384" x2="506.0" y2="384" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
 <polyline points="778.0,403.0 772.0,397.0 766.0,403.0 772.0,409.0 778.0,403.0" fill="#1e8e99" stroke="#1e8e99" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="758.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">البوابة 3 · </tspan><tspan fill="#061b36" font-weight="600">منشأة دفعت</tspan></text>
+<text x="758.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">بوابة الاجتياز 3 · </tspan><tspan fill="#061b36" font-weight="600">إثبات سداد المنشأة</tspan></text>
 <line x1="474.0" y1="337.0" x2="446.0" y2="337.0" stroke="#d97706" stroke-width="2.5" stroke-linecap="round"/>
 <polyline points="454.0,330.0 445.0,337.0 454.0,344.0" fill="none" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="116.0" y="254.0" width="316.0" height="166.0" rx="16" fill="#ffffff" />
@@ -78,10 +78,10 @@
 <text x="136.0" y="292.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="13.5" font-weight="500" fill="#475569" text-anchor="end" direction="rtl" unicode-bidi="embed" >اليوم 90 إلى 180</text>
 <text x="410.0" y="326.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15" font-weight="700" fill="#1e8e99" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#d97706" font-weight="700">← </tspan><tspan fill="#1e8e99" font-weight="700">المشروع المستدام</tspan></text>
 <text x="410.0" y="352.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >عميل مستمر،</text>
-<text x="410.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >أو وفر مَقيس</text>
+<text x="410.0" y="373.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="15.5" font-weight="400" fill="#1e293b" text-anchor="start" direction="rtl" unicode-bidi="embed" >أو وفورات تشغيلية مقاسة وموثّقة</text>
 <line x1="410.0" y1="384" x2="138.0" y2="384" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
 <polyline points="410.0,403.0 404.0,397.0 398.0,403.0 404.0,409.0 410.0,403.0" fill="none" stroke="#1e8e99" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="390.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">المتابعة · </tspan><tspan fill="#061b36" font-weight="600">اليوم 180</tspan></text>
+<text x="390.0" y="408.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" ><tspan fill="#1e8e99" font-weight="700">تقييم الاستمرارية · </tspan><tspan fill="#061b36" font-weight="600">اليوم 180</tspan></text>
 </g>
 <g id="ecosystem">
 <rect x="1288.0" y="460.0" width="568.0" height="404.0" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#sh)"/>

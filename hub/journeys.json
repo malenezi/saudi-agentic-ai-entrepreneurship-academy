@@ -324,7 +324,7 @@
    "id": "customers",
    "title_ar": "أريد أول عملائي",
    "title_en": "I want to find my first customers",
-   "intro_ar": "أول عميل يأتي من قائمة أسماء ورسالة واضحة وتجربة مدفوعة بشروط مكتوبة.",
+   "intro_ar": "أول عميل يأتي من قائمة أسماء ورسالة واضحة وتجربة تشغيلية مدفوعة بشروط مكتوبة.",
    "intro_en": "The first customer comes from a list of names, a clear message and a paid pilot on written terms.",
    "dims": [
     "C",
@@ -370,7 +370,7 @@
     },
     {
      "p": "04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md",
-     "ar": "ورقة شروط التجربة المدفوعة",
+     "ar": "ورقة شروط التجربة التشغيلية المدفوعة",
      "en": "Paid pilot terms sheet"
     },
     {

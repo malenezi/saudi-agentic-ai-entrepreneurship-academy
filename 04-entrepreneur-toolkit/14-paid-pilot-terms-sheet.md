@@ -1,4 +1,4 @@
-# ورقة شروط التجربة المدفوعة · Paid pilot terms sheet
+# ورقة شروط التجربة التشغيلية المدفوعة · Paid pilot terms sheet
 
 <div dir="rtl">
 

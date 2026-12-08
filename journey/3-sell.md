@@ -2,9 +2,9 @@
 
 <div dir="rtl">
 
-[رحلة المشروع](README.md) · الأسابيع 9 إلى 12 · تنتهي بـ[البوابة 3](gates.md#البوابة-3-منشأة-دفعت)
+[رحلة المشروع](README.md) · الأسابيع 9 إلى 12 · تنتهي بـ[بوابة الاجتياز 3](gates.md#بوابة-الاجتياز-3-إثبات-سداد-المنشأة-مقابل-التجربة)
 
-**ما تخرج به:** تجربة مدفوعة بشروط موقّعة، وأول فاتورة.
+**المخرج الرئيس:** تجربة تشغيلية مدفوعة باتفاق موثّق وموقّع، وأول فاتورة.
 
 > لم تخضع هذه المرحلة للاختبار حتى الآن. ورقة شروط التجربة قائمة بما يُتفق عليه وليست عقداً، ولم يراجعها محامٍ بعد.
 
@@ -12,8 +12,8 @@
 |---|---|---|---|---|---|
 | 9 | سعّر النتيجة | تحوّل نتائج فترة الظل إلى عرض، من أرقام المنشأة نفسها | مذكرة التسعير، وعرض من صفحة واحدة | سعر مربوط بنتيجة مَقيسة | [3.3](../03-courses/03-launch/lessons/3-3-unit-economics.md)، [مذكرة التسعير](../03-courses/03-launch/templates/pricing-memo.md)، حاسبة عائد المشتري (`buyer_return.py`) في [حقيبة المؤسس](../04-entrepreneur-toolkit/README.md) |
 | 10 | جاهز لاستلام المال | جلسة مراجعة مع محامٍ ومحاسب لما يلزمك قبل الفوترة ومعالجة البيانات | قائمة الامتثال مكتملة، واتفاقية بيانات موقّعة | مختص اطّلع عليها | [3.4](../03-courses/03-launch/lessons/3-4-compliance-readiness.md)، [3.7](../03-courses/03-launch/lessons/3-7-setting-up-the-business.md)، [قائمة تأسيس المنشأة](../03-courses/03-launch/templates/business-setup-checklist.md) |
-| 11 | أغلق التجربة | تعرض على المنشأة المستضيفة وعلى منشأتين أخريين | شروط تجربة موقّعة | توقيع وسعر | [ورقة شروط التجربة المدفوعة](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md)، [3.5](../03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md)، [خطة أول عشرة عملاء](../04-entrepreneur-toolkit/11-first-ten-customers-plan.md) |
-| 12 | البوابة 3: التشغيل الفعلي | تنتقل من الظل إلى تشغيل فعلي بإشراف بشري، وتصدر أول فاتورة | الفاتورة، وورقة المؤشرات الأسبوعية | شروط البوابة 3 | [4.2](../03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md)، [ورقة المؤشرات الأسبوعية](../03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md) |
+| 11 | أغلق التجربة | تعرض على المنشأة المستضيفة وعلى منشأتين أخريين | اتفاق تجربة موثّق وموقّع | توقيع وسعر | [ورقة شروط التجربة التشغيلية المدفوعة](../04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.md)، [3.5](../03-courses/03-launch/lessons/3-5-going-to-market-in-the-kingdom.md)، [خطة أول عشرة عملاء](../04-entrepreneur-toolkit/11-first-ten-customers-plan.md) |
+| 12 | بوابة الاجتياز 3: التشغيل الفعلي | تنتقل من الظل إلى تشغيل فعلي بإشراف بشري، وتصدر أول فاتورة | الفاتورة، وورقة المؤشرات الأسبوعية | شروط بوابة الاجتياز 3 | [4.2](../03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.md)، [ورقة المؤشرات الأسبوعية](../03-courses/04-scale-and-govern/templates/weekly-kpi-sheet-and-change-log.md) |
 
 ## ما يحتاج إلى تحقق رسمي قبل أول فاتورة
 

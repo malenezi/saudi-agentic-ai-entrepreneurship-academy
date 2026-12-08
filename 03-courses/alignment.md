@@ -36,7 +36,7 @@ For each course: every learning outcome, the modules that teach it, the quizzes 
 | 2 | <span dir="rtl">يحسب تكلفة المهمة المنجزة ويختار نموذج تسعير مناسباً.</span> | 3.2, 3.3 | Quizzes 3.2, 3.3 | Economics, Defensibility |
 | 3 | <span dir="rtl">يضع خطة وصول إلى أول عشرة عملاء في المملكة.</span> | 3.5 | Quizzes 3.5 | Go-to-market |
 | 4 | <span dir="rtl">يكمل تقييماً ذاتياً للامتثال ويعرف متى يحتاج إلى مستشار قانوني.</span> | 3.4, 3.7 | Quizzes 3.4, 3.7 | Compliance readiness |
-| 5 | <span dir="rtl">يتفاوض على تجربة مدفوعة أو خطاب نوايا.</span> | 3.6 | Quizzes 3.6 | Real usage, Go-to-market |
+| 5 | <span dir="rtl">يتفاوض على تجربة تشغيلية مدفوعة أو خطاب نوايا.</span> | 3.6 | Quizzes 3.6 | Real usage, Go-to-market |
 
 ## Course 4: Scale and Govern
 
