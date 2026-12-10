@@ -125,6 +125,54 @@ def synonyms():
     return out
 
 
+DOMAIN_DIR = re.compile(r"^02-saudi-market-knowledge-framework/(\d\d)-[^/]+/")
+MD_LINK = re.compile(r"\]\(([^)\s#]+)(?:#[^)\s]*)?\)")
+
+
+def domains_of(it):
+    """The Saudi market domains a resource belongs to, by one checkable rule: it sits in a domain's folder, or it links
+    to a file in a domain's folder. Nothing is tagged by judgment; a resource that does neither has no domain."""
+    rel = it["p"].split("#")[0]
+    found = set()
+    m = DOMAIN_DIR.match(rel)
+    if m:
+        found.add(m.group(1))
+    targets = []
+    if rel.endswith(".md") and (ROOT / rel).exists():
+        base = pathlib.PurePosixPath(rel).parent
+        for href in MD_LINK.findall((ROOT / rel).read_text(encoding="utf-8")):
+            if "://" in href or href.startswith("mailto:"):
+                continue
+            targets.append(posix_norm(base / href))
+    if rel.startswith("venture/"):
+        tool = [t for t in V.TOOLS if "venture/%s.html" % t["id"] == rel]
+        targets += [target for _label, target in tool[0]["links"]] if tool else []
+    for target in targets:
+        m = DOMAIN_DIR.match(target)
+        if m:
+            found.add(m.group(1))
+    return sorted(found)
+
+
+def posix_norm(path):
+    parts = []
+    for part in str(path).split("/"):
+        if part == "..":
+            if parts:
+                parts.pop()
+        elif part not in ("", "."):
+            parts.append(part)
+    return "/".join(parts)
+
+
+def domain_vocabulary():
+    out = []
+    for rel in rels("02-saudi-market-knowledge-framework/[01][0-9]-*/README.md"):
+        ar, en = titles(rel)
+        out.append({"id": rel.split("/")[1][:2], "ar": re.sub(r"^المجال \d+: ", "", ar), "en": re.sub(r"^Domain \d+: ", "", en)})
+    return out
+
+
 def hub_count():
     return len(json.loads((ROOT / "hub" / "resources.json").read_text(encoding="utf-8"))["resources"])
 
@@ -407,6 +455,7 @@ def catalog():
         "types": [{"id": k, "ar": v[0], "en": v[1]} for k, v in D.TYPES.items()],
         "languages": [{"id": a, "ar": b, "en": c} for a, b, c in D.LANGUAGES],
         "synonyms": synonyms(),
+        "domains": domain_vocabulary(),
         "items": collect(),
     }
     for it in data["items"]:
@@ -419,6 +468,7 @@ def catalog():
             it["href"], it["href_ar"] = it["p"].replace("hub.html", "hub.en.html"), it["p"]
         if "lang" not in it:
             it["lang"] = languages(it["p"])
+        it["dom"] = domains_of(it)
         if checked(it["p"]):
             it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""
@@ -457,7 +507,7 @@ UI = {
            "checked": "تاريخ التحقق", "dated": "له تاريخ تحقق", "recent": "تحقق خلال 90 يوماً", "old": "مضى على التحقق أكثر من 90 يوماً",
            "checked_on": "آخر تحقق شامل:", "lang_label": "اللغة", "verified": "مورد خارجي: تحقّقنا منه", "partial": "مورد خارجي: تحقق جزئي",
            "provider": "الجهة:", "problem": "ما يحله:", "use": "كيف تستعمله:", "out": "المخرج الرئيس:", "time": "الوقت:",
-           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط.", "matched": "يطابق بحثك:"},
+           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط.", "matched": "يطابق بحثك:", "dom_label": "مجال السوق السعودي"},
     "en": {"lang": "en", "dir": "ltr", "title": "Resource library · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
            "h1": "Resource library", "lead": "Everything in the reference in one place: guides, templates, calculators, tools, agents, labs, cases and lessons, plus the verified external resources of the Founder Resource Hub. Each works on its own, with no registration and no cohort to wait for. Search for what is on your mind, or filter by what you want to do, your role and your stage. Most pages are written in Arabic, with English terms.",
@@ -470,7 +520,7 @@ UI = {
            "checked": "Sources checked", "dated": "Has a check date", "recent": "Checked within 90 days", "old": "Checked more than 90 days ago",
            "checked_on": "Last full check:", "lang_label": "Language", "verified": "External: verified", "partial": "External: partly verified",
            "provider": "Provider:", "problem": "Solves:", "use": "How to use it:", "out": "You get:", "time": "Time:",
-           "only_ar": "Available in Arabic only.", "only_en": "Available in English only.", "matched": "Matches your search:"},
+           "only_ar": "Available in Arabic only.", "only_en": "Available in English only.", "matched": "Matches your search:", "dom_label": "Saudi market domain"},
 }
 
 EXPLORE = r'''<!doctype html>
@@ -560,6 +610,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     <label>{ev}<select id="ev"></select></label>
     <label>{checked}<select id="checked"></select></label>
     <label>{lang_label}<select id="lang"></select></label>
+    <label>{dom_label}<select id="dom"></select></label>
   </form>
   <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="reset">{reset}</button></div>
   <p class="note">{note} <a href="{evidence_href}">{evidence_link}</a></p>
@@ -583,7 +634,8 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     type: data.types.filter(function (t) { return data.items.some(function (i) { return i.type === t.id; }); }).map(function (t) { return { id: t.id, label: t[L] }; }),
     stage: data.stages.map(function (s) { return { id: s.id, label: s[L] }; }),
     ev: data.evidence.map(function (e) { return { id: e.id, label: e[L] }; }),
-    lang: data.languages.map(function (g) { return { id: g.id, label: g[L] }; })
+    lang: data.languages.map(function (g) { return { id: g.id, label: g[L] }; }),
+    dom: data.domains.map(function (g) { return { id: g.id, label: g.id + " · " + g[L] }; })
   };
   fields.checked = [{ id: "dated", label: T.dated }, { id: "recent", label: T.recent }, { id: "old", label: T.old }];
   Object.keys(fields).forEach(function (key) {
@@ -606,6 +658,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     if (key === "aud") return it.aud.indexOf(value) !== -1 || it.type === "question";
     if (key === "stage") return it.stages.indexOf(value) !== -1;
     if (key === "lang") return (it.lang || []).indexOf(value) !== -1;
+    if (key === "dom") return (it.dom || []).indexOf(value) !== -1;
     if (key === "ev" && it.type === "external") return false;  // an outside resource has a verification status, not an evidence level
     if (key === "checked") {
       if (!it.checked) return false;
@@ -662,7 +715,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     document.getElementById("count").textContent = shown + " " + T.count;
     if (!shown) { var e = document.createElement("li"); e.className = "empty"; e.style.border = "0"; e.style.background = "none"; e.textContent = T.none; list.appendChild(e); }
   }
-  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang", "dom"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
   document.getElementById("reset").addEventListener("click", function () { q.value = ""; Object.keys(fields).forEach(function (k) { document.getElementById(k).value = ""; }); render(); });
   render();
 })();

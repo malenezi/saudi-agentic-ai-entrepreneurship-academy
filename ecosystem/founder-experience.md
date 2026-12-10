@@ -78,12 +78,13 @@ Every catalog entry carries the fields below. **A field is filled only from repo
 | `use_ar`, `use_en` | How to use it | Hub records | 121 |
 | `out_ar` | What you get from it | Venture tools' outputs | 12 |
 | `time_ar`, `time_en` | Time it takes | Venture tools' time; exercises' header | 30 |
+| `dom` | Saudi market domain (01 to 12) | **By rule:** the resource sits in a domain's folder, or links to a file in one; a venture tool counts its "go deeper" links. Never by judgment | 86 resources; 341 have no domain under the rule |
 | `checked` | Date its sources were last checked | The page's first lines, or the hub verification | dated pages |
 | `href`, `href_ar` | Canonical address (static page, tool or hub card) | Built | all |
 
 **Language** is measured, not declared: link targets, code and tags are removed, and a page counts as Arabic or English when the other script is under 15% of its letters; otherwise it reads in both. A page with an Arabic twin (`.ar.md`) counts as Arabic too.
 
-**Deliberately not filled:** *difficulty* and *business domain per resource*. No resource states its difficulty, and assigning one would be invention. The framework's twelve domains are listed as resources (type `domain`), and the journeys link the relevant ones; tagging every lesson and template with a domain would need a reviewer. Both are listed under future decisions in the [report](../reports/founder-experience-report.md).
+**Deliberately not filled:** *difficulty*. No resource states it, and assigning one would be invention. **Business domain** is filled by the rule above (decided 10 December 2026): a reviewer checks one rule, not 427 judgments, and the library filters by it. A resource the rule does not reach stays untagged rather than guessed.
 
 ## Measurement: time to first value
 
