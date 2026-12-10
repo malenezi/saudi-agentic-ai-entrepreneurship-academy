@@ -58,6 +58,16 @@
 3. يصنّف كل دليل: متحقَّق منه، أو مُدَّعى، أو افتراض.
 4. يكتب أطروحة فرصة بفرضية سعر، ويعرف ما الذي يسقطها.
 
+### من أين تبدأ إن لم تكن لديك مشكلة بعد
+
+ابدأ من [رادار الفرص](../../../../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#رادار-الفرص): أربع عشرة فرصة سعودية، لكل منها عميل ومنافسون وبدائل وافتراض سعري بالريال وتجربة تحقق، ووسم يبيّن هل يستطيع فريق صغير البدء بها دون ترخيص أو شريك مؤسسي. اختر واحدة، أو اكتب فرصتك بالبطاقة نفسها، ثم:
+
+1. اكتب المنافسين من صفحاتهم في [مقارنة المنافسين](../../../../04-entrepreneur-toolkit/04-competitor-benchmark.md)، مبتدئاً بشركات [سجل المشهد](../../../../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#سجل-الشركات) وفئة دليل كل منها.
+2. اقرأ الحالة الأقرب إليك في [دراسات حالة الشركات الناشئة السعودية](../../../saudi-agentic-startups.md)، وانقل منها «الفرصة المجاورة» و«الدرس» إلى أطروحتك، لا أرقامها.
+3. حوّل «تجربة التحقق» في البطاقة إلى خطة المقابلات أدناه. **البطاقة فرضية؛ الدليل يأتي من الميدان.**
+
+لا يُقبل في المحطة أن تكون الفرصة «غير منافَسة» لأنك لم تجد منافساً: اكتب أين بحثت، وما البديل اليدوي الذي يستخدمه العميل اليوم.
+
 ### الأنشطة المطلوبة
 
 | النشاط | كيف أُنجز في المشروع المرجعي |
@@ -256,5 +266,7 @@
 4. **Operate and scale** (Course 4, days 90 to 180): weekly numbers from the audit log, the stop and rollback drilled twice, an operational readiness assessment against the architecture's production table, governance controls, day-30 and day-180 reports, and an expansion plan or a pause memo.
 
 **Prerequisites, estimated effort (about 40, 45 and 35 hours for the first three milestones, then two to four hours a week to day 180; design estimates, not measured) and a low-code route for every milestone are tabled above; both routes are assessed on the same rubric and evidence. Copying the reference venture does not pass:** each milestone requires something that is not in this folder (another business and dated interviews; at least one intent or tool the reference lacks, fifteen or more evaluation cases from the host's masked messages and a defect the learner found and fixed; measured assumptions and a justified price; a real incident or timed drill), and the assessor verifies it live: unseen messages, a permission rule changed in front of them and the evaluation re-run, the calculator re-run with the learner's file, an incident traced into the audit log. "Because the reference venture did it" is not an accepted justification.
+
+**Starting point for Milestone 1 (added 10 December 2026):** learners without a problem yet start from the [opportunity radar](../../../../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#رادار-الفرص) of fourteen Saudi opportunities (each with customer, competitors, a SAR price assumption, a validation experiment and a flag for those needing a license or institutional partner), benchmark the companies in the landscape register, and read the nearest of the [twelve Saudi startup case studies](../../../saudi-agentic-startups.md). A radar card is a hypothesis; the milestone still requires dated field evidence, and "no competitor found" must state where the learner looked and what the customer does today.
 
 **Learners are assessed on what an assessor sees: a working agent on unseen messages, regenerated numbers, signed documents and payments; never on self-reported completion.**

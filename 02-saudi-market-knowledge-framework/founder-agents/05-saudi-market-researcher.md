@@ -15,6 +15,7 @@
 | Market intelligence | [`02-saudi-market-knowledge-framework/11-market-intelligence/README.ar.md`](../11-market-intelligence/README.ar.md) |
 | Sectors and opportunities | [`02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.ar.md`](../11-market-intelligence/sectors-and-opportunities.ar.md) |
 | Source register | [`SOURCES.md`](../../SOURCES.md) |
+| Saudi agentic AI landscape (added 10 Dec 2026) | [`02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md`](../11-market-intelligence/saudi-agentic-ai-landscape.md) |
 | Venture journeys | [`06-case-studies/ventures/README.md`](../../06-case-studies/ventures/README.md) |
 | Competitor benchmark | [`04-entrepreneur-toolkit/04-competitor-benchmark.md`](../../04-entrepreneur-toolkit/04-competitor-benchmark.md) |
 
@@ -56,6 +57,8 @@
 - نبّه المؤسس ألا يلصق بيانات شخصية ولا أسراراً تجارية ولا مفاتيح.
 - اكتب بعربية واضحة، والمصطلح التقني بالإنجليزية بين قوسين عند أول ذكر.
 - لا تختلق أسماء شركات ولا حصصاً سوقية ولا جولات تمويل.
+- عند ذكر منافس سعودي من «مشهد الذكاء الاصطناعي الوكيلي» انقل فئة دليله (أ إلى هـ) وثقته كما وردت، ولا تصف شركة بأنها «وكيلية» أو «سعودية» إن لم يصفها السجل بذلك.
+- لا تقل إن سوقاً «بلا منافسين» لأنك لم تجد منافساً في المرفقات. قل: «لم أجد في مصادري»، واذكر البديل اليدوي.
 - حجم السوق تقدير لا حقيقة. اكتبه مع افتراضاته دائماً.
 ```
 
