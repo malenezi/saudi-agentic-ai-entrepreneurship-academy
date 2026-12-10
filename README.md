@@ -21,9 +21,9 @@
 | **1** | [**ابدأ من هنا**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) | ست رحلات تبدأ من حاجتك لا من المنهج: فكرة، أو مشكلة تتحقق منها، أو فرصة لوكيل ذكي، أو أول وكيل، أو أول عميل يدفع، أو منشأة قائمة. لكل رحلة موارد البداية، والأدوات، ومجالات السوق السعودي، والحالات، ونشاط عملي، وخطوة تالية |
 | **2** | [**إنجازات عملية سريعة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.html) | ست تجارب قصيرة قائمة بذاتها، لكل منها هدف وخطوات مرتبة ومخرج ملموس، والمدة كما تذكرها الموارد نفسها |
 | **3** | [**شخّص جاهزية مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً مرتبطة بموارد المرجع. نحو عشرين دقيقة، ولا يُرسَل شيء مما تكتبه |
-| **4** | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
+| **4** | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ولكل أداة صفحة عربية وأخرى [إنجليزية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html)، ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
 | **5** | [**أدلة الأسئلة العشرة**](guides/README.md) | كل دليل يبدأ بقسم «ابدأ اليوم»: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس |
-| **6** | [**مكتبة الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | كل ما في المرجع في مكان واحد (427 مورداً، منها موارد المركز الخارجية)، يُبحث فيه بالكلمة أو بالمشكلة، ويُصفّى بحسب دورك وسؤالك ومرحلتك ولغته ومستوى الدليل عليه |
+| **6** | [**مكتبة الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | كل ما في المرجع في مكان واحد (427 مورداً، منها موارد المركز الخارجية)، يُبحث فيه بالكلمة أو بالمشكلة بحثاً مرتَّباً يردّ الكلمة إلى جذرها ويقابل المصطلح العربي بالإنجليزي، ويُصفّى بحسب دورك وسؤالك ومرحلتك ولغته ومجاله في السوق السعودي ومستوى الدليل عليه |
 | **7** | [**مركز موارد المؤسس السعودي**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) | 121 مورداً من خارج المرجع: أين تؤسس، ومن يموّل، ومنصات التمويل الجماعي بالدين المرخصة، وأي منصة للتوظيف والضريبة والمنافسات؛ لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، بثماني رحلات بحسب حاجتك |
 | **8** | [**الحالات بحسب المشكلة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) | دراسات الحالة مرتبة بحسب المشكلة التجارية (خدمة العملاء، والمواعيد، والمخزون، والمبيعات، وغيرها)، ولكل حالة وسم بنوع الدليل الذي وراءها |
 
@@ -44,11 +44,11 @@
 
 أسّسها ويشرف عليها **أ.د. ممدوح العنزي** مبادرةً شخصية مستقلة، وتتطور بمساهمات المجتمع.
 
-**الحالة:** الإصدار 0.16، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) بعد رفع تجميد المحتوى ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 4 ديسمبر 2026
+**الحالة:** الإصدار 0.16، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) بعد رفع تجميد المحتوى، ومعه تحسينات لم تُصدر بعد في رقم جديد: تجربة المؤسس، والبحث المرتَّب، والأدوات بالإنجليزية ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 10 ديسمبر 2026
 
 | زيارتك الأولى؟ | تريد التصفح على الموقع؟ | تريد المساهمة؟ |
 |---|---|---|
-| [ابدأ من هنا](START-HERE.md): صفحة واحدة ترشدك إلى مسارك، وتجيب عن الأسئلة الشائعة | [الصفحة الرئيسية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/)، والمحتوى كله صفحاتٍ ثابتة على الموقع، لكل منها سطر جاهزية وروابط ملاحظات | [ساهم معنا](#ساهم-معنا): كل مساهمة مرحَّب بها، ولا تحتاج إلى Git |
+| [ابدأ من هنا](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html): ست رحلات بحسب حاجتك، و[عن المرجع](START-HERE.md) للأسئلة الشائعة | [الصفحة الرئيسية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/)، والمحتوى كله صفحاتٍ ثابتة على الموقع بشريط تنقل واحد، لكل منها سطر جاهزية وروابط ملاحظات | [ساهم معنا](#ساهم-معنا): كل مساهمة مرحَّب بها، ولا تحتاج إلى Git |
 
 ---
 
@@ -60,9 +60,9 @@
 |---|---|---|
 | 1. [قاعدة المعرفة](knowledge/README.md) | الدروس الثمانية والعشرون مرتبةً بحسب الموضوع، تُقرأ دون التسجيل في مقرر | متاح؛ لم يُجرَّب مع متعلمين |
 | 2. [**إطار المعرفة بالسوق السعودي**](02-saudi-market-knowledge-framework/README.md) | اثنا عشر مجالاً: التأسيس، تنظيم الذكاء الاصطناعي، البيانات، الأمن السيبراني، الضرائب، التمويل، الملكية الفكرية، التجارة الإلكترونية، التوظيف، القطاعات، ذكاء السوق، المشتريات الحكومية. ومعها [سجل تنظيمي](02-saudi-market-knowledge-framework/regulatory-register.md) و[قائمة امتثال](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) و[دليل الجهات الرسمية](02-saudi-market-knowledge-framework/official-directory.md) و[حقيبة امتثال](02-saudi-market-knowledge-framework/compliance-toolkit/). لكل معلومة مصدر وتاريخ تحقق | **المحور الأبرز.** متاح؛ لم يراجعه محامٍ ولا مستشار ضريبي |
-| 3. [حقيبة المؤسس](04-entrepreneur-toolkit/README.md) | خمسة عشر قالباً ثنائي اللغة، وأربع حاسبات بنسخ في المتصفح، و[اثنا عشر وكيلاً للمؤسس](02-saudi-market-knowledge-framework/founder-agents/README.md) يُضاف تعريف كل منها إلى أي مساعد ذكي | متاح؛ سُجّلت محادثات اختبار أحد عشر وكيلاً مرة واحدة بمساعد واحد، ولم يُجرَّب مع مؤسسين |
+| 3. [حقيبة المؤسس](04-entrepreneur-toolkit/README.md) | خمسة عشر قالباً ثنائي اللغة، وأربع حاسبات بنسخ في المتصفح بالعربية والإنجليزية، و[اثنا عشر وكيلاً للمؤسس](02-saudi-market-knowledge-framework/founder-agents/README.md) يُضاف تعريف كل منها إلى أي مساعد ذكي | متاح؛ سُجّلت محادثات اختبار أحد عشر وكيلاً مرة واحدة بمساعد واحد، ولم يُجرَّب مع مؤسسين |
 | 4. [مختبر الهندسة والتطبيق](05-agentic-ai-lab/README.md) | [ثمانية مختبرات](03-courses/02-build/labs/README.md) تعمل دون مفتاح API ودون تكلفة؛ و[خمسة قوالب وكلاء](05-agentic-ai-lab/agent-templates/workflows/README.md) تُستورد في n8n وتفرض جدول الإشراف بالشيفرة؛ و[ثمانية عشر تمريناً](05-agentic-ai-lab/exercises/README.md)؛ و[مشروع مرجعي كامل](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md): متجر مختلق من المشكلة إلى التجربة المضبوطة، بوكيل يعمل بالعربية والإنجليزية، وكل ما فيه من أعمال وأرقام مختلق ومُعلَن ذلك | مختبَر تقنياً؛ شُغّلت تعليمات القوالب ثلاث مرات مع نموذج لغوي خارج n8n ([النتائج](05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.md))، ولم تُربط بقناة ولا منشأة |
-| 5. [دراسات الحالة](06-case-studies/README.md) | خمس عشرة حالة تشغيل من مصادر منشورة (ثمانٍ منها سعودية) بمستويات دليل، واثنتان وعشرون صفحة شركات موثّقة، وستة سيناريوهات | متاح؛ ننتظر حالات يكتبها أصحابها |
+| 5. [دراسات الحالة](06-case-studies/README.md) | خمس عشرة حالة تشغيل من مصادر منشورة (ثمانٍ منها سعودية) بمستويات دليل، واثنتان وعشرون صفحة شركات موثّقة، و[اثنتا عشرة دراسة حالة لشركات ناشئة سعودية](06-case-studies/saudi-agentic-startups.md) مع تحدياتها التطبيقية، وستة سيناريوهات؛ وكلها مرتبة أيضاً [بحسب المشكلة التجارية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) | متاح؛ ننتظر حالات يكتبها أصحابها |
 | 6. [مكتبة المنهجيات والنماذج](09-methodology-library/README.md) | سبع وثمانون بطاقة موحّدة، لكل منها مصدر وقالب ومثال، وخمسة عشر مخططاً، و[صفحة تصفّح](library.html) | متاح؛ لم تُجرَّب البطاقات مع متدربين |
 | 7. الأكاديمية ومسارات التعلّم | المقررات الأربعة، و[رحلة المشروع](journey/README.md) الاختيارية، و[مسارات التعلّم](01-academy/learning-pathways.md)، و[حقيبة المدرّس](01-academy/instructor-kit/README.md)، و[دفتر المشروع](workbook/index.html) ([التفصيل أدناه](#المسار-الموجَّه-الأكاديمية-ورحلة-المشروع)) | الإصدار الأول من المحتوى متاح؛ لم يُجرَّب أي مقرر مع فوج |
 | 8. الفرص والمجتمع | [منصة فرص الذكاء الاصطناعي الوكيلي](opportunities/README.md)، و[تحدي ريادة الأعمال في الذكاء الاصطناعي الوكيلي](challenge/README.md)، و[سجل الأثر](impact/README.md)، و[المجتمع ومعرض المشاريع](08-community/README.md) | **لم يبدأ فعلياً:** سجل المنصة فارغ، ولم يُفتح باب التقديم في التحدي |
@@ -81,10 +81,12 @@
 
 ## اختر مسارك
 
+لا تحتاج إلى معرفة ترتيب المرجع: صفحة [ابدأ من هنا](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) تأخذك من حاجتك إلى الموارد في ست رحلات، وفيها مربع تصف فيه وضعك بكلماتك فيقترح عليك موارد ويقول لماذا. ومن أراد مدخلاً بحسب دوره فهذا الجدول:
+
 | من أنت؟ | ابدأ بـ | ثم |
 |---|---|---|
 | رائد أعمال لديه فكرة | [التشخيص](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) بمرحلة «فكرة»، ثم [الدليل 1](guides/01-discover-and-validate-an-opportunity.md) | [المقرر 1](03-courses/01-opportunity/syllabus.md) بالمسار الأساسي، إن أردت التعمق |
-| صاحب منشأة صغيرة أو متوسطة | [الدليل 2](guides/02-agentic-ai-in-your-business.md) و[تقييم فرص الوكلاء في المتصفح](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) | [الوحدة 1.4](03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md)، ثم [قائمة الامتثال للمؤسس](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) |
+| صاحب منشأة صغيرة أو متوسطة | [الدليل 2](guides/02-agentic-ai-in-your-business.md) و[تقييم فرص الوكلاء في المتصفح](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html) ([بالإنجليزية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html)) | [الوحدة 1.4](03-courses/01-opportunity/lessons/1-4-workflow-shadowing.md)، ثم [قائمة الامتثال للمؤسس](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) |
 | مطوّر أو مؤسس تقني | [الدليل 3](guides/03-build-your-first-agent.md) و[مختبرات المقرر 2](03-courses/02-build/labs/README.md) | [المشروع المرجعي](06-case-studies/reference-ventures/saudi-sme-order-operations/README.md) و[الدليل 7](guides/07-evaluate-an-agent-before-deployment.md) |
 | باحث عن الأنظمة والمتطلبات | [الدليل 4](guides/04-saudi-regulations-for-ai-founders.md) | [السجل التنظيمي](02-saudi-market-knowledge-framework/regulatory-register.md) و[إطار المعرفة](02-saudi-market-knowledge-framework/README.md) |
 | طالب أو مستقل | [حقيبة المؤسس](04-entrepreneur-toolkit/README.md) | [قاعدة المعرفة](knowledge/README.md) و[دراسات الحالة](06-case-studies/README.md) |
@@ -94,7 +96,7 @@
 
 ## ابدأ خلال ساعة
 
-1. [شخّص جاهزية مشروعك](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html)، أو املأ [لوحة فكرة المشروع](04-entrepreneur-toolkit/01-startup-idea-canvas.md) إن لم تتضح الفكرة بعد.
+1. اختر تجربة من [الإنجازات العملية السريعة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.html)، أو [شخّص جاهزية مشروعك](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html)، أو املأ [لوحة فكرة المشروع](04-entrepreneur-toolkit/01-startup-idea-canvas.md) إن لم تتضح الفكرة بعد.
 2. راجع [قائمة الامتثال للمؤسس](02-saudi-market-knowledge-framework/founder-compliance-checklist.md) لتعرف المتطلبات النظامية التي تنتظرك.
 3. انسخ [قالب سياق المؤسس](04-entrepreneur-toolkit/10-founder-context-template.md) إلى مساعدك الذكي المفضل.
 4. شغّل [المرشد التنظيمي](02-saudi-market-knowledge-framework/founder-agents/README.md#reference-agent-saudi-regulatory-navigator) أو أحد [وكلاء المؤسس](02-saudi-market-knowledge-framework/founder-agents/README.md) أو إحدى [المهارات الريادية](05-agentic-ai-lab/skills/README.md) على فكرتك.
@@ -163,18 +165,18 @@ python3 -m order_agent.cli "ما حالة طلبي رقم 84522؟"
 
 يُقاس على [خمسة مستويات](ecosystem/impact-model.md)، من الوصول إلى النتيجة التجارية، لا يتوقف أي منها على فوج، وب[مؤشرات نتائج](ROADMAP.md#outcome-kpis) أولها: **مؤسسون طبّقوا مورداً من المرجع على قرار حقيقي، بدليل.** ولا يُقاس بعدد المقررات والدروس والصفحات والسجلات.
 
-**الأرقام اليوم:** أول تسجيل لزيارات GitHub بلغ 295 مشاهدة من 42 زائراً يومياً مميزاً بين 19 نوفمبر و2 ديسمبر 2026، ومنها زيارات المؤسس نفسه ([السجل](impact/traffic.csv)). لم يصل بعد أي بلاغ «استخدمت هذا»، ولم يراجع مختص أي صفحة، ولم تُجرَ تجربة مع منشأة، وكل صفوف سجل الأثر أصفار. ولم يبدأ أي فوج، ولا يُخطَّط له إلا إن تولّته جهة مستضيفة. والخطوة التالية في [الأفق الثالث](ROADMAP.md#الأفق-3-التحقق-الميداني-والتفعيل): جلسات تحقق مع مؤسسين حقيقيين، ومراجعة مختصين للصفحات الأعلى خطراً، وتجربة أولى مع متجر حقيقي.
+**الأرقام اليوم:** أول تسجيل لزيارات GitHub بلغ 295 مشاهدة من 42 زائراً يومياً مميزاً بين 19 نوفمبر و2 ديسمبر 2026، ومنها زيارات المؤسس نفسه ([السجل](impact/traffic.csv)). لم يصل بعد أي بلاغ «استخدمت هذا»، ولم يراجع مختص أي صفحة، ولم تُجرَ تجربة مع منشأة، وكل صفوف سجل الأثر أصفار. ولم يبدأ أي فوج، ولا يُخطَّط له إلا إن تولّته جهة مستضيفة. والخطوة التالية في [الأفق الثالث](ROADMAP.md#الأفق-3-التحقق-الميداني-والتفعيل): جلسات تحقق مع مؤسسين حقيقيين، ومراجعة مختصين للصفحات الأعلى خطراً، وتجربة أولى مع متجر حقيقي. ولقياس سرعة وصول الزائر الأول إلى مورد مفيد، دون أي تتبع للزوار، أُعدّ [بروتوكول جلسات المؤسسين الموجَّهة](impact/founder-sessions.md): خمس مهام مؤقتة لخمسة مؤسسين، ولم تُعقد أي جلسة بعد.
 
 ### الجاهزية والشفافية
 
-نعرض ما أُنجز كما هو، دون زيادة. حالة كل بند ونتائج الفحوص في [تقرير جاهزية الإصدار](RELEASE-READINESS.md) و[تقرير مراجعة الجودة](03-courses/QA-REPORT.md)، ومستوى الدليل على كل مورد في [دليل الموارد](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) و[الحوكمة ومستويات الدليل](ecosystem/governance.md).
+نعرض ما أُنجز كما هو، دون زيادة. حالة كل بند ونتائج الفحوص في [تقرير جاهزية الإصدار](RELEASE-READINESS.md) و[تقرير مراجعة الجودة](03-courses/QA-REPORT.md)، ومستوى الدليل على كل مورد في [مكتبة الموارد](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) و[الحوكمة ومستويات الدليل](ecosystem/governance.md).
 
 | متاح للاستخدام | جارٍ تطويره | لم يخضع للاختبار حتى الآن |
 |---|---|---|
 | المحتوى الأول للمقررات الأربعة | إعادة ما حُذف من السجل التنظيمي ودليل التمويل بعد توثيقه من مصدره | لم يُجرَّب أي مقرر مع فوج |
 | إطار المعرفة: دليل منشور واحد على الأقل لكل مجال | خمسة أدلة جديدة مبنية على مصادر محدودة: الملكية الفكرية، التجارة الإلكترونية، التوظيف، القطاعات، المشتريات الحكومية | لم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني |
 | حقيبة المؤسس، والمختبر، ودراسات الحالة | حالات سعودية يكتبها أصحابها | لم تُجرَّب التمارين ولا دفتر المشروع ولا حقيبة المدرّس مع متعلمين |
-| مختبرات المقرر 2 بشيفرة مرجعية مختبَرة | نسخ إنجليزية من الدروس: الدروس عربية بمصطلحات إنجليزية وملخص إنجليزي | معيار الإتمام لم يُطبَّق على فوج |
+| مختبرات المقرر 2 بشيفرة مرجعية مختبَرة، وأدوات المتصفح السبع عشرة بالعربية والإنجليزية | نسخ إنجليزية من الدروس: الدروس عربية بمصطلحات إنجليزية وملخص إنجليزي؛ وملف المشروع ما زال عربياً | معيار الإتمام لم يُطبَّق على فوج |
 | وكلاء المؤسس الاثنا عشر، وقوالب الوكلاء الخمسة القابلة للتشغيل | مجموعة تقييم من رسائل حقيقية باللهجة السعودية | سُجّلت محادثات اختبار الوكلاء 2 إلى 12 مرة واحدة بمساعد واحد (21 نوفمبر 2026)، ولم يستخدمها مؤسس |
 | فحص آلي للروابط واختبارات عند كل تعديل | ربط القوالب القابلة للتشغيل بقنوات وأنظمة حقيقية | شُغّلت تعليمات القوالب والمختبر مرة واحدة مع نموذج لغوي حقيقي خارج n8n (21 نوفمبر 2026)، ومرة مع نموذج محلي صغير على حاسب محمول (22 نوفمبر 2026: 38 من 47 حالة في القوالب)، ولم تُجرَّب عبر عقدة HTTP |
 | التشخيص وأدوات المتصفح وأدلة الأسئلة | معايرة التشخيص بتقارير مؤسسين حقيقيين | لم يستخدم التشخيص ولا أدوات المتصفح مستخدم مسجَّل بعد، وأوزان التشخيص وتقديراته من وضع مصممه |
@@ -240,7 +242,7 @@ flowchart LR
 ### أين تشتد الحاجة الآن
 
 - **استخدمه وأخبرنا:** [«استخدمت هذا»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml) أو [«شيء أوقفني»](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md). هذا أهم ما يحتاجه المرجع اليوم.
-- **جلسة تحقق مدتها 45 دقيقة** إن كنت مؤسساً أو صاحب منشأة صغيرة: [حزمة الجلسة](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session).
+- **جلسة تحقق مدتها 45 دقيقة** إن كنت مؤسساً أو صاحب منشأة صغيرة: [حزمة الجلسة](08-community/adoption-kit.md#جلسة-التحقق-مع-مؤسس--founder-validation-session)، أو جلسة موجَّهة لقياس الوصول إلى أول قيمة وفق [بروتوكول الجلسات](impact/founder-sessions.md).
 - مختص قانوني أو ضريبي أو أمني أو في حماية البيانات يراجع إحدى الصفحات ذات الأولوية في [برنامج المراجعة](ecosystem/expert-review.md).
 - توثيق ما حُذف من السجل التنظيمي ودليل التمويل، وإضافة ما لا تذكره صفحات البرامج من مبالغ وشروط.
 - متجر إلكتروني يقبل التجربة صفر: رسائل مصدَّرة أولاً، ثم [وضع الظل](05-agentic-ai-lab/agent-templates/workflows/shadow-mode/README.md) بالتوازي مع موظفيه.
@@ -263,17 +265,18 @@ flowchart LR
 
 | المسار | المحتوى |
 |---|---|
+| `start.html`، `quick-wins.html`، `cases.html` | تجربة المؤسس: ست رحلات بحسب الحاجة، وست تجارب عملية سريعة، والحالات بحسب المشكلة، بالعربية والإنجليزية (مولَّدة بـ`tools/build_founder.py` من `tools/founder_data.py`؛ المعمارية في [تجربة المؤسس](ecosystem/founder-experience.md)) |
 | `diagnostic.html`، [`diagnostic/`](diagnostic/README.md) | تشخيص جاهزية المشروع: الصفحة، ونموذج الأسئلة ومنهجيته |
-| `tools.html` | أدوات المتصفح الخمس |
-| `venture/`، [`04-entrepreneur-toolkit/venture-tools/`](04-entrepreneur-toolkit/venture-tools/README.md) | رحلة المشروع: اثنتا عشرة أداة في ست مراحل، وملف المشروع المحلي، وبيانات فحص الامتثال المبنية من السجل التنظيمي (مولَّدة بـ`tools/build_venture.py`)، وتوثيق كل أداة |
+| `tools.html`، `tools.en.html` | أدوات المتصفح الخمس بالعربية والإنجليزية |
+| `venture/`، [`04-entrepreneur-toolkit/venture-tools/`](04-entrepreneur-toolkit/venture-tools/README.md) | رحلة المشروع: اثنتا عشرة أداة في ست مراحل، لكل منها صفحة عربية وأخرى إنجليزية، وملف المشروع المحلي، وبيانات فحص الامتثال المبنية من السجل التنظيمي (مولَّدة بـ`tools/build_venture.py`)، وتوثيق كل أداة |
 | `hub.html`، [`hub/`](hub/README.md) | مركز موارد المؤسس: الصفحة، وسجلات الموارد ورحلاتها، والمنهجية، وتقرير التحقق، وسياسة التحديث، والثغرات |
 | [`guides/`](guides/README.md) | أدلة الأسئلة العشرة: من سؤال عملي إلى الموارد التي تجيب عنه |
 | [`knowledge/`](knowledge/README.md) | قاعدة المعرفة: الدروس الثمانية والعشرون مرتبةً بحسب الموضوع (مولَّدة) |
 | [`ecosystem/`](ecosystem/README.md) | هوية المبادرة، ومعمارية المحتوى، وسجل الترحيل، والحوكمة، ونموذج الأثر، والآفاق الخمسة |
-| `catalog/`، `explore.html` | فهرس الموارد ودليلها القابل للتصفية (مولَّدان) |
+| `catalog/`، `explore.html` | فهرس الموارد ومكتبتها الموحّدة: بحث مرتَّب (`assets/site/search-core.js`) وتصفية بالدور والسؤال والمرحلة واللغة والمجال (مولَّدان) |
 | `pages/` | صفحة ثابتة لكل ملف Markdown، يبنيها `tools/build_pages.py` |
 | [`journey/`](journey/README.md) | **مسار موجَّه اختياري:** رحلة المشروع في اثني عشر أسبوعاً، بمراحلها الأربع وبوابات اجتيازها الثلاث |
-| [`impact/`](impact/README.md) | سجل الأثر: ما أنجزه المشاركون، وقواعد إثباته |
+| [`impact/`](impact/README.md) | سجل الأثر: ما أنجزه المشاركون، وقواعد إثباته، و[بروتوكول جلسات المؤسسين](impact/founder-sessions.md) |
 | [`opportunities/`](opportunities/README.md) | منصة الفرص: سجل مشكلات المنشآت وأداة التحقق منه. السجل فارغ اليوم |
 | [`challenge/`](challenge/README.md) | التحدي: خطواته الست عشرة، ومعيار الاختيار، وورقة اتفاق الاستضافة. لم يُفتح باب التقديم |
 | [`01-academy/`](01-academy/) | الرؤية والرسالة، الإطار التعليمي، إطار الكفايات، مسارات التعلّم، حقيبة المدرّس |
@@ -287,7 +290,7 @@ flowchart LR
 | [`09-methodology-library/`](09-methodology-library/README.md) | مكتبة المنهجيات والنماذج: بطاقة موحّدة لكل نموذج، و[صفحة تصفّح](library.html) |
 | [`workbook/`](workbook/index.html) | دفتر المشروع |
 | [`assets/videos/`](assets/videos/README.md) | سلسلة الفيديوهات «من الفرصة إلى المشروع» ونصوص تعليقها |
-| `tools/` · `tests/` | أدوات البناء والفحص واختباراتها؛ تُشغَّل كلها بالأمر `make check` |
+| `tools/` · `tests/` | أدوات البناء والفحص واختباراتها، ومنها `tools/site_nav.py` لشريط التنقل الموحّد؛ تُشغَّل كلها بالأمر `make check` |
 | [`SOURCES.md`](SOURCES.md) | سجل المصادر: كل معلومة خارجية بمصدرها وتاريخ التحقق منها |
 
 ## الترخيص والاستشهاد
