@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مرشد المؤسس: معمارية مقترحة · Founder Companion architecture · SAAEA</title>
-<meta name="description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration deferred pending an owner decision">
+<meta name="description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, ranked word search with Arabic stemming and glossary synonyms); AI integration deferred · Option B approved by the…">
 <link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
 <meta property="og:title" content="مرشد المؤسس: معمارية مقترحة · Founder Companion architecture">
-<meta property="og:description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration deferred pending an owner decision">
+<meta property="og:description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, ranked word search with Arabic stemming and glossary synonyms); AI integration deferred · Option B approved by the…">
 <meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html">
 <meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
 <link rel="icon" href="data:,">
@@ -49,7 +49,7 @@
     <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="مرشد-المؤسس-معمارية-مقترحة--founder-companion-architecture" dir="auto">مرشد المؤسس: معمارية مقترحة · Founder Companion architecture</h1>
-<p dir="auto"><strong>Status:</strong> 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration <strong>deferred</strong> pending an owner decision</p>
+<p dir="auto"><strong>Status:</strong> 10 December 2026 · Foundations implemented (index, retrieval interface, ranked word search with Arabic stemming and glossary synonyms); AI integration <strong>deferred</strong> · Option B approved by the owner and implemented the same day</p>
 <div dir="rtl">
 
 <p dir="auto">الغاية مرشد يكتب له المؤسس «أدير منشأة لوجستية صغيرة وأريد استخدام الوكلاء ولا أعرف من أين أبدأ»، فيفهم سياقه، ويقترح موارد من المرجع، ويشرح سبب كل اقتراح، ويقترح تمريناً وخطوة تالية. <strong>الشرط الذي لا استثناء له:</strong> لا يقترح مورداً غير موجود، ولا يدّعي قدرة ليست في المرجع. ما بُني الآن هو الأساس الذي يضمن ذلك: فهرس موحّد، وواجهة استرجاع، ومطابقة بالكلمات تعمل في المتصفح دون خادم. أما الفهم الدلالي بنموذج لغوي فمؤجل حتى يتخذ صاحب المبادرة قرار التكلفة والاعتمادية الموضح أدناه.</p>
@@ -80,9 +80,14 @@
 <td dir="auto"><code dir="ltr">tools/founder_data.py</code> (<code dir="ltr">INTENT_WORDS</code>)</td>
 </tr>
 <tr>
-<td dir="auto">Word-matching finder</td>
+<td dir="auto">Ranked word search (option B)</td>
 <td dir="auto"><strong>Implemented</strong></td>
-<td dir="auto"><code dir="ltr">assets/site/finder.js</code> on <code dir="ltr">start.html</code></td>
+<td dir="auto"><code dir="ltr">assets/site/search-core.js</code>, used by the library (inlined) and the finder (<code dir="ltr">assets/site/finder.js</code>)</td>
+</tr>
+<tr>
+<td dir="auto">Search synonyms</td>
+<td dir="auto"><strong>Implemented</strong></td>
+<td dir="auto">239 Arabic/English pairs: every row of the four course glossaries, plus everyday words in <code dir="ltr">tools/catalog_data.py</code> (<code dir="ltr">SEARCH_SYNONYMS</code>)</td>
 </tr>
 <tr>
 <td dir="auto">Semantic retrieval</td>
@@ -95,7 +100,7 @@
 <td dir="auto">Options below</td>
 </tr>
 </tbody></table></div>
-<p dir="auto">The finder is honest about what it is: the page says it is word matching, not AI, that it only suggests existing resources, and that it may miss a relevant one described in different words. It weights rare words above common ones (inverse document frequency), a title match above a description match, and something to do (a guide, tool, template, calculator, workflow or exercise) slightly above something to read. Each suggestion shows the words that matched it. It runs entirely in the browser and sends nothing.</p>
+<p dir="auto">The search is honest about what it is: the page says it is word search, not AI, that it only suggests existing resources, and that it may miss a relevant one described in different words. It ranks with BM25 over three weighted fields (title 3, problem and output 2, description 1), reduces Arabic words to an approximate stem (clitics such as و، ب، ل، ال and common endings removed, never a root letter), lets an Arabic term find its English glossary pair and the reverse at 0.6 weight, and accepts a prefix of four letters or more at half weight. The finder ranks something to do (a guide, tool, template, calculator, workflow or exercise) slightly above something to read. Each result shows the words that matched it. It runs entirely in the browser and sends nothing. <code dir="ltr">tests/test_search.py</code> runs it in Node against the real catalog with seven ordinary founder queries.</p>
 <h2 id="the-grounding-contract" dir="auto">The grounding contract</h2>
 <p dir="auto">Whatever produces recommendations in future, it must return only this structure, and the page must render nothing else:</p>
 <pre dir="ltr"><code class="language-json">{
@@ -131,16 +136,16 @@
 </tr>
 </thead>
 <tbody><tr>
-<td dir="auto"><strong>A. Word matching</strong> (current)</td>
-<td dir="auto"><code dir="ltr">finder.js</code>, inverse document frequency</td>
+<td dir="auto"><strong>A. Word matching</strong> (replaced)</td>
+<td dir="auto">inverse document frequency on substrings</td>
 <td dir="auto">None</td>
 <td dir="auto">Complete</td>
 <td dir="auto">Fair; misses synonyms and dialect</td>
 </tr>
 <tr>
-<td dir="auto"><strong>B. Better lexical search</strong></td>
-<td dir="auto">BM25 with an Arabic light stemmer and a synonym list built from the glossaries, computed at build time</td>
-<td dir="auto">None; standard library only</td>
+<td dir="auto"><strong>B. Better lexical search</strong> (current)</td>
+<td dir="auto">BM25 with an Arabic light stemmer and a synonym list built from the glossaries</td>
+<td dir="auto">None</td>
 <td dir="auto">Complete</td>
 <td dir="auto">Good for formal Arabic; dialect still weak</td>
 </tr>
@@ -159,7 +164,7 @@
 <td dir="auto">Very good</td>
 </tr>
 </tbody></table></div>
-<p dir="auto"><strong>Recommendation.</strong> Do B next: it needs no dependency, keeps the site static, and improves Arabic recall. Run moderated sessions with founders (see the <a href="../../pages/ecosystem/founder-experience.html#measurement-time-to-first-value">measurement framework</a>) before deciding on C, because the evidence for whether word matching is good enough does not exist yet. Option D changes the project&#39;s nature (a server, a key, visitor text leaving the browser) and is a decision for the owner.</p>
+<p dir="auto"><strong>Recommendation.</strong> B is done (approved 10 December 2026). Run moderated sessions with founders (see the <a href="../../pages/ecosystem/founder-experience.html#measurement-time-to-first-value">measurement framework</a>) before deciding on C, because the evidence for whether word matching is good enough does not exist yet. Option D changes the project&#39;s nature (a server, a key, visitor text leaving the browser) and is a decision for the owner.</p>
 <h2 id="decisions-needed-from-the-owner" dir="auto">Decisions needed from the owner</h2>
 <ol>
 <li dir="auto">Whether the project accepts a third-party model download in the browser (option C).</li>
@@ -170,9 +175,9 @@
 
 <h2 id="بالعربية-باختصار" dir="auto">بالعربية باختصار</h2>
 <ul>
-<li dir="auto"><strong>بُني الآن:</strong> فهرس موحّد بحقوله، وتوجيه إلى الرحلات الست، ومطابقة بالكلمات في المتصفح تقول لماذا اقترحت كل مورد، ولا تقترح إلا ما في الفهرس.</li>
+<li dir="auto"><strong>بُني الآن:</strong> فهرس موحّد بحقوله، وتوجيه إلى الرحلات الست، وبحث مرتَّب بالكلمات في المكتبة وصفحة «ابدأ من هنا» يردّ الكلمة إلى جذرها التقريبي ويقابل المصطلح العربي بالإنجليزي من مسارد المقررات، ويقول لماذا اقترح كل مورد، ولا يقترح إلا ما في الفهرس.</li>
 <li dir="auto"><strong>عقد الإسناد:</strong> أي نموذج مستقبلاً يعيد معرّفات من الفهرس وجملة تعليل فقط، والعنوان والرابط ومستوى الدليل تأتي من الفهرس لا من النموذج.</li>
-<li dir="auto"><strong>التوصية:</strong> بحث معجمي أفضل دون اعتماديات أولاً، ثم جلسات مع مؤسسين، ثم قرار التضمينات أو النموذج اللغوي، وهذا الأخير قرار لصاحب المبادرة لأنه يتطلب خادماً ومفتاحاً وإشعار خصوصية.</li>
+<li dir="auto"><strong>التوصية:</strong> نُفّذ البحث المعجمي المحسّن دون اعتماديات. التالي جلسات مع مؤسسين، ثم قرار التضمينات أو النموذج اللغوي، وهذا الأخير قرار لصاحب المبادرة لأنه يتطلب خادماً ومفتاحاً وإشعار خصوصية.</li>
 </ul>
 </div>
     </article>

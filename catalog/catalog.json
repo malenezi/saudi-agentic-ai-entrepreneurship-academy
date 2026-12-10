@@ -405,6 +405,964 @@
    "en": "In English"
   }
  ],
+ "synonyms": [
+  [
+   "الوكيل",
+   "Agent"
+  ],
+  [
+   "المحادث الآلي",
+   "Chatbot"
+  ],
+  [
+   "أتمتة سير العمل",
+   "Workflow automation"
+  ],
+  [
+   "استخدام الأدوات",
+   "Tool use"
+  ],
+  [
+   "الذاكرة والحالة",
+   "Memory / State"
+  ],
+  [
+   "سلّم الاستقلالية",
+   "Autonomy ladder"
+  ],
+  [
+   "الاستقلالية المحدودة",
+   "Bounded autonomy"
+  ],
+  [
+   "بوابة الموافقة",
+   "Approval gate"
+  ],
+  [
+   "مسار التصعيد",
+   "Escalation path"
+  ],
+  [
+   "الإشراف البشري",
+   "Human-in-the-loop"
+  ],
+  [
+   "المراقبة البشرية للتنفيذ",
+   "Human-on-the-loop"
+  ],
+  [
+   "القيادة البشرية",
+   "Human-in-command"
+  ],
+  [
+   "ضريبة التحقق",
+   "Verification tax"
+  ],
+  [
+   "نظام متعدد الوكلاء",
+   "Multi-agent system"
+  ],
+  [
+   "مهمة",
+   "Task"
+  ],
+  [
+   "مسار عمل",
+   "Workflow"
+  ],
+  [
+   "عملية",
+   "Business process"
+  ],
+  [
+   "وتد سير العمل",
+   "Workflow wedge"
+  ],
+  [
+   "نظام السجل",
+   "System of record"
+  ],
+  [
+   "المشغِّل",
+   "Trigger"
+  ],
+  [
+   "زمن العمل",
+   "Touch time"
+  ],
+  [
+   "زمن الانتظار",
+   "Waiting time"
+  ],
+  [
+   "الإنجاز الصحيح من أول مرة",
+   "First-pass yield"
+  ],
+  [
+   "نسبة الاستثناءات",
+   "Exception rate"
+  ],
+  [
+   "إعادة العمل",
+   "Rework"
+  ],
+  [
+   "التسليم",
+   "Handoff"
+  ],
+  [
+   "سطح التكامل",
+   "Integration surface"
+  ],
+  [
+   "موقع العمل الفعلي",
+   "Gemba"
+  ],
+  [
+   "العمل كما يُنجز",
+   "Work-as-done"
+  ],
+  [
+   "العمل الخفي",
+   "Invisible work"
+  ],
+  [
+   "قاعدة غير مكتوبة",
+   "Unwritten rule"
+  ],
+  [
+   "نقطة الاختناق",
+   "Bottleneck"
+  ],
+  [
+   "نقطة الفشل",
+   "Failure point"
+  ],
+  [
+   "السبب الجذري",
+   "Root cause"
+  ],
+  [
+   "الهدر",
+   "Waste"
+  ],
+  [
+   "زمن الدورة",
+   "Cycle time"
+  ],
+  [
+   "كفاءة دورة العملية",
+   "Process cycle efficiency"
+  ],
+  [
+   "نسبة إعادة العمل",
+   "Rework rate"
+  ],
+  [
+   "التكلفة المحمّلة",
+   "Loaded cost"
+  ],
+  [
+   "تكلفة التأخير",
+   "Cost of delay"
+  ],
+  [
+   "أثر المراقبة",
+   "Observer effect"
+  ],
+  [
+   "اكتشاف العملاء",
+   "Customer discovery"
+  ],
+  [
+   "ملف العميل المثالي",
+   "Ideal Customer Profile (ICP)"
+  ],
+  [
+   "العمل المطلوب إنجازه",
+   "Jobs to Be Done (JTBD)"
+  ],
+  [
+   "لجنة الشراء",
+   "Buying committee"
+  ],
+  [
+   "سلّم قوة الدليل",
+   "Evidence hierarchy"
+  ],
+  [
+   "قيل مقابل فُعل",
+   "Said versus did"
+  ],
+  [
+   "الدليل الناقض",
+   "Disconfirming evidence"
+  ],
+  [
+   "الانحياز التأكيدي",
+   "Confirmation bias"
+  ],
+  [
+   "التشبّع",
+   "Saturation"
+  ],
+  [
+   "الاستعداد للدفع",
+   "Willingness to pay"
+  ],
+  [
+   "التسعير بالنتيجة",
+   "Outcome pricing"
+  ],
+  [
+   "الخدمة كبرمجيات",
+   "Service-as-Software"
+  ],
+  [
+   "قيمة المهمة",
+   "Value per task"
+  ],
+  [
+   "تكلفة المهمة المنجزة",
+   "Cost per resolved task"
+  ],
+  [
+   "نسبة النجاح",
+   "Success rate"
+  ],
+  [
+   "تكلفة الخدمة",
+   "Cost to serve"
+  ],
+  [
+   "الهامش الإجمالي",
+   "Gross margin"
+  ],
+  [
+   "نقطة التعادل",
+   "Break-even"
+  ],
+  [
+   "السوق الممكن الوصول إليه",
+   "Reachable market"
+  ],
+  [
+   "الميزة المستدامة",
+   "Moat"
+  ],
+  [
+   "الغلاف الرقيق",
+   "Thin wrapper"
+  ],
+  [
+   "نظام حماية البيانات الشخصية",
+   "PDPL"
+  ],
+  [
+   "البيانات الحساسة",
+   "Sensitive data"
+  ],
+  [
+   "تقليل البيانات",
+   "Data minimisation"
+  ],
+  [
+   "الفوترة الإلكترونية",
+   "E-invoicing"
+  ],
+  [
+   "السجل التنظيمي",
+   "Regulatory register"
+  ],
+  [
+   "مهنة مرخّصة",
+   "Licensed profession"
+  ],
+  [
+   "ورقة تصميم الوكيل",
+   "Agent design sheet"
+  ],
+  [
+   "التعليمات (تعليمات النظام)",
+   "Instructions / System prompt"
+  ],
+  [
+   "هندسة السياق",
+   "Context engineering"
+  ],
+  [
+   "نافذة السياق",
+   "Context window"
+  ],
+  [
+   "الرمز",
+   "Token"
+  ],
+  [
+   "التوليد المعزز بالاسترجاع",
+   "Retrieval-augmented generation (RAG)"
+  ],
+  [
+   "مصدر الحقيقة",
+   "Source of truth"
+  ],
+  [
+   "المخرجات المنظمة",
+   "Structured output"
+  ],
+  [
+   "المخطط",
+   "Schema"
+  ],
+  [
+   "الاختلاق",
+   "Hallucination"
+  ],
+  [
+   "الكتابة المختلطة",
+   "Code-switching"
+  ],
+  [
+   "نمط الاستدلال والفعل",
+   "ReAct"
+  ],
+  [
+   "استدعاء الأدوات",
+   "Tool calling"
+  ],
+  [
+   "عقد الأداة",
+   "Tool contract"
+  ],
+  [
+   "أقل الصلاحيات",
+   "Least privilege"
+  ],
+  [
+   "الاستقلالية المفرطة",
+   "Excessive agency"
+  ],
+  [
+   "حساب الخدمة",
+   "Service account"
+  ],
+  [
+   "بروتوكول سياق النموذج",
+   "Model Context Protocol (MCP)"
+  ],
+  [
+   "مفتاح منع التكرار",
+   "Idempotency key"
+  ],
+  [
+   "نموذج مستضاف",
+   "Hosted model"
+  ],
+  [
+   "نموذج مفتوح الأوزان",
+   "Open-weight model"
+  ],
+  [
+   "زمن الاستجابة",
+   "Latency"
+  ],
+  [
+   "التكلفة لكل مهمة ناجحة",
+   "Cost per successful task"
+  ],
+  [
+   "مجموعة التقييم",
+   "Evaluation set"
+  ],
+  [
+   "معيار النجاح",
+   "Pass criterion"
+  ],
+  [
+   "خط الأساس",
+   "Baseline"
+  ],
+  [
+   "قاعدة الإطلاق",
+   "Release rule"
+  ],
+  [
+   "الامتناع",
+   "Abstention"
+  ],
+  [
+   "المجموعة المحجوزة",
+   "Held-back set"
+  ],
+  [
+   "حالة متذبذبة",
+   "Flaky case"
+  ],
+  [
+   "النموذج الحَكَم",
+   "LLM-as-a-judge"
+  ],
+  [
+   "الاختبار الرجعي",
+   "Regression testing"
+  ],
+  [
+   "ضوابط الحماية",
+   "Guardrails"
+  ],
+  [
+   "قائمة السماح",
+   "Allow-list"
+  ],
+  [
+   "مصفوفة الإشراف البشري",
+   "Human oversight matrix"
+  ],
+  [
+   "حقن التعليمات",
+   "Prompt injection"
+  ],
+  [
+   "الحقن غير المباشر",
+   "Indirect injection"
+  ],
+  [
+   "محتوى غير موثوق",
+   "Untrusted content"
+  ],
+  [
+   "مفتاح الإيقاف",
+   "Kill switch"
+  ],
+  [
+   "قابلية الرصد والتسجيل",
+   "Observability / Logging"
+  ],
+  [
+   "مسار التنفيذ",
+   "Trace"
+  ],
+  [
+   "المنسّق",
+   "Coordinator"
+  ],
+  [
+   "الخط المتتابع",
+   "Sequential pipeline"
+  ],
+  [
+   "نمط المراجِع",
+   "Reviewer pattern"
+  ],
+  [
+   "تحليل الإخفاق",
+   "Failure analysis"
+  ],
+  [
+   "فئة الخطأ",
+   "Error class"
+  ],
+  [
+   "دورة التحسين",
+   "Improvement cycle"
+  ],
+  [
+   "إثبات الجدوى",
+   "Proof of concept (PoC)"
+  ],
+  [
+   "النموذج الأولي",
+   "Prototype"
+  ],
+  [
+   "المنتج الأولي",
+   "Minimum viable product (MVP)"
+  ],
+  [
+   "البداية (رسالة الترحيب)",
+   "Onboarding"
+  ],
+  [
+   "التحويل إلى موظف",
+   "Human handoff"
+  ],
+  [
+   "زر الإيقاف",
+   "Stop switch"
+  ],
+  [
+   "النص ثنائي الاتجاه",
+   "Bidirectional text"
+  ],
+  [
+   "لكل مقعد",
+   "Per seat"
+  ],
+  [
+   "لكل مهمة منجزة",
+   "Per resolved task"
+  ],
+  [
+   "لكل نتيجة",
+   "Per outcome"
+  ],
+  [
+   "اشتراك بحد استخدام",
+   "Capped subscription"
+  ],
+  [
+   "تسعير هجين",
+   "Hybrid pricing"
+  ],
+  [
+   "خدمة منتَجة",
+   "Productised service"
+  ],
+  [
+   "قابلية الدفاع",
+   "Defensibility"
+  ],
+  [
+   "التسعير من القيمة",
+   "Value-based pricing"
+  ],
+  [
+   "تكلفة المحاولة",
+   "Cost per attempt"
+  ],
+  [
+   "نسبة المراجعة",
+   "Review rate"
+  ],
+  [
+   "نسبة التصعيد",
+   "Escalation rate"
+  ],
+  [
+   "الهامش للمهمة",
+   "Gross margin per task"
+  ],
+  [
+   "نقطة التعادل في نسبة النجاح",
+   "Break-even success rate"
+  ],
+  [
+   "تحليل الحساسية",
+   "Sensitivity analysis"
+  ],
+  [
+   "اختبار الضغط",
+   "Stress test"
+  ],
+  [
+   "توجيه النماذج",
+   "Model routing"
+  ],
+  [
+   "التكاليف الثابتة",
+   "Fixed costs"
+  ],
+  [
+   "جهة التحكم",
+   "Controller"
+  ],
+  [
+   "جهة المعالجة",
+   "Processor"
+  ],
+  [
+   "جهة المعالجة الفرعية",
+   "Sub-processor"
+  ],
+  [
+   "اتفاقية معالجة البيانات",
+   "Data processing agreement (DPA)"
+  ],
+  [
+   "الأساس النظامي",
+   "Legal basis"
+  ],
+  [
+   "إشعار الخصوصية",
+   "Privacy notice"
+  ],
+  [
+   "الاحتفاظ",
+   "Retention"
+  ],
+  [
+   "النقل خارج المملكة",
+   "Transfer outside the Kingdom"
+  ],
+  [
+   "البنود التعاقدية القياسية",
+   "Standard contractual clauses"
+  ],
+  [
+   "تسرب البيانات الشخصية",
+   "Personal data breach"
+  ],
+  [
+   "مسؤول حماية البيانات الشخصية",
+   "Data protection officer (DPO)"
+  ],
+  [
+   "تقييم الأثر",
+   "Impact assessment"
+  ],
+  [
+   "عزل العملاء",
+   "Tenant isolation"
+  ],
+  [
+   "ملف أدلة المشتري",
+   "Buyer evidence pack"
+  ],
+  [
+   "قضية مفتوحة",
+   "Open issue"
+  ],
+  [
+   "بيع يقوده المؤسس",
+   "Founder-led sales"
+  ],
+  [
+   "علامة ثقة",
+   "Trust signal"
+  ],
+  [
+   "القمع",
+   "Funnel"
+  ],
+  [
+   "عميل مرجعي",
+   "Reference customer"
+  ],
+  [
+   "التجربة",
+   "Pilot"
+  ],
+  [
+   "مقياس النجاح",
+   "Success measure"
+  ],
+  [
+   "خطاب النوايا",
+   "Letter of intent (LOI)"
+  ],
+  [
+   "أمر الشراء",
+   "Purchase order"
+  ],
+  [
+   "السجل التجاري",
+   "Commercial register"
+  ],
+  [
+   "التأكيد السنوي",
+   "Annual confirmation"
+  ],
+  [
+   "العنوان الوطني",
+   "National address"
+  ],
+  [
+   "ضريبة القيمة المضافة",
+   "Value added tax (VAT)"
+  ],
+  [
+   "ضريبة الاستقطاع",
+   "Withholding tax"
+  ],
+  [
+   "مزوّد خدمات المدفوعات",
+   "Payment service provider"
+  ],
+  [
+   "منشأة يشغّلها الوكلاء",
+   "Agent-operated company"
+  ],
+  [
+   "معمارية التشغيل",
+   "Operating architecture"
+  ],
+  [
+   "سجل الوكلاء",
+   "Agent register"
+  ],
+  [
+   "مستوى الوكيل",
+   "Agent level"
+  ],
+  [
+   "المالك",
+   "Owner"
+  ],
+  [
+   "السياق المشترك",
+   "Shared context"
+  ],
+  [
+   "حالة المهمة",
+   "Task state"
+  ],
+  [
+   "الذاكرة طويلة الأمد",
+   "Long-term memory"
+  ],
+  [
+   "نقطة الموافقة",
+   "Approval point"
+  ],
+  [
+   "القرار المؤثر",
+   "Consequential decision"
+  ],
+  [
+   "المهمة / التشغيل / استدعاء الأداة",
+   "Task / Run / Tool call"
+  ],
+  [
+   "زمن الإنجاز",
+   "Time to resolution"
+  ],
+  [
+   "المراجعة بالعيّنة",
+   "Sampling"
+  ],
+  [
+   "فترة الثقة",
+   "Confidence interval"
+  ],
+  [
+   "التتبع",
+   "Tracing"
+  ],
+  [
+   "حدّ الإيقاف",
+   "Limit"
+  ],
+  [
+   "عتبة التنبيه",
+   "Alert threshold"
+  ],
+  [
+   "ضبط التغيير",
+   "Change control"
+  ],
+  [
+   "تثبيت الإصدار",
+   "Version pinning"
+  ],
+  [
+   "اختبار الانحدار",
+   "Regression test"
+  ],
+  [
+   "سجل التغيير",
+   "Change log"
+  ],
+  [
+   "الرجوع",
+   "Rollback"
+  ],
+  [
+   "الحادثة",
+   "Incident"
+  ],
+  [
+   "تكلفة في درجات",
+   "Step cost"
+  ],
+  [
+   "سجل مخاطر الذكاء الاصطناعي",
+   "AI risk register"
+  ],
+  [
+   "الضابط",
+   "Control"
+  ],
+  [
+   "الاحتمال والأثر",
+   "Likelihood and impact"
+  ],
+  [
+   "الإفصاح",
+   "Disclosure"
+  ],
+  [
+   "سجل التدقيق",
+   "Audit log"
+  ],
+  [
+   "مستوى الخدمة",
+   "Service level"
+  ],
+  [
+   "حقن التعليمات المباشر",
+   "Direct prompt injection"
+  ],
+  [
+   "حقن التعليمات غير المباشر",
+   "Indirect prompt injection"
+  ],
+  [
+   "إساءة استخدام الأدوات",
+   "Tool misuse"
+  ],
+  [
+   "أقل استقلالية",
+   "Least agency"
+  ],
+  [
+   "تسميم الذاكرة",
+   "Memory poisoning"
+  ],
+  [
+   "إدارة الأسرار",
+   "Secrets management"
+  ],
+  [
+   "الاختبار العدائي",
+   "Red teaming"
+  ],
+  [
+   "المرحلة",
+   "Milestone"
+  ],
+  [
+   "الإيراد الشهري المتكرر",
+   "Monthly recurring revenue"
+  ],
+  [
+   "دعم بلا حصص",
+   "Non-dilutive support"
+  ],
+  [
+   "الفحص النافي للجهالة",
+   "Due diligence"
+  ],
+  [
+   "خارطة التوسع",
+   "Scaling roadmap"
+  ],
+  [
+   "العرض",
+   "Pitch"
+  ],
+  [
+   "الطلب",
+   "The ask"
+  ],
+  [
+   "العرض الحي",
+   "Live demo"
+  ],
+  [
+   "دليل التخرج",
+   "Graduation evidence"
+  ],
+  [
+   "تمرين البناء",
+   "Buildathon"
+  ],
+  [
+   "زبون",
+   "عميل"
+  ],
+  [
+   "زبائن",
+   "عملاء"
+  ],
+  [
+   "محل",
+   "متجر"
+  ],
+  [
+   "دكان",
+   "متجر"
+  ],
+  [
+   "شركة",
+   "منشأة"
+  ],
+  [
+   "سعر",
+   "تسعير"
+  ],
+  [
+   "حجز",
+   "مواعيد"
+  ],
+  [
+   "موعد",
+   "مواعيد"
+  ],
+  [
+   "فاتورة",
+   "فواتير"
+  ],
+  [
+   "ضريبة",
+   "الزكاة والضريبة"
+  ],
+  [
+   "تمويل",
+   "funding"
+  ],
+  [
+   "وكيل",
+   "agent"
+  ],
+  [
+   "وكلاء",
+   "agents"
+  ],
+  [
+   "متجر إلكتروني",
+   "ecommerce"
+  ],
+  [
+   "خدمة العملاء",
+   "customer service"
+  ],
+  [
+   "واتساب",
+   "whatsapp"
+  ],
+  [
+   "مقابلة",
+   "interview"
+  ],
+  [
+   "تجربة تشغيلية",
+   "pilot"
+  ],
+  [
+   "نظام",
+   "regulation"
+  ],
+  [
+   "بيانات شخصية",
+   "pdpl"
+  ],
+  [
+   "مخزون",
+   "inventory"
+  ],
+  [
+   "مستودع",
+   "warehouse"
+  ],
+  [
+   "لوجستي",
+   "logistics"
+  ],
+  [
+   "توصيل",
+   "delivery"
+  ]
+ ],
  "items": [
   {
    "id": "guides-01-discover-and-validate-an-opportunity",
