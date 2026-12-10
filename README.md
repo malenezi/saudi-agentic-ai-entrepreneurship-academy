@@ -21,7 +21,7 @@
 | **1** | [**شخّص جاهزية مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً مرتبطة بموارد المرجع. نحو عشرين دقيقة، ولا يُرسَل شيء مما تكتبه |
 | **2** | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
 | **3** | [**أدلة الأسئلة العشرة**](guides/README.md) | كل دليل يبدأ بقسم «ابدأ اليوم»: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس |
-| **4** | [**دليل الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | موارد المرجع كلها (292 مورداً) مصفّاةً بحسب دورك وسؤالك ومحورها ومستوى الدليل عليها |
+| **4** | [**دليل الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | موارد المرجع كلها (293 مورداً) مصفّاةً بحسب دورك وسؤالك ومحورها ومستوى الدليل عليها |
 | **5** | [**مركز موارد المؤسس السعودي**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) | 121 مورداً من خارج المرجع: أين تؤسس، ومن يموّل، ومنصات التمويل الجماعي بالدين المرخصة، وأي منصة للتوظيف والضريبة والمنافسات؛ لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، بثماني رحلات بحسب حاجتك |
 
 **أو ابدأ من حاجتك مباشرة:**

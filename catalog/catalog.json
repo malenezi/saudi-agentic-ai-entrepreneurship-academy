@@ -2122,6 +2122,32 @@
    "checked": "2026-11-19"
   },
   {
+   "id": "02-saudi-market-knowledge-framework-11-market-intelligence-saudi-agentic-ai-landscape",
+   "p": "02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md",
+   "pillar": "saudi",
+   "type": "guide-sa",
+   "t_ar": "مشهد الذكاء الاصطناعي الوكيلي في السعودية",
+   "t_en": "Saudi Agentic AI Market Landscape",
+   "d_ar": "",
+   "d_en": "",
+   "stages": [],
+   "aud": [
+    "founder",
+    "startup",
+    "sme",
+    "consultant",
+    "researcher",
+    "incubator"
+   ],
+   "tasks": [
+    "opportunity",
+    "sme"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.html"
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-11-market-intelligence-sectors-and-opportunities",
    "p": "02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.md",
    "pillar": "saudi",

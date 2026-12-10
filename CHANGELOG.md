@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Saudi agentic AI market landscape, twelve startup case studies and founder challenges (10 December 2026)
+
+- **[`02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md`](02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md):** a register of 33 companies checked 9–10 December 2026 (the 22 in the brief, five found in research: Sawt, Mawj, DESAISIV, Najeeb.ai and BRKZ, and six already in the Academy and checked again), each with headquarters and Saudi link, founders, maturity, funding, what the product executes, human oversight, customers, a category (A confirmed agentic, B agentic capabilities shown, C infrastructure, D traditional AI or services, E insufficient evidence) and a confidence level. Result: A 2, B 14, C 4, D 4, E 9. ZIWO is labeled Saudi-operating, not Saudi-founded; four international companies serving Saudi customers are recorded as competitors only. Nine market segments, evidence-backed patterns kept apart from hypotheses, entry barriers, starting business models, and an opportunity radar of fourteen Saudi opportunities with SAR price assumptions, validation experiments and flags for those that need a license or institutional partner.
+- **Areeb-3 on BALSAM re-examined.** The claim "third globally, first in the Middle East" is not repeated. On BALSAM's version-2 table read on 10 December 2026, Areeb-3 is tied second with GLM-5 on the overall average among evaluated models; the page gives no rank numbers or update date, the ranking is not global, and the developer is not publicly verified. A country-level SDAIA statement (third globally in developing leading AI models) is recorded separately so that it is not transferred to a model.
+- **[`06-case-studies/saudi-agentic-startups.md`](06-case-studies/saudi-agentic-startups.md):** twelve entrepreneurial case studies (MOZN, COGNNA, Unifonic, Nabrah, Mawj, 009, Gaia, RIME, MABIEN, Nuxera AI as a non-agentic comparison, Hatchio AI, Takween with DEEP.SA) on fourteen points each, with company facts kept apart from passages marked as the author's interpretation; and twelve founder challenges (problem, customer, agent workflow, tools, MVP scope, deliverable, validation criteria, SAR price assumption, security and governance) on invented data and the Academy's existing n8n templates and browser tools. Placed beside the 22 venture pages rather than among them, so the venture-page format and its linter are unchanged.
+- **Integrated, not parallel:** the case-study index (new row, new section, the topic-to-module table extended for modules 1.1 to 4.6 and a new operations row), Milestone 1 of the Venture-in-a-Box capstone (a starting point from the radar, competitors from the register, and the rule that "no competitor found" must say where the learner looked), and the Saudi Market Researcher founder agent (reads the landscape; carries each company's category; never calls a market uncontested).
+- **Sources:** A275 to A300, B76 and B77, C54 and C55 in [`SOURCES.md`](SOURCES.md), each with its verification date. No outcome figure on any page is independently verified; company claims not used as fact are listed in C55.
+- **Not changed:** version number, content-freeze status, cohort readiness, course hours, deliverables, rubrics, outcomes alignment and the 22 venture pages.
+
 ### Arabic terminology standardized across the Academy (8 December 2026)
 
 - **Ten adopted terms of the venture journey applied everywhere they appear:** «المخرج الرئيس», «يُقاس التقدم», «بوابة الاجتياز» for the journey's three numbered gates and «بوابة القرار» for the funding and quality decision gates, «دليل مثبت على المشكلة», «تشغيل الوكيل في وضع الظل داخل منشأة حقيقية», «إثبات سداد المنشأة مقابل التجربة», «تجربة تشغيلية مدفوعة باتفاق موثّق وموقّع», «وفورات تشغيلية مقاسة وموثّقة», «وكيل ذكي ينفّذ عملاً فعلياً بالتوازي مع الموظفين» and «تقييم الاستمرارية وقياس النتائج في اليوم 180». Sources were edited and every generated page, deck and data file rebuilt from them.
@@ -973,7 +982,7 @@ Founder essentials in depth. First part, 18 November 2026: the PDPL worked examp
 - The supervising authority for an entrepreneurial establishment: a Saudi university or accredited incubator in the Investor Guide; a venture capital fund or business incubator in the Ministry of Investment's FAQ (C34). Kept open: no merged list is presented, and the walkthrough tells the founder to ask the Ministry in writing.
 
 **Not found**
-- A list of software or AI activities that need a licence (C33); fees for entrepreneurial registration at the Ministry of Investment (C29).
+- A list of software or AI activities that need a license (C33); fees for entrepreneurial registration at the Ministry of Investment (C29).
 
 ### Data protection (domain 03)
 

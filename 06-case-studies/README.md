@@ -4,7 +4,7 @@
 
 > **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به. وتُستقبل فيه الحالات الجديدة وفق [سياسة المحتوى](../ROADMAP.md#content-policy-from-v015)، وأولاها حالات يكتبها أصحابها. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. New cases are welcome under the [content policy](../ROADMAP.md#content-policy-from-v015), owner-written ones first.*
 
-آخر مراجعة للمصادر: **22 نوفمبر 2026** · أُعيدت هيكلة الفهرس وأُضيفت ست عشرة صفحة في هذا التاريخ
+آخر مراجعة للمصادر: **22 نوفمبر 2026** · أُعيدت هيكلة الفهرس وأُضيفت ست عشرة صفحة في هذا التاريخ · وأُضيفت في **10 ديسمبر 2026** اثنتا عشرة دراسة حالة لشركات ناشئة سعودية واثنا عشر تحدياً تطبيقياً، مع [مشهد السوق](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md)
 
 ## الغرض
 
@@ -18,6 +18,7 @@
 |---|---|---|---|
 | **حالات تشغيل** | منشأة شغّلت وكيلاً: ما المشكلة، وما الذي يفعله الوكيل، وما الذي نُشر من نتائج؟ | [`saudi/`](saudi/) و[`global/`](global/) | 8 سعودية، 7 عالمية |
 | **شركات تبني الوكلاء** ومسارات شركات | كيف تُبنى شركة حول الوكلاء وتُموَّل، وأين يُراهن المال؟ | [`ventures/`](ventures/README.md) | 22 |
+| **دراسات حالة ريادية لشركات ناشئة سعودية** | ما المشكلة، وكيف يعمل الوكيل، ومن يدفع، وما الدرس والفرصة المجاورة؟ ومعها تحديات تطبيقية | [صفحة الدراسات](saudi-agentic-startups.md) | 12 حالة، 12 تحدياً |
 | **سيناريوهات توضيحية** | تمرين على منشأة متخيَّلة بأرقام افتراضية | [صفحة السيناريوهات](illustrative-scenarios.md) | 6 |
 | **مشروع مرجعي** | كيف يبدو مشروع كامل من المشكلة إلى التجربة المضبوطة، بشيفرة تعمل؟ | [`reference-ventures/`](reference-ventures/saudi-sme-order-operations/README.md) | 1 |
 
@@ -69,22 +70,27 @@
 | **شركات عالمية تبني الوكلاء** (خمس) | [Sierra](ventures/sierra.md) · [Wonderful](ventures/wonderful.md) · [Harvey](ventures/harvey.md) · [Rocketlane](ventures/rocketlane.md) · [11x](ventures/eleven-x.md) |
 | **كيف بُنيت شركات تقنية في هذه السوق** (سبع) | [Foodics](ventures/foodics.md) · [Tamara](ventures/tamara.md) · [Tabby](ventures/tabby.md) · [Careem](ventures/careem.md) · [Zid](ventures/zid.md) · [Aqar](ventures/aqar.md) · [Tarjama](ventures/tarjama.md) |
 
+## دراسات حالة الشركات الناشئة السعودية
+
+[اثنتا عشرة دراسة](saudi-agentic-startups.md) بنقاط موحدة (المشكلة، والمعمارية، والإشراف، والوصول إلى السوق، والإيراد، والدليل، والمخاطر، والدرس، والفرصة المجاورة): MOZN، وCOGNNA، وUnifonic، وNabrah، وMawj، و009، وGaia، وRIME، وMABIEN، وNuxera AI (حالة مقارنة غير وكيلية)، وHatchio AI، وTakween مع DEEP.SA. كل منها مصنفة في [سجل المشهد](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#سجل-الشركات) بفئة دليل من (أ) إلى (هـ). **مصادرها في الغالب مواد الشركات نفسها، فلا تُعدّ أي منها متحققاً منها تحققاً مستقلاً.** ومعها [اثنا عشر تحدياً تطبيقياً](saudi-agentic-startups.md#التحديات-التطبيقية) ببيانات مختلقة وأدوات الأكاديمية.
+
 ## اختر الحالة بحسب ما تدرّسه
 
 | الموضوع | الحالات | الوحدة |
 |---|---|---|
-| محادث آلي أم وكيل؟ | Suitor، مستشفى الملك فيصل التخصصي، مقابل Panda أو Tamimi | 1.1 |
-| أين تبحث عن الفرصة؟ | Saudia Cargo، RIME، Harvey | 1.3، 1.4 |
-| اللهجة والعربية | Panda، Nana، Wittify.ai، Velents.ai | 2.2 |
+| محادث آلي أم وكيل؟ | Suitor، مستشفى الملك فيصل التخصصي، Nuxera AI، مقابل Panda أو Tamimi أو MOZN | 1.1 |
+| أين تبحث عن الفرصة؟ | Saudia Cargo، RIME، Harvey، و[رادار الفرص](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#رادار-الفرص) | 1.3، 1.4 |
+| اللهجة والعربية | Panda، Nana، Wittify.ai، Velents.ai، Nabrah، Mawj (التحدي T1) | 2.2 |
 | الأدوات والتكامل مع أنظمة العميل | Panda، Saudia Cargo، Tamimi، TabSense | 2.3 |
-| الضوابط والموافقة البشرية | Gaia، Saudia Cargo، TrueLayer، السيناريو 6 | 2.6 |
-| من وكيل إلى عدة وكلاء | Tamimi، مثال السياحة في حالة Saudia Cargo | 2.7 |
-| نموذج العمل والتسعير | Shaffra، Rocketlane، TabSense، OPLOG | 3.2 |
+| الضوابط والموافقة البشرية | Gaia، Saudia Cargo، TrueLayer، MOZN، 009، COGNNA، السيناريو 6 (التحديات T4 وT6 وT8) | 2.6 |
+| من وكيل إلى عدة وكلاء | Tamimi، مثال السياحة في حالة Saudia Cargo، MABIEN، والتحدي T7 | 2.7 |
+| نموذج العمل والتسعير | Shaffra، Rocketlane، TabSense، OPLOG، Nabrah (سعر معلن بالريال)، Hatchio AI (أرصدة)، COGNNA (منصة وخدمة مُدارة) | 3.2 |
 | اقتصاديات الوحدة | Nana، Klarna، SaaStr، Simba | 3.3 |
-| قطاع منظَّم | مستشفى الملك فيصل التخصصي، TrueLayer، MOZN، Harvey، السيناريو 6 | 3.4 |
-| الوصول إلى السوق والتجربة الأولى | Wonderful، Orange و Nexus، Velents.ai | 3.5، 3.6 |
-| مكان المعالجة وتوطين البيانات | Alsaif، Gaia، Velents.ai، Think، HUMAIN و Replit | 2.4، 4.3 |
-| قراءة الإعلانات والأرقام بعين ناقدة | 11x، Orange و Nexus، HUMAIN و Replit، Aramco Digital | 4.5، 4.6 |
+| قطاع منظَّم | مستشفى الملك فيصل التخصصي، TrueLayer، MOZN، Harvey، MABIEN، السيناريو 6 (التحدي T10) | 3.4 |
+| الوصول إلى السوق والتجربة الأولى | Wonderful، Orange و Nexus، Velents.ai، Mawj (عملاء مسمّون)، Unifonic (قاعدة عملاء قائمة) | 3.5، 3.6 |
+| مكان المعالجة وتوطين البيانات | Alsaif، Gaia، Velents.ai، Think، HUMAIN و Replit، Takween وDEEP.SA (التحدي T12) | 2.4، 4.3 |
+| قراءة الإعلانات والأرقام بعين ناقدة | 11x، Orange و Nexus، HUMAIN و Replit، Aramco Digital، و[ترتيب Areeb-3 في بلسم](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#إعادة-فحص-ترتيب-areeb-3-في-بلسم) | 4.5، 4.6 |
+| التشغيل والمراقبة والحوادث | COGNNA، RIME (التحديات T7 وT8) | 4.1، 4.2 |
 
 ## مواد أخرى
 
@@ -114,6 +120,8 @@
 Three kinds of page. **Operating cases** (fifteen: eight Saudi, seven international) summarise, from public sources, an organisation that put an agent to work; each carries an evidence level: **A** figures published by the company itself, **B** figures published by its vendor, **C** announcement without measurable results. **No case here has been independently verified.** **[Venture pages](ventures/README.md)** (twenty-two) are sourced accounts of companies: ten Saudi companies building for agents, five international ones, and seven on how technology companies in this market were built, funded and exited; they show where money is being bet and are not evidence about agents. **[Illustrative scenarios](illustrative-scenarios.md)** (six) are invented and must not be cited as market evidence.
 
 A fourth kind, added on 30 November 2026: a **[reference venture](reference-ventures/saudi-sme-order-operations/README.md)**, one invented online store taken from problem to controlled pilot with runnable, tested code, used as the first cohort's capstone. Its business and numbers are invented.
+
+Added on 10 December 2026: **[twelve entrepreneurial case studies of Saudi startups](saudi-agentic-startups.md)** (MOZN, COGNNA, Unifonic, Nabrah, Mawj, 009, Gaia, RIME, MABIEN, Nuxera AI as a non-agentic comparison, Hatchio AI, Takween with DEEP.SA), each on the same fourteen points and each classified in the [Saudi agentic AI landscape](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md), with twelve founder challenges that use invented data and the Academy's own tools. Mostly company-sourced, so not independently verified. They are added to the topic table below.
 
 The index above is in three parts: the cases by place with what the agent does, the venture pages by group, and a table that picks cases by the topic and course module being taught. Claims from drafts that could not be confirmed are listed in [not-adopted.md](not-adopted.md). Every figure is registered in [SOURCES.md](../SOURCES.md).
 
