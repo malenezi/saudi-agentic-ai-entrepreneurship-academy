@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.en.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.en.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html</loc></url>
@@ -529,6 +535,8 @@
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/architecture.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/discoverability.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/expert-review.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-experience.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/governance.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/impact-model.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/migration.html</loc></url>
@@ -564,6 +572,7 @@
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/knowledge/README.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/opportunities/README.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/opportunities/records/README.html</loc></url>
+  <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/reports/founder-experience-report.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/reports/terminology-standardization-report-ar.html</loc></url>
   <url><loc>https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/tools/video_series/README.html</loc></url>
 </urlset>

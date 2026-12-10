@@ -9,21 +9,21 @@ Placeholders in braces are filled by tools/build_site.py: counts and lists come 
 
 BODY_AR = r'''<body>
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
+<nav class="sitenav" aria-label="أقسام المرجع"><div class="wrap">
+{SITENAV}
+</div></nav>
 <header>
   <div class="wrap hero">
     <div>
       <p class="eyebrow">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi> · مرجع مفتوح</p>
       <h1>ابنِ مشروعك القائم على الوكلاء الأذكياء في السوق السعودي</h1>
       <p class="lead">مرجع مفتوح، محتواه باللغة العربية أساساً، لكل من يبني مشروعاً بالذكاء الاصطناعي القائم على الوكلاء <bdi dir="ltr" lang="en">(Agentic AI)</bdi> في المملكة أو يدعمه: معرفة موثّقة بأنظمة المملكة وسوقها، وأدوات وقوالب وحاسبات، ومختبرات هندسية، ودراسات حالة، ومقررات منظمة.</p>
-      <p>استخدمه الآن، دون تسجيل ودون انتظار فوج. ابدأ من سؤالك، أو من دورك، أو ابحث عن مورد بعينه.</p>
+      <p>استخدمه الآن، دون تسجيل ودون انتظار فوج. لا يلزمك أن تعرف كيف رُتّب المرجع: ابدأ مما تريد إنجازه، وستصل إلى المورد والأداة والخطوة التالية.</p>
       <div class="actions">
-        <a class="btn" href="diagnostic.html">شخّص جاهزية مشروعك</a>
-        <a class="btn ghost" href="#h-today">اخرج بنتيجة اليوم</a>
-        <a class="btn ghost" href="hub.html">مركز موارد المؤسس</a>
-        <a class="btn ghost" href="venture/index.html">رحلة المشروع وأدواته</a>
-        <a class="btn ghost" href="tools.html">أدوات في متصفحك</a>
-        <a class="btn ghost" href="explore.html">استكشف الموارد</a>
-        <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">إطار السوق السعودي</a>
+        <a class="btn" href="start.html">ابدأ من هنا</a>
+        <a class="btn ghost" href="quick-wins.html">إنجازات سريعة</a>
+        <a class="btn ghost" href="explore.html">ابحث في مكتبة الموارد</a>
+        <a class="btn ghost" href="diagnostic.html">شخّص جاهزية مشروعك</a>
         <a class="btn ghost" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
       </div>
     </div>
@@ -78,7 +78,7 @@ BODY_AR = r'''<body>
 
   <section aria-labelledby="h-today">
     <h2 id="h-today">اخرج بنتيجة اليوم، في جلسة واحدة</h2>
-    <p>خمس رحلات لخمس حاجات تتكرر. كل رحلة تبدأ بثلاث خطوات تنجزها في نحو ساعة، وتنتهي بمخرج ملموس تبني عليه غداً. لا تسجيل، ولا فوج، ولا مقرر سابق.</p>
+    <p>مداخل لحاجات تتكرر، كل منها يبدأ بخطوات تنجزها في نحو ساعة وينتهي بمخرج ملموس تبني عليه غداً. لا تسجيل، ولا فوج، ولا مقرر سابق. ومن أراد تجربة كاملة بخطواتها وأدواتها فأمامه <a href="quick-wins.html">الإنجازات العملية السريعة</a>.</p>
     <ul class="grid">
       <li><a href="diagnostic.html"><span class="meta">لا تعرف من أين تبدأ؟</span><span class="t">شخّص جاهزية مشروعك للسوق السعودي</span><span class="d">ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، وتقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً. نحو عشرين دقيقة، ولا يُرسل أي جواب.</span></a></li>
       <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">لديك فكرة</span><span class="t">تحقّق من فكرة مشروع</span><span class="d">تخرج بمرشح مختار بدرجة موزونة، والمعيار الذي تختبره أولاً، وثلاثة طلبات مقابلة مرسلة.</span></a></li>
@@ -99,7 +99,7 @@ BODY_AR = r'''<body>
     <ul class="grid">
 {QUESTIONS}
     </ul>
-    <p class="more"><a href="read.html?p=guides/README.md">كل أدلة الأسئلة</a><a href="explore.html">دليل الموارد</a><a href="read.html?p=knowledge/README.md">قاعدة المعرفة بحسب الموضوع</a><a href="read.html?p=START-HERE.md">ابدأ من هنا: الأسئلة الشائعة</a></p>
+    <p class="more"><a href="read.html?p=guides/README.md">كل أدلة الأسئلة</a><a href="explore.html">مكتبة الموارد</a><a href="read.html?p=knowledge/README.md">قاعدة المعرفة بحسب الموضوع</a><a href="start.html">ابدأ من هنا: ست رحلات بحسب حاجتك</a><a href="read.html?p=START-HERE.md">عن المرجع: الأسئلة الشائعة</a></p>
   </section>
 
   <section aria-labelledby="h-who">
@@ -283,22 +283,22 @@ BODY_AR = r'''<body>
 
 BODY_EN = r'''<body>
 <a class="skip" href="#main">Skip to content</a>
+<nav class="sitenav" aria-label="Sections"><div class="wrap">
+{SITENAV}
+</div></nav>
 <header>
   <div class="wrap hero">
     <div>
       <p class="eyebrow">Saudi Agentic AI Entrepreneurship Academy (SAAEA) · an open reference</p>
       <h1>Build an agentic AI business in Saudi Arabia</h1>
       <p class="lead">An open, Arabic-first reference for anyone building or supporting an agentic AI business in the Kingdom: sourced knowledge of Saudi regulation and markets, templates and calculators, engineering labs, case studies and structured courses.</p>
-      <p>Use it today, with no registration and no cohort to wait for. Start from your question, from your role, or search for a resource.</p>
+      <p>Use it today, with no registration and no cohort to wait for. You do not need to know how the reference is organized: start from what you want to get done, and you will reach the resource, the tool and the next step.</p>
       <p class="ar" lang="ar" dir="rtl">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</p>
       <div class="actions">
-        <a class="btn" href="diagnostic.en.html">Diagnose your readiness</a>
-        <a class="btn ghost" href="#h-today">Get a result today</a>
-        <a class="btn ghost" href="hub.en.html">Founder Resource Hub</a>
-        <a class="btn ghost" href="venture/index.en.html">Venture Toolkit</a>
-        <a class="btn ghost" href="tools.html">Browser tools</a>
-        <a class="btn ghost" href="explore.en.html">Explore the resources</a>
-        <a class="btn ghost" href="read.html?p=02-saudi-market-knowledge-framework/README.md">Saudi market framework</a>
+        <a class="btn" href="start.en.html">Start here</a>
+        <a class="btn ghost" href="quick-wins.en.html">Quick wins</a>
+        <a class="btn ghost" href="explore.en.html">Search the resource library</a>
+        <a class="btn ghost" href="diagnostic.en.html">Diagnose your readiness</a>
         <a class="btn ghost" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
       </div>
     </div>
@@ -353,7 +353,7 @@ BODY_EN = r'''<body>
 
   <section aria-labelledby="h-today">
     <h2 id="h-today">Get a result today, in one sitting</h2>
-    <p>Five journeys for five recurring needs. Each opens with three steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels.</p>
+    <p>Entry points for needs that keep coming up. Each opens with steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels. For a complete experience with its steps and tools, see the <a href="quick-wins.en.html">quick wins</a>.</p>
     <ul class="grid">
       <li><a href="diagnostic.en.html"><span class="meta">Not sure where to start?</span><span class="t">Diagnose your venture's readiness for the Saudi market</span><span class="d">Thirty questions about the evidence you hold across six dimensions, and a report with the critical gaps for your stage and a 30-day plan. About twenty minutes; no answer is sent.</span></a></li>
       <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">You have an idea</span><span class="t">Validate a business idea</span><span class="d">A chosen candidate with a weighted score, the criterion to test first, and three interview requests sent.</span></a></li>
@@ -374,7 +374,7 @@ BODY_EN = r'''<body>
     <ul class="grid">
 {QUESTIONS}
     </ul>
-    <p class="more"><a href="read.html?p=guides/README.md">All question guides</a><a href="explore.en.html">Resource directory</a><a href="read.html?p=knowledge/README.md">Knowledge base by topic</a><a href="read.html?p=README.en.md">Read the overview</a></p>
+    <p class="more"><a href="read.html?p=guides/README.md">All question guides</a><a href="explore.en.html">Resource library</a><a href="read.html?p=knowledge/README.md">Knowledge base by topic</a><a href="start.en.html">Start here: six journeys by need</a><a href="read.html?p=README.en.md">Read the overview</a></p>
   </section>
 
   <section aria-labelledby="h-who">

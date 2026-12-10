@@ -16,6 +16,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_nav  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LIB = ROOT / "09-methodology-library"
 REGISTRY = LIB / "library.json"
@@ -230,7 +233,8 @@ header a { color: #fcd34d; }
 h1, h2 { font-family: var(--display-ar); line-height: 1.5; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(26px, 3.6vw, 38px); }
 header p { color: #e2e8f0; margin: 10px 0 0; max-inline-size: 68ch; }
-header .crumb { font-size: 15.5px; margin: 0 0 10px; }
+header .crumb { font-size: 15.5px; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+header .crumb a { text-decoration: none; } header .crumb a:hover { text-decoration: underline; }
 .note { background: var(--accent-soft); border-inline-start: 5px solid var(--accent); padding: 12px 18px; border-radius: 12px; margin-block: 28px 0; font-size: 16px; }
 .filters { margin-block: 28px 0; display: grid; gap: 14px; }
 .filters input { inline-size: 100%; font: inherit; padding: 10px 16px; border: 1px solid #94a3b8; border-radius: 12px; background: var(--card); color: var(--ink); }
@@ -263,7 +267,10 @@ footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); pa
 <body>
 <header>
   <div class="wrap">
-    <p class="crumb"><a href="index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a> · <a href="index.en.html" lang="en" dir="ltr">English</a></p>
+    <nav class="crumb" aria-label="أقسام الأكاديمية">
+{NAV}
+      <a href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
+    </nav>
     <h1>مكتبة المنهجيات والنماذج</h1>
     <p>أي نموذج تحتاج إليه الآن، وما المخرج المطلوب منه، وكيف يعينك وكيل ذكي على تطبيقه؟ لكل نموذج بطاقة موحّدة ومصدر موثّق. <bdi lang="en" dir="ltr">Methodology and framework library: one standard card per model, in Arabic with English terms.</bdi></p>
   </div>
@@ -355,7 +362,7 @@ def page(registry):
             waiting.append('      <dt>%s</dt><dd lang="en" dir="ltr">%s</dd>' % (esc(domain_ar), esc(" · ".join(planned[domain]))))
     total = sum(len(names) for names in planned.values())
     return (PAGE.replace("{N}", str(len(cards))).replace("{W}", str(total)).replace("{FILTERS}", filters)
-            .replace("{CARDS}", "\n".join(items)).replace("{PLANNED}", "\n".join(waiting)))
+            .replace("{CARDS}", "\n".join(items)).replace("{PLANNED}", "\n".join(waiting)).replace("{NAV}", site_nav.links("ar", "", "explore.html")))
 
 
 def main(argv):

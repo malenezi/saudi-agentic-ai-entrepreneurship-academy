@@ -27,19 +27,14 @@
     <a class="brand" href="../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
     <nav aria-label="أقسام الأكاديمية">
       <a href="../../index.html">الرئيسية</a>
-      <a href="../../pages/guides/README.html">أدلة الأسئلة</a>
-      <a href="../../diagnostic.html">تشخيص الجاهزية</a>
-      <a href="../../venture/index.html">رحلة المشروع</a>
-      <a href="../../tools.html">أدوات المتصفح</a>
-      <a href="../../hub.html">موارد المؤسس</a>
-      <a href="../../explore.html">استكشف الموارد</a>
-      <a href="../../pages/02-saudi-market-knowledge-framework/README.html">إطار السوق السعودي</a>
-      <a href="../../pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>
-      <a href="../../pages/05-agentic-ai-lab/README.html">المختبر</a>
-      <a href="../../pages/06-case-studies/README.html">دراسات الحالة</a>
-      <a href="../../library.html">المنهجيات</a>
-      <a href="../../pages/03-courses/README.html">المقررات</a>
-      <a href="../../pages/08-community/README.html">المجتمع</a>
+      <a href="../../start.html">ابدأ من هنا</a>
+      <a href="../../explore.html">مكتبة الموارد</a>
+      <a href="../../quick-wins.html">إنجازات سريعة</a>
+      <a href="../../venture/index.html">أدوات المؤسس</a>
+      <a href="../../cases.html">الحالات بحسب المشكلة</a>
+      <a href="../../pages/02-saudi-market-knowledge-framework/README.html">السوق السعودي</a>
+      <a href="../../pages/03-courses/README.html">التعلّم المنظم</a>
+      <a href="../../pages/START-HERE.html">عن المرجع</a>
     </nav>
     <div class="search" role="search">
       <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
@@ -231,6 +226,13 @@
 </tbody></table></div>
 <p dir="auto"><strong>Found and fixed on the way:</strong> (1) on static pages, a list whose items read in the other direction (an English list on an Arabic page) placed its markers outside the text column; a CSS rule now sets the list&#39;s direction from its first item (<code dir="ltr">assets/site/page.css</code>), which affected every bilingual page. (2) The evidence-levels table on the English landing page ran 2 px past a 390 px screen; its cells now wrap on narrow screens (<code dir="ltr">tools/build_site.py</code>).</p>
 <p dir="auto"><strong>Limits.</strong> WebKitGTK shares Safari&#39;s engine but is not Safari: no check ran on macOS or an iPhone. The checks are automated and look for errors and layout, not for how comfortable a page is to read. Re-run with <code dir="ltr">xvfb-run -a python3 tools/check_browsers.py</code> after changes to the site&#39;s scripts or styles.</p>
+<h2 id="founder-pages-and-shareable-resources-10-december-2026" dir="auto">Founder pages and shareable resources (10 December 2026)</h2>
+<ul>
+<li dir="auto">Six new indexable pages (<code dir="ltr">start</code>, <code dir="ltr">quick-wins</code>, <code dir="ltr">cases</code>, each in Arabic and English) with canonical, hreflang, Open Graph, Twitter card and <code dir="ltr">ItemList</code> structured data, listed in the sitemap.</li>
+<li dir="auto">Every section of those pages has a stable anchor (<code dir="ltr">start.html#build</code>, <code dir="ltr">quick-wins.html#pilot</code>, <code dir="ltr">cases.html#appointments</code>), so one journey, one experience or one problem can be shared on WhatsApp or LinkedIn without the homepage.</li>
+<li dir="auto">The library&#39;s filters are in the address (<code dir="ltr">explore.html?type=external&amp;q=تمويل</code>), so a filtered view is shareable too. Every resource already had its own static page; external records open on their hub card (<code dir="ltr">hub.html#SFH-001</code>).</li>
+<li dir="auto">One navigation on every generated page gives search engines and visitors the same internal links. Details in <a href="../../pages/ecosystem/founder-experience.html">the founder experience architecture</a>.</li>
+</ul>
 <h2 id="still-to-do" dir="auto">Still to do</h2>
 <p dir="auto">Measure which questions bring visitors (once level 1 measurement allows it); add the site to Bing Webmaster Tools (the owner&#39;s sign-in); re-read the Search Console sitemap status after a week.</p>
     </article>

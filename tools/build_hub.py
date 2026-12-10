@@ -18,6 +18,9 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import site_nav  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 HUB = ROOT / "hub"
 SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
@@ -415,13 +418,7 @@ def page(res, jour, lang):
   <div class="wrap">
     <a class="brand" href="{home_href}">SAAEA</a>
     <nav aria-label="SAAEA">
-      <a href="{home_href}">{home}</a>
-      <a href="pages/guides/README.html">{guides}</a>
-      <a href="{diag_href}">{diag}</a>
-      <a href="{venture_href}">{venture}</a>
-      <a href="tools.html">{tools}</a>
-      <a href="{me}" aria-current="page">{title}</a>
-      <a href="{explore_href}">{explore}</a>
+{navlinks}
       <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
     </nav>
   </div>
@@ -477,7 +474,8 @@ def page(res, jour, lang):
               "docs": docs, "ui_json": json.dumps({"lang": lang, "fresh": ui["fresh"], "due": ui["due"], "stale": ui["stale"],
                                                   "freshDays": FRESH_DAYS, "staleDays": STALE_DAYS,
                                                   "q": {k: v[0 if lang == "ar" else 1] for k, v in QTITLE.items()}}, ensure_ascii=False).replace("</", "<\\/"),
-              "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "journeys": journeys(jour, res, lang, ui)}
+              "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "journeys": journeys(jour, res, lang, ui),
+              "navlinks": site_nav.links(lang, "", "explore.html" if lang == "ar" else "explore.en.html")}
     for k, v in simple.items():
         tpl = tpl.replace("{%s}" % k, v)
     return tpl.replace("{cards}", "\n".join(card(r, lang, ui) for r in recs))

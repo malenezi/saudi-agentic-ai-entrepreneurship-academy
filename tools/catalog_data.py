@@ -121,7 +121,12 @@ TYPES = {
     "pathway": ("مسار ومورد تدريبي", "Pathway or trainer resource"),
     "programme": ("برنامج ومجتمع", "Programme or community"),
     "question": ("دليل سؤال", "Question guide"),
+    "external": ("مورد خارجي موثّق", "Verified external resource"),
 }
+
+# The languages a resource can be read in. A Markdown page's language is measured from its text (build_catalog.languages):
+# a page counts as Arabic or English when the other script is under 15% of its letters, and as both otherwise.
+LANGUAGES = [("ar", "بالعربية", "In Arabic"), ("en", "بالإنجليزية", "In English")]
 
 # Knowledge-base topics: the lessons regrouped by subject. A lesson may sit under two topics.
 TOPICS = [

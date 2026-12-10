@@ -1,0 +1,188 @@
+<!doctype html>
+<!-- SAAEA · static page built by tools/build_pages.py from ecosystem/founder-companion.md. Edit the Markdown file, then run the builder. -->
+<html lang="ar" dir="rtl" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مرشد المؤسس: معمارية مقترحة · Founder Companion architecture · SAAEA</title>
+<meta name="description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration deferred pending an owner decision">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:title" content="مرشد المؤسس: معمارية مقترحة · Founder Companion architecture">
+<meta property="og:description" content="Status: 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration deferred pending an owner decision">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site/page.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "مرشد المؤسس: معمارية مقترحة · Founder Companion architecture", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "ecosystem", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/README.html"}, {"@type": "ListItem", "position": 3, "name": "مرشد المؤسس: معمارية مقترحة · Founder Companion architecture", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/founder-companion.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#doc">انتقل إلى المحتوى</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <nav aria-label="أقسام الأكاديمية">
+      <a href="../../index.html">الرئيسية</a>
+      <a href="../../start.html">ابدأ من هنا</a>
+      <a href="../../explore.html">مكتبة الموارد</a>
+      <a href="../../quick-wins.html">إنجازات سريعة</a>
+      <a href="../../venture/index.html">أدوات المؤسس</a>
+      <a href="../../cases.html">الحالات بحسب المشكلة</a>
+      <a href="../../pages/02-saudi-market-knowledge-framework/README.html">السوق السعودي</a>
+      <a href="../../pages/03-courses/README.html">التعلّم المنظم</a>
+      <a href="../../pages/START-HERE.html">عن المرجع</a>
+    </nav>
+    <div class="search" role="search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../pages/ecosystem/README.html" dir="ltr">ecosystem</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">founder-companion.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/ecosystem/founder-companion.md" rel="noopener">الملف على GitHub</a></nav>
+  <main>
+    <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
+    <article class="doc" id="doc" tabindex="-1">
+<h1 id="مرشد-المؤسس-معمارية-مقترحة--founder-companion-architecture" dir="auto">مرشد المؤسس: معمارية مقترحة · Founder Companion architecture</h1>
+<p dir="auto"><strong>Status:</strong> 10 December 2026 · Foundations implemented (index, retrieval interface, word-matching finder); AI integration <strong>deferred</strong> pending an owner decision</p>
+<div dir="rtl">
+
+<p dir="auto">الغاية مرشد يكتب له المؤسس «أدير منشأة لوجستية صغيرة وأريد استخدام الوكلاء ولا أعرف من أين أبدأ»، فيفهم سياقه، ويقترح موارد من المرجع، ويشرح سبب كل اقتراح، ويقترح تمريناً وخطوة تالية. <strong>الشرط الذي لا استثناء له:</strong> لا يقترح مورداً غير موجود، ولا يدّعي قدرة ليست في المرجع. ما بُني الآن هو الأساس الذي يضمن ذلك: فهرس موحّد، وواجهة استرجاع، ومطابقة بالكلمات تعمل في المتصفح دون خادم. أما الفهم الدلالي بنموذج لغوي فمؤجل حتى يتخذ صاحب المبادرة قرار التكلفة والاعتمادية الموضح أدناه.</p>
+</div>
+
+<h2 id="what-exists-now" dir="auto">What exists now</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Layer</th>
+<th dir="auto">Status</th>
+<th dir="auto">Where</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto">Resource index with metadata</td>
+<td dir="auto"><strong>Implemented</strong></td>
+<td dir="auto"><code dir="ltr">catalog/catalog.json</code> (427 resources, built by <code dir="ltr">tools/build_catalog.py</code>)</td>
+</tr>
+<tr>
+<td dir="auto">Problem and output fields for retrieval</td>
+<td dir="auto"><strong>Implemented</strong> where the repository states them</td>
+<td dir="auto"><code dir="ltr">problem_*</code>, <code dir="ltr">use_*</code>, <code dir="ltr">out_ar</code>, <code dir="ltr">time_*</code> in the catalog</td>
+</tr>
+<tr>
+<td dir="auto">Intent routing to six journeys</td>
+<td dir="auto"><strong>Implemented</strong></td>
+<td dir="auto"><code dir="ltr">tools/founder_data.py</code> (<code dir="ltr">INTENT_WORDS</code>)</td>
+</tr>
+<tr>
+<td dir="auto">Word-matching finder</td>
+<td dir="auto"><strong>Implemented</strong></td>
+<td dir="auto"><code dir="ltr">assets/site/finder.js</code> on <code dir="ltr">start.html</code></td>
+</tr>
+<tr>
+<td dir="auto">Semantic retrieval</td>
+<td dir="auto">Not implemented</td>
+<td dir="auto">Options below</td>
+</tr>
+<tr>
+<td dir="auto">Language-model explanation</td>
+<td dir="auto">Not implemented, deferred</td>
+<td dir="auto">Options below</td>
+</tr>
+</tbody></table></div>
+<p dir="auto">The finder is honest about what it is: the page says it is word matching, not AI, that it only suggests existing resources, and that it may miss a relevant one described in different words. It weights rare words above common ones (inverse document frequency), a title match above a description match, and something to do (a guide, tool, template, calculator, workflow or exercise) slightly above something to read. Each suggestion shows the words that matched it. It runs entirely in the browser and sends nothing.</p>
+<h2 id="the-grounding-contract" dir="auto">The grounding contract</h2>
+<p dir="auto">Whatever produces recommendations in future, it must return only this structure, and the page must render nothing else:</p>
+<pre dir="ltr"><code class="language-json">{
+  &quot;journey&quot;: &quot;opportunity&quot;,
+  &quot;recommendations&quot;: [
+    {
+      &quot;id&quot;: &quot;guides-02-agentic-ai-in-your-business&quot;,
+      &quot;why&quot;: &quot;You described recurring work in an existing business; this guide starts from listing those tasks.&quot;,
+      &quot;matched&quot;: [&quot;business&quot;, &quot;recurring&quot;]
+    }
+  ],
+  &quot;activity&quot;: &quot;05-agentic-ai-lab-exercises-r5-market-intelligence&quot;,
+  &quot;next&quot;: &quot;quick-wins.html#agent-opportunity&quot;
+}
+</code></pre>
+<p dir="auto">Rules the page enforces before rendering:</p>
+<ol>
+<li dir="auto">Every <code dir="ltr">id</code> must exist in the catalog; an unknown id is dropped, never shown.</li>
+<li dir="auto">Title, link, type and evidence level come from the catalog, never from the model. The model may write only <code dir="ltr">why</code>.</li>
+<li dir="auto"><code dir="ltr">journey</code> must be one of the six ids; <code dir="ltr">next</code> must be a quick-win anchor that exists.</li>
+<li dir="auto">If nothing survives the checks, the page shows the six journeys and the library search, as it does without script.</li>
+<li dir="auto">No figure, date, programme or regulation may appear in <code dir="ltr">why</code> unless it is in the resource&#39;s own catalog fields.</li>
+</ol>
+<h2 id="options-for-semantic-retrieval" dir="auto">Options for semantic retrieval</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<thead>
+<tr>
+<th dir="auto">Option</th>
+<th dir="auto">How</th>
+<th dir="auto">Cost and dependencies</th>
+<th dir="auto">Grounding</th>
+<th dir="auto">Arabic quality</th>
+</tr>
+</thead>
+<tbody><tr>
+<td dir="auto"><strong>A. Word matching</strong> (current)</td>
+<td dir="auto"><code dir="ltr">finder.js</code>, inverse document frequency</td>
+<td dir="auto">None</td>
+<td dir="auto">Complete</td>
+<td dir="auto">Fair; misses synonyms and dialect</td>
+</tr>
+<tr>
+<td dir="auto"><strong>B. Better lexical search</strong></td>
+<td dir="auto">BM25 with an Arabic light stemmer and a synonym list built from the glossaries, computed at build time</td>
+<td dir="auto">None; standard library only</td>
+<td dir="auto">Complete</td>
+<td dir="auto">Good for formal Arabic; dialect still weak</td>
+</tr>
+<tr>
+<td dir="auto"><strong>C. Embeddings computed at build time</strong></td>
+<td dir="auto">A small open multilingual embedding model run in CI produces a vector per resource; the browser embeds the query with the same model through a WebAssembly runtime</td>
+<td dir="auto">One model download (tens of MB) for each visitor who uses it; a JavaScript runtime dependency; CI time</td>
+<td dir="auto">Complete: retrieval only returns catalog ids</td>
+<td dir="auto">Good, including some dialect</td>
+</tr>
+<tr>
+<td dir="auto"><strong>D. Language model on top of C</strong></td>
+<td dir="auto">Retrieve the top 10 with C, then ask a model to choose and explain, constrained to the contract above</td>
+<td dir="auto">A paid API or a hosted model, an API key that cannot sit in a static page, so a small server; per-query cost; a privacy notice for what visitors type</td>
+<td dir="auto">Enforced by the contract, not by the model</td>
+<td dir="auto">Very good</td>
+</tr>
+</tbody></table></div>
+<p dir="auto"><strong>Recommendation.</strong> Do B next: it needs no dependency, keeps the site static, and improves Arabic recall. Run moderated sessions with founders (see the <a href="../../pages/ecosystem/founder-experience.html#measurement-time-to-first-value">measurement framework</a>) before deciding on C, because the evidence for whether word matching is good enough does not exist yet. Option D changes the project&#39;s nature (a server, a key, visitor text leaving the browser) and is a decision for the owner.</p>
+<h2 id="decisions-needed-from-the-owner" dir="auto">Decisions needed from the owner</h2>
+<ol>
+<li dir="auto">Whether the project accepts a third-party model download in the browser (option C).</li>
+<li dir="auto">Whether the project accepts a server and a paid or hosted model, and the privacy terms for what visitors type (option D).</li>
+<li dir="auto">Who reviews recommendation quality, and against which test questions. A starting set: the six journey intentions, the brief&#39;s logistics example, and ten real founder questions collected through the &quot;I used this&quot; form.</li>
+</ol>
+<div dir="rtl">
+
+<h2 id="بالعربية-باختصار" dir="auto">بالعربية باختصار</h2>
+<ul>
+<li dir="auto"><strong>بُني الآن:</strong> فهرس موحّد بحقوله، وتوجيه إلى الرحلات الست، ومطابقة بالكلمات في المتصفح تقول لماذا اقترحت كل مورد، ولا تقترح إلا ما في الفهرس.</li>
+<li dir="auto"><strong>عقد الإسناد:</strong> أي نموذج مستقبلاً يعيد معرّفات من الفهرس وجملة تعليل فقط، والعنوان والرابط ومستوى الدليل تأتي من الفهرس لا من النموذج.</li>
+<li dir="auto"><strong>التوصية:</strong> بحث معجمي أفضل دون اعتماديات أولاً، ثم جلسات مع مؤسسين، ثم قرار التضمينات أو النموذج اللغوي، وهذا الأخير قرار لصاحب المبادرة لأنه يتطلب خادماً ومفتاحاً وإشعار خصوصية.</li>
+</ul>
+</div>
+    </article>
+    <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=ecosystem/founder-companion.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%20ecosystem/founder-companion.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%20ecosystem/founder-companion.md" rel="noopener">معلومة خاطئة أو قديمة</a></span></aside>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+</footer>
+<script src="../../assets/site/page.js" defer></script>
+</body>
+</html>
