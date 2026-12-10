@@ -18,6 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_nav  # noqa: E402
 import venture_data as V  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -33,15 +34,6 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July", "Augus
 AR_MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 LINK_RE = re.compile(r"\]\((https?://[^)\s]+)\)")
 REGISTER_REVIEW = "16 November 2026"
-
-NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "pages/guides/README.html"), ("تشخيص الجاهزية", "diagnostic.html"),
-       ("رحلة المشروع", "venture/index.html"), ("أدوات المتصفح", "tools.html"), ("موارد المؤسس", "hub.html"), ("استكشف الموارد", "explore.html"),
-       ("إطار السوق السعودي", "pages/02-saudi-market-knowledge-framework/README.html"), ("حقيبة المؤسس", "pages/04-entrepreneur-toolkit/README.html"),
-       ("المختبر", "pages/05-agentic-ai-lab/README.html"), ("المنهجيات", "library.html"), ("المقررات", "pages/03-courses/README.html"),
-       ("المجتمع", "pages/08-community/README.html")]
-NAV_EN = [("Home", "index.en.html"), ("Readiness diagnostic", "diagnostic.en.html"), ("Venture journey", "venture/index.en.html"),
-          ("Browser tools", "tools.html"), ("Founder resources", "hub.en.html"), ("Explore", "explore.en.html")]
-
 
 def esc(text):
     return html.escape(str(text), quote=True)
@@ -224,8 +216,7 @@ FOOTER_EN = ('Content <bdi>CC BY 4.0</bdi>, code <bdi>Apache-2.0</bdi>. An indep
 
 def page(name, title, description, body, current, lang="ar", scripts=(), alternates=""):
     ar = lang == "ar"
-    nav_items = NAV if ar else NAV_EN
-    nav = "\n".join('      <a href="../%s"%s>%s</a>' % (target, ' aria-current="true"' if target == current else "", esc(label)) for label, target in nav_items)
+    nav = site_nav.links("ar" if ar else "en", "../", site_nav.section_of(current))
     head = HEAD.format(lang=lang, dir="rtl" if ar else "ltr", title=esc(title), description=esc(description), canonical=SITE + "venture/" + name,
                        alternates=alternates, site=SITE, skip="انتقل إلى المحتوى" if ar else "Skip to content", home="index.html" if ar else "index.en.html",
                        navlabel="أقسام الأكاديمية" if ar else "Sections", nav=nav)

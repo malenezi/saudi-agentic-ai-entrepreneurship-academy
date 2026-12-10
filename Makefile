@@ -1,7 +1,7 @@
-.PHONY: check links opportunities evidence twins figures diagnostic hub venture pages test rtl companions
+.PHONY: check links opportunities evidence twins figures diagnostic hub venture founder pages test rtl companions
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities evidence twins figures diagnostic hub venture pages test rtl companions
+check: links opportunities evidence twins figures diagnostic hub venture founder pages test rtl companions
 
 links:
 	python3 tools/check_repo.py
@@ -27,6 +27,10 @@ hub:
 venture:
 	python3 tools/build_venture.py --check
 
+# Start here, Quick wins and Cases by problem: every reference resolves to a catalog resource or a page heading.
+founder:
+	python3 tools/build_founder.py --check
+
 pages:
 	python3 tools/build_pages.py --check
 
@@ -37,7 +41,7 @@ test:
 # resource hub, catalogue, workbook and every static page, then the decks with its deck profile. Bayan is not
 # copied here; CI checks it out beside this repository. Locally: clone Bayan next to this folder, or pass BAYAN=path.
 BAYAN ?= ../bayan
-RTL_PAGES = index.html index.en.html diagnostic.html diagnostic.en.html hub.html hub.en.html explore.html explore.en.html \
+RTL_PAGES = index.html index.en.html start.html start.en.html quick-wins.html quick-wins.en.html cases.html cases.en.html diagnostic.html diagnostic.en.html hub.html hub.en.html explore.html explore.en.html \
 	tools.html library.html read.html workbook pages venture
 
 rtl:

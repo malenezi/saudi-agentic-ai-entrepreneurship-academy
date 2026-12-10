@@ -24,6 +24,8 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import catalog_data as D  # noqa: E402
+import venture_data as V  # noqa: E402
+import site_nav  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
@@ -39,6 +41,17 @@ TOPIC_TASKS = {"fundamentals": ["first-agent"], "opportunity": ["opportunity"], 
                "governance": ["regulations", "evaluate"], "go-to-market": ["sell"], "company": ["company"]}
 DOMAIN_TASKS = {"01": ["company", "regulations"], "05": ["regulations", "economics"], "06": ["company"],
                 "08": ["regulations", "sell"], "11": ["opportunity", "sme"], "12": ["sell", "regulations"]}
+# How the venture toolkit's six stages and the hub's founder stages map onto the catalog's six stages.
+VENTURE_STAGES = {"discover": ["discover", "validate"], "design": ["validate", "build"], "build": ["build"],
+                  "launch": ["commercialise"], "operate": ["operate"], "scale": ["scale"]}
+VENTURE_TASKS = {"discovery": ["opportunity"], "market": ["opportunity"], "agent-fit": ["opportunity", "sme"], "mvp": ["first-agent"],
+                 "quality": ["evaluate"], "infra": ["economics"], "build-buy": ["first-agent", "economics"], "pricing": ["economics", "sell"],
+                 "pilot": ["sell"], "forecast": ["economics", "company"], "retention": ["sell"], "compliance": ["regulations"]}
+HUB_STAGES = {"idea": ["discover", "validate"], "mvp": ["build"], "launched": ["commercialise", "operate"], "growth": ["scale"], "sme": ["operate", "scale"]}
+HUB_AUDIENCES = {"founder": "founder", "sme": "sme", "developer": "developer", "researcher": "researcher", "student": "student",
+                 "freelancer": "founder", "investor": "investor"}
+HUB_TASKS = {"establish": ["company"], "market": ["opportunity"], "validate": ["opportunity"], "funding": ["company"], "support": ["company"],
+             "operations": ["sme", "regulations"], "ai": ["first-agent"], "legal": ["regulations"], "talent": ["company"]}
 EVERYONE_SAUDI = ["founder", "startup", "sme", "consultant", "researcher", "incubator"]
 
 
@@ -70,6 +83,29 @@ def item(rel, pillar, kind, t_ar=None, t_en=None, d_ar="", d_en="", stages=(), a
     return {"id": re.sub(r"[^a-z0-9]+", "-", rel.lower().rsplit(".", 1)[0]).strip("-"), "p": rel, "pillar": pillar,
             "type": kind, "t_ar": t_ar, "t_en": t_en or t_ar, "d_ar": d_ar, "d_en": d_en, "stages": list(stages),
             "aud": list(aud), "tasks": list(tasks), "ev": ev, "nature": nature}
+
+
+EX_TIME = re.compile(r"\*\*Time:\*\* ([^·\n]+)")
+
+
+def exercise_facts(rel):
+    """An exercise's own statement of its time (header line) and purpose (first paragraph under «الغرض»)."""
+    text = (ROOT / rel).read_text(encoding="utf-8")
+    out = {}
+    m = EX_TIME.search(text)
+    if m:
+        out["time_en"] = m.group(1).strip()
+    lines = text.splitlines()
+    if "## الغرض" in lines:
+        for line in lines[lines.index("## الغرض") + 1:]:
+            if line.strip():
+                out["d_ar"] = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", line.strip()).replace("**", "")
+                break
+    return out
+
+
+def hub_count():
+    return len(json.loads((ROOT / "hub" / "resources.json").read_text(encoding="utf-8"))["resources"])
 
 
 def rels(pattern):
@@ -136,8 +172,8 @@ def collect():
                       tasks=["opportunity", "sme", "first-agent", "regulations", "economics", "company", "evaluate", "integrate", "sell"], ev="tested"))
     items.append(item("hub.html", "saudi", "register", "مركز موارد المؤسس السعودي: موارد خارجية موثّقة",
                       "Saudi Founder Resource Hub: verified external resources",
-                      "اثنان وسبعون مورداً من خارج المرجع (جهات التأسيس، والتمويل، والأنظمة، والعملاء، والذكاء الاصطناعي)، لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، مع ثماني رحلات بحسب حاجة المؤسس.",
-                      "Seventy-two external resources (establishment, funding, regulation, customers, AI), each with the problem it solves, how to use it and when it was checked, plus eight journeys by founder need.",
+                      "%d مورداً من خارج المرجع (جهات التأسيس، والتمويل، والأنظمة، والعملاء، والذكاء الاصطناعي)، لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، مع رحلات بحسب حاجة المؤسس." % hub_count(),
+                      "%d external resources (establishment, funding, regulation, customers, AI), each with the problem it solves, how to use it and when it was checked, plus journeys by founder need." % hub_count(),
                       stages=["discover", "validate", "build", "commercialise", "operate", "scale"],
                       aud=["founder", "startup", "sme", "consultant", "incubator", "student"],
                       tasks=["opportunity", "sme", "first-agent", "regulations", "economics", "company", "integrate", "sell"]))
@@ -179,7 +215,9 @@ def collect():
         tasks = {"r6": ["evaluate"], "r7": ["evaluate"], "r8": ["regulations"], "r4": ["economics"], "r5": ["opportunity"],
                  "r1": ["opportunity"], "a2": ["opportunity"], "a4": ["opportunity"], "a1": ["company"], "b3": ["company"], "b2": ["sell"],
                  "r2": ["first-agent"], "r3": ["integrate"], "b1": ["first-agent"], "b5": ["company"]}.get(rel.split("/")[-1][:2], [])
-        items.append(item(rel, "lab", "exercise", stages=["build"], aud=["student", "developer", "founder"], tasks=tasks))
+        it = item(rel, "lab", "exercise", stages=["build"], aud=["student", "developer", "founder"], tasks=tasks)
+        it.update(exercise_facts(rel))
+        items.append(it)
     items.append(item("06-case-studies/reference-ventures/saudi-sme-order-operations/README.md", "lab", "venture",
                       "مشروع مرجعي: وكيل عمليات الطلبات لمنشأة سعودية صغيرة", "Reference venture: an order operations agent for a Saudi SME",
                       "الرحلة كاملة في مستودع واحد: من المشكلة إلى التجربة المضبوطة، بشيفرة واختبارات وحاسبة. كل ما فيه مختلق ومُعلَن ذلك.",
@@ -243,8 +281,29 @@ def collect():
                      ("CONTRIBUTING.md", ["researcher", "consultant", "developer", "trainer"])]:
         items.append(item(rel, "community", "programme", aud=aud))
 
+    # The venture toolkit's twelve browser tools (tools/venture_data.py), each with the question it answers, the time
+    # it takes and what it produces, as the toolkit itself states them.
+    for t in V.TOOLS:
+        it = item("venture/%s.html" % t["id"], "toolkit", "tool", t["ar"], t["en"], t["summary_ar"], t["summary_en"],
+                  VENTURE_STAGES[t["stage"]], ["founder", "startup", "sme", "consultant", "incubator", "student"],
+                  VENTURE_TASKS[t["id"]], ev="tested")
+        it.update({"problem_ar": t["q_ar"], "time_ar": t["time_ar"], "out_ar": "؛ ".join(o.rstrip(".") for o in t["outputs_ar"]) + "."})
+        items.append(it)
+
+    # The resource hub's external records (hub/resources.json): verified outside resources, each with the problem it
+    # solves and how to use it. They open on their card in the hub, which carries the verification note and the link.
+    for rec in json.loads((ROOT / "hub" / "resources.json").read_text(encoding="utf-8"))["resources"]:
+        it = item("hub.html#" + rec["id"], "saudi" if rec["geography"] == "sa" else "", "external", rec["name_ar"], rec["name_en"],
+                  rec["desc_ar"], rec["desc_en"], sorted({s for st in rec["stages"] for s in HUB_STAGES[st]}, key=[s[0] for s in D.STAGES].index),
+                  sorted({HUB_AUDIENCES[a] for a in rec["audience"]}), HUB_TASKS[rec["category"]])
+        it.update({"id": "hub-" + rec["id"].lower(), "problem_ar": rec["problem_ar"], "problem_en": rec["problem_en"],
+                   "use_ar": rec["use_ar"], "use_en": rec["use_en"], "lang": sorted(set(rec["language"])),
+                   "provider_ar": rec["provider_ar"], "provider_en": rec["provider_en"], "url": rec["url"],
+                   "verified": rec["verification"]["status"], "checked": rec["verification"]["date"]})
+        items.append(it)
+
     order = ["question", "tool", "template", "calculator", "compliance", "agent", "workflow", "venture", "guide-sa", "register", "domain",
-             "lab", "exercise", "case", "company", "lesson", "method", "pathway", "course", "programme"]
+             "lab", "exercise", "case", "company", "lesson", "method", "pathway", "course", "programme", "external"]
     items.sort(key=lambda it: order.index(it["type"]))  # stable: within a type, the order found on disk
     seen, unique = set(), []
     for it in items:
@@ -278,6 +337,33 @@ def checked(rel):
     return "%s-%02d-%02d" % (m.group(3), MONTHS[m.group(2)], int(m.group(1)))
 
 
+ARABIC = re.compile(r"[\u0600-\u06ff]")
+LATIN = re.compile(r"[A-Za-z]")
+NOT_TEXT = re.compile(r"```.*?```|\]\([^)]*\)|<[^>]+>|https?://\S+", re.S)
+
+
+def languages(rel):
+    """The languages a resource can be read in, measured from its text: code, link targets and tags are not counted.
+    A page with an Arabic twin (.ar.md) reads in Arabic too. Pages that are not Markdown are listed in PAGE_LANGUAGES."""
+    if rel in PAGE_LANGUAGES:
+        return PAGE_LANGUAGES[rel]
+    if rel.startswith("venture/") or rel in BROWSER:
+        return ["ar"]  # the venture tools and the browser calculators (tools.html) are published in Arabic
+    path = ROOT / rel
+    if not rel.endswith(".md") or not path.exists():
+        return []
+    text = NOT_TEXT.sub(" ", path.read_text(encoding="utf-8"))
+    ar, en = len(ARABIC.findall(text)), len(LATIN.findall(text))
+    found = {"ar"} if en < ar * 0.15 else {"en"} if ar < en * 0.15 else {"ar", "en"}
+    if (ROOT / (rel[:-3] + ".ar.md")).exists():
+        found.add("ar")
+    return sorted(found)
+
+
+# Pages that are not Markdown: the languages they are published in.
+PAGE_LANGUAGES = {"diagnostic.html": ["ar", "en"], "hub.html": ["ar", "en"], "tools.html": ["ar"]}
+
+
 def href(it):
     p = it["p"]
     if p.endswith(".md"):
@@ -298,6 +384,7 @@ def catalog():
         "stages": [{"id": a, "ar": b, "en": c} for a, b, c in D.STAGES],
         "evidence": [{"id": a, "ar": b, "en": c, "d_ar": d, "d_en": e} for a, b, c, d, e in D.EVIDENCE],
         "types": [{"id": k, "ar": v[0], "en": v[1]} for k, v in D.TYPES.items()],
+        "languages": [{"id": a, "ar": b, "en": c} for a, b, c in D.LANGUAGES],
         "items": collect(),
     }
     for it in data["items"]:
@@ -306,6 +393,10 @@ def catalog():
             it["href"], it["href_ar"] = "diagnostic.en.html", "diagnostic.html"  # the English directory opens the English page
         if it["p"] == "hub.html":
             it["href"], it["href_ar"] = "hub.en.html", "hub.html"
+        if it["type"] == "external":
+            it["href"], it["href_ar"] = it["p"].replace("hub.html", "hub.en.html"), it["p"]
+        if "lang" not in it:
+            it["lang"] = languages(it["p"])
         if checked(it["p"]):
             it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""
@@ -332,28 +423,32 @@ def counts(data=None):
 # ---------------------------------------------------------------- the explore page
 
 UI = {
-    "ar": {"lang": "ar", "dir": "rtl", "title": "استكشف الموارد · الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA)",
+    "ar": {"lang": "ar", "dir": "rtl", "title": "مكتبة الموارد · الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA)",
            "desc": "دليل قابل للتصفية لموارد الأكاديمية: قوالب وحاسبات ووكلاء ومختبرات وأدلة سعودية ودروس وحالات، بحسب ما تريد إنجازه ومن أنت.",
-           "h1": "استكشف الموارد", "lead": "كل مورد هنا يُستخدم وحده، دون تسجيل ودون انتظار فوج. صفِّ بحسب ما تريد إنجازه، أو بحسب دورك، أو ابحث بالاسم.",
-           "q": "ابحث بالعربية أو الإنجليزية", "any": "الكل", "pillar": "المحور", "type": "النوع", "aud": "أنا", "task": "أريد أن", "stage": "المرحلة",
+           "h1": "مكتبة الموارد", "lead": "كل ما في المرجع في مكان واحد: الأدلة والقوالب والحاسبات والأدوات والوكلاء والمختبرات والحالات والدروس، ومعها الموارد الخارجية الموثّقة من مركز موارد المؤسس. كل مورد يُستخدم وحده، دون تسجيل ودون انتظار فوج. ابحث بما يشغلك، أو صفِّ بحسب ما تريد إنجازه ودورك ومرحلتك.",
+           "q": "ابحث بالعربية أو الإنجليزية: كلمة، أو مشكلة، أو جهة", "any": "الكل", "pillar": "المحور", "type": "النوع", "aud": "أنا", "task": "أريد أن", "stage": "المرحلة",
            "ev": "مستوى الدليل", "reset": "امسح التصفية", "count": "مورد", "none": "لا توجد نتيجة. جرّب كلمة أخرى أو امسح التصفية.",
            "home": "الرئيسية", "other": "English", "other_href": "explore.en.html", "home_href": "index.html", "guides": "أدلة الأسئلة",
            "guides_href": "pages/guides/README.html", "note": "مستوى الدليل يصف أعلى ما بلغه المورد: «موثّق» أو «مختبَر تقنياً» على بيانات مختلقة. لم يبلغ أي مورد بعد مراجعة مختص ولا تجربة مع مستخدمين ولا تشغيلاً في منشأة حقيقية.",
            "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "ما تعنيه المستويات",
            "illustrative": "مختلق للتعليم", "simulated": "تشغيل محاكى", "published": "من مصادر منشورة", "skip": "انتقل إلى النتائج",
            "checked": "تاريخ التحقق", "dated": "له تاريخ تحقق", "recent": "تحقق خلال 90 يوماً", "old": "مضى على التحقق أكثر من 90 يوماً",
-           "checked_on": "آخر تحقق شامل:"},
-    "en": {"lang": "en", "dir": "ltr", "title": "Explore the resources · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
+           "checked_on": "آخر تحقق شامل:", "lang_label": "اللغة", "verified": "مورد خارجي: تحقّقنا منه", "partial": "مورد خارجي: تحقق جزئي",
+           "provider": "الجهة:", "problem": "ما يحله:", "use": "كيف تستعمله:", "out": "المخرج الرئيس:", "time": "الوقت:",
+           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط."},
+    "en": {"lang": "en", "dir": "ltr", "title": "Resource library · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
-           "h1": "Explore the resources", "lead": "Every resource here works on its own, with no registration and no cohort to wait for. Filter by what you want to do or by your role, or search by name. Most pages are written in Arabic, with English terms.",
-           "q": "Search in English or Arabic", "any": "All", "pillar": "Pillar", "type": "Type", "aud": "I am", "task": "I want to", "stage": "Stage",
+           "h1": "Resource library", "lead": "Everything in the reference in one place: guides, templates, calculators, tools, agents, labs, cases and lessons, plus the verified external resources of the Founder Resource Hub. Each works on its own, with no registration and no cohort to wait for. Search for what is on your mind, or filter by what you want to do, your role and your stage. Most pages are written in Arabic, with English terms.",
+           "q": "Search in English or Arabic: a word, a problem or a provider", "any": "All", "pillar": "Pillar", "type": "Type", "aud": "I am", "task": "I want to", "stage": "Stage",
            "ev": "Evidence", "reset": "Clear filters", "count": "resources", "none": "Nothing found. Try another word or clear the filters.",
            "home": "Home", "other": "العربية", "other_href": "explore.html", "home_href": "index.en.html", "guides": "Question guides",
            "guides_href": "pages/guides/README.html", "note": "The evidence level is the highest a resource has reached: documented, or technically tested on invented data. No resource has yet been reviewed by a specialist, tried with users or deployed in a real business.",
            "evidence_href": "pages/ecosystem/governance.html", "evidence_link": "What the levels mean",
            "illustrative": "invented for teaching", "simulated": "simulated run", "published": "published sources", "skip": "Skip to results",
            "checked": "Sources checked", "dated": "Has a check date", "recent": "Checked within 90 days", "old": "Checked more than 90 days ago",
-           "checked_on": "Last full check:"},
+           "checked_on": "Last full check:", "lang_label": "Language", "verified": "External: verified", "partial": "External: partly verified",
+           "provider": "Provider:", "problem": "Solves:", "use": "How to use it:", "out": "You get:", "time": "Time:",
+           "only_ar": "Available in Arabic only.", "only_en": "Available in English only."},
 }
 
 EXPLORE = r'''<!doctype html>
@@ -389,7 +484,7 @@ a:focus-visible, select:focus-visible, input:focus-visible, button:focus-visible
 .wrap { max-inline-size: 1180px; margin-inline: auto; padding-inline: 24px; }
 .top { background: var(--deep); color: #e2e8f0; }
 .top .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; padding-block: 12px; font-size: 15px; }
-.top a { color: #e2e8f0; text-decoration: none; } .top a:hover { color: #fff; box-shadow: 0 2px 0 var(--accent); }
+.top a { color: #e2e8f0; text-decoration: none; } .top a:hover, .top a[aria-current] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
 .top .brand { font-weight: 700; color: #fff; margin-inline-end: auto; }
 header.page { background: var(--ink); color: #f8fafc; padding-block: 32px 28px; }
 h1 { font: 700 clamp(26px, 3.4vw, 36px)/1.4 var(--display); margin: 0; }
@@ -413,17 +508,18 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
 #list a.t:hover { color: var(--accent-ink); text-decoration: underline; }
 #list .d { font-size: 15.5px; color: var(--muted); margin: 0; line-height: 1.75; }
 #list .alt { font-size: 14px; color: var(--muted); }
+#list .x { font-size: 14.5px; margin: 0; line-height: 1.7; color: var(--ink); }
+#list .x b { color: var(--muted); font-weight: 600; }
 .empty { padding: 30px 0; color: var(--muted); }
 @media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-inline: 16px; } }
+@media (max-width: 720px) { .top .wrap { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#list">{skip}</a>
 <nav class="top" aria-label="SAAEA"><div class="wrap">
   <a class="brand" href="{home_href}">SAAEA</a>
-  <a href="{home_href}">{home}</a>
-  <a href="{guides_href}">{guides}</a>
-  <a href="library.html">{library}</a>
+{navlinks}
   <a href="{other_href}" lang="{other_lang}" dir="{other_dir}" hreflang="{other_lang}">{other}</a>
 </div></nav>
 <header class="page"><div class="wrap">
@@ -440,6 +536,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     <label>{stage}<select id="stage"></select></label>
     <label>{ev}<select id="ev"></select></label>
     <label>{checked}<select id="checked"></select></label>
+    <label>{lang_label}<select id="lang"></select></label>
   </form>
   <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="reset">{reset}</button></div>
   <p class="note">{note} <a href="{evidence_href}">{evidence_link}</a></p>
@@ -459,7 +556,8 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     pillar: data.pillars.map(function (p) { return { id: p.id, label: p[L] }; }),
     type: data.types.filter(function (t) { return data.items.some(function (i) { return i.type === t.id; }); }).map(function (t) { return { id: t.id, label: t[L] }; }),
     stage: data.stages.map(function (s) { return { id: s.id, label: s[L] }; }),
-    ev: data.evidence.map(function (e) { return { id: e.id, label: e[L] }; })
+    ev: data.evidence.map(function (e) { return { id: e.id, label: e[L] }; }),
+    lang: data.languages.map(function (g) { return { id: g.id, label: g[L] }; })
   };
   fields.checked = [{ id: "dated", label: T.dated }, { id: "recent", label: T.recent }, { id: "old", label: T.old }];
   Object.keys(fields).forEach(function (key) {
@@ -475,6 +573,8 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     if (key === "task") return it.tasks.indexOf(value) !== -1;
     if (key === "aud") return it.aud.indexOf(value) !== -1 || it.type === "question";
     if (key === "stage") return it.stages.indexOf(value) !== -1;
+    if (key === "lang") return (it.lang || []).indexOf(value) !== -1;
+    if (key === "ev" && it.type === "external") return false;  // an outside resource has a verification status, not an evidence level
     if (key === "checked") {
       if (!it.checked) return false;
       var days = (Date.now() - Date.parse(it.checked)) / 86400000;  // age today, so the page never goes stale
@@ -491,7 +591,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     history.replaceState(null, "", state.toString() ? "?" + state.toString() : location.pathname);
     data.items.forEach(function (it) {
       for (var key in picked) if (!matches(it, key, picked[key])) return;
-      if (term && fold([it.t_ar, it.t_en, it.d_ar, it.d_en, it.p].join(" ")).indexOf(term) === -1) return;
+      if (term && fold([it.t_ar, it.t_en, it.d_ar, it.d_en, it.p, it.problem_ar, it.problem_en, it.out_ar, it.provider_ar, it.provider_en].join(" ")).indexOf(term) === -1) return;
       if (it.type === "question" && picked.aud) {
         var aud = data.audiences.filter(function (a) { return a.id === picked.aud; })[0];
         if (!aud || aud.task !== it.tasks[0]) return;
@@ -502,7 +602,8 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
       function tag(text, cls) { var s = document.createElement("span"); s.className = "tag" + (cls ? " " + cls : ""); s.textContent = text; meta.appendChild(s); }
       tag(name(data.types, it.type));
       if (it.pillar) tag(name(data.pillars, it.pillar), "nat");
-      if (it.type !== "question") tag(name(data.evidence, it.ev), "ev " + it.ev);
+      if (it.type === "external") tag(it.verified === "verified" ? T.verified : T.partial, "ev" + (it.verified === "verified" ? " tested" : ""));
+      else if (it.type !== "question") tag(name(data.evidence, it.ev), "ev " + it.ev);
       if (it.nature) tag(T[it.nature], "nat");
       if (it.checked) tag(T.checked_on + " " + new Date(it.checked + "T00:00:00").toLocaleDateString(L === "ar" ? "ar-SA-u-ca-gregory-nu-latn" : "en-GB", { day: "numeric", month: "long", year: "numeric" }), "nat");
       var a = document.createElement("a"); a.className = "t"; a.href = (L === "ar" && it.href_ar) ? it.href_ar : it.href; a.textContent = L === "ar" ? it.t_ar : it.t_en;
@@ -511,12 +612,19 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
       if (alt && alt !== a.textContent) { var s = document.createElement("span"); s.className = "alt"; s.lang = other; s.dir = other === "ar" ? "rtl" : "ltr"; s.textContent = alt; li.appendChild(s); }
       var d = L === "ar" ? it.d_ar : it.d_en;
       if (d) { var p = document.createElement("p"); p.className = "d"; p.textContent = d; li.appendChild(p); }
+      function line(label, text) { if (!text) return; var x = document.createElement("p"); x.className = "x"; var b = document.createElement("b"); b.textContent = label + " "; x.appendChild(b); x.appendChild(document.createTextNode(text)); li.appendChild(x); }
+      line(T.provider, L === "ar" ? it.provider_ar : it.provider_en);
+      line(T.problem, L === "ar" ? it.problem_ar : it.problem_en);
+      line(T.use, L === "ar" ? it.use_ar : it.use_en);
+      line(T.out, L === "ar" ? it.out_ar : it.out_en);
+      line(T.time, L === "ar" ? it.time_ar : it.time_en);
+      if (it.lang && it.lang.length === 1 && it.lang[0] !== L) { var w = document.createElement("p"); w.className = "x"; w.textContent = T["only_" + it.lang[0]]; li.appendChild(w); }
       list.appendChild(li);
     });
     document.getElementById("count").textContent = shown + " " + T.count;
     if (!shown) { var e = document.createElement("li"); e.className = "empty"; e.style.border = "0"; e.style.background = "none"; e.textContent = T.none; list.appendChild(e); }
   }
-  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
   document.getElementById("reset").addEventListener("click", function () { q.value = ""; Object.keys(fields).forEach(function (k) { document.getElementById(k).value = ""; }); render(); });
   render();
 })();
@@ -531,7 +639,9 @@ def explore(data, lang):
     page = EXPLORE
     js_ui = json.dumps({"any": ui["any"], "count": ui["count"], "none": ui["none"], "illustrative": ui["illustrative"],
                         "simulated": ui["simulated"], "published": ui["published"], "dated": ui["dated"], "recent": ui["recent"],
-                        "old": ui["old"], "checked_on": ui["checked_on"]}, ensure_ascii=False)
+                        "old": ui["old"], "checked_on": ui["checked_on"], "verified": ui["verified"], "partial": ui["partial"],
+                        "provider": ui["provider"], "problem": ui["problem"], "use": ui["use"], "out": ui["out"], "time": ui["time"],
+                        "only_ar": ui["only_ar"], "only_en": ui["only_en"]}, ensure_ascii=False)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     values = dict(ui)
     values.update({"site": SITE, "canonical": SITE + ("explore.html" if lang == "ar" else "explore.en.html"),
@@ -540,6 +650,7 @@ def explore(data, lang):
     for key, value in values.items():
         safe = value if key in ("font",) else html.escape(value, quote=True)
         page = page.replace("{%s}" % key, safe)
+    page = page.replace("{navlinks}", site_nav.links(lang, "", "explore.html" if lang == "ar" else "explore.en.html", "  "))
     return page.replace("{ui}", js_ui).replace("{data}", blob)
 
 

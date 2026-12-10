@@ -53,7 +53,7 @@ class Catalog(unittest.TestCase):
 
     def test_every_item_points_to_a_file_that_exists(self):
         for it in self.data["items"]:
-            self.assertTrue(os.path.exists(os.path.join(ROOT, it["p"])), it["p"])
+            self.assertTrue(os.path.exists(os.path.join(ROOT, it["p"].split("#")[0])), it["p"])  # an external record names its hub card
             for key in ("href", "href_ar"):
                 path = target(it.get(key, "http"))
                 if path:

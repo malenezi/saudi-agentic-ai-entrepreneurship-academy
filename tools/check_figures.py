@@ -60,7 +60,7 @@ def number(text):
 AW = r"[؀-ۿ]+(?: [؀-ۿ]+)?"      # one or two Arabic words
 # (file, pattern with a group n, what it counts)
 CLAIMS = [
-    ("README.en.md", r"All (?P<n>\d+) SAAEA resources", "items"),
+    ("README.en.md", r"in one place \((?P<n>\d+) resources", "items"),
     ("README.en.md", r"\| (?P<n>\d+) external resources", "hub"),
     ("README.en.md", r"The (?P<n>\d+) lessons regrouped", "lesson"),
     ("README.en.md", r"\| (?P<n>\w+) domains: establishment", "domains"),
@@ -75,7 +75,7 @@ CLAIMS = [
     ("README.en.md", r"evidence levels, (?P<n>[\w-]+) sourced venture pages", "company"),
     ("README.en.md", r"\| (?P<n>[\w-]+) standard cards", "method"),
     ("README.en.md", r"a template and an example, (?P<n>\w+) diagrams", "diagrams"),
-    ("README.md", r"موارد المرجع كلها \((?P<n>\d+) مورداً\)", "items"),
+    ("README.md", r"في مكان واحد \((?P<n>\d+) مورداً", "items"),
     ("README.md", r"\| (?P<n>\d+) مورداً من خارج المرجع", "hub"),
     ("README.md", r"الدروس (?P<n>%s) مرتبةً" % AW, "lesson"),
     ("README.md", r"\| (?P<n>%s) مجالاً: التأسيس" % AW, "domains"),

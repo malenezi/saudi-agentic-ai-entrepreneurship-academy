@@ -37,6 +37,8 @@ jobs:
         run: python tools/build_hub.py --check
       - name: Venture Toolkit pages, docs and compliance data are up to date
         run: python tools/build_venture.py --check
+      - name: Founder pages (Start here, Quick wins, Cases by problem; every reference resolves)
+        run: python tools/build_founder.py --check
       - name: Static pages
         run: node --version && python tools/build_pages.py --check
       - name: Script tests

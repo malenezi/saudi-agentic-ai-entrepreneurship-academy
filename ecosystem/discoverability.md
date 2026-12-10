@@ -79,6 +79,13 @@ Read in the owner's Search Console on 4 December 2026:
 
 **Limits.** WebKitGTK shares Safari's engine but is not Safari: no check ran on macOS or an iPhone. The checks are automated and look for errors and layout, not for how comfortable a page is to read. Re-run with `xvfb-run -a python3 tools/check_browsers.py` after changes to the site's scripts or styles.
 
+## Founder pages and shareable resources (10 December 2026)
+
+- Six new indexable pages (`start`, `quick-wins`, `cases`, each in Arabic and English) with canonical, hreflang, Open Graph, Twitter card and `ItemList` structured data, listed in the sitemap.
+- Every section of those pages has a stable anchor (`start.html#build`, `quick-wins.html#pilot`, `cases.html#appointments`), so one journey, one experience or one problem can be shared on WhatsApp or LinkedIn without the homepage.
+- The library's filters are in the address (`explore.html?type=external&q=تمويل`), so a filtered view is shareable too. Every resource already had its own static page; external records open on their hub card (`hub.html#SFH-001`).
+- One navigation on every generated page gives search engines and visitors the same internal links. Details in [the founder experience architecture](founder-experience.md).
+
 ## Still to do
 
 Measure which questions bring visitors (once level 1 measurement allows it); add the site to Bing Webmaster Tools (the owner's sign-in); re-read the Search Console sitemap status after a week.

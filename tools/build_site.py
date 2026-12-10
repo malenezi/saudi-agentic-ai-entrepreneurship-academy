@@ -18,6 +18,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_slides as slides  # noqa: E402
 import build_catalog  # noqa: E402
 import site_bodies  # noqa: E402
+import site_nav  # noqa: E402
 import venture_data  # noqa: E402
 
 ROOT = slides.ROOT
@@ -86,6 +87,11 @@ header .en, header .ar { color: #94a3b8; font-size: 16px; }
 .stats li { background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); border-radius: 14px; padding: 12px 16px; display: grid; }
 .stats b { font: 700 30px/1.3 var(--font-en); color: #fff; }
 .stats span { font-size: 15px; line-height: 1.6; color: #cbd5e1; }
+.sitenav { background: var(--deep); border-block-end: 1px solid #1e293b; }
+.sitenav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-block: 10px; font-size: 15px; }
+.sitenav a { color: #cbd5e1; text-decoration: none; padding-block: 3px; }
+.sitenav a:hover, .sitenav a[aria-current] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
+@media (max-width: 720px) { .sitenav .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; white-space: nowrap; } }
 .subnav { background: var(--deep); }
 .subnav .wrap { display: flex; gap: 6px 22px; flex-wrap: wrap; padding-block: 10px; font-size: 15.5px; }
 .subnav a { color: #e2e8f0; text-decoration: none; padding-block: 4px; }
@@ -305,6 +311,7 @@ def fill(page, make, lang):
     data = build_catalog.catalog()
     n = build_catalog.counts(data)
     page = page.replace("{BODY}", site_bodies.BODY_AR if lang == "ar" else site_bodies.BODY_EN)
+    page = page.replace("{SITENAV}", site_nav.links(lang, "", "index.html" if lang == "ar" else "index.en.html", "  "))
     for key, value in lists(lang, data).items():
         page = page.replace(key, value)
     numbers = {"{N_DOMAINS}": n["domains"], "{N_TEMPLATES}": n["templates"], "{N_CALC}": n.get("calculator", 0),
@@ -366,7 +373,7 @@ def site_index():
 
 def sitemap():
     """Every page a search engine should know: the HTML pages, then the static page of every Markdown file."""
-    urls = ["", "index.en.html", "diagnostic.html", "diagnostic.en.html", "hub.html", "hub.en.html", "tools.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html",
+    urls = ["", "index.en.html", "start.html", "start.en.html", "quick-wins.html", "quick-wins.en.html", "cases.html", "cases.en.html", "diagnostic.html", "diagnostic.en.html", "hub.html", "hub.en.html", "tools.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html",
             "venture/index.html", "venture/index.en.html", "venture/workspace.html"] + ["venture/%s.html" % t["id"] for t in venture_data.TOOLS]
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)

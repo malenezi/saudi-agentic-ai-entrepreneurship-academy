@@ -21,18 +21,16 @@ import subprocess
 import sys
 import urllib.parse
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_nav  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "pages"
 REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
 SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
 SKIP = {".git", ".github", "node_modules", "__pycache__", "pages"}
 
-# The top bar: (label, target). A target ending in .md opens its static page.
-NAV = [("الرئيسية", "index.html"), ("أدلة الأسئلة", "guides/README.md"), ("تشخيص الجاهزية", "diagnostic.html"), ("رحلة المشروع", "venture/index.html"), ("أدوات المتصفح", "tools.html"), ("موارد المؤسس", "hub.html"), ("استكشف الموارد", "explore.html"),
-       ("إطار السوق السعودي", "02-saudi-market-knowledge-framework/README.md"), ("حقيبة المؤسس", "04-entrepreneur-toolkit/README.md"),
-       ("المختبر", "05-agentic-ai-lab/README.md"), ("دراسات الحالة", "06-case-studies/README.md"), ("المنهجيات", "library.html"),
-       ("المقررات", "03-courses/README.md"), ("المجتمع", "08-community/README.md")]
-
+# The top bar comes from tools/site_nav.py, the one navigation every builder shares.
 PAGE = '''<!doctype html>
 <!-- SAAEA · static page built by tools/build_pages.py from {src}. Edit the Markdown file, then run the builder. -->
 <html lang="ar" dir="rtl" data-root="{up}">
@@ -205,8 +203,7 @@ def build_page(md, page, known, level=None):
     def link(t):
         return up + "pages/" + t[:-3] + ".html" if t.endswith(".md") else up + t
 
-    nav = "\n".join('      <a href="%s"%s>%s</a>' % (link(t), ' aria-current="true"' if t.endswith(".md") and md.startswith(t.rsplit("/", 1)[0] + "/") else "", label)
-                    for label, t in NAV)
+    nav = site_nav.links("ar", up, site_nav.section_of("pages/" + md[:-3] + ".html"))
     parts, crumbs, trail, sofar = md.split("/"), ['<a href="%sindex.html">الرئيسية</a>' % up], [("الرئيسية", SITE)], ""
     for i, part in enumerate(parts[:-1]):
         sofar += part + "/"

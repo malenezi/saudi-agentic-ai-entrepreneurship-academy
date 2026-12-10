@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_hub  # noqa: E402
+import site_nav  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = ROOT / "diagnostic" / "model.json"
@@ -157,12 +158,7 @@ PAGE = '''<!doctype html>
   <div class="wrap">
     <a class="brand" href="index.html">SAAEA</a>
     <nav aria-label="SAAEA">
-      <a href="{home_href}">{home}</a>
-      <a href="pages/guides/README.html">{guides}</a>
-      <a href="diagnostic.html" aria-current="true">{h1}</a>
-      <a href="{venture_href}">{venture}</a>
-      <a href="tools.html">{tools}</a>
-      <a href="{explore_href}">{explore}</a>
+{navlinks}
       <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
     </nav>
   </div>
@@ -304,6 +300,7 @@ def page(model, scenarios, lang):
         out = out.replace("{%s}" % key, html.escape(value, quote=True))
     out = out.replace("{limits}", "\n".join("          <li>%s</li>" % html.escape(x) for x in ui["limits"]))
     out = out.replace("{ld}", json.dumps(ld, ensure_ascii=False))
+    out = out.replace("{navlinks}", site_nav.links(lang, "", "start.html" if lang == "ar" else "start.en.html"))
     hub = build_hub.diagnostic_index(build_hub.load()[0])
     return out.replace("{model}", blob(model)).replace("{scenarios}", blob(scenarios)).replace("{ui}", blob(ui)).replace("{hub}", blob(hub))
 

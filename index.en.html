@@ -60,6 +60,11 @@ header .en, header .ar { color: #94a3b8; font-size: 16px; }
 .stats li { background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); border-radius: 14px; padding: 12px 16px; display: grid; }
 .stats b { font: 700 30px/1.3 var(--font-en); color: #fff; }
 .stats span { font-size: 15px; line-height: 1.6; color: #cbd5e1; }
+.sitenav { background: var(--deep); border-block-end: 1px solid #1e293b; }
+.sitenav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-block: 10px; font-size: 15px; }
+.sitenav a { color: #cbd5e1; text-decoration: none; padding-block: 3px; }
+.sitenav a:hover, .sitenav a[aria-current] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
+@media (max-width: 720px) { .sitenav .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; white-space: nowrap; } }
 .subnav { background: var(--deep); }
 .subnav .wrap { display: flex; gap: 6px 22px; flex-wrap: wrap; padding-block: 10px; font-size: 15.5px; }
 .subnav a { color: #e2e8f0; text-decoration: none; padding-block: 4px; }
@@ -205,22 +210,30 @@ header .ar { font-size: 17px; }
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<nav class="sitenav" aria-label="Sections"><div class="wrap">
+  <a href="index.en.html" aria-current="true">Home</a>
+  <a href="start.en.html">Start here</a>
+  <a href="explore.en.html">Resource library</a>
+  <a href="quick-wins.en.html">Quick wins</a>
+  <a href="venture/index.en.html">Founder tools</a>
+  <a href="cases.en.html">Cases by problem</a>
+  <a href="pages/02-saudi-market-knowledge-framework/README.html">Saudi market</a>
+  <a href="pages/03-courses/README.html">Structured learning</a>
+  <a href="pages/START-HERE.html">About</a>
+</div></nav>
 <header>
   <div class="wrap hero">
     <div>
       <p class="eyebrow">Saudi Agentic AI Entrepreneurship Academy (SAAEA) · an open reference</p>
       <h1>Build an agentic AI business in Saudi Arabia</h1>
       <p class="lead">An open, Arabic-first reference for anyone building or supporting an agentic AI business in the Kingdom: sourced knowledge of Saudi regulation and markets, templates and calculators, engineering labs, case studies and structured courses.</p>
-      <p>Use it today, with no registration and no cohort to wait for. Start from your question, from your role, or search for a resource.</p>
+      <p>Use it today, with no registration and no cohort to wait for. You do not need to know how the reference is organized: start from what you want to get done, and you will reach the resource, the tool and the next step.</p>
       <p class="ar" lang="ar" dir="rtl">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</p>
       <div class="actions">
-        <a class="btn" href="diagnostic.en.html">Diagnose your readiness</a>
-        <a class="btn ghost" href="#h-today">Get a result today</a>
-        <a class="btn ghost" href="hub.en.html">Founder Resource Hub</a>
-        <a class="btn ghost" href="venture/index.en.html">Venture Toolkit</a>
-        <a class="btn ghost" href="tools.html">Browser tools</a>
-        <a class="btn ghost" href="explore.en.html">Explore the resources</a>
-        <a class="btn ghost" href="pages/02-saudi-market-knowledge-framework/README.html">Saudi market framework</a>
+        <a class="btn" href="start.en.html">Start here</a>
+        <a class="btn ghost" href="quick-wins.en.html">Quick wins</a>
+        <a class="btn ghost" href="explore.en.html">Search the resource library</a>
+        <a class="btn ghost" href="diagnostic.en.html">Diagnose your readiness</a>
         <a class="btn ghost" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
       </div>
     </div>
@@ -275,7 +288,7 @@ header .ar { font-size: 17px; }
 
   <section aria-labelledby="h-today">
     <h2 id="h-today">Get a result today, in one sitting</h2>
-    <p>Five journeys for five recurring needs. Each opens with three steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels.</p>
+    <p>Entry points for needs that keep coming up. Each opens with steps for about an hour and ends in something concrete to build on tomorrow. No registration, no cohort, no prior course. The guides are in Arabic; the browser tools have English labels. For a complete experience with its steps and tools, see the <a href="quick-wins.en.html">quick wins</a>.</p>
     <ul class="grid">
       <li><a href="diagnostic.en.html"><span class="meta">Not sure where to start?</span><span class="t">Diagnose your venture's readiness for the Saudi market</span><span class="d">Thirty questions about the evidence you hold across six dimensions, and a report with the critical gaps for your stage and a 30-day plan. About twenty minutes; no answer is sent.</span></a></li>
       <li><a href="pages/guides/01-discover-and-validate-an-opportunity.html"><span class="meta">You have an idea</span><span class="t">Validate a business idea</span><span class="d">A chosen candidate with a weighted score, the criterion to test first, and three interview requests sent.</span></a></li>
@@ -305,7 +318,7 @@ header .ar { font-size: 17px; }
       <li><a href="pages/guides/09-saudi-agentic-ai-cases.html"><span class="k">09</span><span class="t">I am looking for Saudi cases and companies</span><span class="ar" lang="ar" dir="rtl">أبحث عن حالات وشركات سعودية</span></a></li>
       <li><a href="pages/guides/10-take-an-agentic-product-to-market.html"><span class="k">10</span><span class="t">How do I sell my agentic product to its first customers?</span><span class="ar" lang="ar" dir="rtl">كيف أبيع منتجي الوكيلي لأول عملائه؟</span></a></li>
     </ul>
-    <p class="more"><a href="pages/guides/README.html">All question guides</a><a href="explore.en.html">Resource directory</a><a href="pages/knowledge/README.html">Knowledge base by topic</a><a href="pages/README.en.html">Read the overview</a></p>
+    <p class="more"><a href="pages/guides/README.html">All question guides</a><a href="explore.en.html">Resource library</a><a href="pages/knowledge/README.html">Knowledge base by topic</a><a href="start.en.html">Start here: six journeys by need</a><a href="pages/README.en.html">Read the overview</a></p>
   </section>
 
   <section aria-labelledby="h-who">
