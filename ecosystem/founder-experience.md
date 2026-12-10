@@ -100,7 +100,7 @@ The target from the brief: a first-time visitor finds and starts something usefu
 | Reuse | Returning users | Not measurable without identifiers; not collected |
 | Practical value | Outputs produced | The impact ledger and evidence records (`impact/`), from founders who choose to submit |
 
-**Privacy position.** The site sets no cookie, stores nothing on a server, and loads no third-party script except Google Fonts. If page counts are wanted, the options that need no cookie and no personal data are GitHub's own traffic view (repository only, not Pages), or a self-hosted, cookie-less counter (for example GoatCounter or Plausible Community Edition). Either is a decision for the owner, because it adds a third-party request to every page. Until then, the first measurement is a set of moderated sessions, recorded in the impact ledger.
+**Privacy position.** The site sets no cookie, stores nothing on a server, and loads no third-party script except Google Fonts. If page counts are wanted, the options that need no cookie and no personal data are GitHub's own traffic view (repository only, not Pages), or a self-hosted, cookie-less counter (for example GoatCounter or Plausible Community Edition). Either is a decision for the owner, because it adds a third-party request to every page. Decided 10 December 2026: no counter for now. The first measurement is five moderated sessions under the [founder sessions protocol](../impact/founder-sessions.md), recorded in the impact ledger; a self-hosted, cookie-less counter is reconsidered only if the sessions show page counts are needed.
 
 ## How to change it
 
