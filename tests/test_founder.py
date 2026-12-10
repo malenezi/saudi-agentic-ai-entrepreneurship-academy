@@ -156,6 +156,16 @@ class Library(unittest.TestCase):
         for it in self.data["items"]:
             self.assertTrue(set(it["lang"]) <= {"ar", "en"} and it["lang"], it["p"])
 
+    def test_domain_tags_follow_the_rule(self):
+        self.assertEqual([d["id"] for d in self.data["domains"]], ["%02d" % n for n in range(1, 13)])
+        tagged = [it for it in self.data["items"] if it["dom"]]
+        self.assertGreater(len(tagged), 50)
+        for it in tagged:
+            self.assertEqual(it["dom"], build_catalog.domains_of(it), it["p"])
+            if it["type"] == "domain":
+                self.assertIn(it["p"].split("/")[1][:2], it["dom"], it["p"])
+        self.assertFalse(any(it["dom"] for it in self.data["items"] if it["type"] == "external"))  # no rule reaches them
+
     def test_the_hub_entry_counts_the_hub(self):
         hub = json.loads(read("hub", "resources.json"))["resources"]
         entry = [it for it in self.data["items"] if it["p"] == "hub.html"][0]

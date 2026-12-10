@@ -20,6 +20,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import site_nav  # noqa: E402
 import venture_data as V  # noqa: E402
+import venture_en as VE  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "venture"
@@ -180,12 +181,12 @@ HEAD = '''<!doctype html>
 <a class="skip" href="#doc">{skip}</a>
 <div class="top">
   <div class="wrap">
-    <a class="brand" href="../{home}">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
+    <a class="brand" href="../{home}">{brand}</a>
     <nav aria-label="{navlabel}">
 {nav}
-    </nav>
+{otherlink}    </nav>
     <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="{search}" aria-label="{search}" aria-controls="results">
       <ul class="results" id="results" hidden></ul>
     </div>
   </div>
@@ -217,9 +218,15 @@ FOOTER_EN = ('Content <bdi>CC BY 4.0</bdi>, code <bdi>Apache-2.0</bdi>. An indep
 def page(name, title, description, body, current, lang="ar", scripts=(), alternates=""):
     ar = lang == "ar"
     nav = site_nav.links("ar" if ar else "en", "../", site_nav.section_of(current))
+    other = name.replace(".en.html", ".html") if not ar else name[:-5] + ".en.html"
+    has_other = other != name and (other in ("index.html", "index.en.html") or other[:-5].split(".")[0] in TOOLS)
+    otherlink = ('      <a href="%s" lang="%s" dir="%s" hreflang="%s">%s</a>\n' % (other, "en" if ar else "ar", "ltr" if ar else "rtl", "en" if ar else "ar",
+                 "English" if ar else "العربية")) if has_other else ""
     head = HEAD.format(lang=lang, dir="rtl" if ar else "ltr", title=esc(title), description=esc(description), canonical=SITE + "venture/" + name,
                        alternates=alternates, site=SITE, skip="انتقل إلى المحتوى" if ar else "Skip to content", home="index.html" if ar else "index.en.html",
-                       navlabel="أقسام الأكاديمية" if ar else "Sections", nav=nav)
+                       navlabel="أقسام الأكاديمية" if ar else "Sections", nav=nav, otherlink=otherlink,
+                       brand="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي" if ar else "Saudi Agentic AI Entrepreneurship Academy",
+                       search="ابحث في عناوين الصفحات" if ar else "Search page titles")
     tags = "".join('<script src="../assets/site/%s" defer></script>\n' % s for s in scripts)
     return head + body + FOOT.format(footer=FOOTER_AR if ar else FOOTER_EN, scripts=tags)
 
@@ -311,7 +318,7 @@ def tool_page(t, data):
     body = '''      <nav class="crumbs" aria-label="موضع الصفحة"><a href="index.html">رحلة المشروع</a> › <a href="index.html#{sid}">المرحلة {sn}: {sar}</a></nav>
       <h1>{title}</h1>
       <p class="lede"><b>{q}</b> {summary}</p>
-      <p class="lede" lang="en" dir="ltr"><b>{en}.</b> {summary_en}</p>
+      <p class="lede" lang="en" dir="ltr"><b>{en}.</b> {summary_en} <a href="{id}.en.html" hreflang="en">English page</a>.</p>
 {ready}      <div class="when"><p><b>متى تستخدمها:</b></p><ul>{when}</ul><p><b>الوقت:</b> {time}.</p></div>
 
       <form class="tool venture" id="tool" data-tool="{id}" data-fn="{fn}" onsubmit="return false">
@@ -345,8 +352,136 @@ def tool_page(t, data):
            en=esc(t["en"]), summary_en=esc(t["summary_en"]), ready=READY, when=when, time=esc(t["time_ar"]), id=t["id"], fn=t["fn"],
            basis_default=t["basis"], basis=basis, inputs=inputs, privacy=PRIVACY, nexts=nexts, formulas=formulas, assumptions=assumptions,
            limits=limits, learn=learn, doc=doc, repo=REPO)
+    alt = ('<link rel="alternate" hreflang="ar" href="%sventure/%s.html">\n<link rel="alternate" hreflang="en" href="%sventure/%s.en.html">\n'
+           % (SITE, t["id"], SITE, t["id"]))
     return page(t["id"] + ".html", t["ar"], t["q_ar"] + " " + t["summary_ar"][:120], body, "venture/index.html",
-                scripts=("venture-core.js", "workspace.js", "venture.js"))
+                scripts=("venture-core.js", "workspace.js", "venture.js"), alternates=alt)
+
+
+# ---- English tool pages (venture/<tool>.en.html) ---------------------------------------------------------
+def cap(text):
+    return text[:1].upper() + text[1:]
+
+
+def tool_href_en(tid):
+    if tid.startswith("classic:"):
+        return "../" + V.CLASSIC[tid]["href"].replace("tools.html", "tools.en.html")
+    return tid + ".en.html"
+
+
+def field_en(tid, fld):
+    """A field as the English page shows it: English label, English option labels and English text defaults."""
+    e = VE.TOOLS[tid]
+    out = dict(fld)
+    if fld["kind"] == "sel":
+        names = e.get("opts", {}).get(fld["k"]) or (VE.YESNO if [v for v, _l in fld["opts"]] in (["no", "yes"], ["yes", "no"]) else {})
+        out["opts"] = [(v, names.get(str(v), label)) for v, label in fld["opts"]]
+    if fld["kind"] in ("text", "area") and fld["k"] in e.get("defaults", {}):
+        out["d"] = e["defaults"][fld["k"]]
+    return out
+
+
+def field_html_en(tid, fld):
+    cid = "%s-%s" % (tid, fld["k"])
+    fe = field_en(tid, fld)
+    wide = " wide" if fld["kind"] in ("area",) or (fld["kind"] == "text" and len(str(fe["d"] or "")) > 30) else ""
+    if fld["kind"] == "check":
+        return '<label class="chk%s" for="%s">%s <span>%s</span></label>' % (wide, cid, control(fe, cid), esc(cap(fld["en"])))
+    return '<label class="fld%s" for="%s"><span>%s</span>%s</label>' % (wide, cid, esc(cap(fld["en"])), control(fe, cid))
+
+
+def rows_html_en(tid, rows):
+    e = VE.TOOLS[tid]
+    cols = [field_en(tid, dict(c, d=c["d"])) for c in rows["cols"]]
+    names = e.get("rdefs", [])
+
+    def one(n, values):
+        cells = []
+        for col in cols:
+            fld = dict(col, d=values.get(col["k"], col["d"]))
+            cells.append("<td>%s</td>" % control(fld, "", ' aria-label="%s: %s"' % (esc(cap(col["en"])), n)).replace('id="" ', ""))
+        return "<tr>%s</tr>" % "".join(cells)
+
+    defaults = []
+    for i, v in enumerate(rows["defaults"]):
+        v = dict(v)
+        for key in ("who", "name"):
+            if key in v and i < len(names):
+                v[key] = names[i]
+        defaults.append(v)
+    head = "".join('<th scope="col">%s</th>' % esc(cap(c["en"])) for c in rows["cols"])
+    body = "\n".join(one(i + 1, v) for i, v in enumerate(defaults))
+    return ('<div class="rows" data-rows="%s" data-max="%d">\n<div class="scroll"><table class="grid"><thead><tr>%s</tr></thead><tbody>\n%s\n</tbody></table></div>\n'
+            '<template>%s</template>\n<p class="btns"><button type="button" class="add">%s</button><button type="button" class="del">Remove the last row</button></p>\n</div>'
+            % (rows["key"], rows["max"], head, body, one("{n}", {}), esc(e["add"])))
+
+
+def compliance_inputs_en(data):
+    qs = "\n".join('<label class="chk" for="compliance-%s"><input type="checkbox" id="compliance-%s" data-q="%s"%s> <span>%s</span></label>'
+                   % (q["id"], q["id"], q["id"], " checked" if q["default"] else "", esc(cap(q["en"]))) for q in data["questions"])
+    arts = "\n".join('<label class="chk" for="compliance-art-%d"><input type="checkbox" id="compliance-art-%d" data-art="%d"%s> <span>%d. %s</span></label>'
+                     % (a["n"], a["n"], a["n"], " checked" if a["n"] in (1, 6, 7) else "", a["n"], esc(a["en"])) for a in data["artefacts"])
+    revenue = ('<div class="fields"><label class="fld" for="compliance-revenue"><span>Taxable supplies over twelve months (SAR, optional)</span>'
+               '<input type="number" id="compliance-revenue" data-k="revenue" inputmode="decimal" step="any" dir="ltr" value="54000"></label></div>')
+    return ('<fieldset class="qs"><legend>About your venture</legend>\n%s\n</fieldset>\n%s\n<fieldset class="qs"><legend>Which of the seven artefacts you have today</legend>\n%s\n</fieldset>\n'
+            '<script type="application/json" id="compliance-data">%s</script>' % (qs, revenue, arts, json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
+
+
+READY_EN = ('      <p class="ready"><span class="lvl tested">Technically tested</span> automated tests check its calculations on every change. '
+            '<span class="lvl none">Not tried with users</span> no real founder has used it yet. The defaults come from the Academy\'s invented example '
+            '(founder Reem, store Miska), not statistics or market averages: use your own numbers. <a href="../pages/ecosystem/governance.html">What the levels mean</a></p>\n')
+PRIVACY_EN = ('      <p class="fine privacy">Every calculation runs in your browser and nothing you type is sent. The English pages do not save results; '
+              'the <a href="workspace.html" hreflang="ar">venture workspace</a>, which can, is in Arabic.</p>\n')
+
+
+def tool_page_en(t, data):
+    e = VE.TOOLS[t["id"]]
+    stage = STAGE[t["stage"]]
+    if t["id"] == "compliance":
+        inputs = compliance_inputs_en(data)
+    else:
+        inputs = '<div class="fields">\n%s\n</div>' % "\n".join(field_html_en(t["id"], fl) for fl in t["fields"])
+        if t.get("rows"):
+            inputs += "\n" + rows_html_en(t["id"], t["rows"])
+    li = lambda items: "".join("<li>%s</li>" % esc(x) for x in items)
+    nexts = "".join('<li><a href="%s">%s</a>: %s</li>' % (tool_href_en(n), esc(tool_name(n, "en")), esc(why)) for (n, _w), why in zip(t["next"], e["next"]))
+    learn = " · ".join('<a href="%s">%s</a>' % (href_from(target, 1).replace("tools.html", "tools.en.html"), esc(label)) for (_l, target), label in zip(t["links"], e["links"]))
+    doc = "../pages/04-entrepreneur-toolkit/venture-tools/%02d-%s.html" % (t["n"], t["id"])
+    body = '''      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.en.html">Venture Toolkit</a> › <a href="index.en.html#{sid}">Stage {sn}: {sen}</a></nav>
+      <h1>{title}</h1>
+      <p class="lede"><b>{q}</b> {summary}</p>
+{ready}      <div class="when"><p><b>When to use it:</b></p><ul>{when}</ul><p><b>Time:</b> {time}.</p></div>
+
+      <form class="tool venture" id="tool" data-tool="{id}" data-fn="{fn}" onsubmit="return false">
+        <h2>{title}</h2>
+        <div class="in">
+{inputs}
+        </div>
+        <div class="out" aria-live="polite"></div>
+        <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" class="print">Print</button></p>
+      </form>
+{privacy}
+      <section aria-labelledby="h-out"><h2 id="h-out">What you get</h2><ul>{outputs}</ul></section>
+      <section aria-labelledby="h-next"><h2 id="h-next">What next</h2><ul class="next">{nexts}</ul></section>
+
+      <details class="method"><summary>Method and formulas</summary><ol>{formulas}</ol></details>
+      <details class="method"><summary>Assumptions</summary><ul>{assumptions}</ul></details>
+      <details class="method"><summary>Limits: what the tool does not do</summary><ul>{limits}</ul></details>
+      <p class="links">Go deeper: {learn} · <a href="{doc}">Full documentation</a> (Arabic, with an English section)</p>
+
+      <section class="tell" aria-labelledby="h-tell">
+        <h2 id="h-tell">Used the tool? Tell us what happened</h2>
+        <p>Reports are public on GitHub, so do not include customer names or amounts.</p>
+        <p class="btns"><a class="btn" href="{repo}/issues/new?template=used-this.yml&amp;resource=venture/{id}.en.html" rel="noopener">I used it: here is what happened</a><a class="btn line" href="{repo}/issues/new?template=friction-report.md" rel="noopener">Something stopped me</a></p>
+      </section>
+'''.format(sid=stage["id"], sn=stage["n"], sen=esc(stage["en"]), title=esc(t["en"]), q=esc(e["q"]), summary=esc(t["summary_en"]),
+           ready=READY_EN, when=li(e["when"]), time=esc(e["time"]), id=t["id"], fn=t["fn"], inputs=inputs, privacy=PRIVACY_EN,
+           outputs=li(e["outputs"]), nexts=nexts, formulas=li(t["formulas_en"]), assumptions=li(e["assumptions"]), limits=li(e["limitations"]),
+           learn=learn, doc=doc, repo=REPO)
+    alt = ('<link rel="alternate" hreflang="ar" href="%sventure/%s.html">\n<link rel="alternate" hreflang="en" href="%sventure/%s.en.html">\n'
+           % (SITE, t["id"], SITE, t["id"]))
+    return page(t["id"] + ".en.html", t["en"], e["q"] + " " + t["summary_en"][:120], body, "venture/index.en.html", lang="en",
+                scripts=("venture-core.js", "venture.js"), alternates=alt)
 
 
 # ---- The journey hub --------------------------------------------------------------------------------------
@@ -356,17 +491,17 @@ def stage_section(s, lang):
     cards = []
     for tid in tools:
         if tid.startswith("classic:"):
-            name, q, href, tag = V.CLASSIC[tid]["ar" if ar else "en"], ("من أدوات المتصفح الخمس" if ar else "one of the five browser calculators"), href_from(V.CLASSIC[tid]["href"], 1), "classic"
+            name, q, href, tag = V.CLASSIC[tid]["ar" if ar else "en"], ("من أدوات المتصفح الخمس" if ar else "one of the five browser calculators"), href_from(V.CLASSIC[tid]["href"], 1) if ar else tool_href_en(tid), "classic"
         else:
             t = TOOLS[tid]
-            name, q, href, tag = (t["ar"] if ar else t["en"]), (t["q_ar"] if ar else t["summary_en"].split(". ")[0] + "."), tid + ".html", "new"
+            name, q, href, tag = (t["ar"] if ar else t["en"]), (t["q_ar"] if ar else VE.TOOLS[tid]["q"]), tid + (".html" if ar else ".en.html"), "new"
         cards.append('<li class="%s" data-tool="%s"><a href="%s"><span class="t">%s</span><span class="d">%s</span><span class="done" hidden>%s</span></a></li>'
                      % (tag, tid, href, esc(name), esc(q), "في ملف المشروع" if ar else "in your workspace"))
     deferred = [d for d in V.DEFERRED if d["stage"] == s["id"]]
     extra = ""
     if deferred:
         items = "".join('<li><b>%s</b>: %s %s</li>' % (esc(d["ar"] if ar else d["en"]), esc(d["why_ar"] if ar else d["why_en"]),
-                        ("استخدم: " if ar else "Use: ") + "، ".join('<a href="%s">%s</a>' % (href_from(t, 1), esc(label)) for label, t in d["use"]))
+                        ("استخدم: " if ar else "Use: ") + "، ".join('<a href="%s">%s</a>' % (href_from(t, 1) if ar else href_from(t, 1).replace("tools.html", "tools.en.html"), esc(label)) for label, t in d["use"]))
                         for d in deferred)
         extra = '<details class="method"><summary>%s</summary><ul>%s</ul></details>' % ("أدوات لم نبنها هنا، ولماذا" if ar else "Tools not built here, and why", items)
     journey = '<a href="%s">%s</a>' % (href_from("journey/" + s["journey"], 1), "المرحلة المقابلة في رحلة الأسابيع الاثني عشر" if ar else "matching stage of the 12-week journey")
@@ -405,12 +540,12 @@ def index_page(lang):
                     body, "venture/index.html", scripts=("venture-core.js", "workspace.js"), alternates=alt)
     body = '''      <h1>The Venture Toolkit: from a real problem to a sustainable business</h1>
       <p class="lede">{n} new browser tools, plus the five existing calculators, organized in six stages: Discover, Design, Build, Launch, Operate, Scale. Each tool recommends what to use next, and every result separates what you assumed from what you measured. No sign-up, no server, nothing you type is sent.</p>
-      <p class="ready"><span class="lvl tested">Technically tested</span> automated tests check every calculation. <span class="lvl none">Not tried with users</span> no real founder has used them yet. Defaults come from the Academy's invented example (founder Reem, store Miska), not market data. The tool pages are in Arabic with English labels.</p>
+      <p class="ready"><span class="lvl tested">Technically tested</span> automated tests check every calculation. <span class="lvl none">Not tried with users</span> no real founder has used them yet. Defaults come from the Academy's invented example (founder Reem, store Miska), not market data. Every tool has an English page; the venture workspace is in Arabic.</p>
       <div class="startbox"><p><b>Not sure where to start?</b> Take the <a href="../diagnostic.en.html">readiness diagnostic</a>, or open the <a href="workspace.html">venture workspace</a> to collect results in one place and export a dossier.</p><p class="ws-next" hidden></p></div>
       <nav class="stages" aria-label="Six stages">{strip}</nav>
 {stages}      <section aria-labelledby="h-ws"><h2 id="h-ws">The venture workspace and your data</h2>
         <p>The workspace is optional. When you turn it on, the results you choose to save stay in this browser only (localStorage or sessionStorage) and never reach a server. Export it as Markdown, print it to PDF, back it up as JSON, or delete it with one button.</p></section>
-      <p class="links">Documentation: <a href="../pages/04-entrepreneur-toolkit/venture-tools/README.html">Venture Toolkit guide</a> (Arabic, with an English section per tool) · <a href="../index.en.html">SAAEA home</a></p>
+      <p class="links">Documentation: <a href="../pages/04-entrepreneur-toolkit/venture-tools/README.html">Venture Toolkit guide</a> (Arabic, with an English section per tool) · <a href="../tools.en.html">The five browser tools</a> · <a href="../index.en.html">SAAEA home</a></p>
 '''.format(n=n_new, strip=strip, stages=stages)
     alt = '<link rel="alternate" hreflang="ar" href="%sventure/index.html">\n<link rel="alternate" hreflang="en" href="%sventure/index.en.html">\n' % (SITE, SITE)
     return page("index.en.html", "The Venture Toolkit", "Free browser tools for Saudi agentic AI founders, from discovering a problem to scaling, with a private local workspace that exports a dossier.",
@@ -616,6 +751,7 @@ def targets():
            DOCS / "README.md": docs_readme()}
     for t in V.TOOLS:
         out[OUT / (t["id"] + ".html")] = tool_page(t, data)
+        out[OUT / (t["id"] + ".en.html")] = tool_page_en(t, data)
         out[DOCS / ("%02d-%s.md" % (t["n"], t["id"]))] = tool_doc(t)
     return out
 

@@ -23,6 +23,7 @@
   }
   function href(key) {
     var p = model.resources[key].p;
+    if (L === "en" && p.indexOf("tools.html") === 0) p = p.replace("tools.html", "tools.en.html");  // the English tools page
     return ROOT + (p.slice(-3) === ".md" ? "pages/" + p.replace(/\.md$/, ".html") : p);
   }
   function stage() { var c = form.querySelector('input[name="stage"]:checked'); return c ? c.value : null; }

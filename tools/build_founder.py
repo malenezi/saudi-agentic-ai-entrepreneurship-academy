@@ -276,7 +276,7 @@ START_UI = {
            "lead": "لا يلزمك أن تعرف كيف رُتّب المرجع، ولا أن تسجّل في مقرر. اختر ما تريد إنجازه الآن، وستجد الموارد التي تبدأ بها، والأدوات، والحالات، ونشاطاً عملياً، وخطوة تالية واضحة.",
            "pick": "ماذا تريد أن تنجز؟", "finder_h": "أو صف وضعك بكلماتك",
            "finder_p": "اكتب جملة عن مشروعك أو مشكلتك، مثل: «أملك متجراً إلكترونياً وتتكرر علينا أسئلة العملاء عن الطلبات». نقترح عليك موارد من المرجع تطابق كلماتك، ونقول لماذا اقترحنا كلاً منها. يجري البحث في متصفحك ولا يُرسل ما تكتبه.",
-           "finder_label": "صف مشروعك أو مشكلتك", "finder_btn": "اقترح موارد", "finder_note": "مطابقة بالكلمات على فهرس المرجع، لا ذكاء اصطناعي: لا يقترح إلا مورداً موجوداً، وقد يفوته مورد مناسب بكلمات مختلفة.",
+           "finder_label": "صف مشروعك أو مشكلتك", "finder_btn": "اقترح موارد", "finder_note": "بحث بالكلمات في فهرس المرجع، لا ذكاء اصطناعي: يرتّب النتائج بحسب ندرة الكلمة وموضعها، ويردّ الكلمة إلى جذرها التقريبي، ويقابل المصطلح العربي بالإنجليزي من مسارد المقررات. لا يقترح إلا مورداً موجوداً، وقد يفوته مورد مناسب بكلمات مختلفة.",
            "goal": "الهدف", "start": "ابدأ بهذه الموارد", "tools": "أدوات وقوالب", "domains": "مجالات السوق السعودي المرتبطة",
            "cases": "حالات تقرؤها", "activity": "نشاط عملي", "next": "الخطوة التالية", "learn": "للتعلّم المنظم (اختياري)",
            "all": "كل الموارد في مكتبة الموارد", "diag": "لا تعرف أي رحلة تناسبك؟ شخّص جاهزية مشروعك في نحو عشرين دقيقة"},
@@ -285,7 +285,7 @@ START_UI = {
            "lead": "You do not need to know how the reference is organized, or to enroll in a course. Choose what you want to get done now, and you will find where to start, the tools, the cases, a practical activity and a clear next step.",
            "pick": "What do you want to get done?", "finder_h": "Or describe your situation in your own words",
            "finder_p": "Write a sentence about your venture or problem, for example: \"I run an online store and we keep getting the same customer questions about orders.\" We suggest resources from the reference that match your words, and say why each was suggested. The search runs in your browser and sends nothing.",
-           "finder_label": "Describe your venture or problem", "finder_btn": "Suggest resources", "finder_note": "Word matching on the reference's index, not AI: it only suggests resources that exist, and may miss a relevant one described in different words.",
+           "finder_label": "Describe your venture or problem", "finder_btn": "Suggest resources", "finder_note": "Word search on the reference's index, not AI: it ranks by how rare and where a word is, reduces words to an approximate stem, and pairs Arabic and English terms from the course glossaries. It only suggests resources that exist, and may miss a relevant one described in different words.",
            "goal": "Objective", "start": "Start with these", "tools": "Tools and templates", "domains": "Related Saudi market domains",
            "cases": "Cases to read", "activity": "Practical activity", "next": "Next step", "learn": "Structured learning (optional)",
            "all": "Everything in the resource library", "diag": "Not sure which journey fits? Run the readiness diagnostic in about twenty minutes"},
@@ -346,12 +346,12 @@ def start_page(lang, R):
     out.append(tell(lang))
     out.append("</main>\n")
     data = {"items": finder_index(R, lang), "journeys": [[j["id"], j["ar" if ar else "en"]] for j in F.JOURNEYS],
-            "words": F.INTENT_WORDS, "lang": lang,
+            "words": F.INTENT_WORDS, "lang": lang, "synonyms": R.data["synonyms"],
             "ui": {"why": "لماذا: يطابق" if ar else "Why: matches", "none": "لم نجد مورداً يطابق كلماتك. جرّب كلمات أخرى، أو ابحث في مكتبة الموارد." if ar else
                    "No resource matches your words. Try other words, or search the resource library.",
                    "journey": "الرحلة الأقرب إلى ما كتبت:" if ar else "The journey closest to what you wrote:",
                    "library": "explore.html" if ar else "explore.en.html", "more": "ابحث عن الكلمات نفسها في مكتبة الموارد" if ar else "Search the same words in the resource library"}}
-    script = '<script type="application/json" id="finder-data">%s</script>\n<script src="assets/site/finder.js" defer></script>\n' % (
+    script = '<script type="application/json" id="finder-data">%s</script>\n<script src="assets/site/search-core.js" defer></script>\n<script src="assets/site/finder.js" defer></script>\n' % (
         json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     out.append(foot(lang, script))
     return "".join(out)

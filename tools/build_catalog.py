@@ -104,6 +104,75 @@ def exercise_facts(rel):
     return out
 
 
+GLOSSARY_ROW = re.compile(r"^\| ([^|]*[A-Za-z][^|]*) \| ([^|]*[\u0600-\u06ff][^|]*) \|")
+
+
+def synonyms():
+    """Arabic and English pairs for search: every row of the four course glossaries, then the everyday words in
+    tools/catalog_data.py. A search for one side also finds the other."""
+    pairs = []
+    for rel in rels("03-courses/0*/glossary.md"):
+        for line in (ROOT / rel).read_text(encoding="utf-8").splitlines():
+            m = GLOSSARY_ROW.match(line)
+            if m and m.group(1).strip() not in ("English",):
+                pairs.append([m.group(2).strip(), m.group(1).strip()])
+    pairs += [list(p) for p in D.SEARCH_SYNONYMS]
+    seen, out = set(), []
+    for a, b in pairs:
+        if (a, b) not in seen:
+            seen.add((a, b))
+            out.append([a, b])
+    return out
+
+
+DOMAIN_DIR = re.compile(r"^02-saudi-market-knowledge-framework/(\d\d)-[^/]+/")
+MD_LINK = re.compile(r"\]\(([^)\s#]+)(?:#[^)\s]*)?\)")
+
+
+def domains_of(it):
+    """The Saudi market domains a resource belongs to, by one checkable rule: it sits in a domain's folder, or it links
+    to a file in a domain's folder. Nothing is tagged by judgment; a resource that does neither has no domain."""
+    rel = it["p"].split("#")[0]
+    found = set()
+    m = DOMAIN_DIR.match(rel)
+    if m:
+        found.add(m.group(1))
+    targets = []
+    if rel.endswith(".md") and (ROOT / rel).exists():
+        base = pathlib.PurePosixPath(rel).parent
+        for href in MD_LINK.findall((ROOT / rel).read_text(encoding="utf-8")):
+            if "://" in href or href.startswith("mailto:"):
+                continue
+            targets.append(posix_norm(base / href))
+    if rel.startswith("venture/"):
+        tool = [t for t in V.TOOLS if "venture/%s.html" % t["id"] == rel]
+        targets += [target for _label, target in tool[0]["links"]] if tool else []
+    for target in targets:
+        m = DOMAIN_DIR.match(target)
+        if m:
+            found.add(m.group(1))
+    return sorted(found)
+
+
+def posix_norm(path):
+    parts = []
+    for part in str(path).split("/"):
+        if part == "..":
+            if parts:
+                parts.pop()
+        elif part not in ("", "."):
+            parts.append(part)
+    return "/".join(parts)
+
+
+def domain_vocabulary():
+    out = []
+    for rel in rels("02-saudi-market-knowledge-framework/[01][0-9]-*/README.md"):
+        ar, en = titles(rel)
+        out.append({"id": rel.split("/")[1][:2], "ar": re.sub(r"^المجال \d+: ", "", ar), "en": re.sub(r"^Domain \d+: ", "", en)})
+    return out
+
+
 def hub_count():
     return len(json.loads((ROOT / "hub" / "resources.json").read_text(encoding="utf-8"))["resources"])
 
@@ -348,7 +417,7 @@ def languages(rel):
     if rel in PAGE_LANGUAGES:
         return PAGE_LANGUAGES[rel]
     if rel.startswith("venture/") or rel in BROWSER:
-        return ["ar"]  # the venture tools and the browser calculators (tools.html) are published in Arabic
+        return ["ar", "en"]  # the venture tools and the browser calculators have an Arabic and an English page
     path = ROOT / rel
     if not rel.endswith(".md") or not path.exists():
         return []
@@ -361,7 +430,7 @@ def languages(rel):
 
 
 # Pages that are not Markdown: the languages they are published in.
-PAGE_LANGUAGES = {"diagnostic.html": ["ar", "en"], "hub.html": ["ar", "en"], "tools.html": ["ar"]}
+PAGE_LANGUAGES = {"diagnostic.html": ["ar", "en"], "hub.html": ["ar", "en"], "tools.html": ["ar", "en"]}
 
 
 def href(it):
@@ -385,6 +454,8 @@ def catalog():
         "evidence": [{"id": a, "ar": b, "en": c, "d_ar": d, "d_en": e} for a, b, c, d, e in D.EVIDENCE],
         "types": [{"id": k, "ar": v[0], "en": v[1]} for k, v in D.TYPES.items()],
         "languages": [{"id": a, "ar": b, "en": c} for a, b, c in D.LANGUAGES],
+        "synonyms": synonyms(),
+        "domains": domain_vocabulary(),
         "items": collect(),
     }
     for it in data["items"]:
@@ -393,10 +464,15 @@ def catalog():
             it["href"], it["href_ar"] = "diagnostic.en.html", "diagnostic.html"  # the English directory opens the English page
         if it["p"] == "hub.html":
             it["href"], it["href_ar"] = "hub.en.html", "hub.html"
+        if it["p"] == "tools.html" or it["p"] in BROWSER:
+            it["href_ar"], it["href"] = it["href"], it["href"].replace("tools.html", "tools.en.html")
+        if it["p"].startswith("venture/") and it["p"].endswith(".html"):
+            it["href_ar"], it["href"] = it["p"], it["p"][:-5] + ".en.html"
         if it["type"] == "external":
             it["href"], it["href_ar"] = it["p"].replace("hub.html", "hub.en.html"), it["p"]
         if "lang" not in it:
             it["lang"] = languages(it["p"])
+        it["dom"] = domains_of(it)
         if checked(it["p"]):
             it["checked"] = checked(it["p"])  # shown in the directory and on the page; filterable by age
         twin = it["p"][:-3] + ".ar.md" if it["p"].endswith(".md") else ""
@@ -435,7 +511,7 @@ UI = {
            "checked": "تاريخ التحقق", "dated": "له تاريخ تحقق", "recent": "تحقق خلال 90 يوماً", "old": "مضى على التحقق أكثر من 90 يوماً",
            "checked_on": "آخر تحقق شامل:", "lang_label": "اللغة", "verified": "مورد خارجي: تحقّقنا منه", "partial": "مورد خارجي: تحقق جزئي",
            "provider": "الجهة:", "problem": "ما يحله:", "use": "كيف تستعمله:", "out": "المخرج الرئيس:", "time": "الوقت:",
-           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط."},
+           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط.", "matched": "يطابق بحثك:", "dom_label": "مجال السوق السعودي"},
     "en": {"lang": "en", "dir": "ltr", "title": "Resource library · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
            "h1": "Resource library", "lead": "Everything in the reference in one place: guides, templates, calculators, tools, agents, labs, cases and lessons, plus the verified external resources of the Founder Resource Hub. Each works on its own, with no registration and no cohort to wait for. Search for what is on your mind, or filter by what you want to do, your role and your stage. Most pages are written in Arabic, with English terms.",
@@ -448,7 +524,7 @@ UI = {
            "checked": "Sources checked", "dated": "Has a check date", "recent": "Checked within 90 days", "old": "Checked more than 90 days ago",
            "checked_on": "Last full check:", "lang_label": "Language", "verified": "External: verified", "partial": "External: partly verified",
            "provider": "Provider:", "problem": "Solves:", "use": "How to use it:", "out": "You get:", "time": "Time:",
-           "only_ar": "Available in Arabic only.", "only_en": "Available in English only."},
+           "only_ar": "Available in Arabic only.", "only_en": "Available in English only.", "matched": "Matches your search:", "dom_label": "Saudi market domain"},
 }
 
 EXPLORE = r'''<!doctype html>
@@ -510,6 +586,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
 #list .alt { font-size: 14px; color: var(--muted); }
 #list .x { font-size: 14.5px; margin: 0; line-height: 1.7; color: var(--ink); }
 #list .x b { color: var(--muted); font-weight: 600; }
+#list .why { color: var(--accent-ink); font-size: 13.5px; }
 .empty { padding: 30px 0; color: var(--muted); }
 @media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-inline: 16px; } }
 @media (max-width: 720px) { .top .wrap { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; } }
@@ -537,6 +614,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     <label>{ev}<select id="ev"></select></label>
     <label>{checked}<select id="checked"></select></label>
     <label>{lang_label}<select id="lang"></select></label>
+    <label>{dom_label}<select id="dom"></select></label>
   </form>
   <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="reset">{reset}</button></div>
   <p class="note">{note} <a href="{evidence_href}">{evidence_link}</a></p>
@@ -544,6 +622,9 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
   <noscript><p>{none}</p></noscript>
 </main>
 <script type="application/json" id="data">{data}</script>
+<script>
+{search_core}
+</script>
 <script>
 (function () {
   var L = "{lang}", data = JSON.parse(document.getElementById("data").textContent), T = {ui};
@@ -557,7 +638,8 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     type: data.types.filter(function (t) { return data.items.some(function (i) { return i.type === t.id; }); }).map(function (t) { return { id: t.id, label: t[L] }; }),
     stage: data.stages.map(function (s) { return { id: s.id, label: s[L] }; }),
     ev: data.evidence.map(function (e) { return { id: e.id, label: e[L] }; }),
-    lang: data.languages.map(function (g) { return { id: g.id, label: g[L] }; })
+    lang: data.languages.map(function (g) { return { id: g.id, label: g[L] }; }),
+    dom: data.domains.map(function (g) { return { id: g.id, label: g.id + " · " + g[L] }; })
   };
   fields.checked = [{ id: "dated", label: T.dated }, { id: "recent", label: T.recent }, { id: "old", label: T.old }];
   Object.keys(fields).forEach(function (key) {
@@ -565,6 +647,12 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     sel.appendChild(new Option(T.any, ""));
     fields[key].forEach(function (f) { sel.appendChild(new Option(f.label, f.id)); });
   });
+  // Ranked search (assets/site/search-core.js, inlined): BM25 over title, problem and description, with glossary synonyms.
+  var S = window.SAAEASearch;
+  var index = new S.Index(data.items.map(function (it) {
+    return { fields: { title: [it.t_ar, it.t_en].join(" "), problem: [it.problem_ar, it.problem_en, it.out_ar].join(" "),
+                       text: [it.d_ar, it.d_en, it.use_ar, it.use_en, it.provider_ar, it.provider_en, it.p].join(" ") } };
+  }), { title: 3, problem: 2, text: 1 }, data.synonyms);
   var params = new URLSearchParams(location.search), q = document.getElementById("q");
   Object.keys(fields).forEach(function (key) { if (params.get(key)) document.getElementById(key).value = params.get(key); });
   if (params.get("q")) q.value = params.get("q");
@@ -574,6 +662,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     if (key === "aud") return it.aud.indexOf(value) !== -1 || it.type === "question";
     if (key === "stage") return it.stages.indexOf(value) !== -1;
     if (key === "lang") return (it.lang || []).indexOf(value) !== -1;
+    if (key === "dom") return (it.dom || []).indexOf(value) !== -1;
     if (key === "ev" && it.type === "external") return false;  // an outside resource has a verification status, not an evidence level
     if (key === "checked") {
       if (!it.checked) return false;
@@ -589,9 +678,14 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     Object.keys(fields).forEach(function (key) { picked[key] = document.getElementById(key).value; if (picked[key]) state.set(key, picked[key]); });
     if (q.value.trim()) state.set("q", q.value.trim());
     history.replaceState(null, "", state.toString() ? "?" + state.toString() : location.pathname);
-    data.items.forEach(function (it) {
+    var order = data.items.map(function (it, i) { return i; }), why = {};
+    if (term) {
+      var hits = index.search(q.value);
+      order = hits.map(function (h) { why[h.i] = h.matched; return h.i; });
+    }
+    order.forEach(function (n) {
+      var it = data.items[n];
       for (var key in picked) if (!matches(it, key, picked[key])) return;
-      if (term && fold([it.t_ar, it.t_en, it.d_ar, it.d_en, it.p, it.problem_ar, it.problem_en, it.out_ar, it.provider_ar, it.provider_en].join(" ")).indexOf(term) === -1) return;
       if (it.type === "question" && picked.aud) {
         var aud = data.audiences.filter(function (a) { return a.id === picked.aud; })[0];
         if (!aud || aud.task !== it.tasks[0]) return;
@@ -618,13 +712,14 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
       line(T.use, L === "ar" ? it.use_ar : it.use_en);
       line(T.out, L === "ar" ? it.out_ar : it.out_en);
       line(T.time, L === "ar" ? it.time_ar : it.time_en);
+      if (why[n] && why[n].length) { var m = document.createElement("p"); m.className = "x why"; m.textContent = T.matched + " " + why[n].join("، "); li.appendChild(m); }
       if (it.lang && it.lang.length === 1 && it.lang[0] !== L) { var w = document.createElement("p"); w.className = "x"; w.textContent = T["only_" + it.lang[0]]; li.appendChild(w); }
       list.appendChild(li);
     });
     document.getElementById("count").textContent = shown + " " + T.count;
     if (!shown) { var e = document.createElement("li"); e.className = "empty"; e.style.border = "0"; e.style.background = "none"; e.textContent = T.none; list.appendChild(e); }
   }
-  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang", "dom"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
   document.getElementById("reset").addEventListener("click", function () { q.value = ""; Object.keys(fields).forEach(function (k) { document.getElementById(k).value = ""; }); render(); });
   render();
 })();
@@ -641,7 +736,7 @@ def explore(data, lang):
                         "simulated": ui["simulated"], "published": ui["published"], "dated": ui["dated"], "recent": ui["recent"],
                         "old": ui["old"], "checked_on": ui["checked_on"], "verified": ui["verified"], "partial": ui["partial"],
                         "provider": ui["provider"], "problem": ui["problem"], "use": ui["use"], "out": ui["out"], "time": ui["time"],
-                        "only_ar": ui["only_ar"], "only_en": ui["only_en"]}, ensure_ascii=False)
+                        "only_ar": ui["only_ar"], "only_en": ui["only_en"], "matched": ui["matched"]}, ensure_ascii=False)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     values = dict(ui)
     values.update({"site": SITE, "canonical": SITE + ("explore.html" if lang == "ar" else "explore.en.html"),
@@ -651,6 +746,7 @@ def explore(data, lang):
         safe = value if key in ("font",) else html.escape(value, quote=True)
         page = page.replace("{%s}" % key, safe)
     page = page.replace("{navlinks}", site_nav.links(lang, "", "explore.html" if lang == "ar" else "explore.en.html", "  "))
+    page = page.replace("{search_core}", (ROOT / "assets" / "site" / "search-core.js").read_text(encoding="utf-8").strip())
     return page.replace("{ui}", js_ui).replace("{data}", blob)
 
 

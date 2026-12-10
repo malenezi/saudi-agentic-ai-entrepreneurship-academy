@@ -405,6 +405,1026 @@
    "en": "In English"
   }
  ],
+ "synonyms": [
+  [
+   "الوكيل",
+   "Agent"
+  ],
+  [
+   "المحادث الآلي",
+   "Chatbot"
+  ],
+  [
+   "أتمتة سير العمل",
+   "Workflow automation"
+  ],
+  [
+   "استخدام الأدوات",
+   "Tool use"
+  ],
+  [
+   "الذاكرة والحالة",
+   "Memory / State"
+  ],
+  [
+   "سلّم الاستقلالية",
+   "Autonomy ladder"
+  ],
+  [
+   "الاستقلالية المحدودة",
+   "Bounded autonomy"
+  ],
+  [
+   "بوابة الموافقة",
+   "Approval gate"
+  ],
+  [
+   "مسار التصعيد",
+   "Escalation path"
+  ],
+  [
+   "الإشراف البشري",
+   "Human-in-the-loop"
+  ],
+  [
+   "المراقبة البشرية للتنفيذ",
+   "Human-on-the-loop"
+  ],
+  [
+   "القيادة البشرية",
+   "Human-in-command"
+  ],
+  [
+   "ضريبة التحقق",
+   "Verification tax"
+  ],
+  [
+   "نظام متعدد الوكلاء",
+   "Multi-agent system"
+  ],
+  [
+   "مهمة",
+   "Task"
+  ],
+  [
+   "مسار عمل",
+   "Workflow"
+  ],
+  [
+   "عملية",
+   "Business process"
+  ],
+  [
+   "وتد سير العمل",
+   "Workflow wedge"
+  ],
+  [
+   "نظام السجل",
+   "System of record"
+  ],
+  [
+   "المشغِّل",
+   "Trigger"
+  ],
+  [
+   "زمن العمل",
+   "Touch time"
+  ],
+  [
+   "زمن الانتظار",
+   "Waiting time"
+  ],
+  [
+   "الإنجاز الصحيح من أول مرة",
+   "First-pass yield"
+  ],
+  [
+   "نسبة الاستثناءات",
+   "Exception rate"
+  ],
+  [
+   "إعادة العمل",
+   "Rework"
+  ],
+  [
+   "التسليم",
+   "Handoff"
+  ],
+  [
+   "سطح التكامل",
+   "Integration surface"
+  ],
+  [
+   "موقع العمل الفعلي",
+   "Gemba"
+  ],
+  [
+   "العمل كما يُنجز",
+   "Work-as-done"
+  ],
+  [
+   "العمل الخفي",
+   "Invisible work"
+  ],
+  [
+   "قاعدة غير مكتوبة",
+   "Unwritten rule"
+  ],
+  [
+   "نقطة الاختناق",
+   "Bottleneck"
+  ],
+  [
+   "نقطة الفشل",
+   "Failure point"
+  ],
+  [
+   "السبب الجذري",
+   "Root cause"
+  ],
+  [
+   "الهدر",
+   "Waste"
+  ],
+  [
+   "زمن الدورة",
+   "Cycle time"
+  ],
+  [
+   "كفاءة دورة العملية",
+   "Process cycle efficiency"
+  ],
+  [
+   "نسبة إعادة العمل",
+   "Rework rate"
+  ],
+  [
+   "التكلفة المحمّلة",
+   "Loaded cost"
+  ],
+  [
+   "تكلفة التأخير",
+   "Cost of delay"
+  ],
+  [
+   "أثر المراقبة",
+   "Observer effect"
+  ],
+  [
+   "اكتشاف العملاء",
+   "Customer discovery"
+  ],
+  [
+   "ملف العميل المثالي",
+   "Ideal Customer Profile (ICP)"
+  ],
+  [
+   "العمل المطلوب إنجازه",
+   "Jobs to Be Done (JTBD)"
+  ],
+  [
+   "لجنة الشراء",
+   "Buying committee"
+  ],
+  [
+   "سلّم قوة الدليل",
+   "Evidence hierarchy"
+  ],
+  [
+   "قيل مقابل فُعل",
+   "Said versus did"
+  ],
+  [
+   "الدليل الناقض",
+   "Disconfirming evidence"
+  ],
+  [
+   "الانحياز التأكيدي",
+   "Confirmation bias"
+  ],
+  [
+   "التشبّع",
+   "Saturation"
+  ],
+  [
+   "الاستعداد للدفع",
+   "Willingness to pay"
+  ],
+  [
+   "التسعير بالنتيجة",
+   "Outcome pricing"
+  ],
+  [
+   "الخدمة كبرمجيات",
+   "Service-as-Software"
+  ],
+  [
+   "قيمة المهمة",
+   "Value per task"
+  ],
+  [
+   "تكلفة المهمة المنجزة",
+   "Cost per resolved task"
+  ],
+  [
+   "نسبة النجاح",
+   "Success rate"
+  ],
+  [
+   "تكلفة الخدمة",
+   "Cost to serve"
+  ],
+  [
+   "الهامش الإجمالي",
+   "Gross margin"
+  ],
+  [
+   "نقطة التعادل",
+   "Break-even"
+  ],
+  [
+   "السوق الممكن الوصول إليه",
+   "Reachable market"
+  ],
+  [
+   "الميزة المستدامة",
+   "Moat"
+  ],
+  [
+   "الغلاف الرقيق",
+   "Thin wrapper"
+  ],
+  [
+   "نظام حماية البيانات الشخصية",
+   "PDPL"
+  ],
+  [
+   "البيانات الحساسة",
+   "Sensitive data"
+  ],
+  [
+   "تقليل البيانات",
+   "Data minimisation"
+  ],
+  [
+   "الفوترة الإلكترونية",
+   "E-invoicing"
+  ],
+  [
+   "السجل التنظيمي",
+   "Regulatory register"
+  ],
+  [
+   "مهنة مرخّصة",
+   "Licensed profession"
+  ],
+  [
+   "ورقة تصميم الوكيل",
+   "Agent design sheet"
+  ],
+  [
+   "التعليمات (تعليمات النظام)",
+   "Instructions / System prompt"
+  ],
+  [
+   "هندسة السياق",
+   "Context engineering"
+  ],
+  [
+   "نافذة السياق",
+   "Context window"
+  ],
+  [
+   "الرمز",
+   "Token"
+  ],
+  [
+   "التوليد المعزز بالاسترجاع",
+   "Retrieval-augmented generation (RAG)"
+  ],
+  [
+   "مصدر الحقيقة",
+   "Source of truth"
+  ],
+  [
+   "المخرجات المنظمة",
+   "Structured output"
+  ],
+  [
+   "المخطط",
+   "Schema"
+  ],
+  [
+   "الاختلاق",
+   "Hallucination"
+  ],
+  [
+   "الكتابة المختلطة",
+   "Code-switching"
+  ],
+  [
+   "نمط الاستدلال والفعل",
+   "ReAct"
+  ],
+  [
+   "استدعاء الأدوات",
+   "Tool calling"
+  ],
+  [
+   "عقد الأداة",
+   "Tool contract"
+  ],
+  [
+   "أقل الصلاحيات",
+   "Least privilege"
+  ],
+  [
+   "الاستقلالية المفرطة",
+   "Excessive agency"
+  ],
+  [
+   "حساب الخدمة",
+   "Service account"
+  ],
+  [
+   "بروتوكول سياق النموذج",
+   "Model Context Protocol (MCP)"
+  ],
+  [
+   "مفتاح منع التكرار",
+   "Idempotency key"
+  ],
+  [
+   "نموذج مستضاف",
+   "Hosted model"
+  ],
+  [
+   "نموذج مفتوح الأوزان",
+   "Open-weight model"
+  ],
+  [
+   "زمن الاستجابة",
+   "Latency"
+  ],
+  [
+   "التكلفة لكل مهمة ناجحة",
+   "Cost per successful task"
+  ],
+  [
+   "مجموعة التقييم",
+   "Evaluation set"
+  ],
+  [
+   "معيار النجاح",
+   "Pass criterion"
+  ],
+  [
+   "خط الأساس",
+   "Baseline"
+  ],
+  [
+   "قاعدة الإطلاق",
+   "Release rule"
+  ],
+  [
+   "الامتناع",
+   "Abstention"
+  ],
+  [
+   "المجموعة المحجوزة",
+   "Held-back set"
+  ],
+  [
+   "حالة متذبذبة",
+   "Flaky case"
+  ],
+  [
+   "النموذج الحَكَم",
+   "LLM-as-a-judge"
+  ],
+  [
+   "الاختبار الرجعي",
+   "Regression testing"
+  ],
+  [
+   "ضوابط الحماية",
+   "Guardrails"
+  ],
+  [
+   "قائمة السماح",
+   "Allow-list"
+  ],
+  [
+   "مصفوفة الإشراف البشري",
+   "Human oversight matrix"
+  ],
+  [
+   "حقن التعليمات",
+   "Prompt injection"
+  ],
+  [
+   "الحقن غير المباشر",
+   "Indirect injection"
+  ],
+  [
+   "محتوى غير موثوق",
+   "Untrusted content"
+  ],
+  [
+   "مفتاح الإيقاف",
+   "Kill switch"
+  ],
+  [
+   "قابلية الرصد والتسجيل",
+   "Observability / Logging"
+  ],
+  [
+   "مسار التنفيذ",
+   "Trace"
+  ],
+  [
+   "المنسّق",
+   "Coordinator"
+  ],
+  [
+   "الخط المتتابع",
+   "Sequential pipeline"
+  ],
+  [
+   "نمط المراجِع",
+   "Reviewer pattern"
+  ],
+  [
+   "تحليل الإخفاق",
+   "Failure analysis"
+  ],
+  [
+   "فئة الخطأ",
+   "Error class"
+  ],
+  [
+   "دورة التحسين",
+   "Improvement cycle"
+  ],
+  [
+   "إثبات الجدوى",
+   "Proof of concept (PoC)"
+  ],
+  [
+   "النموذج الأولي",
+   "Prototype"
+  ],
+  [
+   "المنتج الأولي",
+   "Minimum viable product (MVP)"
+  ],
+  [
+   "البداية (رسالة الترحيب)",
+   "Onboarding"
+  ],
+  [
+   "التحويل إلى موظف",
+   "Human handoff"
+  ],
+  [
+   "زر الإيقاف",
+   "Stop switch"
+  ],
+  [
+   "النص ثنائي الاتجاه",
+   "Bidirectional text"
+  ],
+  [
+   "لكل مقعد",
+   "Per seat"
+  ],
+  [
+   "لكل مهمة منجزة",
+   "Per resolved task"
+  ],
+  [
+   "لكل نتيجة",
+   "Per outcome"
+  ],
+  [
+   "اشتراك بحد استخدام",
+   "Capped subscription"
+  ],
+  [
+   "تسعير هجين",
+   "Hybrid pricing"
+  ],
+  [
+   "خدمة منتَجة",
+   "Productised service"
+  ],
+  [
+   "قابلية الدفاع",
+   "Defensibility"
+  ],
+  [
+   "التسعير من القيمة",
+   "Value-based pricing"
+  ],
+  [
+   "تكلفة المحاولة",
+   "Cost per attempt"
+  ],
+  [
+   "نسبة المراجعة",
+   "Review rate"
+  ],
+  [
+   "نسبة التصعيد",
+   "Escalation rate"
+  ],
+  [
+   "الهامش للمهمة",
+   "Gross margin per task"
+  ],
+  [
+   "نقطة التعادل في نسبة النجاح",
+   "Break-even success rate"
+  ],
+  [
+   "تحليل الحساسية",
+   "Sensitivity analysis"
+  ],
+  [
+   "اختبار الضغط",
+   "Stress test"
+  ],
+  [
+   "توجيه النماذج",
+   "Model routing"
+  ],
+  [
+   "التكاليف الثابتة",
+   "Fixed costs"
+  ],
+  [
+   "جهة التحكم",
+   "Controller"
+  ],
+  [
+   "جهة المعالجة",
+   "Processor"
+  ],
+  [
+   "جهة المعالجة الفرعية",
+   "Sub-processor"
+  ],
+  [
+   "اتفاقية معالجة البيانات",
+   "Data processing agreement (DPA)"
+  ],
+  [
+   "الأساس النظامي",
+   "Legal basis"
+  ],
+  [
+   "إشعار الخصوصية",
+   "Privacy notice"
+  ],
+  [
+   "الاحتفاظ",
+   "Retention"
+  ],
+  [
+   "النقل خارج المملكة",
+   "Transfer outside the Kingdom"
+  ],
+  [
+   "البنود التعاقدية القياسية",
+   "Standard contractual clauses"
+  ],
+  [
+   "تسرب البيانات الشخصية",
+   "Personal data breach"
+  ],
+  [
+   "مسؤول حماية البيانات الشخصية",
+   "Data protection officer (DPO)"
+  ],
+  [
+   "تقييم الأثر",
+   "Impact assessment"
+  ],
+  [
+   "عزل العملاء",
+   "Tenant isolation"
+  ],
+  [
+   "ملف أدلة المشتري",
+   "Buyer evidence pack"
+  ],
+  [
+   "قضية مفتوحة",
+   "Open issue"
+  ],
+  [
+   "بيع يقوده المؤسس",
+   "Founder-led sales"
+  ],
+  [
+   "علامة ثقة",
+   "Trust signal"
+  ],
+  [
+   "القمع",
+   "Funnel"
+  ],
+  [
+   "عميل مرجعي",
+   "Reference customer"
+  ],
+  [
+   "التجربة",
+   "Pilot"
+  ],
+  [
+   "مقياس النجاح",
+   "Success measure"
+  ],
+  [
+   "خطاب النوايا",
+   "Letter of intent (LOI)"
+  ],
+  [
+   "أمر الشراء",
+   "Purchase order"
+  ],
+  [
+   "السجل التجاري",
+   "Commercial register"
+  ],
+  [
+   "التأكيد السنوي",
+   "Annual confirmation"
+  ],
+  [
+   "العنوان الوطني",
+   "National address"
+  ],
+  [
+   "ضريبة القيمة المضافة",
+   "Value added tax (VAT)"
+  ],
+  [
+   "ضريبة الاستقطاع",
+   "Withholding tax"
+  ],
+  [
+   "مزوّد خدمات المدفوعات",
+   "Payment service provider"
+  ],
+  [
+   "منشأة يشغّلها الوكلاء",
+   "Agent-operated company"
+  ],
+  [
+   "معمارية التشغيل",
+   "Operating architecture"
+  ],
+  [
+   "سجل الوكلاء",
+   "Agent register"
+  ],
+  [
+   "مستوى الوكيل",
+   "Agent level"
+  ],
+  [
+   "المالك",
+   "Owner"
+  ],
+  [
+   "السياق المشترك",
+   "Shared context"
+  ],
+  [
+   "حالة المهمة",
+   "Task state"
+  ],
+  [
+   "الذاكرة طويلة الأمد",
+   "Long-term memory"
+  ],
+  [
+   "نقطة الموافقة",
+   "Approval point"
+  ],
+  [
+   "القرار المؤثر",
+   "Consequential decision"
+  ],
+  [
+   "المهمة / التشغيل / استدعاء الأداة",
+   "Task / Run / Tool call"
+  ],
+  [
+   "زمن الإنجاز",
+   "Time to resolution"
+  ],
+  [
+   "المراجعة بالعيّنة",
+   "Sampling"
+  ],
+  [
+   "فترة الثقة",
+   "Confidence interval"
+  ],
+  [
+   "التتبع",
+   "Tracing"
+  ],
+  [
+   "حدّ الإيقاف",
+   "Limit"
+  ],
+  [
+   "عتبة التنبيه",
+   "Alert threshold"
+  ],
+  [
+   "ضبط التغيير",
+   "Change control"
+  ],
+  [
+   "تثبيت الإصدار",
+   "Version pinning"
+  ],
+  [
+   "اختبار الانحدار",
+   "Regression test"
+  ],
+  [
+   "سجل التغيير",
+   "Change log"
+  ],
+  [
+   "الرجوع",
+   "Rollback"
+  ],
+  [
+   "الحادثة",
+   "Incident"
+  ],
+  [
+   "تكلفة في درجات",
+   "Step cost"
+  ],
+  [
+   "سجل مخاطر الذكاء الاصطناعي",
+   "AI risk register"
+  ],
+  [
+   "الضابط",
+   "Control"
+  ],
+  [
+   "الاحتمال والأثر",
+   "Likelihood and impact"
+  ],
+  [
+   "الإفصاح",
+   "Disclosure"
+  ],
+  [
+   "سجل التدقيق",
+   "Audit log"
+  ],
+  [
+   "مستوى الخدمة",
+   "Service level"
+  ],
+  [
+   "حقن التعليمات المباشر",
+   "Direct prompt injection"
+  ],
+  [
+   "حقن التعليمات غير المباشر",
+   "Indirect prompt injection"
+  ],
+  [
+   "إساءة استخدام الأدوات",
+   "Tool misuse"
+  ],
+  [
+   "أقل استقلالية",
+   "Least agency"
+  ],
+  [
+   "تسميم الذاكرة",
+   "Memory poisoning"
+  ],
+  [
+   "إدارة الأسرار",
+   "Secrets management"
+  ],
+  [
+   "الاختبار العدائي",
+   "Red teaming"
+  ],
+  [
+   "المرحلة",
+   "Milestone"
+  ],
+  [
+   "الإيراد الشهري المتكرر",
+   "Monthly recurring revenue"
+  ],
+  [
+   "دعم بلا حصص",
+   "Non-dilutive support"
+  ],
+  [
+   "الفحص النافي للجهالة",
+   "Due diligence"
+  ],
+  [
+   "خارطة التوسع",
+   "Scaling roadmap"
+  ],
+  [
+   "العرض",
+   "Pitch"
+  ],
+  [
+   "الطلب",
+   "The ask"
+  ],
+  [
+   "العرض الحي",
+   "Live demo"
+  ],
+  [
+   "دليل التخرج",
+   "Graduation evidence"
+  ],
+  [
+   "تمرين البناء",
+   "Buildathon"
+  ],
+  [
+   "زبون",
+   "عميل"
+  ],
+  [
+   "زبائن",
+   "عملاء"
+  ],
+  [
+   "محل",
+   "متجر"
+  ],
+  [
+   "دكان",
+   "متجر"
+  ],
+  [
+   "شركة",
+   "منشأة"
+  ],
+  [
+   "سعر",
+   "تسعير"
+  ],
+  [
+   "حجز",
+   "مواعيد"
+  ],
+  [
+   "موعد",
+   "مواعيد"
+  ],
+  [
+   "فاتورة",
+   "فواتير"
+  ],
+  [
+   "ضريبة",
+   "الزكاة والضريبة"
+  ],
+  [
+   "تمويل",
+   "funding"
+  ],
+  [
+   "وكيل",
+   "agent"
+  ],
+  [
+   "وكلاء",
+   "agents"
+  ],
+  [
+   "متجر إلكتروني",
+   "ecommerce"
+  ],
+  [
+   "خدمة العملاء",
+   "customer service"
+  ],
+  [
+   "واتساب",
+   "whatsapp"
+  ],
+  [
+   "مقابلة",
+   "interview"
+  ],
+  [
+   "تجربة تشغيلية",
+   "pilot"
+  ],
+  [
+   "نظام",
+   "regulation"
+  ],
+  [
+   "بيانات شخصية",
+   "pdpl"
+  ],
+  [
+   "مخزون",
+   "inventory"
+  ],
+  [
+   "مستودع",
+   "warehouse"
+  ],
+  [
+   "لوجستي",
+   "logistics"
+  ],
+  [
+   "توصيل",
+   "delivery"
+  ]
+ ],
+ "domains": [
+  {
+   "id": "01",
+   "ar": "تأسيس الأعمال",
+   "en": "Starting a business"
+  },
+  {
+   "id": "02",
+   "ar": "تنظيم الذكاء الاصطناعي",
+   "en": "AI regulations and responsible AI"
+  },
+  {
+   "id": "03",
+   "ar": "البيانات والخصوصية",
+   "en": "Data protection and privacy"
+  },
+  {
+   "id": "04",
+   "ar": "الأمن السيبراني",
+   "en": "Cybersecurity and digital infrastructure"
+  },
+  {
+   "id": "05",
+   "ar": "الضرائب والمحاسبة والمالية",
+   "en": "Tax, accounting and finance"
+  },
+  {
+   "id": "06",
+   "ar": "التمويل والاستثمار",
+   "en": "Funding, investment and startup support"
+  },
+  {
+   "id": "07",
+   "ar": "الملكية الفكرية",
+   "en": "Intellectual property"
+  },
+  {
+   "id": "08",
+   "ar": "التجارة الإلكترونية والأعمال الرقمية",
+   "en": "E-commerce and digital business"
+  },
+  {
+   "id": "09",
+   "ar": "الموارد البشرية والتوظيف",
+   "en": "Employment and workforce"
+  },
+  {
+   "id": "10",
+   "ar": "التنظيمات القطاعية",
+   "en": "Sector-specific regulations"
+  },
+  {
+   "id": "11",
+   "ar": "ذكاء السوق واكتشاف الفرص",
+   "en": "Market intelligence and opportunity discovery"
+  },
+  {
+   "id": "12",
+   "ar": "الفرص والمشتريات الحكومية",
+   "en": "Government opportunities and procurement"
+  }
+ ],
  "items": [
   {
    "id": "guides-01-discover-and-validate-an-opportunity",
@@ -426,6 +1446,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -448,6 +1471,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "08"
    ]
   },
   {
@@ -470,7 +1496,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "guides-04-saudi-regulations-for-ai-founders",
@@ -492,6 +1519,18 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "07",
+    "08",
+    "09",
+    "10",
+    "12"
    ]
   },
   {
@@ -514,6 +1553,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -536,6 +1578,11 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "01",
+    "06",
+    "09"
    ]
   },
   {
@@ -558,7 +1605,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "guides-08-integrate-an-agent-into-a-workflow",
@@ -580,7 +1628,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "guides-09-saudi-agentic-ai-cases",
@@ -602,6 +1651,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -624,6 +1676,12 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03",
+    "05",
+    "08",
+    "12"
    ]
   },
   {
@@ -669,7 +1727,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "tools",
@@ -703,10 +1762,13 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html",
+   "href": "tools.en.html",
+   "href_ar": "tools.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-discovery",
@@ -737,10 +1799,13 @@
    "problem_ar": "هل المشكلة حقيقية، ومن يدفع ثمنها اليوم؟",
    "time_ar": "خمس دقائق لكل مقابلة",
    "out_ar": "درجة التحقق من 100؛ حكم بالخطوة التالية؛ عدد الإشارات القوية ومن يدفع اليوم؛ تنبيه إذا كان الدليل قولاً في أغلبه.",
-   "href": "venture/discovery.html",
+   "href": "venture/discovery.en.html",
+   "href_ar": "venture/discovery.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-market",
@@ -771,9 +1836,14 @@
    "problem_ar": "كم يساوي السوق الذي تستطيع الدفاع عن رقمه؟",
    "time_ar": "عشرون دقيقة، وأكثر للبحث عن المصادر",
    "out_ar": "السوق الكلي والمتاح والممكن كسبه بالريال سنوياً؛ سجل الادعاءات: لكل رقم «له مصدر» أو «افتراض»؛ مقارنة بالتقدير من أعلى إن أدخلته.",
-   "href": "venture/market.html",
+   "href": "venture/market.en.html",
+   "href_ar": "venture/market.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -806,10 +1876,13 @@
    "problem_ar": "هل يحتاج هذا العمل وكيلاً أصلاً؟",
    "time_ar": "خمس دقائق",
    "out_ar": "الحل الأبسط الكافي وأسبابه؛ مستوى الإشراف البشري؛ تنبيهات: قواعد غير مكتوبة، أو استثناءات كثيرة، أو حاجة إلى رأي مختص.",
-   "href": "venture/agent-fit.html",
+   "href": "venture/agent-fit.en.html",
+   "href_ar": "venture/agent-fit.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-mvp",
@@ -840,10 +1913,13 @@
    "problem_ar": "ما أصغر منتج يحل المشكلة، وما الذي يُؤجَّل؟",
    "time_ar": "عشرون دقيقة",
    "out_ar": "قائمة مرتبة بالدرجة، داخل المنتج الأولي أو مؤجلة؛ الجهد المستخدم من السعة؛ تنبيه إذا لم تتسع الميزات الأساسية.",
-   "href": "venture/mvp.html",
+   "href": "venture/mvp.en.html",
+   "href_ar": "venture/mvp.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-quality",
@@ -873,10 +1949,13 @@
    "problem_ar": "هل الوكيل جاهز للمرحلة التالية؟",
    "time_ar": "عشر دقائق بعد التشغيل",
    "out_ar": "النسب السبع وفترة الثقة؛ فحص كل هدف؛ قرار البوابة والمرحلة التالية.",
-   "href": "venture/quality.html",
+   "href": "venture/quality.en.html",
+   "href_ar": "venture/quality.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-infra",
@@ -906,10 +1985,13 @@
    "problem_ar": "كم يكلّف تشغيل الوكيل شهرياً عند كل حجم؟",
    "time_ar": "عشر دقائق",
    "out_ar": "الإجمالي الشهري والسنوي؛ تكلفة المهمة عند حجمك؛ حصة الثابت من الإجمالي؛ منحنى التكلفة مع الحجم.",
-   "href": "venture/infra.html",
+   "href": "venture/infra.en.html",
+   "href_ar": "venture/infra.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-build-buy",
@@ -940,10 +2022,13 @@
    "problem_ar": "هل تبني المكوّن بنفسك أم تشتري خدمة جاهزة؟",
    "time_ar": "عشر دقائق",
    "out_ar": "إجمالي كل خيار على الأفق؛ الأرخص، وشهر تقاطع المنحنيين؛ مدة استرداد البناء.",
-   "href": "venture/build-buy.html",
+   "href": "venture/build-buy.en.html",
+   "href_ar": "venture/build-buy.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-pricing",
@@ -974,10 +2059,13 @@
    "problem_ar": "على ماذا يدفع العميل، وكم يبقى لك؟",
    "time_ar": "خمس عشرة دقيقة",
    "out_ar": "جدول النماذج الأربعة بإيرادها وهامشها؛ أسوأ هامش لكل نموذج؛ حصة القيمة من وفر العميل.",
-   "href": "venture/pricing.html",
+   "href": "venture/pricing.en.html",
+   "href_ar": "venture/pricing.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-pilot",
@@ -1007,10 +2095,13 @@
    "problem_ar": "ما الذي يجب أن يتحقق في التجربة ليشتري العميل؟",
    "time_ar": "عشرون دقيقة مع العميل",
    "out_ar": "ملخص التجربة في صفحة؛ التحسن المطلوب في كل معيار؛ حصة الرسم من قيمة السنة؛ قرار التحويل بعد النتائج.",
-   "href": "venture/pilot.html",
+   "href": "venture/pilot.en.html",
+   "href_ar": "venture/pilot.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-forecast",
@@ -1041,9 +2132,15 @@
    "problem_ar": "متى تتعادل، وكم يكفيك النقد؟",
    "time_ar": "عشرون دقيقة",
    "out_ar": "جدول شهري؛ شهر التعادل التشغيلي؛ المدرج وأدنى رصيد؛ الإيراد السنوي المتكرر في آخر شهر.",
-   "href": "venture/forecast.html",
+   "href": "venture/forecast.en.html",
+   "href_ar": "venture/forecast.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
+   ],
+   "dom": [
+    "05",
+    "06"
    ]
   },
   {
@@ -1074,10 +2171,13 @@
    "problem_ar": "هل يبقى عملاؤك، وكم يساوي العميل؟",
    "time_ar": "عشر دقائق",
    "out_ar": "فقد العملاء والاحتفاظ بهم؛ الاحتفاظ الإجمالي والصافي بالإيراد؛ العمر والقيمة على مداه ونسبتها إلى تكلفة الاكتساب؛ مدة استرداد تكلفة الاكتساب.",
-   "href": "venture/retention.html",
+   "href": "venture/retention.en.html",
+   "href_ar": "venture/retention.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "venture-compliance",
@@ -1107,10 +2207,13 @@
    "problem_ar": "أي الأنظمة قد تنطبق على مشروعك، وما الذي ينقصك؟",
    "time_ar": "عشر دقائق",
    "out_ar": "الوثائق التي قد تنطبق، مفصولة بحالتها النظامية، بمصادرها وتواريخ التحقق؛ حالة ضريبة القيمة المضافة من الإيراد؛ الجاهزية بالمُخرَجات السبعة؛ متى تستعين بمحامٍ.",
-   "href": "venture/compliance.html",
+   "href": "venture/compliance.en.html",
+   "href_ar": "venture/compliance.html",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-01-startup-idea-canvas",
@@ -1138,7 +2241,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-02-ai-opportunity-assessment",
@@ -1167,7 +2271,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-03-customer-discovery",
@@ -1195,7 +2300,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-04-competitor-benchmark",
@@ -1224,7 +2330,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-05-ai-business-model-canvas",
@@ -1253,7 +2360,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-06-unit-economics",
@@ -1281,7 +2389,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-07-ai-mvp-blueprint",
@@ -1309,7 +2418,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-08-pitch-deck-outline",
@@ -1336,7 +2446,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-09-pilot-and-loi-outline",
@@ -1363,7 +2474,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-10-founder-context-template",
@@ -1393,7 +2505,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-11-first-ten-customers-plan",
@@ -1420,7 +2533,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-12-agentic-due-diligence-pack",
@@ -1448,7 +2562,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-13-hybrid-planning-sheet",
@@ -1476,7 +2591,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-14-paid-pilot-terms-sheet",
@@ -1504,7 +2620,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-15-founding-team-sheet",
@@ -1532,6 +2649,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "07"
    ]
   },
   {
@@ -1559,7 +2679,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-cost-per-resolved-task",
@@ -1583,10 +2704,13 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#cost",
+   "href": "tools.en.html#cost",
+   "href_ar": "tools.html#cost",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-buyer-return",
@@ -1612,10 +2736,13 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#return",
+   "href": "tools.en.html#return",
+   "href_ar": "tools.html#return",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-first-customers-funnel",
@@ -1638,10 +2765,13 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#funnel",
+   "href": "tools.en.html#funnel",
+   "href_ar": "tools.html#funnel",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "04-entrepreneur-toolkit-round-dilution",
@@ -1665,10 +2795,13 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#dilution",
+   "href": "tools.en.html#dilution",
+   "href_ar": "tools.html#dilution",
    "lang": [
-    "ar"
-   ]
+    "ar",
+    "en"
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-compliance-checklist",
@@ -1697,6 +2830,12 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02",
+    "03",
+    "05",
+    "10"
    ],
    "checked": "2026-11-16"
   },
@@ -1727,7 +2866,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-ai-risk-register",
@@ -1755,7 +2895,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-human-oversight-matrix",
@@ -1784,7 +2925,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-pdpl-self-assessment",
@@ -1812,6 +2954,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -1841,7 +2986,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-founder-agents-readme",
@@ -1872,6 +3018,7 @@
     "ar",
     "en"
    ],
+   "dom": [],
    "checked": "2026-11-20"
   },
   {
@@ -1902,6 +3049,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "01"
    ]
   },
   {
@@ -1932,6 +3082,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -1963,6 +3116,10 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02",
+    "04"
    ]
   },
   {
@@ -1993,6 +3150,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -2024,6 +3184,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -2054,6 +3217,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -2084,6 +3250,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -2114,6 +3283,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -2145,6 +3317,11 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03",
+    "05",
+    "08"
    ]
   },
   {
@@ -2175,6 +3352,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "12"
    ]
   },
   {
@@ -2206,7 +3386,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-01-whatsapp-customer-service",
@@ -2235,7 +3416,8 @@
    "href": "pages/05-agentic-ai-lab/agent-templates/01-whatsapp-customer-service.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-02-booking-assistant",
@@ -2262,7 +3444,8 @@
    "href": "pages/05-agentic-ai-lab/agent-templates/02-booking-assistant.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-03-lead-qualification",
@@ -2290,7 +3473,8 @@
    "href": "pages/05-agentic-ai-lab/agent-templates/03-lead-qualification.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-04-invoice-reconciliation",
@@ -2318,7 +3502,8 @@
    "href": "pages/05-agentic-ai-lab/agent-templates/04-invoice-reconciliation.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-05-tender-summariser",
@@ -2346,7 +3531,8 @@
    "href": "pages/05-agentic-ai-lab/agent-templates/05-tender-summariser.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-reference-ventures-saudi-sme-order-operations-readme",
@@ -2382,7 +3568,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-establishment-walkthrough",
@@ -2411,6 +3598,13 @@
    "href": "pages/02-saudi-market-knowledge-framework/01-business-establishment/establishment-walkthrough.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "01",
+    "03",
+    "05",
+    "07",
+    "09"
    ],
    "checked": "2026-11-18"
   },
@@ -2441,6 +3635,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.html"
@@ -2473,6 +3670,9 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "02"
+   ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/ai-ethics-and-governance.ar.html"
   },
@@ -2504,6 +3704,9 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "03"
+   ],
    "checked": "2026-11-18",
    "href_ar": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/pdpl-founder-guide.ar.html"
   },
@@ -2534,6 +3737,9 @@
    "lang": [
     "ar"
    ],
+   "dom": [
+    "03"
+   ],
    "checked": "2026-11-18"
   },
   {
@@ -2563,6 +3769,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "04"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/cybersecurity-for-agentic-startups.ar.html"
@@ -2595,6 +3804,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -2625,6 +3837,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -2655,6 +3870,10 @@
    "lang": [
     "ar"
    ],
+   "dom": [
+    "05",
+    "06"
+   ],
    "checked": "2026-11-18"
   },
   {
@@ -2684,6 +3903,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.ar.html"
@@ -2716,6 +3938,9 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "07"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -2745,6 +3970,12 @@
    "href": "pages/02-saudi-market-knowledge-framework/08-ecommerce-digital-business/selling-online-with-an-agent.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03",
+    "04",
+    "05",
+    "08"
    ],
    "checked": "2026-11-19"
   },
@@ -2776,6 +4007,12 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "03",
+    "06",
+    "07",
+    "09"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -2805,6 +4042,14 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03",
+    "04",
+    "05",
+    "06",
+    "08",
+    "10"
    ],
    "checked": "2026-11-19"
   },
@@ -2836,6 +4081,10 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11",
+    "12"
    ]
   },
   {
@@ -2866,6 +4115,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/sectors-and-opportunities.ar.html"
@@ -2899,6 +4151,10 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "04",
+    "12"
+   ],
    "checked": "2026-12-04"
   },
   {
@@ -2926,6 +4182,7 @@
    "lang": [
     "en"
    ],
+   "dom": [],
    "checked": "2026-11-16"
   },
   {
@@ -2961,6 +4218,12 @@
    "href": "pages/06-case-studies/saudi-agentic-startups.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03",
+    "04",
+    "10",
+    "11"
    ]
   },
   {
@@ -2992,6 +4255,7 @@
     "ar",
     "en"
    ],
+   "dom": [],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/regulatory-register.ar.html"
   },
@@ -3025,6 +4289,7 @@
     "ar",
     "en"
    ],
+   "dom": [],
    "checked": "2026-11-20"
   },
   {
@@ -3056,6 +4321,9 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "06"
+   ],
    "checked": "2026-11-20"
   },
   {
@@ -3086,6 +4354,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ],
    "checked": "2026-11-20",
    "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/startup-ecosystem.ar.html"
@@ -3132,7 +4403,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-readme",
@@ -3166,6 +4438,12 @@
    "href": "pages/02-saudi-market-knowledge-framework/01-business-establishment/README.html",
    "lang": [
     "en"
+   ],
+   "dom": [
+    "01",
+    "05",
+    "07",
+    "09"
    ],
    "checked": "2026-11-18"
   },
@@ -3201,6 +4479,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/02-ai-regulations/README.ar.html"
@@ -3238,6 +4519,9 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "03"
+   ],
    "checked": "2026-11-18",
    "href_ar": "pages/02-saudi-market-knowledge-framework/03-data-protection-pdpl/README.ar.html"
   },
@@ -3273,6 +4557,10 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02",
+    "04"
    ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/04-cybersecurity/README.ar.html"
@@ -3310,6 +4598,9 @@
    "lang": [
     "en"
    ],
+   "dom": [
+    "05"
+   ],
    "checked": "2026-11-18"
   },
   {
@@ -3344,6 +4635,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ],
    "checked": "2026-11-18",
    "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/README.ar.html"
@@ -3380,6 +4674,9 @@
    "lang": [
     "en"
    ],
+   "dom": [
+    "07"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -3415,6 +4712,9 @@
    "lang": [
     "en"
    ],
+   "dom": [
+    "08"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -3449,6 +4749,10 @@
    "lang": [
     "en"
    ],
+   "dom": [
+    "07",
+    "09"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -3482,6 +4786,9 @@
    "href": "pages/02-saudi-market-knowledge-framework/10-sector-regulations/README.html",
    "lang": [
     "en"
+   ],
+   "dom": [
+    "10"
    ],
    "checked": "2026-11-19"
   },
@@ -3519,6 +4826,10 @@
     "ar",
     "en"
    ],
+   "dom": [
+    "10",
+    "11"
+   ],
    "checked": "2026-11-16",
    "href_ar": "pages/02-saudi-market-knowledge-framework/11-market-intelligence/README.ar.html"
   },
@@ -3555,6 +4866,9 @@
    "lang": [
     "en"
    ],
+   "dom": [
+    "12"
+   ],
    "checked": "2026-11-19"
   },
   {
@@ -3583,7 +4897,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-2-context-and-glossary",
@@ -3611,7 +4926,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-3-tools-and-contracts",
@@ -3639,7 +4955,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-4-comparing-two-models",
@@ -3667,7 +4984,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-5-evaluation-baseline",
@@ -3696,7 +5014,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-6-guardrails",
@@ -3724,7 +5043,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-7-one-agent-or-several",
@@ -3752,7 +5072,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-2-8-improvement-cycles",
@@ -3781,7 +5102,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-labs-lab-n8n-low-code",
@@ -3809,7 +5131,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-datasets-ecommerce-store-readme",
@@ -3837,7 +5160,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-agent-templates-workflows-readme",
@@ -3865,7 +5189,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-a1-pitch-room",
@@ -3894,7 +5219,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-a2-interview-rehearsal",
@@ -3923,7 +5249,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-a3-sourced-case",
@@ -3950,7 +5277,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-a4-prototype-session",
@@ -3979,7 +5307,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-b1-agent-messages-in-arabic",
@@ -4008,6 +5337,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -4037,6 +5369,10 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03",
+    "08"
    ]
   },
   {
@@ -4066,6 +5402,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -4093,7 +5432,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-b5-venture-dashboard",
@@ -4122,7 +5462,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-b6-terminology",
@@ -4149,7 +5490,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-r1-evidence-scorecard-and-experiment",
@@ -4178,7 +5520,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-r2-context-pack",
@@ -4207,6 +5550,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -4236,7 +5582,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-r4-financial-model",
@@ -4265,6 +5612,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -4294,7 +5644,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-r6-agent-evaluation",
@@ -4323,7 +5674,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "05-agentic-ai-lab-exercises-r7-agent-red-teaming",
@@ -4352,6 +5704,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "02"
    ]
   },
   {
@@ -4381,6 +5736,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -4409,7 +5767,8 @@
    "href": "pages/06-case-studies/saudi/alsaif-gallery.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-aramco-digital-orbitronai",
@@ -4437,7 +5796,8 @@
    "href": "pages/06-case-studies/saudi/aramco-digital-orbitronai.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-humain-replit",
@@ -4465,7 +5825,8 @@
    "href": "pages/06-case-studies/saudi/humain-replit.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-kfsh-patient-flow",
@@ -4493,6 +5854,9 @@
    "href": "pages/06-case-studies/saudi/kfsh-patient-flow.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "10"
    ]
   },
   {
@@ -4521,7 +5885,8 @@
    "href": "pages/06-case-studies/saudi/nana.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-panda",
@@ -4549,7 +5914,8 @@
    "href": "pages/06-case-studies/saudi/panda.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-saudia-cargo",
@@ -4577,7 +5943,8 @@
    "href": "pages/06-case-studies/saudi/saudia-cargo.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-saudi-tamimi-markets-askbaba",
@@ -4605,7 +5972,8 @@
    "href": "pages/06-case-studies/saudi/tamimi-markets-askbaba.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-klarna",
@@ -4634,7 +6002,8 @@
    "href": "pages/06-case-studies/global/klarna.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-oplog",
@@ -4663,7 +6032,8 @@
    "href": "pages/06-case-studies/global/oplog.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-orange-nexus",
@@ -4692,7 +6062,8 @@
    "href": "pages/06-case-studies/global/orange-nexus.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-saastr",
@@ -4721,7 +6092,8 @@
    "href": "pages/06-case-studies/global/saastr.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-simba-sleep",
@@ -4750,7 +6122,8 @@
    "href": "pages/06-case-studies/global/simba-sleep.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-suitor",
@@ -4779,7 +6152,8 @@
    "href": "pages/06-case-studies/global/suitor.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-global-truelayer",
@@ -4808,7 +6182,8 @@
    "href": "pages/06-case-studies/global/truelayer.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-illustrative-scenarios",
@@ -4833,6 +6208,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "10"
    ]
   },
   {
@@ -4860,7 +6238,8 @@
    "href": "pages/06-case-studies/ventures/aqar.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-careem",
@@ -4887,7 +6266,8 @@
    "href": "pages/06-case-studies/ventures/careem.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-deep-sa",
@@ -4914,7 +6294,8 @@
    "href": "pages/06-case-studies/ventures/deep-sa.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-eleven-x",
@@ -4941,7 +6322,8 @@
    "href": "pages/06-case-studies/ventures/eleven-x.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-foodics",
@@ -4968,7 +6350,8 @@
    "href": "pages/06-case-studies/ventures/foodics.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-gaia",
@@ -4995,7 +6378,8 @@
    "href": "pages/06-case-studies/ventures/gaia.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-harvey",
@@ -5022,6 +6406,9 @@
    "href": "pages/06-case-studies/ventures/harvey.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "10"
    ]
   },
   {
@@ -5049,7 +6436,8 @@
    "href": "pages/06-case-studies/ventures/lucidya.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-mozn",
@@ -5076,6 +6464,9 @@
    "href": "pages/06-case-studies/ventures/mozn.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "10"
    ]
   },
   {
@@ -5103,6 +6494,9 @@
    "href": "pages/06-case-studies/ventures/rime.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5130,7 +6524,8 @@
    "href": "pages/06-case-studies/ventures/rocketlane.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-shaffra",
@@ -5157,7 +6552,8 @@
    "href": "pages/06-case-studies/ventures/shaffra.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-sierra",
@@ -5184,7 +6580,8 @@
    "href": "pages/06-case-studies/ventures/sierra.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-tabby",
@@ -5211,7 +6608,8 @@
    "href": "pages/06-case-studies/ventures/tabby.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-tabsense",
@@ -5238,7 +6636,8 @@
    "href": "pages/06-case-studies/ventures/tabsense.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-tamara",
@@ -5265,6 +6664,9 @@
    "href": "pages/06-case-studies/ventures/tamara.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -5292,7 +6694,8 @@
    "href": "pages/06-case-studies/ventures/tarjama.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-think",
@@ -5319,7 +6722,8 @@
    "href": "pages/06-case-studies/ventures/think.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-velents",
@@ -5346,6 +6750,9 @@
    "href": "pages/06-case-studies/ventures/velents.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5373,7 +6780,8 @@
    "href": "pages/06-case-studies/ventures/wittify.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-wonderful",
@@ -5400,7 +6808,8 @@
    "href": "pages/06-case-studies/ventures/wonderful.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "06-case-studies-ventures-zid",
@@ -5427,7 +6836,8 @@
    "href": "pages/06-case-studies/ventures/zid.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-1-from-chatbots-to-agents",
@@ -5457,7 +6867,8 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-1-from-chatbots-to-agents.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-2-agent-native-business",
@@ -5487,7 +6898,8 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-2-agent-native-business.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-3-where-to-look",
@@ -5517,6 +6929,11 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-3-where-to-look.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03",
+    "10",
+    "11"
    ]
   },
   {
@@ -5547,6 +6964,9 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-4-workflow-shadowing.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5577,7 +6997,8 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-5-customer-discovery.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-6-scoring-and-economics",
@@ -5607,7 +7028,8 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-6-scoring-and-economics.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-lessons-1-7-writing-the-thesis",
@@ -5637,7 +7059,8 @@
    "href": "pages/03-courses/01-opportunity/lessons/1-7-writing-the-thesis.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-lessons-2-1-agent-anatomy",
@@ -5666,7 +7089,8 @@
    "href": "pages/03-courses/02-build/lessons/2-1-agent-anatomy.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-lessons-2-2-context-engineering-in-arabic",
@@ -5696,6 +7120,9 @@
    "href": "pages/03-courses/02-build/lessons/2-2-context-engineering-in-arabic.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5726,6 +7153,9 @@
    "href": "pages/03-courses/02-build/lessons/2-3-tools-and-integrations.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -5756,6 +7186,9 @@
    "href": "pages/03-courses/02-build/lessons/2-4-choosing-a-model.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5785,7 +7218,8 @@
    "href": "pages/03-courses/02-build/lessons/2-5-evaluation.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-lessons-2-6-guardrails-and-human-approval",
@@ -5815,6 +7249,9 @@
    "href": "pages/03-courses/02-build/lessons/2-6-guardrails-and-human-approval.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -5846,7 +7283,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-02-build-lessons-2-8-failure-analysis-and-iteration",
@@ -5876,7 +7314,8 @@
    "href": "pages/03-courses/02-build/lessons/2-8-failure-analysis-and-iteration.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-03-launch-lessons-3-1-from-prototype-to-mvp",
@@ -5906,7 +7345,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-03-launch-lessons-3-2-business-models-for-agentic-ventures",
@@ -5935,6 +7375,9 @@
    "href": "pages/03-courses/03-launch/lessons/3-2-business-models-for-agentic-ventures.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "05"
    ]
   },
   {
@@ -5964,7 +7407,8 @@
    "href": "pages/03-courses/03-launch/lessons/3-3-unit-economics.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-03-launch-lessons-3-4-compliance-readiness",
@@ -5994,6 +7438,11 @@
    "href": "pages/03-courses/03-launch/lessons/3-4-compliance-readiness.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "02",
+    "03",
+    "04"
    ]
   },
   {
@@ -6024,6 +7473,10 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06",
+    "12"
    ]
   },
   {
@@ -6054,7 +7507,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-03-launch-lessons-3-7-setting-up-the-business",
@@ -6083,6 +7537,14 @@
    "href": "pages/03-courses/03-launch/lessons/3-7-setting-up-the-business.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "01",
+    "05",
+    "06",
+    "07",
+    "09",
+    "10"
    ]
   },
   {
@@ -6113,6 +7575,10 @@
    "href": "pages/03-courses/04-scale-and-govern/lessons/4-1-the-agent-operated-company.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "02",
+    "09"
    ]
   },
   {
@@ -6143,7 +7609,8 @@
    "href": "pages/03-courses/04-scale-and-govern/lessons/4-2-monitoring-quality-and-cost.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-04-scale-and-govern-lessons-4-3-governance-and-risk",
@@ -6174,6 +7641,9 @@
    "href": "pages/03-courses/04-scale-and-govern/lessons/4-3-governance-and-risk.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "02"
    ]
   },
   {
@@ -6206,6 +7676,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "04"
    ]
   },
   {
@@ -6236,6 +7709,9 @@
    "href": "pages/03-courses/04-scale-and-govern/lessons/4-5-growth-paths-and-funding.html",
    "lang": [
     "ar"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -6267,7 +7743,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-design-thinking",
@@ -6295,7 +7772,8 @@
    "href": "pages/09-methodology-library/cards/design-thinking.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-jobs-to-be-done",
@@ -6323,7 +7801,8 @@
    "href": "pages/09-methodology-library/cards/jobs-to-be-done.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-value-proposition-canvas",
@@ -6352,7 +7831,8 @@
    "href": "pages/09-methodology-library/cards/value-proposition-canvas.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-business-model-canvas",
@@ -6379,7 +7859,8 @@
    "href": "pages/09-methodology-library/cards/business-model-canvas.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-lean-startup",
@@ -6408,7 +7889,8 @@
    "href": "pages/09-methodology-library/cards/lean-startup.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-minimum-viable-product",
@@ -6435,7 +7917,8 @@
    "href": "pages/09-methodology-library/cards/minimum-viable-product.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-customer-journey-map",
@@ -6464,7 +7947,8 @@
    "href": "pages/09-methodology-library/cards/customer-journey-map.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-kanban",
@@ -6494,7 +7978,8 @@
    "href": "pages/09-methodology-library/cards/kanban.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-architecture",
@@ -6521,7 +8006,8 @@
    "href": "pages/09-methodology-library/cards/agent-architecture.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-workflow",
@@ -6550,7 +8036,8 @@
    "href": "pages/09-methodology-library/cards/agent-workflow.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-human-in-the-loop",
@@ -6581,7 +8068,8 @@
    "href": "pages/09-methodology-library/cards/human-in-the-loop.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-evaluation",
@@ -6610,7 +8098,8 @@
    "href": "pages/09-methodology-library/cards/agent-evaluation.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-unit-economics",
@@ -6639,7 +8128,8 @@
    "href": "pages/09-methodology-library/cards/unit-economics.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-go-to-market",
@@ -6668,7 +8158,8 @@
    "href": "pages/09-methodology-library/cards/go-to-market.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-platform-first-entry",
@@ -6697,7 +8188,8 @@
    "href": "pages/09-methodology-library/cards/platform-first-entry.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-opportunity-assessment",
@@ -6725,7 +8217,8 @@
    "href": "pages/09-methodology-library/cards/agent-opportunity-assessment.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-business-model-canvas",
@@ -6752,7 +8245,8 @@
    "href": "pages/09-methodology-library/cards/agent-business-model-canvas.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-capability-matrix",
@@ -6779,7 +8273,8 @@
    "href": "pages/09-methodology-library/cards/agent-capability-matrix.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-tool-access-matrix",
@@ -6808,7 +8303,8 @@
    "href": "pages/09-methodology-library/cards/agent-tool-access-matrix.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-risk-register",
@@ -6836,7 +8332,8 @@
    "href": "pages/09-methodology-library/cards/agent-risk-register.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-buyer-return",
@@ -6863,7 +8360,8 @@
    "href": "pages/09-methodology-library/cards/buyer-return.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agent-readiness-assessment",
@@ -6892,7 +8390,8 @@
    "href": "pages/09-methodology-library/cards/agent-readiness-assessment.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-shadow-mode",
@@ -6919,7 +8418,8 @@
    "href": "pages/09-methodology-library/cards/shadow-mode.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-uml-class-diagram",
@@ -6946,7 +8446,8 @@
    "href": "pages/09-methodology-library/cards/uml-class-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-sequence-diagram",
@@ -6973,7 +8474,8 @@
    "href": "pages/09-methodology-library/cards/sequence-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-entity-relationship-diagram",
@@ -7000,7 +8502,8 @@
    "href": "pages/09-methodology-library/cards/entity-relationship-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-data-flow-diagram",
@@ -7030,7 +8533,8 @@
    "href": "pages/09-methodology-library/cards/data-flow-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-swimlane-diagram",
@@ -7058,7 +8562,8 @@
    "href": "pages/09-methodology-library/cards/swimlane-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-retrieval-augmented-generation",
@@ -7085,7 +8590,8 @@
    "href": "pages/09-methodology-library/cards/retrieval-augmented-generation.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-model-context-protocol",
@@ -7112,7 +8618,8 @@
    "href": "pages/09-methodology-library/cards/model-context-protocol.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-multi-agent-orchestration",
@@ -7141,7 +8648,8 @@
    "href": "pages/09-methodology-library/cards/multi-agent-orchestration.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-spec-driven-development",
@@ -7168,7 +8676,8 @@
    "href": "pages/09-methodology-library/cards/spec-driven-development.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-technical-debt",
@@ -7197,7 +8706,8 @@
    "href": "pages/09-methodology-library/cards/technical-debt.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-ci-cd",
@@ -7226,7 +8736,8 @@
    "href": "pages/09-methodology-library/cards/ci-cd.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-llm-evaluation",
@@ -7255,7 +8766,8 @@
    "href": "pages/09-methodology-library/cards/llm-evaluation.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-threat-modeling",
@@ -7283,7 +8795,8 @@
    "href": "pages/09-methodology-library/cards/threat-modeling.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-empathy-map",
@@ -7311,7 +8824,8 @@
    "href": "pages/09-methodology-library/cards/empathy-map.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-the-mom-test",
@@ -7339,7 +8853,8 @@
    "href": "pages/09-methodology-library/cards/the-mom-test.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-assumption-mapping",
@@ -7368,7 +8883,8 @@
    "href": "pages/09-methodology-library/cards/assumption-mapping.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-tam-sam-som",
@@ -7398,7 +8914,8 @@
    "href": "pages/09-methodology-library/cards/tam-sam-som.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-pestel-analysis",
@@ -7428,7 +8945,8 @@
    "href": "pages/09-methodology-library/cards/pestel-analysis.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-porters-five-forces",
@@ -7458,7 +8976,8 @@
    "href": "pages/09-methodology-library/cards/porters-five-forces.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-swot-analysis",
@@ -7488,7 +9007,8 @@
    "href": "pages/09-methodology-library/cards/swot-analysis.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-value-stream-mapping",
@@ -7516,7 +9036,8 @@
    "href": "pages/09-methodology-library/cards/value-stream-mapping.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-five-whys-and-fishbone",
@@ -7545,7 +9066,8 @@
    "href": "pages/09-methodology-library/cards/five-whys-and-fishbone.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-service-blueprint",
@@ -7574,7 +9096,8 @@
    "href": "pages/09-methodology-library/cards/service-blueprint.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-lean-canvas",
@@ -7603,7 +9126,8 @@
    "href": "pages/09-methodology-library/cards/lean-canvas.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-pricing-and-revenue-models",
@@ -7630,7 +9154,8 @@
    "href": "pages/09-methodology-library/cards/pricing-and-revenue-models.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-product-market-fit",
@@ -7659,7 +9184,8 @@
    "href": "pages/09-methodology-library/cards/product-market-fit.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-kano-model",
@@ -7686,7 +9212,8 @@
    "href": "pages/09-methodology-library/cards/kano-model.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-blue-ocean-strategy",
@@ -7716,7 +9243,8 @@
    "href": "pages/09-methodology-library/cards/blue-ocean-strategy.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-disciplined-entrepreneurship",
@@ -7747,7 +9275,8 @@
    "href": "pages/09-methodology-library/cards/disciplined-entrepreneurship.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-customer-development",
@@ -7775,7 +9304,8 @@
    "href": "pages/09-methodology-library/cards/customer-development.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-effectuation",
@@ -7804,7 +9334,8 @@
    "href": "pages/09-methodology-library/cards/effectuation.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-okrs",
@@ -7832,7 +9363,8 @@
    "href": "pages/09-methodology-library/cards/okrs.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-balanced-scorecard",
@@ -7860,7 +9392,8 @@
    "href": "pages/09-methodology-library/cards/balanced-scorecard.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-pre-mortem",
@@ -7889,7 +9422,8 @@
    "href": "pages/09-methodology-library/cards/pre-mortem.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-north-star-metric",
@@ -7918,7 +9452,8 @@
    "href": "pages/09-methodology-library/cards/north-star-metric.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-scrum",
@@ -7946,7 +9481,8 @@
    "href": "pages/09-methodology-library/cards/scrum.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-work-breakdown-structure",
@@ -7974,7 +9510,8 @@
    "href": "pages/09-methodology-library/cards/work-breakdown-structure.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-product-roadmap",
@@ -8003,7 +9540,8 @@
    "href": "pages/09-methodology-library/cards/product-roadmap.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-user-stories-and-acceptance-criteria",
@@ -8030,7 +9568,8 @@
    "href": "pages/09-methodology-library/cards/user-stories-and-acceptance-criteria.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-raci-matrix",
@@ -8059,7 +9598,8 @@
    "href": "pages/09-methodology-library/cards/raci-matrix.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-moscow-prioritization",
@@ -8086,7 +9626,8 @@
    "href": "pages/09-methodology-library/cards/moscow-prioritization.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-rice-scoring",
@@ -8114,7 +9655,8 @@
    "href": "pages/09-methodology-library/cards/rice-scoring.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-critical-path-method",
@@ -8141,7 +9683,8 @@
    "href": "pages/09-methodology-library/cards/critical-path-method.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-bpmn",
@@ -8169,7 +9712,8 @@
    "href": "pages/09-methodology-library/cards/bpmn.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-use-case-diagram",
@@ -8196,7 +9740,8 @@
    "href": "pages/09-methodology-library/cards/use-case-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-activity-diagram",
@@ -8225,7 +9770,8 @@
    "href": "pages/09-methodology-library/cards/activity-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-state-machine-diagram",
@@ -8252,7 +9798,8 @@
    "href": "pages/09-methodology-library/cards/state-machine-diagram.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-component-and-deployment-diagrams",
@@ -8281,7 +9828,8 @@
    "href": "pages/09-methodology-library/cards/component-and-deployment-diagrams.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-c4-model",
@@ -8310,7 +9858,8 @@
    "href": "pages/09-methodology-library/cards/c4-model.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-software-requirements-specification",
@@ -8338,7 +9887,8 @@
    "href": "pages/09-methodology-library/cards/software-requirements-specification.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-architecture-decision-records",
@@ -8365,7 +9915,8 @@
    "href": "pages/09-methodology-library/cards/architecture-decision-records.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-dimensional-modeling",
@@ -8393,7 +9944,8 @@
    "href": "pages/09-methodology-library/cards/dimensional-modeling.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-data-governance-framework",
@@ -8422,7 +9974,8 @@
    "href": "pages/09-methodology-library/cards/data-governance-framework.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-data-classification",
@@ -8450,7 +10003,8 @@
    "href": "pages/09-methodology-library/cards/data-classification.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-data-protection-impact-assessment",
@@ -8479,7 +10033,8 @@
    "href": "pages/09-methodology-library/cards/data-protection-impact-assessment.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-test-driven-development",
@@ -8506,7 +10061,8 @@
    "href": "pages/09-methodology-library/cards/test-driven-development.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-agentic-coding",
@@ -8534,7 +10090,8 @@
    "href": "pages/09-methodology-library/cards/agentic-coding.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-prompt-engineering",
@@ -8561,7 +10118,8 @@
    "href": "pages/09-methodology-library/cards/prompt-engineering.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-code-review",
@@ -8590,7 +10148,8 @@
    "href": "pages/09-methodology-library/cards/code-review.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-semantic-versioning",
@@ -8619,7 +10178,8 @@
    "href": "pages/09-methodology-library/cards/semantic-versioning.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-observability",
@@ -8647,7 +10207,8 @@
    "href": "pages/09-methodology-library/cards/observability.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-site-reliability-engineering",
@@ -8675,7 +10236,8 @@
    "href": "pages/09-methodology-library/cards/site-reliability-engineering.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-mlops-llmops",
@@ -8704,7 +10266,8 @@
    "href": "pages/09-methodology-library/cards/mlops-llmops.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "09-methodology-library-cards-data-lifecycle",
@@ -8733,7 +10296,8 @@
    "href": "pages/09-methodology-library/cards/data-lifecycle.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "journey-readme",
@@ -8760,7 +10324,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "journey-gates",
@@ -8786,7 +10351,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "journey-session-plan",
@@ -8811,7 +10377,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "01-academy-learning-pathways",
@@ -8835,7 +10402,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "01-academy-competency-framework",
@@ -8858,7 +10426,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "01-academy-instructor-kit-readme",
@@ -8880,7 +10449,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-trainer-guide",
@@ -8902,7 +10472,8 @@
    "href": "pages/03-courses/TRAINER-GUIDE.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-learner-guide",
@@ -8924,7 +10495,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-founder-planning-guide",
@@ -8949,7 +10521,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-assessment-standard",
@@ -8970,7 +10543,8 @@
    "href": "pages/03-courses/assessment-standard.html",
    "lang": [
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-founder-closer-guide",
@@ -9001,7 +10575,8 @@
    "href": "pages/03-courses/founder-closer-guide.html",
    "lang": [
     "ar"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "03-courses-01-opportunity-syllabus",
@@ -9029,6 +10604,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "11"
    ]
   },
   {
@@ -9056,6 +10634,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "03"
    ]
   },
   {
@@ -9083,6 +10664,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -9111,6 +10695,9 @@
    "lang": [
     "ar",
     "en"
+   ],
+   "dom": [
+    "06"
    ]
   },
   {
@@ -9136,7 +10723,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "challenge-readme",
@@ -9160,7 +10748,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "impact-readme",
@@ -9184,7 +10773,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "08-community-readme",
@@ -9207,7 +10797,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "contributing",
@@ -9232,7 +10823,8 @@
    "lang": [
     "ar",
     "en"
-   ]
+   ],
+   "dom": []
   },
   {
    "id": "hub-sfh-001",
@@ -9274,7 +10866,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-001",
-   "href_ar": "hub.html#SFH-001"
+   "href_ar": "hub.html#SFH-001",
+   "dom": []
   },
   {
    "id": "hub-sfh-002",
@@ -9316,7 +10909,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-002",
-   "href_ar": "hub.html#SFH-002"
+   "href_ar": "hub.html#SFH-002",
+   "dom": []
   },
   {
    "id": "hub-sfh-003",
@@ -9358,7 +10952,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-003",
-   "href_ar": "hub.html#SFH-003"
+   "href_ar": "hub.html#SFH-003",
+   "dom": []
   },
   {
    "id": "hub-sfh-004",
@@ -9398,7 +10993,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-004",
-   "href_ar": "hub.html#SFH-004"
+   "href_ar": "hub.html#SFH-004",
+   "dom": []
   },
   {
    "id": "hub-sfh-005",
@@ -9440,7 +11036,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-005",
-   "href_ar": "hub.html#SFH-005"
+   "href_ar": "hub.html#SFH-005",
+   "dom": []
   },
   {
    "id": "hub-sfh-006",
@@ -9479,7 +11076,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-006",
-   "href_ar": "hub.html#SFH-006"
+   "href_ar": "hub.html#SFH-006",
+   "dom": []
   },
   {
    "id": "hub-sfh-010",
@@ -9521,7 +11119,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-010",
-   "href_ar": "hub.html#SFH-010"
+   "href_ar": "hub.html#SFH-010",
+   "dom": []
   },
   {
    "id": "hub-sfh-011",
@@ -9563,7 +11162,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-011",
-   "href_ar": "hub.html#SFH-011"
+   "href_ar": "hub.html#SFH-011",
+   "dom": []
   },
   {
    "id": "hub-sfh-012",
@@ -9602,7 +11202,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-012",
-   "href_ar": "hub.html#SFH-012"
+   "href_ar": "hub.html#SFH-012",
+   "dom": []
   },
   {
    "id": "hub-sfh-013",
@@ -9643,7 +11244,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-013",
-   "href_ar": "hub.html#SFH-013"
+   "href_ar": "hub.html#SFH-013",
+   "dom": []
   },
   {
    "id": "hub-sfh-014",
@@ -9682,7 +11284,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-014",
-   "href_ar": "hub.html#SFH-014"
+   "href_ar": "hub.html#SFH-014",
+   "dom": []
   },
   {
    "id": "hub-sfh-020",
@@ -9720,7 +11323,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-020",
-   "href_ar": "hub.html#SFH-020"
+   "href_ar": "hub.html#SFH-020",
+   "dom": []
   },
   {
    "id": "hub-sfh-021",
@@ -9758,7 +11362,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-021",
-   "href_ar": "hub.html#SFH-021"
+   "href_ar": "hub.html#SFH-021",
+   "dom": []
   },
   {
    "id": "hub-sfh-022",
@@ -9796,7 +11401,8 @@
    "verified": "partial",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-022",
-   "href_ar": "hub.html#SFH-022"
+   "href_ar": "hub.html#SFH-022",
+   "dom": []
   },
   {
    "id": "hub-sfh-030",
@@ -9836,7 +11442,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-030",
-   "href_ar": "hub.html#SFH-030"
+   "href_ar": "hub.html#SFH-030",
+   "dom": []
   },
   {
    "id": "hub-sfh-031",
@@ -9875,7 +11482,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-031",
-   "href_ar": "hub.html#SFH-031"
+   "href_ar": "hub.html#SFH-031",
+   "dom": []
   },
   {
    "id": "hub-sfh-032",
@@ -9913,7 +11521,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-032",
-   "href_ar": "hub.html#SFH-032"
+   "href_ar": "hub.html#SFH-032",
+   "dom": []
   },
   {
    "id": "hub-sfh-033",
@@ -9953,7 +11562,8 @@
    "verified": "verified",
    "checked": "2026-11-18",
    "href": "hub.en.html#SFH-033",
-   "href_ar": "hub.html#SFH-033"
+   "href_ar": "hub.html#SFH-033",
+   "dom": []
   },
   {
    "id": "hub-sfh-034",
@@ -9995,7 +11605,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-034",
-   "href_ar": "hub.html#SFH-034"
+   "href_ar": "hub.html#SFH-034",
+   "dom": []
   },
   {
    "id": "hub-sfh-035",
@@ -10034,7 +11645,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-035",
-   "href_ar": "hub.html#SFH-035"
+   "href_ar": "hub.html#SFH-035",
+   "dom": []
   },
   {
    "id": "hub-sfh-036",
@@ -10072,7 +11684,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-036",
-   "href_ar": "hub.html#SFH-036"
+   "href_ar": "hub.html#SFH-036",
+   "dom": []
   },
   {
    "id": "hub-sfh-037",
@@ -10112,7 +11725,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-037",
-   "href_ar": "hub.html#SFH-037"
+   "href_ar": "hub.html#SFH-037",
+   "dom": []
   },
   {
    "id": "hub-sfh-038",
@@ -10151,7 +11765,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-038",
-   "href_ar": "hub.html#SFH-038"
+   "href_ar": "hub.html#SFH-038",
+   "dom": []
   },
   {
    "id": "hub-sfh-039",
@@ -10190,7 +11805,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-039",
-   "href_ar": "hub.html#SFH-039"
+   "href_ar": "hub.html#SFH-039",
+   "dom": []
   },
   {
    "id": "hub-sfh-040",
@@ -10227,7 +11843,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-040",
-   "href_ar": "hub.html#SFH-040"
+   "href_ar": "hub.html#SFH-040",
+   "dom": []
   },
   {
    "id": "hub-sfh-041",
@@ -10265,7 +11882,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-041",
-   "href_ar": "hub.html#SFH-041"
+   "href_ar": "hub.html#SFH-041",
+   "dom": []
   },
   {
    "id": "hub-sfh-042",
@@ -10306,7 +11924,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-042",
-   "href_ar": "hub.html#SFH-042"
+   "href_ar": "hub.html#SFH-042",
+   "dom": []
   },
   {
    "id": "hub-sfh-043",
@@ -10345,7 +11964,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-043",
-   "href_ar": "hub.html#SFH-043"
+   "href_ar": "hub.html#SFH-043",
+   "dom": []
   },
   {
    "id": "hub-sfh-044",
@@ -10386,7 +12006,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-044",
-   "href_ar": "hub.html#SFH-044"
+   "href_ar": "hub.html#SFH-044",
+   "dom": []
   },
   {
    "id": "hub-sfh-050",
@@ -10427,7 +12048,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-050",
-   "href_ar": "hub.html#SFH-050"
+   "href_ar": "hub.html#SFH-050",
+   "dom": []
   },
   {
    "id": "hub-sfh-051",
@@ -10467,7 +12089,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-051",
-   "href_ar": "hub.html#SFH-051"
+   "href_ar": "hub.html#SFH-051",
+   "dom": []
   },
   {
    "id": "hub-sfh-052",
@@ -10506,7 +12129,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-052",
-   "href_ar": "hub.html#SFH-052"
+   "href_ar": "hub.html#SFH-052",
+   "dom": []
   },
   {
    "id": "hub-sfh-053",
@@ -10546,7 +12170,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-053",
-   "href_ar": "hub.html#SFH-053"
+   "href_ar": "hub.html#SFH-053",
+   "dom": []
   },
   {
    "id": "hub-sfh-054",
@@ -10585,7 +12210,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-054",
-   "href_ar": "hub.html#SFH-054"
+   "href_ar": "hub.html#SFH-054",
+   "dom": []
   },
   {
    "id": "hub-sfh-055",
@@ -10624,7 +12250,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-055",
-   "href_ar": "hub.html#SFH-055"
+   "href_ar": "hub.html#SFH-055",
+   "dom": []
   },
   {
    "id": "hub-sfh-056",
@@ -10663,7 +12290,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-056",
-   "href_ar": "hub.html#SFH-056"
+   "href_ar": "hub.html#SFH-056",
+   "dom": []
   },
   {
    "id": "hub-sfh-060",
@@ -10701,7 +12329,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-060",
-   "href_ar": "hub.html#SFH-060"
+   "href_ar": "hub.html#SFH-060",
+   "dom": []
   },
   {
    "id": "hub-sfh-061",
@@ -10739,7 +12368,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-061",
-   "href_ar": "hub.html#SFH-061"
+   "href_ar": "hub.html#SFH-061",
+   "dom": []
   },
   {
    "id": "hub-sfh-062",
@@ -10776,7 +12406,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-062",
-   "href_ar": "hub.html#SFH-062"
+   "href_ar": "hub.html#SFH-062",
+   "dom": []
   },
   {
    "id": "hub-sfh-063",
@@ -10814,7 +12445,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-063",
-   "href_ar": "hub.html#SFH-063"
+   "href_ar": "hub.html#SFH-063",
+   "dom": []
   },
   {
    "id": "hub-sfh-064",
@@ -10852,7 +12484,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-064",
-   "href_ar": "hub.html#SFH-064"
+   "href_ar": "hub.html#SFH-064",
+   "dom": []
   },
   {
    "id": "hub-sfh-065",
@@ -10890,7 +12523,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-065",
-   "href_ar": "hub.html#SFH-065"
+   "href_ar": "hub.html#SFH-065",
+   "dom": []
   },
   {
    "id": "hub-sfh-066",
@@ -10933,7 +12567,8 @@
    "verified": "partial",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-066",
-   "href_ar": "hub.html#SFH-066"
+   "href_ar": "hub.html#SFH-066",
+   "dom": []
   },
   {
    "id": "hub-sfh-070",
@@ -10974,7 +12609,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-070",
-   "href_ar": "hub.html#SFH-070"
+   "href_ar": "hub.html#SFH-070",
+   "dom": []
   },
   {
    "id": "hub-sfh-071",
@@ -11013,7 +12649,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-071",
-   "href_ar": "hub.html#SFH-071"
+   "href_ar": "hub.html#SFH-071",
+   "dom": []
   },
   {
    "id": "hub-sfh-072",
@@ -11053,7 +12690,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-072",
-   "href_ar": "hub.html#SFH-072"
+   "href_ar": "hub.html#SFH-072",
+   "dom": []
   },
   {
    "id": "hub-sfh-073",
@@ -11092,7 +12730,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-073",
-   "href_ar": "hub.html#SFH-073"
+   "href_ar": "hub.html#SFH-073",
+   "dom": []
   },
   {
    "id": "hub-sfh-074",
@@ -11130,7 +12769,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-074",
-   "href_ar": "hub.html#SFH-074"
+   "href_ar": "hub.html#SFH-074",
+   "dom": []
   },
   {
    "id": "hub-sfh-075",
@@ -11168,7 +12808,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-075",
-   "href_ar": "hub.html#SFH-075"
+   "href_ar": "hub.html#SFH-075",
+   "dom": []
   },
   {
    "id": "hub-sfh-076",
@@ -11206,7 +12847,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-076",
-   "href_ar": "hub.html#SFH-076"
+   "href_ar": "hub.html#SFH-076",
+   "dom": []
   },
   {
    "id": "hub-sfh-077",
@@ -11246,7 +12888,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-077",
-   "href_ar": "hub.html#SFH-077"
+   "href_ar": "hub.html#SFH-077",
+   "dom": []
   },
   {
    "id": "hub-sfh-080",
@@ -11285,7 +12928,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-080",
-   "href_ar": "hub.html#SFH-080"
+   "href_ar": "hub.html#SFH-080",
+   "dom": []
   },
   {
    "id": "hub-sfh-081",
@@ -11327,7 +12971,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-081",
-   "href_ar": "hub.html#SFH-081"
+   "href_ar": "hub.html#SFH-081",
+   "dom": []
   },
   {
    "id": "hub-sfh-082",
@@ -11369,7 +13014,8 @@
    "verified": "verified",
    "checked": "2026-12-03",
    "href": "hub.en.html#SFH-082",
-   "href_ar": "hub.html#SFH-082"
+   "href_ar": "hub.html#SFH-082",
+   "dom": []
   },
   {
    "id": "hub-sfh-090",
@@ -11407,7 +13053,8 @@
    "verified": "verified",
    "checked": "2026-11-19",
    "href": "hub.en.html#SFH-090",
-   "href_ar": "hub.html#SFH-090"
+   "href_ar": "hub.html#SFH-090",
+   "dom": []
   },
   {
    "id": "hub-sfh-091",
@@ -11445,7 +13092,8 @@
    "verified": "verified",
    "checked": "2026-11-19",
    "href": "hub.en.html#SFH-091",
-   "href_ar": "hub.html#SFH-091"
+   "href_ar": "hub.html#SFH-091",
+   "dom": []
   },
   {
    "id": "hub-sfh-092",
@@ -11484,7 +13132,8 @@
    "verified": "verified",
    "checked": "2026-11-19",
    "href": "hub.en.html#SFH-092",
-   "href_ar": "hub.html#SFH-092"
+   "href_ar": "hub.html#SFH-092",
+   "dom": []
   },
   {
    "id": "hub-sfh-093",
@@ -11522,7 +13171,8 @@
    "verified": "verified",
    "checked": "2026-11-19",
    "href": "hub.en.html#SFH-093",
-   "href_ar": "hub.html#SFH-093"
+   "href_ar": "hub.html#SFH-093",
+   "dom": []
   },
   {
    "id": "hub-sfh-094",
@@ -11560,7 +13210,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-094",
-   "href_ar": "hub.html#SFH-094"
+   "href_ar": "hub.html#SFH-094",
+   "dom": []
   },
   {
    "id": "hub-sfh-095",
@@ -11600,7 +13251,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-095",
-   "href_ar": "hub.html#SFH-095"
+   "href_ar": "hub.html#SFH-095",
+   "dom": []
   },
   {
    "id": "hub-sfh-096",
@@ -11638,7 +13290,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-096",
-   "href_ar": "hub.html#SFH-096"
+   "href_ar": "hub.html#SFH-096",
+   "dom": []
   },
   {
    "id": "hub-sfh-097",
@@ -11676,7 +13329,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-097",
-   "href_ar": "hub.html#SFH-097"
+   "href_ar": "hub.html#SFH-097",
+   "dom": []
   },
   {
    "id": "hub-sfh-098",
@@ -11712,7 +13366,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-098",
-   "href_ar": "hub.html#SFH-098"
+   "href_ar": "hub.html#SFH-098",
+   "dom": []
   },
   {
    "id": "hub-sfh-099",
@@ -11748,7 +13403,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-099",
-   "href_ar": "hub.html#SFH-099"
+   "href_ar": "hub.html#SFH-099",
+   "dom": []
   },
   {
    "id": "hub-sfh-100",
@@ -11785,7 +13441,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-100",
-   "href_ar": "hub.html#SFH-100"
+   "href_ar": "hub.html#SFH-100",
+   "dom": []
   },
   {
    "id": "hub-sfh-101",
@@ -11823,7 +13480,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-101",
-   "href_ar": "hub.html#SFH-101"
+   "href_ar": "hub.html#SFH-101",
+   "dom": []
   },
   {
    "id": "hub-sfh-102",
@@ -11860,7 +13518,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-102",
-   "href_ar": "hub.html#SFH-102"
+   "href_ar": "hub.html#SFH-102",
+   "dom": []
   },
   {
    "id": "hub-sfh-103",
@@ -11898,7 +13557,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-103",
-   "href_ar": "hub.html#SFH-103"
+   "href_ar": "hub.html#SFH-103",
+   "dom": []
   },
   {
    "id": "hub-sfh-104",
@@ -11937,7 +13597,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-104",
-   "href_ar": "hub.html#SFH-104"
+   "href_ar": "hub.html#SFH-104",
+   "dom": []
   },
   {
    "id": "hub-sfh-105",
@@ -11978,7 +13639,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-105",
-   "href_ar": "hub.html#SFH-105"
+   "href_ar": "hub.html#SFH-105",
+   "dom": []
   },
   {
    "id": "hub-sfh-106",
@@ -12017,7 +13679,8 @@
    "verified": "verified",
    "checked": "2026-11-20",
    "href": "hub.en.html#SFH-106",
-   "href_ar": "hub.html#SFH-106"
+   "href_ar": "hub.html#SFH-106",
+   "dom": []
   },
   {
    "id": "hub-sfh-107",
@@ -12055,7 +13718,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-107",
-   "href_ar": "hub.html#SFH-107"
+   "href_ar": "hub.html#SFH-107",
+   "dom": []
   },
   {
    "id": "hub-sfh-108",
@@ -12093,7 +13757,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-108",
-   "href_ar": "hub.html#SFH-108"
+   "href_ar": "hub.html#SFH-108",
+   "dom": []
   },
   {
    "id": "hub-sfh-109",
@@ -12131,7 +13796,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-109",
-   "href_ar": "hub.html#SFH-109"
+   "href_ar": "hub.html#SFH-109",
+   "dom": []
   },
   {
    "id": "hub-sfh-110",
@@ -12169,7 +13835,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-110",
-   "href_ar": "hub.html#SFH-110"
+   "href_ar": "hub.html#SFH-110",
+   "dom": []
   },
   {
    "id": "hub-sfh-111",
@@ -12209,7 +13876,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-111",
-   "href_ar": "hub.html#SFH-111"
+   "href_ar": "hub.html#SFH-111",
+   "dom": []
   },
   {
    "id": "hub-sfh-112",
@@ -12246,7 +13914,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-112",
-   "href_ar": "hub.html#SFH-112"
+   "href_ar": "hub.html#SFH-112",
+   "dom": []
   },
   {
    "id": "hub-sfh-113",
@@ -12283,7 +13952,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-113",
-   "href_ar": "hub.html#SFH-113"
+   "href_ar": "hub.html#SFH-113",
+   "dom": []
   },
   {
    "id": "hub-sfh-114",
@@ -12320,7 +13990,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-114",
-   "href_ar": "hub.html#SFH-114"
+   "href_ar": "hub.html#SFH-114",
+   "dom": []
   },
   {
    "id": "hub-sfh-115",
@@ -12357,7 +14028,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-115",
-   "href_ar": "hub.html#SFH-115"
+   "href_ar": "hub.html#SFH-115",
+   "dom": []
   },
   {
    "id": "hub-sfh-116",
@@ -12395,7 +14067,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-116",
-   "href_ar": "hub.html#SFH-116"
+   "href_ar": "hub.html#SFH-116",
+   "dom": []
   },
   {
    "id": "hub-sfh-117",
@@ -12438,7 +14111,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-117",
-   "href_ar": "hub.html#SFH-117"
+   "href_ar": "hub.html#SFH-117",
+   "dom": []
   },
   {
    "id": "hub-sfh-118",
@@ -12480,7 +14154,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-118",
-   "href_ar": "hub.html#SFH-118"
+   "href_ar": "hub.html#SFH-118",
+   "dom": []
   },
   {
    "id": "hub-sfh-119",
@@ -12522,7 +14197,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-119",
-   "href_ar": "hub.html#SFH-119"
+   "href_ar": "hub.html#SFH-119",
+   "dom": []
   },
   {
    "id": "hub-sfh-120",
@@ -12561,7 +14237,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-120",
-   "href_ar": "hub.html#SFH-120"
+   "href_ar": "hub.html#SFH-120",
+   "dom": []
   },
   {
    "id": "hub-sfh-121",
@@ -12600,7 +14277,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-121",
-   "href_ar": "hub.html#SFH-121"
+   "href_ar": "hub.html#SFH-121",
+   "dom": []
   },
   {
    "id": "hub-sfh-122",
@@ -12641,7 +14319,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-122",
-   "href_ar": "hub.html#SFH-122"
+   "href_ar": "hub.html#SFH-122",
+   "dom": []
   },
   {
    "id": "hub-sfh-123",
@@ -12683,7 +14362,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-123",
-   "href_ar": "hub.html#SFH-123"
+   "href_ar": "hub.html#SFH-123",
+   "dom": []
   },
   {
    "id": "hub-sfh-124",
@@ -12721,7 +14401,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-124",
-   "href_ar": "hub.html#SFH-124"
+   "href_ar": "hub.html#SFH-124",
+   "dom": []
   },
   {
    "id": "hub-sfh-125",
@@ -12762,7 +14443,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-125",
-   "href_ar": "hub.html#SFH-125"
+   "href_ar": "hub.html#SFH-125",
+   "dom": []
   },
   {
    "id": "hub-sfh-126",
@@ -12800,7 +14482,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-126",
-   "href_ar": "hub.html#SFH-126"
+   "href_ar": "hub.html#SFH-126",
+   "dom": []
   },
   {
    "id": "hub-sfh-127",
@@ -12838,7 +14521,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-127",
-   "href_ar": "hub.html#SFH-127"
+   "href_ar": "hub.html#SFH-127",
+   "dom": []
   },
   {
    "id": "hub-sfh-128",
@@ -12875,7 +14559,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-128",
-   "href_ar": "hub.html#SFH-128"
+   "href_ar": "hub.html#SFH-128",
+   "dom": []
   },
   {
    "id": "hub-sfh-129",
@@ -12912,7 +14597,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-129",
-   "href_ar": "hub.html#SFH-129"
+   "href_ar": "hub.html#SFH-129",
+   "dom": []
   },
   {
    "id": "hub-sfh-130",
@@ -12950,7 +14636,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-130",
-   "href_ar": "hub.html#SFH-130"
+   "href_ar": "hub.html#SFH-130",
+   "dom": []
   },
   {
    "id": "hub-sfh-131",
@@ -12988,7 +14675,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-131",
-   "href_ar": "hub.html#SFH-131"
+   "href_ar": "hub.html#SFH-131",
+   "dom": []
   },
   {
    "id": "hub-sfh-132",
@@ -13026,7 +14714,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-132",
-   "href_ar": "hub.html#SFH-132"
+   "href_ar": "hub.html#SFH-132",
+   "dom": []
   },
   {
    "id": "hub-sfh-133",
@@ -13063,7 +14752,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-133",
-   "href_ar": "hub.html#SFH-133"
+   "href_ar": "hub.html#SFH-133",
+   "dom": []
   },
   {
    "id": "hub-sfh-134",
@@ -13101,7 +14791,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-134",
-   "href_ar": "hub.html#SFH-134"
+   "href_ar": "hub.html#SFH-134",
+   "dom": []
   },
   {
    "id": "hub-sfh-135",
@@ -13138,7 +14829,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-135",
-   "href_ar": "hub.html#SFH-135"
+   "href_ar": "hub.html#SFH-135",
+   "dom": []
   },
   {
    "id": "hub-sfh-136",
@@ -13176,7 +14868,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-136",
-   "href_ar": "hub.html#SFH-136"
+   "href_ar": "hub.html#SFH-136",
+   "dom": []
   },
   {
    "id": "hub-sfh-137",
@@ -13214,7 +14907,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-137",
-   "href_ar": "hub.html#SFH-137"
+   "href_ar": "hub.html#SFH-137",
+   "dom": []
   },
   {
    "id": "hub-sfh-138",
@@ -13252,7 +14946,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-138",
-   "href_ar": "hub.html#SFH-138"
+   "href_ar": "hub.html#SFH-138",
+   "dom": []
   },
   {
    "id": "hub-sfh-139",
@@ -13290,7 +14985,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-139",
-   "href_ar": "hub.html#SFH-139"
+   "href_ar": "hub.html#SFH-139",
+   "dom": []
   },
   {
    "id": "hub-sfh-140",
@@ -13329,7 +15025,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-140",
-   "href_ar": "hub.html#SFH-140"
+   "href_ar": "hub.html#SFH-140",
+   "dom": []
   },
   {
    "id": "hub-sfh-141",
@@ -13367,7 +15064,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-141",
-   "href_ar": "hub.html#SFH-141"
+   "href_ar": "hub.html#SFH-141",
+   "dom": []
   },
   {
    "id": "hub-sfh-142",
@@ -13404,7 +15102,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-142",
-   "href_ar": "hub.html#SFH-142"
+   "href_ar": "hub.html#SFH-142",
+   "dom": []
   },
   {
    "id": "hub-sfh-143",
@@ -13442,7 +15141,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-143",
-   "href_ar": "hub.html#SFH-143"
+   "href_ar": "hub.html#SFH-143",
+   "dom": []
   },
   {
    "id": "hub-sfh-144",
@@ -13480,7 +15180,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-144",
-   "href_ar": "hub.html#SFH-144"
+   "href_ar": "hub.html#SFH-144",
+   "dom": []
   },
   {
    "id": "hub-sfh-145",
@@ -13517,7 +15218,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-145",
-   "href_ar": "hub.html#SFH-145"
+   "href_ar": "hub.html#SFH-145",
+   "dom": []
   },
   {
    "id": "hub-sfh-146",
@@ -13554,7 +15256,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-146",
-   "href_ar": "hub.html#SFH-146"
+   "href_ar": "hub.html#SFH-146",
+   "dom": []
   },
   {
    "id": "hub-sfh-147",
@@ -13591,7 +15294,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-147",
-   "href_ar": "hub.html#SFH-147"
+   "href_ar": "hub.html#SFH-147",
+   "dom": []
   },
   {
    "id": "hub-sfh-148",
@@ -13628,7 +15332,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-148",
-   "href_ar": "hub.html#SFH-148"
+   "href_ar": "hub.html#SFH-148",
+   "dom": []
   },
   {
    "id": "hub-sfh-149",
@@ -13669,7 +15374,8 @@
    "verified": "verified",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-149",
-   "href_ar": "hub.html#SFH-149"
+   "href_ar": "hub.html#SFH-149",
+   "dom": []
   },
   {
    "id": "hub-sfh-150",
@@ -13708,7 +15414,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-150",
-   "href_ar": "hub.html#SFH-150"
+   "href_ar": "hub.html#SFH-150",
+   "dom": []
   },
   {
    "id": "hub-sfh-151",
@@ -13747,7 +15454,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-151",
-   "href_ar": "hub.html#SFH-151"
+   "href_ar": "hub.html#SFH-151",
+   "dom": []
   },
   {
    "id": "hub-sfh-152",
@@ -13786,7 +15494,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-152",
-   "href_ar": "hub.html#SFH-152"
+   "href_ar": "hub.html#SFH-152",
+   "dom": []
   },
   {
    "id": "hub-sfh-153",
@@ -13825,7 +15534,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-153",
-   "href_ar": "hub.html#SFH-153"
+   "href_ar": "hub.html#SFH-153",
+   "dom": []
   },
   {
    "id": "hub-sfh-154",
@@ -13864,7 +15574,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-154",
-   "href_ar": "hub.html#SFH-154"
+   "href_ar": "hub.html#SFH-154",
+   "dom": []
   },
   {
    "id": "hub-sfh-155",
@@ -13903,7 +15614,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-155",
-   "href_ar": "hub.html#SFH-155"
+   "href_ar": "hub.html#SFH-155",
+   "dom": []
   },
   {
    "id": "hub-sfh-156",
@@ -13942,7 +15654,8 @@
    "verified": "partial",
    "checked": "2026-12-04",
    "href": "hub.en.html#SFH-156",
-   "href_ar": "hub.html#SFH-156"
+   "href_ar": "hub.html#SFH-156",
+   "dom": []
   }
  ]
 }

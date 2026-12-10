@@ -128,6 +128,16 @@ TYPES = {
 # a page counts as Arabic or English when the other script is under 15% of its letters, and as both otherwise.
 LANGUAGES = [("ar", "بالعربية", "In Arabic"), ("en", "بالإنجليزية", "In English")]
 
+# Search synonyms beyond the course glossaries: everyday words a founder types for terms the reference uses.
+# Used only to widen a search (assets/site/search-core.js), never shown as content.
+SEARCH_SYNONYMS = [
+    ("زبون", "عميل"), ("زبائن", "عملاء"), ("محل", "متجر"), ("دكان", "متجر"), ("شركة", "منشأة"), ("سعر", "تسعير"),
+    ("حجز", "مواعيد"), ("موعد", "مواعيد"), ("فاتورة", "فواتير"), ("ضريبة", "الزكاة والضريبة"), ("تمويل", "funding"),
+    ("وكيل", "agent"), ("وكلاء", "agents"), ("متجر إلكتروني", "ecommerce"), ("خدمة العملاء", "customer service"),
+    ("واتساب", "whatsapp"), ("مقابلة", "interview"), ("تجربة تشغيلية", "pilot"), ("نظام", "regulation"),
+    ("بيانات شخصية", "pdpl"), ("مخزون", "inventory"), ("مستودع", "warehouse"), ("لوجستي", "logistics"), ("توصيل", "delivery"),
+]
+
 # Knowledge-base topics: the lessons regrouped by subject. A lesson may sit under two topics.
 TOPICS = [
     ("fundamentals", "أساسيات الذكاء الاصطناعي الوكيلي", "Agentic AI fundamentals", ["1-1", "1-2", "2-1"]),

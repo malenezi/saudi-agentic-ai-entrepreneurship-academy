@@ -374,7 +374,7 @@ def site_index():
 def sitemap():
     """Every page a search engine should know: the HTML pages, then the static page of every Markdown file."""
     urls = ["", "index.en.html", "start.html", "start.en.html", "quick-wins.html", "quick-wins.en.html", "cases.html", "cases.en.html", "diagnostic.html", "diagnostic.en.html", "hub.html", "hub.en.html", "tools.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html",
-            "venture/index.html", "venture/index.en.html", "venture/workspace.html"] + ["venture/%s.html" % t["id"] for t in venture_data.TOOLS]
+            "venture/index.html", "venture/index.en.html", "venture/workspace.html", "tools.en.html"] + ["venture/%s.html" % t["id"] for t in venture_data.TOOLS] + ["venture/%s.en.html" % t["id"] for t in venture_data.TOOLS]
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)
         if SKIP.intersection(rel.parts):
