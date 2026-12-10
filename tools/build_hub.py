@@ -143,6 +143,11 @@ def title(path, lang):
     return path
 
 
+def english(href, lang):
+    """On the English page, the browser tools open in English (tools.en.html)."""
+    return href.replace("tools.html", "tools.en.html", 1) if lang == "en" and href.startswith("tools.html") else href
+
+
 def target(path):
     """The site address of a SAAEA resource: Markdown files open as their static page."""
     base, _, anchor = path.partition("#")
@@ -319,7 +324,7 @@ def card(rec, lang, ui):
     if t == "A":
         chips.insert(0, '<span class="chip star">%s</span>' % e(ui["shortlist"]))
     status = STATUSES[v["status"]][0 if L == "ar" else 1]
-    related = "".join('<li><a href="%s">%s</a></li>' % (e(target(p)), e(title(p, L))) for p in rec["related"])
+    related = "".join('<li><a href="%s">%s</a></li>' % (e(english(target(p), L)), e(title(p, L))) for p in rec["related"])
     rows = [(ui["provider"], rec["provider_" + L]), (ui["stages"], " · ".join(label(STAGES, s, L) for s in rec["stages"])),
             (ui["elig"], rec["eligibility_" + L]), (ui["cost"], rec["cost_" + L]), (ui["prereq"], rec["prerequisites_" + L]),
             (ui["lang"], "، ".join(LANGS[L][x] for x in rec["language"]) if L == "ar" else ", ".join(LANGS[L][x] for x in rec["language"])),
@@ -362,7 +367,7 @@ def journeys(jour, res, lang, ui):
     out = []
     for j in jour["journeys"]:
         steps = "".join('<li><a href="#%s">%s</a>: %s</li>' % (e(s["res"]), e(by[s["res"]]["name_" + lang]), e(s["why_" + lang])) for s in j["steps"])
-        saaea = " · ".join('<a href="%s">%s</a>' % (e(target(s["p"])), e(s[lang])) for s in j["saaea"])
+        saaea = " · ".join('<a href="%s">%s</a>' % (e(english(target(s["p"]), lang)), e(s[lang])) for s in j["saaea"])
         diag = "diagnostic.html" if lang == "ar" else "diagnostic.en.html"
         dims = " · ".join(e(DIMS[d][0 if lang == "ar" else 1]) for d in j["dims"])
         out.append('<details class="journey" id="j-%s"><summary>%s</summary><p>%s</p><ol>%s</ol><p class="with"><b>%s</b> %s</p>'

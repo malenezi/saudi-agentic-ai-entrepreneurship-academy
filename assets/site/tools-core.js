@@ -16,15 +16,15 @@
 
   // ---- 1. AI Opportunity Assessment (toolkit template 2) ------------------------------------------
   var CRITERIA = [
-    { id: "volume", ar: "التكرار", en: "Volume", weight: 3, ask_ar: "كم مرة يحدث أسبوعياً؟" },
-    { id: "pain", ar: "الألم", en: "Pain", weight: 3, ask_ar: "كم يكلّف من وقت ومال اليوم؟" },
-    { id: "success", ar: "وضوح النجاح", en: "Clear success", weight: 3, ask_ar: "هل نعرف بسهولة أن المهمة أُنجزت صحيحة؟" },
-    { id: "data", ar: "توفر البيانات والوصول", en: "Data and access", weight: 2, ask_ar: "هل نستطيع الوصول إلى الأنظمة والمعلومات اللازمة؟" },
-    { id: "rules", ar: "قواعد واضحة", en: "Rule-richness", weight: 2, ask_ar: "هل للعمل قواعد يمكن كتابتها؟" },
-    { id: "tolerance", ar: "تحمّل الخطأ", en: "Error tolerance", weight: 3, ask_ar: "هل الخطأ قابل للتصحيح وتكلفته محتملة؟ (5 = محتمل جداً)" },
-    { id: "pay", ar: "الاستعداد للدفع", en: "Willingness to pay", weight: 3, ask_ar: "هل قال عميل إنه سيدفع، أو يدفع الآن لبديل؟" },
-    { id: "reach", ar: "الوصول للعملاء", en: "Reach", weight: 2, ask_ar: "هل نعرف كيف نصل إلى عشرة عملاء؟" },
-    { id: "edge", ar: "الميزة", en: "Edge", weight: 2, ask_ar: "هل لدينا معرفة أو بيانات أو علاقات خاصة؟" }
+    { id: "volume", ar: "التكرار", en: "Volume", weight: 3, ask_ar: "كم مرة يحدث أسبوعياً؟", ask_en: "How often does it happen each week?" },
+    { id: "pain", ar: "الألم", en: "Pain", weight: 3, ask_ar: "كم يكلّف من وقت ومال اليوم؟", ask_en: "How much time and money does it cost today?" },
+    { id: "success", ar: "وضوح النجاح", en: "Clear success", weight: 3, ask_ar: "هل نعرف بسهولة أن المهمة أُنجزت صحيحة؟", ask_en: "Can we easily tell the task was done right?" },
+    { id: "data", ar: "توفر البيانات والوصول", en: "Data and access", weight: 2, ask_ar: "هل نستطيع الوصول إلى الأنظمة والمعلومات اللازمة؟", ask_en: "Can we reach the systems and information it needs?" },
+    { id: "rules", ar: "قواعد واضحة", en: "Rule-richness", weight: 2, ask_ar: "هل للعمل قواعد يمكن كتابتها؟", ask_en: "Does the work have rules that can be written down?" },
+    { id: "tolerance", ar: "تحمّل الخطأ", en: "Error tolerance", weight: 3, ask_ar: "هل الخطأ قابل للتصحيح وتكلفته محتملة؟ (5 = محتمل جداً)", ask_en: "Can a mistake be corrected at a bearable cost? (5 = very bearable)" },
+    { id: "pay", ar: "الاستعداد للدفع", en: "Willingness to pay", weight: 3, ask_ar: "هل قال عميل إنه سيدفع، أو يدفع الآن لبديل؟", ask_en: "Has a customer said they would pay, or do they pay for an alternative now?" },
+    { id: "reach", ar: "الوصول للعملاء", en: "Reach", weight: 2, ask_ar: "هل نعرف كيف نصل إلى عشرة عملاء؟", ask_en: "Do we know how to reach ten customers?" },
+    { id: "edge", ar: "الميزة", en: "Edge", weight: 2, ask_ar: "هل لدينا معرفة أو بيانات أو علاقات خاصة؟", ask_en: "Do we have special knowledge, data or relationships?" }
   ];
   var MAX_SCORE = CRITERIA.reduce(function (s, c) { return s + 5 * c.weight; }, 0);  // 115
   var STOPS = [
@@ -33,11 +33,17 @@
     "هل يتطلب بيانات حساسة لا نستطيع معالجتها نظامياً الآن؟",
     "هل لا يوجد مالك واضح للقرار عند العميل؟"
   ];
+  var STOPS_EN = [
+    "Could a single mistake seriously harm a person, with no human review?",
+    "Does the work need a professional licence we do not hold (medical, legal, financial)?",
+    "Does it need sensitive data we cannot lawfully process today?",
+    "Is there no clear owner of the decision at the customer?"
+  ];
   var SHAPES = {
-    fixed: { ar: "خطوات ثابتة لا تتغير", use_ar: "أتمتة عادية بلا نموذج لغوي", use_en: "Plain automation, no language model" },
-    "fixed-text": { ar: "خطوات ثابتة مع نص يحتاج فهماً", use_ar: "سير عمل فيه خطوة نموذج لغوي", use_en: "A workflow with a model step" },
-    varying: { ar: "خطوات تتغير حسب الحالة وتحتاج قراراً واختيار أدوات", use_ar: "وكيل", use_en: "An agent" },
-    multi: { ar: "أدوار متخصصة متعددة وتسليم بينها", use_ar: "أكثر من وكيل، بعد إثبات الحاجة", use_en: "Multiple agents, once the need is proven" }
+    fixed: { ar: "خطوات ثابتة لا تتغير", en: "Fixed steps that never change", use_ar: "أتمتة عادية بلا نموذج لغوي", use_en: "Plain automation, no language model" },
+    "fixed-text": { ar: "خطوات ثابتة مع نص يحتاج فهماً", en: "Fixed steps with text that needs understanding", use_ar: "سير عمل فيه خطوة نموذج لغوي", use_en: "A workflow with a model step" },
+    varying: { ar: "خطوات تتغير حسب الحالة وتحتاج قراراً واختيار أدوات", en: "Steps that change case by case and need decisions and tool choices", use_ar: "وكيل", use_en: "An agent" },
+    multi: { ar: "أدوار متخصصة متعددة وتسليم بينها", en: "Several specialist roles with hand-offs between them", use_ar: "أكثر من وكيل، بعد إثبات الحاجة", use_en: "Multiple agents, once the need is proven" }
   };
 
   function assessOpportunities(candidates) {
@@ -141,7 +147,7 @@
     });
   }
 
-  return { CRITERIA: CRITERIA, MAX_SCORE: MAX_SCORE, STOPS: STOPS, SHAPES: SHAPES, STEPS: STEPS,
+  return { CRITERIA: CRITERIA, MAX_SCORE: MAX_SCORE, STOPS: STOPS, STOPS_EN: STOPS_EN, SHAPES: SHAPES, STEPS: STEPS,
            assessOpportunities: assessOpportunities, costPerResolvedTask: costPerResolvedTask, costSensitivity: costSensitivity,
            buyerReturn: buyerReturn, funnel: funnel, dilution: dilution };
 });

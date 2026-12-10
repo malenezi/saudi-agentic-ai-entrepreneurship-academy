@@ -1762,9 +1762,11 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html",
+   "href": "tools.en.html",
+   "href_ar": "tools.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -1797,9 +1799,11 @@
    "problem_ar": "هل المشكلة حقيقية، ومن يدفع ثمنها اليوم؟",
    "time_ar": "خمس دقائق لكل مقابلة",
    "out_ar": "درجة التحقق من 100؛ حكم بالخطوة التالية؛ عدد الإشارات القوية ومن يدفع اليوم؛ تنبيه إذا كان الدليل قولاً في أغلبه.",
-   "href": "venture/discovery.html",
+   "href": "venture/discovery.en.html",
+   "href_ar": "venture/discovery.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -1832,9 +1836,11 @@
    "problem_ar": "كم يساوي السوق الذي تستطيع الدفاع عن رقمه؟",
    "time_ar": "عشرون دقيقة، وأكثر للبحث عن المصادر",
    "out_ar": "السوق الكلي والمتاح والممكن كسبه بالريال سنوياً؛ سجل الادعاءات: لكل رقم «له مصدر» أو «افتراض»؛ مقارنة بالتقدير من أعلى إن أدخلته.",
-   "href": "venture/market.html",
+   "href": "venture/market.en.html",
+   "href_ar": "venture/market.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": [
     "11"
@@ -1870,9 +1876,11 @@
    "problem_ar": "هل يحتاج هذا العمل وكيلاً أصلاً؟",
    "time_ar": "خمس دقائق",
    "out_ar": "الحل الأبسط الكافي وأسبابه؛ مستوى الإشراف البشري؛ تنبيهات: قواعد غير مكتوبة، أو استثناءات كثيرة، أو حاجة إلى رأي مختص.",
-   "href": "venture/agent-fit.html",
+   "href": "venture/agent-fit.en.html",
+   "href_ar": "venture/agent-fit.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -1905,9 +1913,11 @@
    "problem_ar": "ما أصغر منتج يحل المشكلة، وما الذي يُؤجَّل؟",
    "time_ar": "عشرون دقيقة",
    "out_ar": "قائمة مرتبة بالدرجة، داخل المنتج الأولي أو مؤجلة؛ الجهد المستخدم من السعة؛ تنبيه إذا لم تتسع الميزات الأساسية.",
-   "href": "venture/mvp.html",
+   "href": "venture/mvp.en.html",
+   "href_ar": "venture/mvp.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -1939,9 +1949,11 @@
    "problem_ar": "هل الوكيل جاهز للمرحلة التالية؟",
    "time_ar": "عشر دقائق بعد التشغيل",
    "out_ar": "النسب السبع وفترة الثقة؛ فحص كل هدف؛ قرار البوابة والمرحلة التالية.",
-   "href": "venture/quality.html",
+   "href": "venture/quality.en.html",
+   "href_ar": "venture/quality.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -1973,9 +1985,11 @@
    "problem_ar": "كم يكلّف تشغيل الوكيل شهرياً عند كل حجم؟",
    "time_ar": "عشر دقائق",
    "out_ar": "الإجمالي الشهري والسنوي؛ تكلفة المهمة عند حجمك؛ حصة الثابت من الإجمالي؛ منحنى التكلفة مع الحجم.",
-   "href": "venture/infra.html",
+   "href": "venture/infra.en.html",
+   "href_ar": "venture/infra.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2008,9 +2022,11 @@
    "problem_ar": "هل تبني المكوّن بنفسك أم تشتري خدمة جاهزة؟",
    "time_ar": "عشر دقائق",
    "out_ar": "إجمالي كل خيار على الأفق؛ الأرخص، وشهر تقاطع المنحنيين؛ مدة استرداد البناء.",
-   "href": "venture/build-buy.html",
+   "href": "venture/build-buy.en.html",
+   "href_ar": "venture/build-buy.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2043,9 +2059,11 @@
    "problem_ar": "على ماذا يدفع العميل، وكم يبقى لك؟",
    "time_ar": "خمس عشرة دقيقة",
    "out_ar": "جدول النماذج الأربعة بإيرادها وهامشها؛ أسوأ هامش لكل نموذج؛ حصة القيمة من وفر العميل.",
-   "href": "venture/pricing.html",
+   "href": "venture/pricing.en.html",
+   "href_ar": "venture/pricing.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2077,9 +2095,11 @@
    "problem_ar": "ما الذي يجب أن يتحقق في التجربة ليشتري العميل؟",
    "time_ar": "عشرون دقيقة مع العميل",
    "out_ar": "ملخص التجربة في صفحة؛ التحسن المطلوب في كل معيار؛ حصة الرسم من قيمة السنة؛ قرار التحويل بعد النتائج.",
-   "href": "venture/pilot.html",
+   "href": "venture/pilot.en.html",
+   "href_ar": "venture/pilot.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2112,9 +2132,11 @@
    "problem_ar": "متى تتعادل، وكم يكفيك النقد؟",
    "time_ar": "عشرون دقيقة",
    "out_ar": "جدول شهري؛ شهر التعادل التشغيلي؛ المدرج وأدنى رصيد؛ الإيراد السنوي المتكرر في آخر شهر.",
-   "href": "venture/forecast.html",
+   "href": "venture/forecast.en.html",
+   "href_ar": "venture/forecast.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": [
     "05",
@@ -2149,9 +2171,11 @@
    "problem_ar": "هل يبقى عملاؤك، وكم يساوي العميل؟",
    "time_ar": "عشر دقائق",
    "out_ar": "فقد العملاء والاحتفاظ بهم؛ الاحتفاظ الإجمالي والصافي بالإيراد؛ العمر والقيمة على مداه ونسبتها إلى تكلفة الاكتساب؛ مدة استرداد تكلفة الاكتساب.",
-   "href": "venture/retention.html",
+   "href": "venture/retention.en.html",
+   "href_ar": "venture/retention.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2183,9 +2207,11 @@
    "problem_ar": "أي الأنظمة قد تنطبق على مشروعك، وما الذي ينقصك؟",
    "time_ar": "عشر دقائق",
    "out_ar": "الوثائق التي قد تنطبق، مفصولة بحالتها النظامية، بمصادرها وتواريخ التحقق؛ حالة ضريبة القيمة المضافة من الإيراد؛ الجاهزية بالمُخرَجات السبعة؛ متى تستعين بمحامٍ.",
-   "href": "venture/compliance.html",
+   "href": "venture/compliance.en.html",
+   "href_ar": "venture/compliance.html",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2678,9 +2704,11 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#cost",
+   "href": "tools.en.html#cost",
+   "href_ar": "tools.html#cost",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2708,9 +2736,11 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#return",
+   "href": "tools.en.html#return",
+   "href_ar": "tools.html#return",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2735,9 +2765,11 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#funnel",
+   "href": "tools.en.html#funnel",
+   "href_ar": "tools.html#funnel",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },
@@ -2763,9 +2795,11 @@
    ],
    "ev": "tested",
    "nature": "",
-   "href": "tools.html#dilution",
+   "href": "tools.en.html#dilution",
+   "href_ar": "tools.html#dilution",
    "lang": [
-    "ar"
+    "ar",
+    "en"
    ],
    "dom": []
   },

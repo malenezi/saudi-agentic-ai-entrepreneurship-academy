@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Search, domain tags, English browser tools and founder sessions (10 December 2026)
+
+- **Search:** [`assets/site/search-core.js`](assets/site/search-core.js) ranks the library and the Start here finder with BM25, a light Arabic stemmer and 239 Arabic/English synonym pairs drawn from the course glossaries. Each result shows the words that matched. No dependency, nothing sent.
+- **Saudi market domain filter:** 86 resources tagged by one rule (they sit in a domain's folder or link to one); nothing tagged by judgment.
+- **English browser tools:** [`tools.en.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html) and an English page for each of the twelve venture tools, with English results, defaults, assumptions and limits ([`tools/venture_en.py`](tools/venture_en.py)). The venture workspace stays in Arabic; the English pages do not save results.
+- **Founder sessions:** [`impact/founder-sessions.md`](impact/founder-sessions.md), the protocol for the first measurement of time to first value, in place of visitor tracking. No session held yet.
+- **Tests:** `tests/test_search.py`, `tests/test_english_tools.py`, and domain checks in `tests/test_founder.py`.
+- **Not changed:** academic content, version, freeze and cohort status; the Arabic tool pages compute exactly as before.
+
 ### Founder experience: Start here, Quick wins, Cases by problem, one library, one navigation (10 December 2026)
 
 - **[`start.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) (and `.en.html`):** six founder journeys by intention (an idea, a problem to validate, an agent opportunity, a first agent, a first paying customer, an existing business), each with starting resources, tools and templates, Saudi market domains, cases, a practical activity, a next step and optional structured learning. A word-matching finder suggests catalog resources from a visitor's own description and shows why; it runs in the browser and sends nothing.

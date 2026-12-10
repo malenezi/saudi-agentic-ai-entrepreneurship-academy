@@ -417,7 +417,7 @@ def languages(rel):
     if rel in PAGE_LANGUAGES:
         return PAGE_LANGUAGES[rel]
     if rel.startswith("venture/") or rel in BROWSER:
-        return ["ar"]  # the venture tools and the browser calculators (tools.html) are published in Arabic
+        return ["ar", "en"]  # the venture tools and the browser calculators have an Arabic and an English page
     path = ROOT / rel
     if not rel.endswith(".md") or not path.exists():
         return []
@@ -430,7 +430,7 @@ def languages(rel):
 
 
 # Pages that are not Markdown: the languages they are published in.
-PAGE_LANGUAGES = {"diagnostic.html": ["ar", "en"], "hub.html": ["ar", "en"], "tools.html": ["ar"]}
+PAGE_LANGUAGES = {"diagnostic.html": ["ar", "en"], "hub.html": ["ar", "en"], "tools.html": ["ar", "en"]}
 
 
 def href(it):
@@ -464,6 +464,10 @@ def catalog():
             it["href"], it["href_ar"] = "diagnostic.en.html", "diagnostic.html"  # the English directory opens the English page
         if it["p"] == "hub.html":
             it["href"], it["href_ar"] = "hub.en.html", "hub.html"
+        if it["p"] == "tools.html" or it["p"] in BROWSER:
+            it["href_ar"], it["href"] = it["href"], it["href"].replace("tools.html", "tools.en.html")
+        if it["p"].startswith("venture/") and it["p"].endswith(".html"):
+            it["href_ar"], it["href"] = it["p"], it["p"][:-5] + ".en.html"
         if it["type"] == "external":
             it["href"], it["href_ar"] = it["p"].replace("hub.html", "hub.en.html"), it["p"]
         if "lang" not in it:

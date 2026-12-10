@@ -99,6 +99,19 @@
 4. Descriptions for the 46 entries still without an Arabic one (Saudi guides, question guides and pathways), written from each page's own opening.
 5. Domain tags after decision 3.
 
+## 8. Follow-up the same day: the owner's decisions and the four items
+
+After #131 was merged (10 December 2026) the owner approved the recommended search and left the other three decisions to Claude. All four items were then built:
+
+| Item | Decision | Done |
+|---|---|---|
+| Search | Approved by the owner: lexical search, no dependency | `assets/site/search-core.js`: BM25 over title, problem and description; a light Arabic stemmer; 239 Arabic/English synonym pairs from the course glossaries and everyday words. Used by the library (inlined) and the Start here finder. `tests/test_search.py` runs seven founder queries against the real catalog in Node |
+| Domain tags | Decided by Claude: by rule, not by hand | A resource gets a Saudi market domain only if it sits in that domain's folder or links to a file in one. 86 resources tagged; the library filters by domain. Tested in `tests/test_founder.py` |
+| Visit counter | Decided by Claude: none for now | [`impact/founder-sessions.md`](../impact/founder-sessions.md): a protocol for five moderated sessions, five timed tasks, consent, a record template and how results reach the impact ledger. No session held yet |
+| English tools | Decided by Claude: yes | `tools.en.html` and twelve `venture/<tool>.en.html` pages; `tools.js` and `venture.js` switch on the page language; English text in `tools/venture_en.py`. The English pages do not save to the venture workspace, which stays in Arabic. `tests/test_english_tools.py` |
+
+This supersedes the "deferred" and "requires a decision" rows above for these four items. Still deferred: semantic retrieval or a language model, difficulty tags, the English venture workspace, and the sessions themselves.
+
 <div dir="rtl">
 
 ## بالعربية باختصار
