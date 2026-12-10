@@ -2227,6 +2227,38 @@
    "checked": "2026-11-16"
   },
   {
+   "id": "06-case-studies-saudi-agentic-startups",
+   "p": "06-case-studies/saudi-agentic-startups.md",
+   "pillar": "cases",
+   "type": "guide-sa",
+   "t_ar": "دراسات حالة: شركات ناشئة سعودية تبني الذكاء الاصطناعي الوكيلي",
+   "t_en": "Saudi agentic AI startup case studies",
+   "d_ar": "اثنتا عشرة دراسة حالة ريادية لشركات ناشئة سعودية، واثنا عشر تحدياً تطبيقياً ببيانات مختلقة. أغلب المصادر مواد الشركات نفسها.",
+   "d_en": "Twelve entrepreneurial case studies of Saudi startups and twelve founder challenges on invented data. Mostly company-sourced.",
+   "stages": [
+    "discover",
+    "validate",
+    "build",
+    "commercialise"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "student",
+    "trainer",
+    "researcher",
+    "investor"
+   ],
+   "tasks": [
+    "cases",
+    "company",
+    "opportunity"
+   ],
+   "ev": "documented",
+   "nature": "published",
+   "href": "pages/06-case-studies/saudi-agentic-startups.html"
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-regulatory-register",
    "p": "02-saudi-market-knowledge-framework/regulatory-register.md",
    "pillar": "saudi",

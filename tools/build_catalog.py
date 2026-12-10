@@ -206,6 +206,12 @@ def collect():
         ar, _ = titles(rel)
         items.append(item(rel, "cases", "company", ar, ar.split(":")[0] + ": company path", d_ar="مسار شركة من مصادر منشورة.", d_en="A company's path from published sources.",
                           aud=["investor", "researcher", "founder", "startup"], tasks=["cases", "company"], nature="published"))
+    items.append(item("06-case-studies/saudi-agentic-startups.md", "cases", "guide-sa",
+                      t_en="Saudi agentic AI startup case studies",
+                      d_ar="اثنتا عشرة دراسة حالة ريادية لشركات ناشئة سعودية، واثنا عشر تحدياً تطبيقياً ببيانات مختلقة. أغلب المصادر مواد الشركات نفسها.",
+                      d_en="Twelve entrepreneurial case studies of Saudi startups and twelve founder challenges on invented data. Mostly company-sourced.",
+                      stages=["discover", "validate", "build", "commercialise"], aud=["founder", "startup", "student", "trainer", "researcher", "investor"],
+                      tasks=["cases", "company", "opportunity"], nature="published"))
     items.append(item("06-case-studies/illustrative-scenarios.md", "cases", "case", aud=["trainer", "student"], tasks=["sme"], nature="illustrative",
                       d_ar="سيناريوهات متخيَّلة لأغراض تعليمية، وليست أدلة سوقية.", d_en="Invented scenarios for teaching, not market evidence."))
 
