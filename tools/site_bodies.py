@@ -3,7 +3,7 @@
 """The bodies of the two landing pages, kept apart from tools/build_site.py so the generator stays readable.
 
 Order of a landing page (15 December 2026): the hero; the three pathways; the first 60 minutes; seven sections of
-the academy; who it serves; institutions; six featured resources; a closing call to action; evidence and
+the reference; who it serves; institutions; six featured resources; a closing call to action; evidence and
 transparency; contributing. The detailed sections that made up the earlier page follow, word for word, each
 folded in a <details> element so the page is short to scan and nothing was removed.
 
@@ -23,7 +23,7 @@ BODY_AR = r'''<body>
     <div>
       <p class="eyebrow">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></p>
       <h1>ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.</h1>
-      <p class="lead">أكاديمية مفتوحة ومجانية باللغة العربية، تساعد رواد الأعمال والمطورين والمنشآت على اكتشاف الفرص وبناء وكلاء الذكاء الاصطناعي وتطوير مشاريع مستدامة في المملكة العربية السعودية.</p>
+      <p class="lead">مرجع مفتوح ومجاني، محتواه باللغة العربية أساساً، يساعد رواد الأعمال والمطورين والمنشآت على اكتشاف الفرص وبناء وكلاء الذكاء الاصطناعي وتطوير مشاريع مستدامة في المملكة العربية السعودية.</p>
       <p class="tagline">تعلّم. ابنِ. أطلق.</p>
       <div class="actions">
         <a class="btn" href="pathways.html">استكشف مسارات التعلّم</a>
@@ -49,7 +49,7 @@ BODY_AR = r'''<body>
 
   <section class="first" aria-labelledby="h-first">
     <h2 id="h-first">ابدأ من هنا: أول 60 دقيقة لك</h2>
-    <p>لا تحتاج إلى أن تفهم الأكاديمية كلها. أربع خطوات في ساعة واحدة، تخرج منها بمشكلة تجارية محددة، وتصور أولي لحل، وخطوة تالية واضحة.</p>
+    <p>لا تحتاج إلى أن تفهم المرجع كله. أربع خطوات في ساعة واحدة، تخرج منها بمشكلة تجارية محددة، وتصور أولي لحل، وخطوة تالية واضحة.</p>
     <ol class="hour">
       <li><a href="first-hour.html#understand"><span class="k"><bdi dir="ltr">10</bdi> دقائق</span><span class="t">افهم الفرصة</span><span class="d">ما الوكيل الذكي، ولماذا يهم منشأة في المملكة.</span></a></li>
       <li><a href="first-hour.html#problem"><span class="k"><bdi dir="ltr">15</bdi> دقيقة</span><span class="t">حدّد مشكلة تجارية</span><span class="d">قيّم عملين مرشحين في مقيّم الفرص.</span></a></li>
@@ -63,7 +63,7 @@ BODY_AR = r'''<body>
   </section>
 
   <section aria-labelledby="h-explore">
-    <h2 id="h-explore">تصفّح الأكاديمية</h2>
+    <h2 id="h-explore">تصفّح المرجع</h2>
     <p>سبعة أقسام تعرفها من اسمها. كل ما فيها متاح اليوم، ويُستخدم كل مورد وحده.</p>
     <ul class="grid four cats">
       <li><a href="pages/03-courses/README.html"><span class="t">المقررات</span><span class="d"><bdi dir="ltr">{N_LESSONS}</bdi> درساً في أربعة مقررات متتابعة، بعروضها التقديمية.</span></a></li>
@@ -78,7 +78,7 @@ BODY_AR = r'''<body>
   </section>
 
   <section aria-labelledby="h-who">
-    <h2 id="h-who">لمن هذه الأكاديمية؟</h2>
+    <h2 id="h-who">لمن هذا المرجع؟</h2>
     <p>اختر دورك لترى الموارد التي تناسبه في المكتبة.</p>
     <ul class="chips">
       <li><a href="explore.html?aud=founder"><b>رواد الأعمال</b><span>يكتشفون فرصة ويتحققون منها</span></a></li>
@@ -94,7 +94,7 @@ BODY_AR = r'''<body>
 
   <section class="band" aria-labelledby="h-inst">
     <h2 id="h-inst">للجامعات والجهات</h2>
-    <p>الأكاديمية مورد تعليمي مفتوح، برخصة تجيز النسخ والتعديل مع نسبة العمل إلى مصدره. استخدموا مواردها القائمة لتعينوا مجتمعكم على التعلّم والتجربة وبناء مشاريع قائمة على الذكاء الاصطناعي: من جلسة في ساعة إلى فصل دراسي كامل.</p>
+    <p>المرجع مورد تعليمي مفتوح، برخصة تجيز النسخ والتعديل مع نسبة العمل إلى مصدره. استخدموا موارده القائمة لتعينوا مجتمعكم على التعلّم والتجربة وبناء مشاريع قائمة على الذكاء الاصطناعي: من جلسة في ساعة إلى فصل دراسي كامل.</p>
     <div class="actions">
       <a class="btn" href="institutions.html">كيف تستخدمها جهتكم</a>
       <a class="btn line" href="pages/08-community/institutional-adoption-package.html">حقيبة التبنّي المؤسسي</a>
@@ -174,7 +174,7 @@ BODY_AR = r'''<body>
   </section>
 
   <section class="all" aria-labelledby="h-all">
-    <h2 id="h-all">كل ما في الأكاديمية</h2>
+    <h2 id="h-all">كل ما في المرجع</h2>
     <p>الأقسام التفصيلية كما كانت، مطوية ليسهل تصفحها. افتح ما تحتاج إليه.</p>
   </section>
   <section class="fold overview" aria-labelledby="h-overview">
@@ -362,7 +362,7 @@ BODY_EN = r'''<body>
     <div>
       <p class="eyebrow">Saudi Agentic AI Entrepreneurship Academy (SAAEA)</p>
       <h1>Build Your AI Business. Start Here.</h1>
-      <p class="lead">An open, free, Arabic-first academy helping entrepreneurs, developers and businesses discover opportunities, build AI agents and create sustainable businesses in Saudi Arabia.</p>
+      <p class="lead">An open, free, Arabic-first reference helping entrepreneurs, developers and businesses discover opportunities, build AI agents and create sustainable businesses in Saudi Arabia.</p>
       <p class="tagline">Learn. Build. Launch.</p>
       <div class="actions">
         <a class="btn" href="pathways.en.html">Explore Learning Pathways</a>
@@ -388,7 +388,7 @@ BODY_EN = r'''<body>
 
   <section class="first" aria-labelledby="h-first">
     <h2 id="h-first">Start here: your first 60 minutes</h2>
-    <p>You do not need to understand the whole academy. Four steps in one hour leave you with a defined business problem, a first solution concept and a clear next step.</p>
+    <p>You do not need to understand the whole reference. Four steps in one hour leave you with a defined business problem, a first solution concept and a clear next step.</p>
     <ol class="hour">
       <li><a href="first-hour.en.html#understand"><span class="k">10 minutes</span><span class="t">Understand the opportunity</span><span class="d">What an AI agent is, and why it matters to a Saudi business.</span></a></li>
       <li><a href="first-hour.en.html#problem"><span class="k">15 minutes</span><span class="t">Identify a business problem</span><span class="d">Score two candidate workflows in the opportunity scorer.</span></a></li>
@@ -402,7 +402,7 @@ BODY_EN = r'''<body>
   </section>
 
   <section aria-labelledby="h-explore">
-    <h2 id="h-explore">Explore the academy</h2>
+    <h2 id="h-explore">Explore the reference</h2>
     <p>Seven sections you can recognize by name. Everything in them is available today, and each resource works on its own.</p>
     <ul class="grid four cats">
       <li><a href="pages/03-courses/README.html"><span class="t">Courses</span><span class="d">{N_LESSONS} lessons in four sequential courses, with their slide decks.</span></a></li>
@@ -433,7 +433,7 @@ BODY_EN = r'''<body>
 
   <section class="band" aria-labelledby="h-inst">
     <h2 id="h-inst">For universities and organizations</h2>
-    <p>The academy is an open educational resource under a licence that permits copying and adaptation with attribution. Use its existing resources to help your community learn, experiment and build AI-powered businesses: from a one-hour session to a full semester.</p>
+    <p>The reference is an open educational resource under a licence that permits copying and adaptation with attribution. Use its existing resources to help your community learn, experiment and build AI-powered businesses: from a one-hour session to a full semester.</p>
     <div class="actions">
       <a class="btn" href="institutions.en.html">How your organization can use it</a>
       <a class="btn line" href="pages/08-community/institutional-adoption-package.html#english">Institutional adoption package</a>
@@ -496,7 +496,7 @@ BODY_EN = r'''<body>
   </section>
 
   <section class="all" aria-labelledby="h-all">
-    <h2 id="h-all">Everything in the academy</h2>
+    <h2 id="h-all">Everything in the reference</h2>
     <p>The detailed sections as they were, folded so they are easy to scan. Open what you need.</p>
   </section>
   <section class="fold overview" aria-labelledby="h-overview">

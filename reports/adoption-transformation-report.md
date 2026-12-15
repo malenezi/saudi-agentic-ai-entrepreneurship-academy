@@ -142,6 +142,8 @@ Every step maps to existing catalog resources; the full mapping is the data file
 
 ## 8. Decisions for the owner
 
+> **Decided on 15 December 2026, after #134 was merged.** (1) The site keeps «المرجع» / "the reference" as its descriptor, as the more general word; the new pages and the bar were returned to it, and the initiative's name is unchanged. (3) No designed deck: the ten points for introducing the reference are a section of the institutions page (`institutions.html#present`) to point at. (4) No difficulty filter. The list below is kept as it was written.
+
 1. **Naming:** keep «الأكاديمية» on the new pages and move older pages to it over time, or return the new pages to «المرجع»?
 2. **Merge** of this pull request, and whether a release follows.
 3. **A designed institutional deck:** build it from the outline now, or wait for a first partner conversation?

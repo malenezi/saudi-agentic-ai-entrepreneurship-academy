@@ -4,20 +4,20 @@
 
 <div dir="rtl">
 
-هذه الحقيبة لمن يعرّف جهة بالأكاديمية: جامعة، أو مركز ريادة أعمال، أو حاضنة، أو مسرّعة، أو جهة تدعم المنشآت الصغيرة والمتوسطة، أو جمعية مهنية، أو مدرّباً مستقلاً. لا تضيف محتوى تعليمياً: كل ما فيها تعريف وترتيب وإحالة إلى موارد قائمة. وصفحتها الموجزة على الموقع: [للجامعات والجهات](../institutions.html).
+هذه الحقيبة لمن يعرّف جهة بالمرجع: جامعة، أو مركز ريادة أعمال، أو حاضنة، أو مسرّعة، أو جهة تدعم المنشآت الصغيرة والمتوسطة، أو جمعية مهنية، أو مدرّباً مستقلاً. لا تضيف محتوى تعليمياً: كل ما فيها تعريف وترتيب وإحالة إلى موارد قائمة. وصفحتها الموجزة على الموقع: [للجامعات والجهات](../institutions.html).
 
-## 1. الأكاديمية في صفحة واحدة
+## 1. المرجع في صفحة واحدة
 
-**ما هي.** الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA) مرجع مفتوح ومجاني، محتواه باللغة العربية أساساً، يعين رواد الأعمال والمطورين والمنشآت على اكتشاف الفرص وبناء الوكلاء الأذكياء وتطوير مشاريع مستدامة في المملكة. مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي؛ ليست جهة حكومية، ولا تمثل أي جهة.
+**ما هو.** الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA) مرجع مفتوح ومجاني، محتواه باللغة العربية أساساً، يعين رواد الأعمال والمطورين والمنشآت على اكتشاف الفرص وبناء الوكلاء الأذكياء وتطوير مشاريع مستدامة في المملكة. مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي؛ ليست جهة حكومية، ولا تمثل أي جهة.
 
-**ما فيها.** أربعة مقررات متتابعة في 76 ساعة تدريبية بمسارين (منخفض البرمجة، وبالبرمجة)؛ وإطار معرفة بالسوق السعودي في اثني عشر مجالاً، لكل معلومة فيه مصدر رسمي وتاريخ تحقق؛ وقوالب وحاسبات وأدوات تعمل في المتصفح؛ ومختبرات لبناء الوكلاء تعمل دون مفتاح API؛ ودراسات حالة بمستوى الدليل في كل منها؛ وأدلة للمدرّب وخطط جلسات.
+**ما فيه.** أربعة مقررات متتابعة في 76 ساعة تدريبية بمسارين (منخفض البرمجة، وبالبرمجة)؛ وإطار معرفة بالسوق السعودي في اثني عشر مجالاً، لكل معلومة فيه مصدر رسمي وتاريخ تحقق؛ وقوالب وحاسبات وأدوات تعمل في المتصفح؛ ومختبرات لبناء الوكلاء تعمل دون مفتاح API؛ ودراسات حالة بمستوى الدليل في كل منها؛ وأدلة للمدرّب وخطط جلسات.
 
-**لماذا تصلح للجهات.**
+**لماذا يصلح للجهات.**
 
-- **مفتوحة:** المحتوى برخصة [CC BY 4.0](../LICENSE-CONTENT.md)، فللجهة أن تنسخه وتعدّله وتستخدمه في برامجها مع نسبته إلى مصدره.
+- **مفتوح:** المحتوى برخصة [CC BY 4.0](../LICENSE-CONTENT.md)، فللجهة أن تنسخه وتعدّله وتستخدمه في برامجها مع نسبته إلى مصدره.
 - **بلا بنية تقنية:** موقع ثابت، بلا حسابات للمتعلمين ولا منصة تُدار.
-- **تُؤخذ أجزاءً:** لكل مورد صفحته ورابطه الثابت.
-- **صريحة:** لكل مورد مستوى دليل معلن، وما لم يُختبر مكتوب أنه لم يُختبر.
+- **يُؤخذ أجزاءً:** لكل مورد صفحته ورابطه الثابت.
+- **صريح:** لكل مورد مستوى دليل معلن، وما لم يُختبر مكتوب أنه لم يُختبر.
 
 **ما لم يحدث بعد.** لم يُجرَّب أي مقرر مع فوج. لم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني، وهو محتوى تعليمي وليس استشارة مهنية. لم تقدّم أي جهة هذه المواد.
 
@@ -33,17 +33,17 @@
 | [أريد أن أبني](../pathways.html#build) | المطورون، والمؤسسون التقنيون، وممارسو الذكاء الاصطناعي | وكيل يعمل على جهازه، ثم وكيل يصممه ويقيّمه | [الدليل 3](../guides/03-build-your-first-agent.md) و[مختبرات المقرر 2](../03-courses/02-build/labs/README.md) |
 | [أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة](../pathways.html#launch) | رواد الأعمال، وأصحاب المنشآت، والمديرون، والمستشارون | نموذج عمل وسعر يعرف أساسه، وما يلزمه نظامياً، وطريقة إدخال الوكيل في منشأة قائمة | [الدليل 2](../guides/02-agentic-ai-in-your-business.md) و[الدليل 5](../guides/05-price-an-agent-and-estimate-economics.md) |
 
-ولمن يزور الأكاديمية أول مرة: [أول 60 دقيقة](../first-hour.html)، وهي تجربة موجَّهة في أربع خطوات. وللأدوار المتكررة (رائد أعمال، صاحب منشأة، مطوّر، طالب، مدرّب) [مسارات مقترحة قصيرة](../pathways.html#routes).
+ولمن يزور المرجع أول مرة: [أول 60 دقيقة](../first-hour.html)، وهي تجربة موجَّهة في أربع خطوات. وللأدوار المتكررة (رائد أعمال، صاحب منشأة، مطوّر، طالب، مدرّب) [مسارات مقترحة قصيرة](../pathways.html#routes).
 
-## 3. مخطط العرض التعريفي
+## 3. التعريف بالمرجع في عشر نقاط
 
-عشر شرائح لمن يعرّف جهة بالأكاديمية في نحو ربع ساعة. المخطط نص وليس عرضاً مصمماً؛ ومن أراد شرائح جاهزة فعروض المقررات قائمة في [صفحة المقررات](../03-courses/README.md) وتعمل في المتصفح.
+عشر نقاط لمن يعرّف جهة بالمرجع في نحو ربع ساعة، وهي معروضة في [قسم من صفحة الجهات](../institutions.html#present) يُحال إليه. لا عرض مصمماً لها: تُفتح الصفحات نفسها أمام الحضور. ومن أراد شرائح للتدريس فعروض المقررات قائمة في [صفحة المقررات](../03-courses/README.md) وتعمل في المتصفح.
 
-| # | الشريحة | ما يُقال | ما يُعرض |
+| # | النقطة | ما يُقال | ما يُعرض |
 |---|---|---|---|
-| 1 | العنوان | «ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.» مرجع مفتوح ومجاني، بالعربية أساساً | [الصفحة الرئيسية](../index.html) |
+| 1 | ما المرجع في جملة | «ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.» مرجع مفتوح ومجاني، بالعربية أساساً | [الصفحة الرئيسية](../index.html) |
 | 2 | لماذا الآن | نسبة المنشآت التي استخدمت الذكاء الاصطناعي في المملكة عام 2025، بمصدرها وتاريخ التحقق | البند A1 في [سجل المصادر](../SOURCES.md) |
-| 3 | ما الأكاديمية وما ليست | مبادرة شخصية مستقلة؛ ليست جهة حكومية ولا تحمل اعتماداً | [عن الأكاديمية](../START-HERE.md) |
+| 3 | ما هو وما ليس هو | مبادرة شخصية مستقلة؛ ليست جهة حكومية ولا تحمل اعتماداً | [عن المرجع](../START-HERE.md) |
 | 4 | المسارات الثلاثة | استكشف، ابنِ، أطلق: المدخل بحسب ما يريد المتعلم إنجازه | [المسارات](../pathways.html) |
 | 5 | عرض حي: أول 60 دقيقة | افتح مقيّم الفرص وقيّم عملين مرشحين أمام الحضور | [أول 60 دقيقة](../first-hour.html) و[مقيّم الفرص](../tools.html#opportunity) |
 | 6 | ما المتاح للمدرّس | المقررات الأربعة، ودليل المدرب، وحقيبة المدرّس، ومعيار التقييم | [دليل المدرب](../03-courses/TRAINER-GUIDE.md) و[حقيبة المدرّس](../01-academy/instructor-kit/README.md) |
@@ -54,7 +54,7 @@
 
 ## 4. نماذج التطبيق
 
-«قائم» تعني أن الخطة مكتوبة في الأكاديمية؛ و«مقترح» تعني أنها جُمعت هنا من موارد قائمة. **لم يُنفَّذ أي نموذج منها في أي جهة بعد.**
+«قائم» تعني أن الخطة مكتوبة في المرجع؛ و«مقترح» تعني أنها جُمعت هنا من موارد قائمة. **لم يُنفَّذ أي نموذج منها في أي جهة بعد.**
 
 | النموذج | الحالة | المدة | المورد |
 |---|---|---|---|
@@ -110,13 +110,13 @@
 
 ## English
 
-A package for introducing the academy to an institution: a university, entrepreneurship centre, incubator, accelerator, SME support organization, professional association or independent trainer. It adds no educational content; everything in it is introduction, ordering and pointers to existing resources. **No institution has delivered this material yet, and there are no partnerships or endorsements. The four-week programme below is a suggested structure assembled from existing resources, not a validated programme.** Its short web page is [For universities and organizations](../institutions.en.html).
+A package for introducing the reference to an institution: a university, entrepreneurship centre, incubator, accelerator, SME support organization, professional association or independent trainer. It adds no educational content; everything in it is introduction, ordering and pointers to existing resources. **No institution has delivered this material yet, and there are no partnerships or endorsements. The four-week programme below is a suggested structure assembled from existing resources, not a validated programme.** Its short web page is [For universities and organizations](../institutions.en.html).
 
-**1. The academy on one page.** SAAEA is an open, free, Arabic-first reference that helps entrepreneurs, developers and businesses discover opportunities, build AI agents and create sustainable businesses in Saudi Arabia. It is an independent personal initiative founded and led by Prof. Mamdouh Alenezi; it is not a government entity and represents no organization. It holds four sequential courses (76 training hours, a low-code track and a code track); a Saudi market and regulatory framework in twelve domains, each fact with an official source and a verification date; templates, calculators and browser tools; agent-building labs that run without an API key; case studies with a stated evidence level; and trainer guides and session plans. Content is under [CC BY 4.0](../LICENSE-CONTENT.md), so an institution may copy, adapt and use it with attribution. It needs no infrastructure and no learner accounts, and every resource has a stable link. What has not happened: no course has been delivered to a cohort; no lawyer, tax adviser or security specialist has reviewed the regulatory content, which is educational material and not professional advice.
+**1. The reference on one page.** SAAEA is an open, free, Arabic-first reference that helps entrepreneurs, developers and businesses discover opportunities, build AI agents and create sustainable businesses in Saudi Arabia. It is an independent personal initiative founded and led by Prof. Mamdouh Alenezi; it is not a government entity and represents no organization. It holds four sequential courses (76 training hours, a low-code track and a code track); a Saudi market and regulatory framework in twelve domains, each fact with an official source and a verification date; templates, calculators and browser tools; agent-building labs that run without an API key; case studies with a stated evidence level; and trainer guides and session plans. Content is under [CC BY 4.0](../LICENSE-CONTENT.md), so an institution may copy, adapt and use it with attribution. It needs no infrastructure and no learner accounts, and every resource has a stable link. What has not happened: no course has been delivered to a cohort; no lawyer, tax adviser or security specialist has reviewed the regulatory content, which is educational material and not professional advice.
 
 **2. The three pathways** ([pathways page](../pathways.en.html)): *I want to explore* for beginners, aspiring entrepreneurs, students and professionals; *I want to build* for developers, technical founders and AI practitioners; *I want to launch or transform a business* for entrepreneurs, SME owners, managers and consultants. A first-time visitor starts with [Your first 60 minutes](../first-hour.en.html); recurring roles have [short suggested routes](../pathways.en.html#routes).
 
-**3. Presentation outline.** Ten slides for a quarter-hour introduction, as text rather than a designed deck: title and positioning; why now (the share of Saudi establishments using AI in 2025, entry A1 in the [source register](../SOURCES.md)); what the academy is and is not; the three pathways; a live demonstration of the first 60 minutes using the [opportunity scorer](../tools.en.html#opportunity); what exists for instructors; delivery models; transparency and evidence levels; what we ask of you (try one model and report counts without names); the next step.
+**3. Introducing the reference in ten points.** Ten points for a quarter-hour introduction, shown as [a section of the institutions page](../institutions.en.html#present) to point at; there is no designed deck, and the pages themselves are opened in the room: title and positioning; why now (the share of Saudi establishments using AI in 2025, entry A1 in the [source register](../SOURCES.md)); what the academy is and is not; the three pathways; a live demonstration of the first 60 minutes using the [opportunity scorer](../tools.en.html#opportunity); what exists for instructors; delivery models; transparency and evidence levels; what we ask of you (try one model and report counts without names); the next step.
 
 **4. Delivery models.** A 60-minute introduction (suggested; the first-60-minutes page run by a facilitator); a 90-minute workshop (existing plan, in the [adoption kit](adoption-kit.md)); a four-week introductory programme (suggested, below); the twelve-week venture journey (existing [session plan](../journey/session-plan.md)); a fifteen-week semester or two (existing [instructor kit](../01-academy/instructor-kit/README.md)); pointing to one specific resource from the [resource library](../explore.en.html). None has been delivered at any institution.
 

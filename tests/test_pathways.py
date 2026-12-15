@@ -152,6 +152,16 @@ class Institutions(unittest.TestCase):
             for claim in ("بالشراكة مع", "معتمد من", "in partnership with", "endorsed by", "accredited by"):
                 self.assertNotIn(claim, page, name)
 
+    def test_ten_points_for_introducing_the_reference_each_with_a_page_to_show(self):
+        self.assertEqual(len(P.TALK), 10)
+        for name in ("institutions.html", "institutions.en.html"):
+            page = read(name)
+            block = page[page.index('<ol class="present">'):]
+            block = block[:block.index("</ol>")]
+            self.assertEqual(block.count("<li>"), 10, name)
+            self.assertEqual(block.count('class="show"'), 10, name)
+        self.assertIn("institutions.html#present", read("08-community", "institutional-adoption-package.md"))
+
     def test_models_are_labelled_existing_or_suggested(self):
         self.assertEqual({m["status"] for m in P.MODELS}, {"existing", "suggested"})
         page = read("institutions.en.html")
@@ -212,6 +222,26 @@ class Library(unittest.TestCase):
     def test_results_come_a_page_at_a_time(self):
         for name in ("explore.html", "explore.en.html"):
             self.assertIn('id="showmore"', read(name), name)
+
+
+class Naming(unittest.TestCase):
+    """The site's descriptor is «المرجع» / "the reference" (owner's decision, 15 December 2026). The initiative's name keeps «الأكاديمية»."""
+
+    NAME_AR = "الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي"
+
+    def test_new_pages_call_the_site_the_reference(self):
+        for name in PAGES:
+            page = re.sub(r"<head>.*?</head>", "", read(name), flags=re.S)
+            if ".en." in name:
+                self.assertIsNone(re.search(r"\b[Tt]he academy\b", page), name)
+            else:
+                rest = page.replace(self.NAME_AR, "")
+                rest = re.sub(r'<a href="[^"]*"[^>]*>[^<]*</a>', "", rest)  # titles of existing resources are quoted as they are
+                rest = re.sub(r'<span class="(?:t|d)"[^>]*>[^<]*</span>', "", rest)
+                self.assertNotIn("الأكاديمية", rest, name)
+
+    def test_the_bar_says_about_the_reference(self):
+        self.assertIn(("عن المرجع", "pages/START-HERE.html"), site_nav.items("ar"))
 
 
 class Navigation(unittest.TestCase):

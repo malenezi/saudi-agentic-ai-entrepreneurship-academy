@@ -97,21 +97,21 @@ def hero(ui, extra=""):
 
 PATH_UI = {
     "ar": {"title": "المسارات الثلاثة: استكشف، ابنِ، أطلق", "h1": "اختر مسارك",
-           "desc": "ثلاثة مسارات تبدأ مما تريد إنجازه: أن تستكشف الذكاء الاصطناعي القائم على الوكلاء وفرصه، أو أن تبني وكيلاً ذكياً، أو أن تطلق مشروعاً أو تطوّر منشأة قائمة. كل خطوة تحيل إلى موارد قائمة في الأكاديمية، مجاناً ودون تسجيل.",
-           "lead": "لا يلزمك أن تعرف كيف رُتّبت الأكاديمية. اختر ما تريد إنجازه، وامضِ في خطواته بالترتيب: كل خطوة تفتح لك موارد قائمة تُستخدم وحدها، مجاناً ودون تسجيل.",
+           "desc": "ثلاثة مسارات تبدأ مما تريد إنجازه: أن تستكشف الذكاء الاصطناعي القائم على الوكلاء وفرصه، أو أن تبني وكيلاً ذكياً، أو أن تطلق مشروعاً أو تطوّر منشأة قائمة. كل خطوة تحيل إلى موارد قائمة في المرجع، مجاناً ودون تسجيل.",
+           "lead": "لا يلزمك أن تعرف كيف رُتّب المرجع. اختر ما تريد إنجازه، وامضِ في خطواته بالترتيب: كل خطوة تفتح لك موارد قائمة تُستخدم وحدها، مجاناً ودون تسجيل.",
            "pick": "ثلاثة مسارات", "who": "لمن", "goal": "المخرج الرئيس", "steps": "الخطوات", "step": "الخطوة", "gap": "تنبيه",
            "go": "تابع من هنا", "journeys": "رحلات مفصّلة بحسب حاجتك", "wins": "إنجاز سريع في جلسة واحدة", "course": "للتعلّم المنظم (اختياري)",
-           "first": "جديد على الأكاديمية؟ ابدأ بأول 60 دقيقة", "routes_link": "مسارات مقترحة بحسب دورك", "all": "كل الموارد في مكتبة الموارد",
+           "first": "جديد على المرجع؟ ابدأ بأول 60 دقيقة", "routes_link": "مسارات مقترحة بحسب دورك", "all": "كل الموارد في مكتبة الموارد",
            "routes": "مسارات مقترحة بحسب دورك", "routes_lead": "خمسة مسارات قصيرة لأدوار تتكرر. كل منها ترتيب مقترح لموارد قائمة، وليس منهجاً جديداً: خذ منه ما تحتاج إليه، بلا تسجيل ولا متابعة للتقدم.",
-           "then": "ثم أكمل في مسار", "honest": "هذه المسارات ترتيب مقترح لموارد قائمة، ولم تُجرَّب مع مستخدمين بعد. حيث لا يكفي ما في الأكاديمية لخطوة، ذُكر ذلك صراحة ولم يُكتب لها محتوى جديد."},
+           "then": "ثم أكمل في مسار", "honest": "هذه المسارات ترتيب مقترح لموارد قائمة، ولم تُجرَّب مع مستخدمين بعد. حيث لا يكفي ما في المرجع لخطوة، ذُكر ذلك صراحة ولم يُكتب لها محتوى جديد."},
     "en": {"title": "The three pathways: Explore, Build, Launch", "h1": "Choose your pathway",
-           "desc": "Three pathways that start from what you want to get done: explore agentic AI and its opportunities, build an AI agent, or launch a venture or transform an existing business. Every step points to existing academy resources, free and without registration.",
-           "lead": "You do not need to know how the academy is organized. Choose what you want to get done and follow its steps in order: each one opens existing resources that work on their own, free and without registration.",
+           "desc": "Three pathways that start from what you want to get done: explore agentic AI and its opportunities, build an AI agent, or launch a venture or transform an existing business. Every step points to existing resources of the reference, free and without registration.",
+           "lead": "You do not need to know how the reference is organized. Choose what you want to get done and follow its steps in order: each one opens existing resources that work on their own, free and without registration.",
            "pick": "Three pathways", "who": "For", "goal": "What you come away with", "steps": "Steps", "step": "Step", "gap": "Note",
            "go": "Continue from here", "journeys": "Detailed journeys by need", "wins": "A quick win in one sitting", "course": "Structured learning (optional)",
-           "first": "New to the academy? Start with your first 60 minutes", "routes_link": "Suggested routes by role", "all": "Everything in the resource library",
+           "first": "New to the reference? Start with your first 60 minutes", "routes_link": "Suggested routes by role", "all": "Everything in the resource library",
            "routes": "Suggested routes by role", "routes_lead": "Five short routes for roles that recur. Each is a suggested order of existing resources, not a new curriculum: take what you need, with no registration and no progress tracking.",
-           "then": "Then continue in the pathway", "honest": "These pathways are a suggested order of existing resources and have not yet been tried with users. Where the academy does not fully support a step, the page says so; no new content was written to fill it."},
+           "then": "Then continue in the pathway", "honest": "These pathways are a suggested order of existing resources and have not yet been tried with users. Where the reference does not fully support a step, the page says so; no new content was written to fill it."},
 }
 
 
@@ -166,18 +166,18 @@ def pathways_page(lang, R):
 # ---------------------------------------------------------------- your first 60 minutes
 
 FIRST_UI = {
-    "ar": {"title": "أول 60 دقيقة لك في الأكاديمية: من الفرصة إلى خطوتك التالية", "h1": "أول 60 دقيقة لك في الأكاديمية",
+    "ar": {"title": "أول 60 دقيقة لك في المرجع: من الفرصة إلى خطوتك التالية", "h1": "أول 60 دقيقة لك في المرجع",
            "desc": "تجربة موجَّهة في أربع خطوات وستين دقيقة: تفهم الفرصة، وتحدد مشكلة تجارية، وتستكشف حلاً عملياً، وتضع خطة خطوتك التالية. كلها من موارد قائمة، مجاناً ودون تسجيل.",
-           "lead": "لا تحتاج إلى أن تفهم الأكاديمية كلها لتخرج منها بشيء ينفعك. أربع خطوات في ساعة واحدة، كل خطوة تفتح مورداً قائماً وتنتهي بمخرج تكتبه بيدك.",
-           "end_h": "ما تملكه بعد ستين دقيقة", "end": ["مشكلة تجارية محددة.", "تصور أولي لحل بالذكاء الاصطناعي.", "معرفة بموارد الأكاديمية التي تخدم مشكلتك.", "خطوة تالية واضحة، بموعد."],
+           "lead": "لا تحتاج إلى أن تفهم المرجع كله لتخرج منه بشيء ينفعك. أربع خطوات في ساعة واحدة، كل خطوة تفتح مورداً قائماً وتنتهي بمخرج تكتبه بيدك.",
+           "end_h": "ما تملكه بعد ستين دقيقة", "end": ["مشكلة تجارية محددة.", "تصور أولي لحل بالذكاء الاصطناعي.", "معرفة بموارد المرجع التي تخدم مشكلتك.", "خطوة تالية واضحة، بموعد."],
            "do": "ما تفعله", "open": "تفتح", "out": "المخرج الرئيس", "basis": "عن المدة", "flag": "مسجَّل للمراجعة",
            "need": "ما تحتاج إليه: ورقة وقلم أو ملف نصي، ومتصفح. لا حساب، ولا تثبيت، ولا مفتاح API.",
            "honest": "هذه تجربة موجَّهة من موارد قائمة، وليست مقرراً جديداً. المدد ميزانية مقترحة لكل خطوة، ولم تُقَس مع مستخدمين بعد؛ وتحت كل خطوة ما تذكره الموارد نفسها عن مددها.",
            "after_h": "بعد الساعة: أكمل في مسارك", "after": "اختر المسار الذي يطابق ما خرجت به.", "total": "المجموع"},
     "en": {"title": "Your first 60 minutes: from the opportunity to your next step", "h1": "Your first 60 minutes",
            "desc": "A guided experience in four steps and sixty minutes: understand the opportunity, identify a business problem, explore a practical solution and write your next-step plan. All from existing resources, free and without registration.",
-           "lead": "You do not need to understand the whole academy to get something useful from it. Four steps in one hour; each opens an existing resource and ends with something you write down yourself.",
-           "end_h": "What you hold after sixty minutes", "end": ["A defined business problem.", "A first AI solution concept.", "A sense of which academy resources serve your problem.", "A clear next step, with a date."],
+           "lead": "You do not need to understand the whole reference to get something useful from it. Four steps in one hour; each opens an existing resource and ends with something you write down yourself.",
+           "end_h": "What you hold after sixty minutes", "end": ["A defined business problem.", "A first AI solution concept.", "A sense of which of the reference's resources serve your problem.", "A clear next step, with a date."],
            "do": "What you do", "open": "You open", "out": "You come away with", "basis": "About the time", "flag": "Recorded for review",
            "need": "What you need: pen and paper or a text file, and a browser. No account, no installation, no API key.",
            "honest": "This is a guided experience built from existing resources, not a new course. The times are a suggested budget for each step and have not yet been measured with users; under each step is what the resources themselves state about their time.",
@@ -232,9 +232,9 @@ def first_page(lang, R):
 
 INST_UI = {
     "ar": {"title": "للجامعات والجهات: مورد تعليمي مفتوح لمجتمعكم", "h1": "للجامعات والجهات",
-           "desc": "الأكاديمية مورد تعليمي مفتوح تستطيع الجامعات ومراكز ريادة الأعمال والحاضنات والمسرّعات والمدرّبون استخدامه مع مجتمعاتهم: مسارات، ومقررات، وأدلة للمدرّب، ونماذج تطبيق مقترحة. مجاناً، وبرخصة تجيز إعادة الاستخدام.",
-           "lead": "استخدموا موارد الأكاديمية القائمة لتعينوا مجتمعكم على التعلّم والتجربة وبناء مشاريع قائمة على الذكاء الاصطناعي. لا اتفاقية، ولا رسوم، ولا تسجيل للمتعلمين.",
-           "what_h": "ما الأكاديمية",
+           "desc": "المرجع مورد تعليمي مفتوح تستطيع الجامعات ومراكز ريادة الأعمال والحاضنات والمسرّعات والمدرّبون استخدامه مع مجتمعاتهم: مسارات، ومقررات، وأدلة للمدرّب، ونماذج تطبيق مقترحة. مجاناً، وبرخصة تجيز إعادة الاستخدام.",
+           "lead": "استخدموا موارد المرجع القائمة لتعينوا مجتمعكم على التعلّم والتجربة وبناء مشاريع قائمة على الذكاء الاصطناعي. لا اتفاقية، ولا رسوم، ولا تسجيل للمتعلمين.",
+           "what_h": "ما المرجع",
            "what": "مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي القائم على الوكلاء في المملكة: {lessons} درساً في أربعة مقررات، و{domains} مجالاً في إطار المعرفة بالسوق السعودي لكل معلومة فيها مصدر وتاريخ تحقق، و{templates} قالباً، ومختبرات تعمل دون مفتاح API، ودراسات حالة، وأدوات تعمل في المتصفح. تُبنى علناً على GitHub.",
            "indep": "مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي. ليست جهة حكومية، ولا تمثل أي جهة، ولا تحمل اعتماد أي جهة.",
            "why_h": "لماذا تستخدمها جهتكم",
@@ -246,21 +246,22 @@ INST_UI = {
            "who_h": "لمن هذه الصفحة", "who": ["الجامعات والكليات", "مراكز ريادة الأعمال", "الحاضنات والمسرّعات", "جهات دعم المنشآت الصغيرة والمتوسطة", "الجمعيات المهنية", "المجتمعات التقنية", "المدرّبون المستقلون"],
            "paths_h": "المسارات الثلاثة", "paths": "مدخل المتعلم إلى الموارد بحسب ما يريد إنجازه. وجّهوا كل فئة من مجتمعكم إلى مسارها.",
            "have_h": "ما المتاح للمدرّس والميسّر", "have": "أدلة وخطط قائمة تكفي لتقديم المحتوى لمجموعة. لم يُجرَّب أي منها مع متعلمين بعد.",
-           "models_h": "نماذج تطبيق", "models": "ستة أشكال لاستخدام الموارد، من ساعة واحدة إلى فصل دراسي. «قائم» يعني أن الخطة مكتوبة في الأكاديمية؛ و«مقترح» يعني أنها جُمعت هنا من موارد قائمة. لم يُنفَّذ أي نموذج منها في أي جهة بعد.",
+           "models_h": "نماذج تطبيق", "models": "ستة أشكال لاستخدام الموارد، من ساعة واحدة إلى فصل دراسي. «قائم» يعني أن الخطة مكتوبة في المرجع؛ و«مقترح» يعني أنها جُمعت هنا من موارد قائمة. لم يُنفَّذ أي نموذج منها في أي جهة بعد.",
            "existing": "خطة قائمة", "suggested": "مقترح",
            "use_h": "كيف تدمجون الموارد في برامجكم",
            "use": ["اربطوا: ضعوا رابط المورد أو المسار في بوابتكم أو نظام إدارة التعلّم عندكم. الروابط ثابتة، ولا تتطلب دخولاً.",
                    "اقتبسوا وعدّلوا: انسخوا درساً أو قالباً أو عرضاً تقديمياً وكيّفوه مع برنامجكم، مع نسبته إلى مصدره كما تنص الرخصة.",
                    "انسخوا المستودع: خذوا نسخة كاملة (Fork) من المستودع على GitHub وابنوا عليها نسختكم.",
                    "أعيدوا ما تعلمتم: إن قدّمتم جلسة أو برنامجاً، فأخبرونا بما حدث أعداداً دون أسماء. هذا ما يرفع مستوى الدليل لمن يأتي بعدكم."],
+           "present_h": "عرّف جهتك بالمرجع في عشر نقاط", "present": "لمن يعرّف جهة بالمرجع في نحو ربع ساعة. عشر نقاط بترتيبها، ومع كل نقطة الصفحة التي تُعرض عندها. لا شرائح: تُفتح الصفحات نفسها.", "show": "اعرض:",
            "not_h": "ما لم يحدث بعد", "not": ["لم تقدّم أي جهة هذه الموارد في برنامج حتى الآن، ولا توجد شراكات ولا اعتمادات.", "لم يُجرَّب أي مقرر مع فوج من المتدربين.",
                                                "لم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني. وهو محتوى تعليمي، وليس استشارة مهنية."],
            "talk_h": "التواصل والتعاون", "talk": "القناة القائمة للتواصل هي المستودع على GitHub: افتحوا بلاغاً بسؤالكم أو بما تنوون تقديمه، أو أخبرونا بما حدث بعد أن استخدمتم مورداً.",
            "ask": "اسألوا أو اقترحوا تعاوناً", "used": "أخبرونا بما حدث بعد الاستخدام", "contrib": "دليل المساهمة", "license": "نص رخصة المحتوى", "package": "حقيبة التبنّي المؤسسي"},
     "en": {"title": "For universities and organizations: an open educational resource for your community", "h1": "For universities and organizations",
-           "desc": "The academy is an open educational resource that universities, entrepreneurship centres, incubators, accelerators and trainers can use with their communities: pathways, courses, trainer guides and suggested delivery models. Free, under a licence that permits reuse.",
-           "lead": "Use the academy's existing resources to help your community learn, experiment and build AI-powered businesses. No agreement, no fees, no learner registration.",
-           "what_h": "What the academy is",
+           "desc": "The reference is an open educational resource that universities, entrepreneurship centres, incubators, accelerators and trainers can use with their communities: pathways, courses, trainer guides and suggested delivery models. Free, under a licence that permits reuse.",
+           "lead": "Use the reference's existing resources to help your community learn, experiment and build AI-powered businesses. No agreement, no fees, no learner registration.",
+           "what_h": "What the reference is",
            "what": "An open, Arabic-first reference for agentic AI entrepreneurship in Saudi Arabia: {lessons} lessons in four courses, {domains} domains of Saudi market and regulatory knowledge with a source and a verification date for every fact, {templates} templates, labs that run without an API key, case studies and tools that run in the browser. Built in the open on GitHub.",
            "indep": "An independent personal initiative founded and led by Prof. Mamdouh Alenezi. It is not a government entity, represents no organization and carries no organization's accreditation.",
            "why_h": "Why your organization might use it",
@@ -272,13 +273,14 @@ INST_UI = {
            "who_h": "Who this page is for", "who": ["Universities and colleges", "Entrepreneurship centres", "Incubators and accelerators", "SME support organizations", "Professional associations", "Technology communities", "Independent trainers"],
            "paths_h": "The three pathways", "paths": "The learner's way into the resources, by what they want to get done. Point each group in your community to its pathway.",
            "have_h": "What exists for the instructor and facilitator", "have": "Existing guides and plans, enough to deliver the material to a group. None has yet been tried with learners.",
-           "models_h": "Delivery models", "models": "Six ways to use the resources, from one hour to a semester. \"Existing plan\" means the plan is already written in the academy; \"suggested\" means it is assembled here from existing resources. None has yet been delivered at any institution.",
+           "models_h": "Delivery models", "models": "Six ways to use the resources, from one hour to a semester. \"Existing plan\" means the plan is already written in the reference; \"suggested\" means it is assembled here from existing resources. None has yet been delivered at any institution.",
            "existing": "Existing plan", "suggested": "Suggested",
            "use_h": "How to integrate the resources into your programmes",
            "use": ["Link: put the resource or pathway link in your portal or learning management system. Links are stable and need no sign-in.",
                    "Adapt: copy a lesson, template or slide deck and fit it to your programme, with attribution as the licence requires.",
                    "Fork: take a full copy of the repository on GitHub and build your own version on it.",
                    "Report back: if you run a session or programme, tell us what happened, as counts without names. That is what raises the evidence level for those who come after you."],
+           "present_h": "Introduce the reference to your organization in ten points", "present": "For whoever introduces the reference to an organization in about a quarter of an hour. Ten points in order, each with the page to show. No slides: you open the pages themselves.", "show": "Show:",
            "not_h": "What has not happened yet", "not": ["No institution has delivered these resources in a programme so far, and there are no partnerships or endorsements.", "No course has been delivered to a cohort of learners.",
                                                          "No lawyer, tax adviser or security specialist has reviewed the regulatory content. It is educational material, not professional advice."],
            "talk_h": "Contact and collaboration", "talk": "The existing channel is the repository on GitHub: open an issue with your question or what you plan to deliver, or tell us what happened after you used a resource.",
@@ -294,7 +296,7 @@ def institutions_page(lang, R):
     n = build_catalog.counts(R.data)
     what = ui["what"].format(lessons=n.get("lesson", 0), domains=n["domains"], templates=n["templates"])
     sections = [("what", ui["what_h"]), ("why", ui["why_h"]), ("paths", ui["paths_h"]), ("have", ui["have_h"]), ("models", ui["models_h"]),
-                ("use", ui["use_h"]), ("not", ui["not_h"]), ("talk", ui["talk_h"])]
+                ("use", ui["use_h"]), ("present", ui["present_h"]), ("not", ui["not_h"]), ("talk", ui["talk_h"])]
     out = [head("For institutions", lang, ui["title"], ui["desc"], me, pair, page_ld(ui, lang, me, sections))]
     package = card(P.PACKAGE, lang, R)
     out.append(hero(ui, '  <p class="hero-actions"><a class="btn" href="#models">%s</a> <a class="btn ghost" href="%s">%s</a></p>\n'
@@ -320,6 +322,13 @@ def institutions_page(lang, R):
     out.append("    </ol>\n    <ul class=\"cards\">%s</ul>\n  </section>\n" % package)
     out.append('  <section class="journey" id="use" aria-labelledby="h-use">\n    <h2 id="h-use">%s</h2>\n    <ol class="steps">%s</ol>\n    <p class="aside"><a href="pages/LICENSE-CONTENT.html">%s</a> · <a href="%s">GitHub</a></p>\n  </section>\n'
                % (e(ui["use_h"]), "".join("<li><p>%s</p></li>" % e(x) for x in ui["use"]), e(ui["license"]), REPO))
+    out.append('  <section class="journey" id="present" aria-labelledby="h-present">\n    <h2 id="h-present">%s</h2>\n    <p class="goal">%s</p>\n    <ol class="present">\n'
+               % (e(ui["present_h"]), e(ui["present"])))
+    for t_ar, t_en, d_ar, d_en, ref in P.TALK:
+        r = resolve(ref, R)
+        out.append('      <li><h3>%s</h3><p>%s</p><p class="show"><b>%s</b> <a href="%s">%s</a></p></li>\n'
+                   % (e(t_ar if ar else t_en), e(d_ar if ar else d_en), e(ui["show"]), e(r["href_ar" if ar else "href_en"]), e(r["t_ar" if ar else "t_en"])))
+    out.append("    </ol>\n  </section>\n")
     out.append('  <section class="journey" id="not" aria-labelledby="h-not">\n    <h2 id="h-not">%s</h2>\n    <ul class="plainlist">%s</ul>\n  </section>\n'
                % (e(ui["not_h"]), "".join("<li>%s</li>" % e(x) for x in ui["not"])))
     out.append('  <section class="journey" id="talk" aria-labelledby="h-talk">\n    <h2 id="h-talk">%s</h2>\n    <p class="goal">%s</p>\n    <p class="hero-actions"><a class="btn" href="%s/issues/new?template=idea-or-question.md">%s</a> <a class="btn line" href="%s">%s</a> <a class="btn line" href="pages/CONTRIBUTING.html">%s</a></p>\n  </section>\n'

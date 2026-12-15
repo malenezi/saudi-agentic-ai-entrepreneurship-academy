@@ -43,13 +43,13 @@ WORKSHOP = PG("pages/08-community/adoption-kit.html#جلسة-الـ90-دقيقة
               "A minute-by-minute plan for a trainer or entrepreneurship centre with a group of founders. Not yet held anywhere.")
 PACKAGE = PG("pages/08-community/institutional-adoption-package.html", "pages/08-community/institutional-adoption-package.html#english",
              "حقيبة التبنّي المؤسسي", "Institutional adoption package", "حقيبة للجهات", "Package for institutions",
-             "تعريف في صفحة، ووصف المسارات الثلاثة، ومخطط عرض تقديمي، وبرنامج تمهيدي مقترح في أربعة أسابيع، وإرشادات الميسّر.",
-             "A one-page introduction, the three pathways, a presentation outline, a suggested four-week introductory programme and facilitator guidance.")
-FIRST_HOUR = PG("first-hour.html", "first-hour.en.html", "أول 60 دقيقة لك في الأكاديمية", "Your first 60 minutes", "تجربة موجَّهة", "Guided experience",
+             "تعريف في صفحة، ووصف المسارات الثلاثة، وعشر نقاط للتعريف بالمرجع، وبرنامج تمهيدي مقترح في أربعة أسابيع، وإرشادات الميسّر.",
+             "A one-page introduction, the three pathways, ten points for introducing the reference, a suggested four-week introductory programme and facilitator guidance.")
+FIRST_HOUR = PG("first-hour.html", "first-hour.en.html", "أول 60 دقيقة لك في المرجع", "Your first 60 minutes", "تجربة موجَّهة", "Guided experience",
                 "أربع خطوات تخرج منها بمشكلة محددة، وتصور أولي لحل، وخطوة تالية واضحة.",
                 "Four steps that leave you with a defined problem, a first solution concept and a clear next step.")
 INSTITUTIONS = PG("institutions.html", "institutions.en.html", "للجامعات والجهات", "For universities and organizations", "صفحة الجهات", "Institutions page",
-                  "كيف تستخدم جهتك موارد الأكاديمية القائمة مع مجتمعها.", "How your organization can use the academy's existing resources with its community.")
+                  "كيف تستخدم جهتك موارد المرجع القائمة مع مجتمعها.", "How your organization can use the reference's existing resources with its community.")
 
 # ---------------------------------------------------------------- the three pathways
 # Each step: (Arabic title, English title, [references], optional gap note pair).
@@ -217,9 +217,50 @@ MODELS = [
      "d_en": "The four courses in one semester or two, with session plans and assessment forms."},
     {"ar": "إحالة إلى مورد بعينه", "en": "Pointing to one specific resource", "status": "suggested",
      "ref": PG("explore.html", "explore.en.html", "مكتبة الموارد", "Resource library", "مكتبة", "Library"),
-     "d_ar": "لكل مورد صفحته ورابطه الثابت. ضع في بوابتك أو رسالتك رابط المورد الذي يخدم جمهورك، دون أن تعرّف بالأكاديمية كلها.",
-     "d_en": "Every resource has its own page and stable link. Put the one that serves your audience in your portal or message, without introducing the whole academy."},
+     "d_ar": "لكل مورد صفحته ورابطه الثابت. ضع في بوابتك أو رسالتك رابط المورد الذي يخدم جمهورك، دون أن تعرّف بالمرجع كله.",
+     "d_en": "Every resource has its own page and stable link. Put the one that serves your audience in your portal or message, without introducing the whole reference."},
 ]
 
 TRAINER_REFS = ["03-courses-trainer-guide", "01-academy-instructor-kit-readme", "03-courses-assessment-standard", "01-academy-competency-framework",
                 "03-courses-learner-guide", PACKAGE]
+
+# ---------------------------------------------------------------- for institutions: ten points for introducing the reference
+# The outline a person uses to introduce the reference to an institution in about a quarter of an hour. It is a section
+# of the institutions page to point at (institutions.html#present), not a slide deck. Each point names the page to show.
+SOURCES_A1 = PG("pages/SOURCES.html", "pages/SOURCES.html", "سجل المصادر، البند A1", "Source register, entry A1", "سجل", "Register")
+ABOUT = PG("pages/START-HERE.html", "pages/START-HERE.html", "عن المرجع", "About the reference", "صفحة", "Page")
+GOVERNANCE = PG("pages/ecosystem/governance.html", "pages/ecosystem/governance.html", "الحوكمة ومستويات الدليل", "Governance and evidence levels", "صفحة", "Page")
+HOME = PG("index.html", "index.en.html", "الصفحة الرئيسية", "Home page", "صفحة", "Page")
+PATHS = PG("pathways.html", "pathways.en.html", "المسارات الثلاثة", "The three pathways", "مسارات", "Pathways")
+TALK = [
+    ("ما المرجع في جملة", "The reference in one sentence",
+     "مرجع مفتوح ومجاني، محتواه باللغة العربية أساساً، لبناء مشاريع بالذكاء الاصطناعي القائم على الوكلاء في المملكة.",
+     "An open, free, Arabic-first reference for building agentic AI businesses in Saudi Arabia.", HOME),
+    ("لماذا الآن", "Why now",
+     "نسبة المنشآت التي استخدمت الذكاء الاصطناعي في المملكة عام 2025، بمصدرها وتاريخ التحقق منها.",
+     "The share of Saudi establishments that used AI in 2025, with its source and check date.", SOURCES_A1),
+    ("ما هو وما ليس هو", "What it is and is not",
+     "مبادرة شخصية مستقلة؛ ليست جهة حكومية، ولا تحمل اعتماد أي جهة.",
+     "An independent personal initiative; not a government entity, and it carries no organization's accreditation.", ABOUT),
+    ("المسارات الثلاثة", "The three pathways",
+     "استكشف، ابنِ، أطلق: مدخل المتعلم بحسب ما يريد إنجازه.",
+     "Explore, build, launch: the learner's way in, by what they want to get done.", PATHS),
+    ("عرض حي", "A live demonstration",
+     "افتح مقيّم الفرص وقيّم عملين مرشحين أمام الحضور، كما في الخطوة الثانية من «أول 60 دقيقة».",
+     "Open the opportunity scorer and score two candidate workflows in front of the room, as in step two of the first 60 minutes.", SCORER),
+    ("ما المتاح للمدرّس", "What exists for the instructor",
+     "المقررات الأربعة، ودليل المدرب، وحقيبة المدرّس، ومعيار التقييم.",
+     "The four courses, the trainer guide, the instructor kit and the assessment standard.", "03-courses-trainer-guide"),
+    ("نماذج التطبيق", "Delivery models",
+     "من جلسة في ساعة إلى فصل دراسي؛ تختار الجهة ما يناسبها.",
+     "From a one-hour session to a semester; the organization picks what fits.", PG("institutions.html#models", "institutions.en.html#models", "نماذج تطبيق", "Delivery models", "قسم", "Section")),
+    ("الشفافية", "Transparency",
+     "لكل مورد مستوى دليل معلن، وما لم يُختبر مكتوب أنه لم يُختبر.",
+     "Every resource states its evidence level, and what is untested is labelled untested.", GOVERNANCE),
+    ("ما نطلبه منكم", "What we ask of you",
+     "جرّبوا نموذجاً واحداً، وأخبرونا بما حدث أعداداً دون أسماء.",
+     "Try one model, and tell us what happened as counts without names.", PACKAGE),
+    ("الخطوة التالية", "The next step",
+     "موعد لجلسة أولى، ومن يقودها، وأي مورد تبدأ به.",
+     "A date for a first session, who leads it, and which resource it starts with.", FIRST_HOUR),
+]

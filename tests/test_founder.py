@@ -119,6 +119,49 @@ class Data(unittest.TestCase):
                 r = self.refs.get(ref)
                 self.assertTrue(r["badge"], "%s has no evidence label" % ref)
 
+    def test_case_cards_take_sector_and_lesson_from_the_case_index(self):
+        index = read("06-case-studies", "README.md")
+        rows = self.refs.rows
+        self.assertEqual(len(rows), len(self.refs.grades))
+        for path, row in rows.items():
+            self.assertIn(row["where"], index, path)
+            self.assertIn(row["lesson"], index, path)
+            self.assertEqual(row["saudi"], path.startswith("06-case-studies/saudi/"), path)
+            if not row["saudi"]:
+                self.assertIn(row["where"], build_founder.WHERE_EN, "no English label for " + row["where"])
+        startups = read("06-case-studies", "saudi-agentic-startups.md").replace("**", "")
+        self.assertEqual(len(self.refs.lessons), 12)
+        for n, lesson in self.refs.lessons.items():
+            self.assertIn(lesson, re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", startups), "startup %s" % n)
+
+    def test_cases_page_keeps_market_cases_apart_from_practice_material(self):
+        for name in ("cases.html", "cases.en.html"):
+            page = read(name)
+            for p in founder_data.PROBLEMS:
+                section = page[page.index('<section class="journey problem" id="%s"' % p["id"]):]
+                section = section[:section.index("</section>")]
+                cards, practice = section.partition('<div class="practice">')[::2]
+                market = [r for r in map(self.refs.get, p["refs"]) if r["badge"][2] != "x"]
+                invented = [r for r in map(self.refs.get, p["refs"]) if r["badge"][2] == "x"]
+                self.assertEqual(cards.count('<li class="case '), len(market), "%s %s" % (name, p["id"]))
+                self.assertNotIn('class="case x"', cards)
+                self.assertEqual(practice.count("<li>"), len(invented), "%s %s" % (name, p["id"]))
+                for r in market:
+                    if r["lesson"]:
+                        self.assertIn(build_founder.e(r["lesson"]), cards)
+
+    def test_cases_filter_script_sends_and_stores_nothing(self):
+        script = read("assets", "site", "cases.js")
+        for call in ("fetch(", "XMLHttpRequest", "sendBeacon", "localStorage", "sessionStorage", "document.cookie"):
+            self.assertNotIn(call, script)
+        self.assertIn('id="casefilter" hidden', read("cases.html"), "the filter bar is hidden until the script runs")
+
+    def test_arabic_case_counts_agree_in_number(self):
+        self.assertEqual(build_founder.case_count(2, "ar"), "حالتان")
+        self.assertIn("حالات", build_founder.case_count(4, "ar"))
+        self.assertIn("حالة", build_founder.case_count(11, "ar"))
+        self.assertEqual(build_founder.case_count(1, "en"), "1 case")
+
     def test_invented_material_is_never_labelled_as_evidence(self):
         for p in founder_data.PROBLEMS:
             for ref in p["refs"]:
