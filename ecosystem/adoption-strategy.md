@@ -4,7 +4,7 @@
 
 <div dir="rtl">
 
-**الخلاصة.** هذه الوثيقة خطة عمل خارج الموقع: كيف تصل الأكاديمية إلى الناس عبر جهات تخدمهم أصلاً، وكيف يتحول ما هو قائم إلى مواد تعريف، وكيف يُقاس النجاح بالتبنّي لا بعدد الصفحات. المقياس الأول هو **الزمن إلى أول قيمة**: كم يحتاج زائر جديد ليجد مورداً يخدمه وينجز به شيئاً. لا تُبنى لها منصة ولا تسجيل ولا تتبّع؛ ولا رقم فيها مقيس بعد، ولا هدف رقمي موضوع بلا خط أساس. كل ما فيها مقترح حتى يُنفَّذ، وما يحتاج إلى قرار المشرف أو إلى طرف خارجي مذكور في آخرها.
+**الخلاصة.** هذه الوثيقة خطة عمل خارج الموقع: كيف يصل المرجع إلى الناس عبر جهات تخدمهم أصلاً، وكيف يتحول ما هو قائم إلى مواد تعريف، وكيف يُقاس النجاح بالتبنّي لا بعدد الصفحات. المقياس الأول هو **الزمن إلى أول قيمة**: كم يحتاج زائر جديد ليجد مورداً يخدمه وينجز به شيئاً. لا تُبنى لها منصة ولا تسجيل ولا تتبّع؛ ولا رقم فيها مقيس بعد، ولا هدف رقمي موضوع بلا خط أساس. كل ما فيها مقترح حتى يُنفَّذ، وما يحتاج إلى قرار المشرف أو إلى طرف خارجي مذكور في آخرها.
 
 </div>
 
@@ -12,11 +12,11 @@ It builds on what already exists and does not replace it: the [adoption kit](../
 
 ## 1. Positioning
 
-The academy is presented as **open educational infrastructure**, not as a website to visit: existing organizations use its resources with the communities they already serve. The message to a partner is one sentence: *use the academy's existing resources to help your community learn, experiment and build AI-powered businesses.* What makes that credible is already true and checkable: the content licence permits reuse, nothing requires an account, every resource has a stable link, and every resource states its evidence level.
+The reference is presented as **open educational infrastructure**, not as a website to visit: existing organizations use its resources with the communities they already serve. The message to a partner is one sentence: *use the reference's existing resources to help your community learn, experiment and build AI-powered businesses.* What makes that credible is already true and checkable: the content licence permits reuse, nothing requires an account, every resource has a stable link, and every resource states its evidence level.
 
 ## 2. Partner outreach: introduce one resource, not the platform
 
-A partner is asked to pass on **one resource that fits their audience**, with one action attached. Asking them to "promote the academy" asks for more and gets less.
+A partner is asked to pass on **one resource that fits their audience**, with one action attached. Asking them to "promote the reference" asks for more and gets less.
 
 | Partner | What they introduce | The single action asked of their audience | Signal we ask the partner for |
 |---|---|---|---|
@@ -48,7 +48,7 @@ No new educational content. Each promotional item is cut from a resource that ex
 
 ## 4. Ambassador network (concept, operated outside the website)
 
-**Who:** university lecturers, entrepreneurship coordinators, AI practitioners, startup founders, community organizers, independent trainers. **What they do:** introduce the academy, demonstrate one existing resource, point people to the right pathway, collect what got in people's way, and share examples of practical use (with permission, without names by default). **What they receive:** the institutional adoption package, the adoption kit's messages, and credit in the repository's contributors if they wish. **What is not built:** no ambassador platform, no accounts, no badges or tiers. A shared list kept by the owner is enough for the first ten.
+**Who:** university lecturers, entrepreneurship coordinators, AI practitioners, startup founders, community organizers, independent trainers. **What they do:** introduce the reference, demonstrate one existing resource, point people to the right pathway, collect what got in people's way, and share examples of practical use (with permission, without names by default). **What they receive:** the institutional adoption package, the adoption kit's messages, and credit in the repository's contributors if they wish. **What is not built:** no ambassador platform, no accounts, no badges or tiers. A shared list kept by the owner is enough for the first ten.
 
 **Start small:** three ambassadors the owner knows, one demonstration each, one friction report each. Expand only if those three produce use.
 
@@ -73,7 +73,7 @@ Each session: thirty to forty-five minutes, one resource, participants do the st
 The [Venture Challenge](../challenge/README.md) already defines the steps, the [selection rubric](../challenge/selection-rubric.md) and the [host agreement sheet](../challenge/host-agreement-sheet.md); the [evidence record](../impact/evidence-record.md) defines what is documented. **No new framework is needed.** The recommendation is to run the existing challenge at its smallest size:
 
 - five founders, five real business problems, five prototypes or solution concepts;
-- everyone uses existing academy resources only, and each records which ones;
+- everyone uses the reference's existing resources only, and each records which ones;
 - the process is documented in evidence records; lessons are published only after they are checked, with the founders' consent.
 
 **What it depends on:** five founders with real problems, at least one host business, and the items the challenge page lists as missing before it opens. It is not scheduled. Its value is that it is the first route to resources at "tested with users" and to the first entries in the [impact ledger](../impact/README.md).
@@ -84,7 +84,7 @@ The brief's four labels already exist as the first four evidence levels in the [
 
 | Label in the brief | Existing evidence level | Resources at this level today |
 |---|---|---|
-| Available | Documented | 259 of the academy's own 306 library entries |
+| Available | Documented | 259 of the reference's own 306 library entries |
 | Technically tested | Technically tested (automated tests or recorded runs, on invented data) | 47 |
 | Expert reviewed | Specialist reviewed (named reviewer and date) | 0 |
 | User validated | Tested with users | 0 |
@@ -139,6 +139,8 @@ Proposed timing, not a commitment; each phase starts when the previous one has p
 
 **Proposed operational initiatives (outside the website, not started):** partner outreach (section 2); weekly resource posts (section 3); ambassador network (section 4); demonstration series (section 5); user validation sessions (section 9).
 
-**Future recommendations:** the five-founder challenge pilot (section 6); a designed institutional deck; difficulty by rule and related resources in the library; a self-hosted counter only if sessions show the need; English lessons and workspace.
+**Future recommendations:** the five-founder challenge pilot (section 6); related resources in the library; a self-hosted counter only if sessions show the need; English lessons and workspace.
 
-**Needs the owner or an outside party:** sending invitations and introductions; naming ambassadors; an institution willing to deliver a first model; specialist reviewers for the regulatory pages; the naming decision between «الأكاديمية» and «المرجع»; merging and releasing.
+**Needs the owner or an outside party:** sending invitations and introductions; naming ambassadors; an institution willing to deliver a first model; specialist reviewers for the regulatory pages; releasing.
+
+**Decided by the owner on 15 December 2026:** the site keeps «المرجع» / "the reference" as its descriptor, being the more general word (the initiative's name is unchanged); no designed institutional deck is built, and the ten points for introducing the reference are a section of the institutions page to point at; no difficulty filter is added.

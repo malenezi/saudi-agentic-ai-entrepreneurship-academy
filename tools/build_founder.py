@@ -72,7 +72,9 @@ class Refs:
         self.grades = self._grades()
         self.anchors = {STARTUPS: self._headings(STARTUPS), SCENARIOS: self._headings(SCENARIOS)}
         self.what = self._what()
+        self.rows = self._rows()
         self.problems = self._startup_problems()
+        self.lessons = self._startup_lessons()
 
     @staticmethod
     def _headings(md):
@@ -97,6 +99,31 @@ class Refs:
             m = re.match(r"\| \[[^\]]+\]\(((?:saudi|global)/[^)]+\.md)\) \|[^|]*\| ([^|]+) \|", line)
             if m:
                 out["06-case-studies/" + m.group(1)] = m.group(2).strip()
+        return out
+
+    @staticmethod
+    def _rows():
+        """Each operating case as the case index states it: sector (Saudi table) or country (global table), and what it teaches."""
+        out = {}
+        for line in (ROOT / "06-case-studies" / "README.md").read_text(encoding="utf-8").splitlines():
+            m = re.match(r"\| \[[^\]]+\]\(((saudi|global)/[^)]+\.md)\) \| ([^|]+) \|[^|]*\| (?:أ|ب|ج) \| ([^|]+) \|", line)
+            if m:
+                out["06-case-studies/" + m.group(1)] = {"saudi": m.group(2) == "saudi", "where": m.group(3).strip(), "lesson": m.group(4).strip()}
+        return out
+
+    @staticmethod
+    def _startup_lessons():
+        """The lesson line of each startup case study («13. **الدرس…**»), as the page states it, without Markdown marks."""
+        out, n = {}, None
+        for line in (ROOT / STARTUPS).read_text(encoding="utf-8").splitlines():
+            m = re.match(r"## (\d+)\. ", line)
+            if m:
+                n = m.group(1)
+            elif line.startswith("## "):
+                n = None
+            m = re.match(r"13\. \*\*الدرس[^*]*\*\* (.+)", line)
+            if n and m and n not in out:
+                out[n] = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", m.group(1)).replace("**", "").strip()
         return out
 
     @staticmethod
@@ -132,22 +159,28 @@ class Refs:
             href = "pages/%s.html#%s" % (md[:-3], anchor)
             k = KIND[kind]
             return {"t_ar": title, "t_en": title, "href_ar": href, "href_en": href, "type": ("دراسة حالة", "Case study") if kind != "challenge" else ("تحدٍّ تطبيقي", "Founder challenge"),
-                    "d_ar": self.problems.get(n, "") if kind == "startup" else "", "d_en": "", "badge": (k[0], k[1], k[2]), "lang": ["ar"] if kind != "scenario" else ["ar", "en"]}
+                    "d_ar": self.problems.get(n, "") if kind == "startup" else "", "d_en": "", "badge": (k[0], k[1], k[2]), "lang": ["ar"] if kind != "scenario" else ["ar", "en"],
+                    "kind": kind, "saudi": kind == "startup", "where": "", "lesson": self.lessons.get(n, "") if kind == "startup" else ""}
         if ref not in self.items:
             raise SystemExit("founder_data: %s is not in the catalog" % ref)
         it = self.items[ref]
         t = self.types[it["type"]]
         out = {"t_ar": it["t_ar"], "t_en": it["t_en"], "href_ar": it.get("href_ar", it["href"]), "href_en": it["href"],
                "type": (t["ar"], t["en"]), "d_ar": it.get("problem_ar") or it["d_ar"], "d_en": it.get("problem_en") or it["d_en"],
-               "badge": None, "lang": it.get("lang", []), "ev": it["ev"], "item": it}
+               "badge": None, "lang": it.get("lang", []), "ev": it["ev"], "item": it, "kind": "", "saudi": False, "where": "", "lesson": ""}
+        if it["p"] in self.rows:
+            out.update(self.rows[it["p"]])
+            out["kind"] = "operating"
         if it["p"] in self.grades:
             g = GRADE[self.grades[it["p"]]]
             out["badge"] = (g[0], g[1], g[2])
             out["d_ar"] = self.what.get(it["p"], out["d_ar"])
         elif it["type"] == "venture":
             out["badge"] = KIND["venture"]
+            out["kind"] = "venture"
         elif it["p"] == SCENARIOS:
             out["badge"] = KIND["scenario"]
+            out["kind"] = "scenario"
         return out
 
 
@@ -443,29 +476,142 @@ CASES_UI = {
 }
 
 
+# Sector and country labels of the case index, for the English page. A label missing here stops the build.
+WHERE_EN = {"تجزئة غذائية": "Grocery retail", "تطبيق خدمات وتوصيل": "Services and delivery app", "رعاية صحية": "Healthcare", "شحن جوي": "Air cargo",
+            "تجزئة منزلية": "Home retail", "صناعة وطاقة": "Industry and energy", "أدوات المطورين": "Developer tools", "الولايات المتحدة": "United States",
+            "السويد": "Sweden", "تركيا": "Turkey", "المملكة المتحدة": "United Kingdom", "أوروبا": "Europe", "أستراليا": "Australia"}
+CASE_UI = {
+    "ar": {"saudi": "السعودية", "global": "عالمية", "startup": "شركة ناشئة سعودية", "does": "ما يفعله الوكيل", "problem": "المشكلة", "lesson": "الدرس",
+           "read": "اقرأ الحالة", "market": "حالات من السوق", "practice": "للتدريب: مواد مختلقة ومُعلَن ذلك", "filter": "صفِّ الحالات", "all": "كل المشكلات",
+           "only_saudi": "الحالات السعودية فقط", "hide_practice": "أخفِ المواد التدريبية", "shown": "الحالات المعروضة:", "key": "مفتاح الوسوم",
+           "more": "ما تعنيه الوسوم بالتفصيل", "none": "لا حالة تطابق هذه التصفية.", "top": "عُد إلى المشكلات"},
+    "en": {"saudi": "Saudi", "global": "Global", "startup": "Saudi startup", "does": "What the agent does", "problem": "The problem", "lesson": "The lesson",
+           "read": "Read the case", "market": "Cases from the market", "practice": "For practice: invented material, labelled so", "filter": "Filter the cases", "all": "All problems",
+           "only_saudi": "Saudi cases only", "hide_practice": "Hide practice material", "shown": "Cases shown:", "key": "Label key",
+           "more": "What the labels mean in detail", "none": "No case matches this filter.", "top": "Back to the problems"},
+}
+SHORT = {"a": ("أرقام من الشركة نفسها", "Figures from the company"), "b": ("أرقام من المزوّد", "Figures from the vendor"),
+         "c": ("إعلان أو مواد الشركة، بلا نتائج", "Announcement or company material, no results"), "x": ("مختلق للتدريب", "Invented for practice")}
+
+
+def case_count(n, lang):
+    """A number of cases with its noun, in Arabic agreement: one, two, the plural from 3 to 10, the singular above."""
+    if lang == "en":
+        return "%d case%s" % (n, "" if n == 1 else "s")
+    if n == 1:
+        return "حالة واحدة"
+    if n == 2:
+        return "حالتان"
+    return '<bdi dir="ltr">%d</bdi> %s' % (n, "حالات" if 3 <= n % 100 <= 10 else "حالة")
+
+
+def split_title(title):
+    """«Nana: من أربعة…» as (name, what the title says about it). A title with no colon is all name."""
+    name, sep, rest = title.partition(": ")
+    return (name, rest) if sep else (title, "")
+
+
+def scenario_title(title, ar):
+    """Scenario headings are written «Scenario 1: English · عربي»; each page shows its own half."""
+    m = re.match(r"Scenario (\d+): (.+?) · (.+)$", title)
+    if not m:
+        return title
+    return "السيناريو %s: %s" % (m.group(1), m.group(3)) if ar else "Scenario %s: %s" % (m.group(1), m.group(2))
+
+
+def arabic_attr(text, ar):
+    return ' lang="ar" dir="rtl"' if not ar and ARABIC.search(text) else ""
+
+
+def case_card(r, lang):
+    """A market case as a card: who and where, what the agent does (or the problem), the lesson, and the evidence behind it."""
+    ar, ui = lang == "ar", CASE_UI[lang]
+    href = r["href_ar"] if ar else r["href_en"]
+    if not href_ok(href):
+        raise SystemExit("founder pages: %s does not exist" % href)
+    name, sub = split_title(r["t_ar"])
+    cls = r["badge"][2]
+    tags = []
+    if r["kind"] == "startup":
+        tags.append(ui["startup"])
+    else:
+        tags.append(ui["saudi"] if r["saudi"] else ui["global"])
+        if r["where"]:
+            if not ar and r["where"] not in WHERE_EN:
+                raise SystemExit("founder pages: no English label for «%s»" % r["where"])
+            tags.append(r["where"] if ar else WHERE_EN[r["where"]])
+    out = ['<li class="case %s" data-saudi="%d"><article>' % (cls, 1 if r["saudi"] else 0)]
+    out.append('<p class="tags">%s</p>' % "".join("<span>%s</span>" % e(t) for t in tags))
+    out.append('<h4><a href="%s"><bdi>%s</bdi></a></h4>' % (e(href), e(name)))
+    if sub:
+        out.append('<p class="sub"%s>%s</p>' % (arabic_attr(sub, ar), e(sub)))
+    label = ui["problem"] if r["kind"] == "startup" else ui["does"]
+    if r["d_ar"]:
+        out.append('<p class="line"><b>%s</b> <span%s>%s</span></p>' % (e(label), arabic_attr(r["d_ar"], ar), e(r["d_ar"])))
+    if r["lesson"]:
+        out.append('<p class="line lesson"><b>%s</b> <span%s>%s</span></p>' % (e(ui["lesson"]), arabic_attr(r["lesson"], ar), e(r["lesson"])))
+    out.append('<p class="foot"><span class="badge %s">%s</span><a class="more" href="%s" aria-hidden="true" tabindex="-1">%s</a></p>'
+               % (cls, e(r["badge"][0 if ar else 1]), e(href), e(ui["read"])))
+    out.append("</article></li>")
+    return "".join(out)
+
+
+def practice_item(r, lang):
+    ar = lang == "ar"
+    href = r["href_ar"] if ar else r["href_en"]
+    if not href_ok(href):
+        raise SystemExit("founder pages: %s does not exist" % href)
+    title = scenario_title(r["t_ar"], ar) if r["kind"] == "scenario" else (r["t_ar"] if ar else r["t_en"])
+    return '<li><a href="%s"><span class="kind">%s</span><span class="t"%s>%s</span></a></li>' % (
+        e(href), e(r["type"][0 if ar else 1] if r["kind"] != "scenario" else ("سيناريو توضيحي" if ar else "Illustrative scenario")),
+        arabic_attr(title, ar), e(title))
+
+
 def cases_page(lang, R):
-    ui, ar = CASES_UI[lang], lang == "ar"
+    ui, cu, ar = CASES_UI[lang], CASE_UI[lang], lang == "ar"
+    k = "ar" if ar else "en"
     me, pair = ("cases.html" if ar else "cases.en.html"), ("cases.html", "cases.en.html")
     ld = {"@context": "https://schema.org", "@type": "WebPage", "name": ui["title"], "inLanguage": lang, "url": SITE + me,
           "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": SITE}, "isAccessibleForFree": True,
           "mainEntity": {"@type": "ItemList", "itemListElement": [
-              {"@type": "ListItem", "position": i, "name": p["ar" if ar else "en"], "url": SITE + me + "#" + p["id"]} for i, p in enumerate(F.PROBLEMS, 1)]}}
+              {"@type": "ListItem", "position": i, "name": p[k], "url": SITE + me + "#" + p["id"]} for i, p in enumerate(F.PROBLEMS, 1)]}}
+    groups = []
+    for p in F.PROBLEMS:
+        refs = [R.get(x) for x in p["refs"]]
+        groups.append((p, [r for r in refs if r["badge"][2] != "x"], [r for r in refs if r["badge"][2] == "x"]))
     out = [head("Cases by problem", lang, ui["title"], ui["desc"], me, pair, ld)]
     out.append('<header class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></header>\n' % (e(ui["h1"]), e(ui["lead"])))
-    out.append('<main id="main" class="wrap">\n  <section class="legend" aria-labelledby="h-legend">\n    <h2 id="h-legend">%s</h2>\n    <ul>\n' % e(ui["legend_h"]))
-    for cls, text in ui["legend"]:
-        out.append('      <li><span class="badge %s" aria-hidden="true"></span>%s</li>\n' % (cls, e(text)))
-    out.append('    </ul>\n    <p><b>%s</b> <a href="pages/06-case-studies/README.html">%s</a></p>\n  </section>\n' % (e(ui["none_verified"]), e(ui["all"])))
-    out.append('  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ul class="chips">\n' % e(ui["pick"]))
-    for p in F.PROBLEMS:
-        out.append('      <li><a href="#%s">%s <span>%d</span></a></li>\n' % (p["id"], e(p["ar" if ar else "en"]), len(p["refs"])))
+    out.append('<main id="main" class="wrap casespage">\n')
+    # The problems: the first choice on the page. Links without script; filter buttons with it.
+    out.append('  <section id="problems" aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ul class="problems">\n' % e(ui["pick"]))
+    for i, (p, market, practice) in enumerate(groups, 1):
+        out.append('      <li><a href="#%s" data-problem="%s"><span class="n">%d</span><span class="t">%s</span><span class="d">%s</span>'
+                   '<span class="c">%s</span></a></li>\n'
+                   % (p["id"], p["id"], i, e(p[k]), e(p["d_" + k]), case_count(len(market), lang)))
     out.append("    </ul>\n  </section>\n")
-    for p in F.PROBLEMS:
-        out.append('  <section class="journey" id="%s" aria-labelledby="h-%s">\n    <h2 id="h-%s">%s</h2>\n    <p class="goal">%s</p>\n    %s\n  </section>\n'
-                   % (p["id"], p["id"], p["id"], e(p["ar" if ar else "en"]), e(p["d_ar" if ar else "d_en"]), cards(p["refs"], lang, R)))
+    # The key and the filters, in one bar.
+    out.append('  <section class="keybar" aria-labelledby="h-legend">\n    <h2 id="h-legend">%s</h2>\n    <ul class="key">\n' % e(cu["key"]))
+    for cls in ("a", "b", "c", "x"):
+        out.append('      <li><span class="badge %s">%s</span></li>\n' % (cls, e(SHORT[cls][0 if ar else 1])))
+    out.append('    </ul>\n    <p class="verified"><b>%s</b> <a href="pages/06-case-studies/README.html">%s</a></p>\n    <details>\n      <summary>%s</summary>\n      <ul class="legend">\n'
+               % (e(ui["none_verified"]), e(ui["all"]), e(cu["more"])))
+    for cls, text in ui["legend"]:
+        out.append('        <li><span class="badge %s" aria-hidden="true"></span>%s</li>\n' % (cls, e(text)))
+    out.append("      </ul>\n    </details>\n")
+    out.append('    <form class="casefilter" id="casefilter" hidden aria-label="%s">\n      <label><input type="checkbox" id="f-saudi"> %s</label>\n'
+               '      <label><input type="checkbox" id="f-practice"> %s</label>\n      <button type="button" id="f-all" hidden>%s</button>\n'
+               '      <span id="f-count" aria-live="polite" data-label="%s" data-none="%s"></span>\n    </form>\n  </section>\n'
+               % (e(cu["filter"]), e(cu["only_saudi"]), e(cu["hide_practice"]), e(cu["all"]), e(cu["shown"]), e(cu["none"])))
+    for i, (p, market, practice) in enumerate(groups, 1):
+        out.append('  <section class="journey problem" id="%s" aria-labelledby="h-%s">\n    <h2 id="h-%s"><span class="n">%d</span> %s</h2>\n    <p class="goal">%s</p>\n'
+                   % (p["id"], p["id"], p["id"], i, e(p[k]), e(p["d_" + k])))
+        out.append('    <h3>%s</h3>\n    <ul class="caselist">%s</ul>\n' % (e(cu["market"]), "".join(case_card(r, lang) for r in market)))
+        if practice:
+            out.append('    <div class="practice">\n      <h3>%s</h3>\n      <ul>%s</ul>\n    </div>\n' % (e(cu["practice"]), "".join(practice_item(r, lang) for r in practice)))
+        out.append('    <p class="totop"><a href="#problems">%s</a></p>\n  </section>\n' % e(cu["top"]))
     out.append(tell(lang))
     out.append("</main>\n")
-    out.append(foot(lang))
+    out.append(foot(lang, '<script src="assets/site/cases.js" defer></script>\n'))
     return "".join(out)
 
 

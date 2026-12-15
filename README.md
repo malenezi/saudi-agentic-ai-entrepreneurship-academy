@@ -16,7 +16,7 @@
 
 ## ابدأ من هنا
 
-**جديد على الأكاديمية؟** اختر أحد [المسارات الثلاثة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) (أريد أن أستكشف، أريد أن أبني، أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة)، أو ابدأ بـ[أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية. وللجامعات والحاضنات والمدرّبين صفحة [للجامعات والجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
+**جديد على المرجع؟** اختر أحد [المسارات الثلاثة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) (أريد أن أستكشف، أريد أن أبني، أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة)، أو ابدأ بـ[أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية. وللجامعات والحاضنات والمدرّبين صفحة [للجامعات والجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
 
 | | المدخل | المخرج الرئيس |
 |---|---|---|

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Cases page redesigned; the reference keeps its name; ten points for institutions (15 December 2026)
+
+- **[`cases.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) (and `.en.html`) redesigned.** The nine problems open the page as tiles with their description and number of cases. Each market case is a card that shows where it is from (Saudi with its sector, global with its country, or a Saudi startup), what the agent does or the problem, the lesson, and the evidence behind it, with a colored edge for the evidence class. Invented teaching material (scenarios, founder challenges, the reference venture) sits in its own dashed block under each problem, so it is never read as a market case. Two switches (Saudi cases only, hide practice material) and the tiles filter the page; without script every section and link works as before.
+- **Nothing was written for the cards.** Sector, country and lesson come from the case index (`06-case-studies/README.md`); a startup's problem and lesson come from lines 2 and 13 of its case study. A case filed under two problems is counted once.
+- **Naming:** the pages added in the adoption layer and the bar item say «المرجع» / "the reference" again, the owner's choice as the more general word. The initiative's name is unchanged.
+- **Institutions:** a section "Introduce the reference to your organization in ten points" on [`institutions.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html#present), each point with the page to show. No slide deck is built; the package points to this section.
+- **Not adopted:** a difficulty filter.
+- **Checks:** new tests in `tests/test_founder.py` and `tests/test_pathways.py`; `assets/site/cases.js` sends and stores nothing.
+
 ### Adoption layer: three pathways, the first 60 minutes, institutions, a shorter homepage (15 December 2026)
 
 - **Three pathways** lead the site: I want to explore, I want to build, I want to launch or transform a business ([`pathways.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) and `.en.html`). Each step points at existing catalog resources and continues into the six journeys and the quick wins, which keep their addresses. Five short routes by role sit on the same page. Where the academy does not fully support a step, the page says so; no content was written to fill a gap.

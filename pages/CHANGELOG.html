@@ -35,7 +35,7 @@
       <a href="../pages/02-saudi-market-knowledge-framework/README.html">السوق السعودي</a>
       <a href="../pages/03-courses/README.html">المقررات</a>
       <a href="../institutions.html">للجهات</a>
-      <a href="../pages/START-HERE.html">عن الأكاديمية</a>
+      <a href="../pages/START-HERE.html">عن المرجع</a>
     </nav>
     <div class="search" role="search">
       <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
@@ -51,6 +51,15 @@
     <article class="doc" id="doc" tabindex="-1" lang="en" dir="ltr">
 <h1 id="changelog" dir="auto">Changelog</h1>
 <h2 id="unreleased" dir="auto">Unreleased</h2>
+<h3 id="cases-page-redesigned-the-reference-keeps-its-name-ten-points-for-institutions-15-december-2026" dir="auto">Cases page redesigned; the reference keeps its name; ten points for institutions (15 December 2026)</h3>
+<ul>
+<li dir="auto"><strong><a href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html"><code dir="ltr">cases.html</code></a> (and <code dir="ltr">.en.html</code>) redesigned.</strong> The nine problems open the page as tiles with their description and number of cases. Each market case is a card that shows where it is from (Saudi with its sector, global with its country, or a Saudi startup), what the agent does or the problem, the lesson, and the evidence behind it, with a colored edge for the evidence class. Invented teaching material (scenarios, founder challenges, the reference venture) sits in its own dashed block under each problem, so it is never read as a market case. Two switches (Saudi cases only, hide practice material) and the tiles filter the page; without script every section and link works as before.</li>
+<li dir="auto"><strong>Nothing was written for the cards.</strong> Sector, country and lesson come from the case index (<code dir="ltr">06-case-studies/README.md</code>); a startup&#39;s problem and lesson come from lines 2 and 13 of its case study. A case filed under two problems is counted once.</li>
+<li dir="auto"><strong>Naming:</strong> the pages added in the adoption layer and the bar item say «المرجع» / &quot;the reference&quot; again, the owner&#39;s choice as the more general word. The initiative&#39;s name is unchanged.</li>
+<li dir="auto"><strong>Institutions:</strong> a section &quot;Introduce the reference to your organization in ten points&quot; on <a href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html#present"><code dir="ltr">institutions.html</code></a>, each point with the page to show. No slide deck is built; the package points to this section.</li>
+<li dir="auto"><strong>Not adopted:</strong> a difficulty filter.</li>
+<li dir="auto"><strong>Checks:</strong> new tests in <code dir="ltr">tests/test_founder.py</code> and <code dir="ltr">tests/test_pathways.py</code>; <code dir="ltr">assets/site/cases.js</code> sends and stores nothing.</li>
+</ul>
 <h3 id="adoption-layer-three-pathways-the-first-60-minutes-institutions-a-shorter-homepage-15-december-2026" dir="auto">Adoption layer: three pathways, the first 60 minutes, institutions, a shorter homepage (15 December 2026)</h3>
 <ul>
 <li dir="auto"><strong>Three pathways</strong> lead the site: I want to explore, I want to build, I want to launch or transform a business (<a href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html"><code dir="ltr">pathways.html</code></a> and <code dir="ltr">.en.html</code>). Each step points at existing catalog resources and continues into the six journeys and the quick wins, which keep their addresses. Five short routes by role sit on the same page. Where the academy does not fully support a step, the page says so; no content was written to fill a gap.</li>

@@ -14,7 +14,7 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 
 ## Start here
 
-**New to the academy?** Choose one of the [three pathways](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html) (I want to explore, I want to build, I want to launch or transform a business), or begin with [your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that leave you with a defined problem, a first solution concept and a next step. Universities, incubators and trainers have a page [for institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html) and an [institutional adoption package](08-community/institutional-adoption-package.md).
+**New to the reference?** Choose one of the [three pathways](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html) (I want to explore, I want to build, I want to launch or transform a business), or begin with [your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that leave you with a defined problem, a first solution concept and a next step. Universities, incubators and trainers have a page [for institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html) and an [institutional adoption package](08-community/institutional-adoption-package.md).
 
 | | Entry point | What you leave with |
 |---|---|---|

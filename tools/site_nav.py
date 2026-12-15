@@ -27,7 +27,7 @@ SECTIONS = [
     ("السوق السعودي", "pages/02-saudi-market-knowledge-framework/README.html", "Saudi market", "pages/02-saudi-market-knowledge-framework/README.html"),
     ("المقررات", "pages/03-courses/README.html", "Courses", "pages/03-courses/README.html"),
     ("للجهات", "institutions.html", "For institutions", "institutions.en.html"),
-    ("عن الأكاديمية", "pages/START-HERE.html", "About", "pages/START-HERE.html"),
+    ("عن المرجع", "pages/START-HERE.html", "About", "pages/START-HERE.html"),
 ]
 
 
