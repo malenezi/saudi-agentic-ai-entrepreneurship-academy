@@ -53,6 +53,7 @@ PAGE = r'''<!doctype html>
 <meta property="og:image:height" content="576">
 <meta property="og:image:alt" content="شعار الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): تعلّم، ابنِ، انطلق">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -150,11 +151,50 @@ h3 { font-size: 21px; margin-block-start: 36px; }
 @media (max-width: 720px) { .overview .frame { overflow-x: auto; overscroll-behavior-x: contain; } .overview .frame a { inline-size: max-content; } .overview img { inline-size: 960px; max-inline-size: none; } .overview .hint { display: block; font-size: 14px; color: var(--muted); margin: 8px 0 0; } }
 @media (max-width: 640px) { .levels td:last-child { white-space: normal; } .levels th, .levels td { padding: 9px 10px; overflow-wrap: anywhere; } }
 .more { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
+.tagline { font: 700 20px/1.6 var(--display-ar); color: #fcd34d; }
+header .free { font-size: 15.5px; color: #cbd5e1; margin-block-start: 14px; }
+.sitenav .lang { margin-inline-start: auto; font-weight: 600; color: #fff; }
+.paths { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 18px; }
+.paths a { display: grid; gap: 8px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-block-start: 8px solid var(--accent); border-radius: 18px; padding: 22px 24px 20px; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.paths a:hover, .paths a:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 30px rgb(15 23 42 / .14); }
+.paths .p2 { border-block-start-color: #0f766e; }
+.paths .p3 { border-block-start-color: var(--deep); }
+.paths .k { display: grid; place-items: center; inline-size: 40px; block-size: 40px; border-radius: 50%; background: var(--accent-ink); color: #fff; font: 700 19px/1 var(--font-en); }
+.paths .p2 .k { background: #0f766e; }
+.paths .p3 .k { background: var(--deep); }
+.paths .t { font: 700 23px/1.5 var(--display-ar); }
+.paths .d { font-size: 16.5px; line-height: 1.8; color: var(--ink); }
+.paths .who { font-size: 14.5px; color: var(--muted); }
+.paths .go { margin-block-start: 6px; font-weight: 700; color: var(--accent-ink); text-decoration: underline; text-underline-offset: 4px; }
+.paths .p2 .go { color: #0f766e; }
+.paths .p3 .go { color: var(--deep); }
+.hour { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; counter-reset: step; }
+.hour a { display: grid; gap: 2px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-inline-start: 5px solid var(--accent); border-radius: 14px; padding: 14px 18px; text-decoration: none; color: var(--ink); }
+.hour a:hover, .hour a:focus-visible { border-color: var(--accent); }
+.hour .k { font-size: 14.5px; font-weight: 700; color: var(--accent-ink); }
+.hour .t { font: 700 18.5px/1.6 var(--display-ar); }
+.hour .d { font-size: 15.5px; line-height: 1.75; color: var(--muted); }
+.first .actions { margin-block-start: 20px; }
+.band { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 30px 28px 26px; margin-block-start: 44px; }
+.band.cta { background: var(--ink); border-color: var(--ink); color: #f8fafc; text-align: center; }
+.band.cta h2 + p { color: #e2e8f0; margin-inline: auto; }
+.band.cta .actions { justify-content: center; }
+.band.cta .btn.line { color: #f8fafc; border-color: #94a3b8; }
+.band.cta .src, .band.cta .src a { color: #cbd5e1; }
+.all { padding-block-end: 0; }
+.fold { padding-block: 10px 0; }
+.fold > details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0 20px; }
+.fold > details[open] { padding-block-end: 22px; }
+.fold summary { cursor: pointer; padding-block: 14px; list-style-position: inside; }
+.fold summary h2 { display: inline; font-size: 20px; }
+.fold summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+.fold summary:hover h2 { color: var(--accent-ink); }
 footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); padding-block: 28px 48px; color: var(--muted); font-size: 15px; }
 @media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 44px; padding-block: 56px 40px; } }
+@media (max-width: 899px) { .hero img { display: none; } .hero { padding-block: 32px 28px; } }
 @media (max-width: 520px) { body { font-size: 17px; } .wrap { padding-inline: 18px; } .actions .btn { flex: 1 1 auto; text-align: center; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .grid a { transition: none; } }
-@media print { .subnav, .actions, .skip { display: none; } header { background: none; color: var(--ink); } header p, header .lead, .stats b, .stats span { color: var(--ink); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .grid a, .paths a { transition: none; } .paths a:hover { transform: none; } }
+@media print { .subnav, .sitenav, .actions, .skip { display: none; } .fold > details { border: 0; padding: 0; } header { background: none; color: var(--ink); } header p, header .lead, .stats b, .stats span { color: var(--ink); } }
 </style>
 <script type="application/ld+json">
 {
@@ -208,13 +248,14 @@ PAGE_EN = r'''<!doctype html>
 <meta property="og:image:height" content="576">
 <meta property="og:image:alt" content="Saudi Agentic AI Entrepreneurship Academy (SAAEA): learn, build, launch">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>{STYLE}
 /* English page: Latin type for the page, Arabic type for Arabic names. */
 body { font: 17px/1.7 var(--font-en); }
-h1, h2, h3, .grid .t { font-family: var(--font-en); line-height: 1.35; }
+h1, h2, h3, .grid .t, .paths .t, .hour .t, .tagline { font-family: var(--font-en); line-height: 1.35; }
 [lang="ar"] { font-family: var(--font-ar); line-height: 1.9; }
 header .ar { font-size: 17px; }
 .grid .ar { font-size: 15px; color: var(--muted); text-align: end; }
@@ -312,6 +353,8 @@ def fill(page, make, lang):
     n = build_catalog.counts(data)
     page = page.replace("{BODY}", site_bodies.BODY_AR if lang == "ar" else site_bodies.BODY_EN)
     page = page.replace("{SITENAV}", site_nav.links(lang, "", "index.html" if lang == "ar" else "index.en.html", "  "))
+    page = page.replace("{LANGLINK}", '  <a class="lang" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>' if lang == "ar" else
+                        '  <a class="lang" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>')
     for key, value in lists(lang, data).items():
         page = page.replace(key, value)
     numbers = {"{N_DOMAINS}": n["domains"], "{N_TEMPLATES}": n["templates"], "{N_CALC}": n.get("calculator", 0),
@@ -373,7 +416,7 @@ def site_index():
 
 def sitemap():
     """Every page a search engine should know: the HTML pages, then the static page of every Markdown file."""
-    urls = ["", "index.en.html", "start.html", "start.en.html", "quick-wins.html", "quick-wins.en.html", "cases.html", "cases.en.html", "diagnostic.html", "diagnostic.en.html", "hub.html", "hub.en.html", "tools.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html",
+    urls = ["", "index.en.html", "pathways.html", "pathways.en.html", "first-hour.html", "first-hour.en.html", "institutions.html", "institutions.en.html", "start.html", "start.en.html", "quick-wins.html", "quick-wins.en.html", "cases.html", "cases.en.html", "diagnostic.html", "diagnostic.en.html", "hub.html", "hub.en.html", "tools.html", "explore.html", "explore.en.html", "library.html", "workbook/index.html",
             "venture/index.html", "venture/index.en.html", "venture/workspace.html", "tools.en.html"] + ["venture/%s.html" % t["id"] for t in venture_data.TOOLS] + ["venture/%s.en.html" % t["id"] for t in venture_data.TOOLS]
     for path in sorted(ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT)

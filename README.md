@@ -16,6 +16,8 @@
 
 ## ابدأ من هنا
 
+**جديد على الأكاديمية؟** اختر أحد [المسارات الثلاثة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) (أريد أن أستكشف، أريد أن أبني، أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة)، أو ابدأ بـ[أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية. وللجامعات والحاضنات والمدرّبين صفحة [للجامعات والجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
+
 | | المدخل | المخرج الرئيس |
 |---|---|---|
 | **1** | [**ابدأ من هنا**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) | ست رحلات تبدأ من حاجتك لا من المنهج: فكرة، أو مشكلة تتحقق منها، أو فرصة لوكيل ذكي، أو أول وكيل، أو أول عميل يدفع، أو منشأة قائمة. لكل رحلة موارد البداية، والأدوات، ومجالات السوق السعودي، والحالات، ونشاط عملي، وخطوة تالية |
@@ -266,6 +268,7 @@ flowchart LR
 | المسار | المحتوى |
 |---|---|
 | `start.html`، `quick-wins.html`، `cases.html` | تجربة المؤسس: ست رحلات بحسب الحاجة، وست تجارب عملية سريعة، والحالات بحسب المشكلة، بالعربية والإنجليزية (مولَّدة بـ`tools/build_founder.py` من `tools/founder_data.py`؛ المعمارية في [تجربة المؤسس](ecosystem/founder-experience.md)) |
+| `pathways.html`، `first-hour.html`، `institutions.html` | طبقة التبنّي: المسارات الثلاثة ومسارات الأدوار، وأول 60 دقيقة، وصفحة الجامعات والجهات، بالعربية والإنجليزية (مولَّدة بـ`tools/build_pathways.py` من `tools/pathways_data.py`؛ التقرير في [تقرير التحوّل إلى التبنّي](reports/adoption-transformation-report.md)، والخطة في [استراتيجية التبنّي](ecosystem/adoption-strategy.md)) |
 | `diagnostic.html`، [`diagnostic/`](diagnostic/README.md) | تشخيص جاهزية المشروع: الصفحة، ونموذج الأسئلة ومنهجيته |
 | `tools.html`، `tools.en.html` | أدوات المتصفح الخمس بالعربية والإنجليزية |
 | `venture/`، [`04-entrepreneur-toolkit/venture-tools/`](04-entrepreneur-toolkit/venture-tools/README.md) | رحلة المشروع: اثنتا عشرة أداة في ست مراحل، لكل منها صفحة عربية وأخرى إنجليزية، وملف المشروع المحلي، وبيانات فحص الامتثال المبنية من السجل التنظيمي (مولَّدة بـ`tools/build_venture.py`)، وتوثيق كل أداة |

@@ -27,14 +27,15 @@
     <a class="brand" href="../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
     <nav aria-label="أقسام الأكاديمية">
       <a href="../../index.html">الرئيسية</a>
-      <a href="../../start.html">ابدأ من هنا</a>
+      <a href="../../pathways.html">المسارات</a>
+      <a href="../../first-hour.html">أول 60 دقيقة</a>
       <a href="../../explore.html">مكتبة الموارد</a>
-      <a href="../../quick-wins.html">إنجازات سريعة</a>
       <a href="../../venture/index.html">أدوات المؤسس</a>
-      <a href="../../cases.html">الحالات بحسب المشكلة</a>
+      <a href="../../cases.html">الحالات</a>
       <a href="../../pages/02-saudi-market-knowledge-framework/README.html">السوق السعودي</a>
-      <a href="../../pages/03-courses/README.html">التعلّم المنظم</a>
-      <a href="../../pages/START-HERE.html">عن المرجع</a>
+      <a href="../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../institutions.html">للجهات</a>
+      <a href="../../pages/START-HERE.html">عن الأكاديمية</a>
     </nav>
     <div class="search" role="search">
       <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
@@ -86,6 +87,9 @@
 </tbody></table></div>
 <p dir="auto">All three read the same index, <code dir="ltr">catalog/catalog.json</code>. The founder pages hold no copy of any resource: they hold catalog ids, and the builder resolves each one.</p>
 <h2 id="navigation" dir="auto">Navigation</h2>
+<blockquote dir="auto">
+<p dir="auto"><strong>Updated 15 December 2026.</strong> The bar now has ten items: Home · Pathways · First 60 minutes · Resource library · Founder tools · Cases · Saudi market · Courses · For institutions · About. &quot;Start here&quot; and &quot;Quick wins&quot; keep their addresses and are reached from the homepage and from each pathway. See the <a href="../../pages/reports/adoption-transformation-report.html">adoption transformation report</a>. The text below describes the bar as it was on 10 December.</p>
+</blockquote>
 <p dir="auto">One list of nine sections, defined once in <code dir="ltr">tools/site_nav.py</code> and used by every builder (static pages, landing pages, library, hub, diagnostic, venture toolkit, method library, founder pages) and by the hand-written <code dir="ltr">tools.html</code>:</p>
 <p dir="auto">Home · Start here · Resource library · Quick wins · Founder tools · Cases by problem · Saudi market · Structured learning · About</p>
 <p dir="auto">Before this change the builders carried six different lists of four to fourteen links. A test (<code dir="ltr">tests/test_founder.py</code>, <code dir="ltr">Navigation</code>) now fails if a generated page shows a different set or order. On screens narrower than 720 px the bar scrolls sideways in one line instead of wrapping to four.</p>

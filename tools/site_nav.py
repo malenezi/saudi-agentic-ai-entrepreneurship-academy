@@ -3,7 +3,10 @@
 """The one site navigation, shared by every page builder.
 
 Before this module each builder carried its own list (four to fourteen links, in different orders). Every
-generated page now reads the same nine sections, in the same order, in Arabic or English:
+generated page now reads the same ten sections, in the same order, in Arabic or English. The order follows a
+visitor's questions: where am I, which pathway is mine, what can I do in an hour, where is everything, and then
+the places a returning visitor goes straight to. "Start here" (start.html, the six detailed journeys) and
+"Quick wins" (quick-wins.html) stay at their addresses and are reached from the pathways:
 
     python3 -c "import sys; sys.path.insert(0, 'tools'); import site_nav; print(site_nav.links('ar', '', 'start.html'))"
 
@@ -16,14 +19,15 @@ import html
 # (Arabic label, Arabic target, English label, English target). The English target is the English page where one exists.
 SECTIONS = [
     ("الرئيسية", "index.html", "Home", "index.en.html"),
-    ("ابدأ من هنا", "start.html", "Start here", "start.en.html"),
+    ("المسارات", "pathways.html", "Pathways", "pathways.en.html"),
+    ("أول 60 دقيقة", "first-hour.html", "First 60 minutes", "first-hour.en.html"),
     ("مكتبة الموارد", "explore.html", "Resource library", "explore.en.html"),
-    ("إنجازات سريعة", "quick-wins.html", "Quick wins", "quick-wins.en.html"),
     ("أدوات المؤسس", "venture/index.html", "Founder tools", "venture/index.en.html"),
-    ("الحالات بحسب المشكلة", "cases.html", "Cases by problem", "cases.en.html"),
+    ("الحالات", "cases.html", "Cases", "cases.en.html"),
     ("السوق السعودي", "pages/02-saudi-market-knowledge-framework/README.html", "Saudi market", "pages/02-saudi-market-knowledge-framework/README.html"),
-    ("التعلّم المنظم", "pages/03-courses/README.html", "Structured learning", "pages/03-courses/README.html"),
-    ("عن المرجع", "pages/START-HERE.html", "About", "pages/START-HERE.html"),
+    ("المقررات", "pages/03-courses/README.html", "Courses", "pages/03-courses/README.html"),
+    ("للجهات", "institutions.html", "For institutions", "institutions.en.html"),
+    ("عن الأكاديمية", "pages/START-HERE.html", "About", "pages/START-HERE.html"),
 ]
 
 

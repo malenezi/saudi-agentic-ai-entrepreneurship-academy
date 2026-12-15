@@ -511,7 +511,7 @@ UI = {
            "checked": "تاريخ التحقق", "dated": "له تاريخ تحقق", "recent": "تحقق خلال 90 يوماً", "old": "مضى على التحقق أكثر من 90 يوماً",
            "checked_on": "آخر تحقق شامل:", "lang_label": "اللغة", "verified": "مورد خارجي: تحقّقنا منه", "partial": "مورد خارجي: تحقق جزئي",
            "provider": "الجهة:", "problem": "ما يحله:", "use": "كيف تستعمله:", "out": "المخرج الرئيس:", "time": "الوقت:",
-           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط.", "matched": "يطابق بحثك:", "dom_label": "مجال السوق السعودي"},
+           "only_ar": "متاح بالعربية فقط.", "only_en": "متاح بالإنجليزية فقط.", "matched": "يطابق بحثك:", "dom_label": "مجال السوق السعودي", "more_filters": "تصفية إضافية: المحور، والمرحلة، ومستوى الدليل، وتاريخ التحقق، ومجال السوق", "show_more": "اعرض المزيد"},
     "en": {"lang": "en", "dir": "ltr", "title": "Resource library · Saudi Agentic AI Entrepreneurship Academy (SAAEA)",
            "desc": "A filterable directory of SAAEA's resources: templates, calculators, agents, labs, Saudi guides, lessons and cases, by what you want to do and who you are.",
            "h1": "Resource library", "lead": "Everything in the reference in one place: guides, templates, calculators, tools, agents, labs, cases and lessons, plus the verified external resources of the Founder Resource Hub. Each works on its own, with no registration and no cohort to wait for. Search for what is on your mind, or filter by what you want to do, your role and your stage. Most pages are written in Arabic, with English terms.",
@@ -524,7 +524,7 @@ UI = {
            "checked": "Sources checked", "dated": "Has a check date", "recent": "Checked within 90 days", "old": "Checked more than 90 days ago",
            "checked_on": "Last full check:", "lang_label": "Language", "verified": "External: verified", "partial": "External: partly verified",
            "provider": "Provider:", "problem": "Solves:", "use": "How to use it:", "out": "You get:", "time": "Time:",
-           "only_ar": "Available in Arabic only.", "only_en": "Available in English only.", "matched": "Matches your search:", "dom_label": "Saudi market domain"},
+           "only_ar": "Available in Arabic only.", "only_en": "Available in English only.", "matched": "Matches your search:", "dom_label": "Saudi market domain", "more_filters": "More filters: pillar, stage, evidence, check date, market domain", "show_more": "Show more"},
 }
 
 EXPLORE = r'''<!doctype html>
@@ -546,6 +546,7 @@ EXPLORE = r'''<!doctype html>
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{site}assets/brand/saaea-banner.jpg">
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -569,6 +570,11 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
 .filters label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; color: var(--muted); }
 .filters input, .filters select { font: inherit; font-size: 15.5px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: var(--ink); min-inline-size: 0; }
 .filters .q { grid-column: 1 / -1; }
+.morefilters { grid-column: 1 / -1; }
+.morefilters summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--accent-ink); padding-block: 6px; inline-size: fit-content; }
+.filters.inner { padding-block: 8px 0; }
+.morebar { text-align: center; margin: -24px 0 48px; }
+.morebar button { font: inherit; font-weight: 700; background: var(--accent-ink); color: #fff; border: 0; border-radius: 999px; padding: 10px 26px; cursor: pointer; }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-size: 15px; color: var(--muted); padding-block: 6px 14px; border-block-end: 1px solid var(--line); }
 .bar button { font: inherit; font-size: 14.5px; background: none; border: 1px solid #cbd5e1; border-radius: 999px; padding: 4px 14px; cursor: pointer; color: var(--ink); }
 .note { font-size: 14.5px; color: var(--muted); margin: 14px 0 0; }
@@ -588,7 +594,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
 #list .x b { color: var(--muted); font-weight: 600; }
 #list .why { color: var(--accent-ink); font-size: 13.5px; }
 .empty { padding: 30px 0; color: var(--muted); }
-@media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-inline: 16px; } }
+@media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-inline: 16px; }  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .top .wrap { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; } }
 </style>
 </head>
@@ -608,17 +614,23 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     <label class="q">{q}<input id="q" type="search" dir="auto" autocomplete="off"></label>
     <label>{task}<select id="task"></select></label>
     <label>{aud}<select id="aud"></select></label>
-    <label>{pillar}<select id="pillar"></select></label>
     <label>{type}<select id="type"></select></label>
-    <label>{stage}<select id="stage"></select></label>
-    <label>{ev}<select id="ev"></select></label>
-    <label>{checked}<select id="checked"></select></label>
     <label>{lang_label}<select id="lang"></select></label>
-    <label>{dom_label}<select id="dom"></select></label>
+    <details class="morefilters" id="morefilters">
+      <summary>{more_filters}</summary>
+      <div class="filters inner">
+        <label>{pillar}<select id="pillar"></select></label>
+        <label>{stage}<select id="stage"></select></label>
+        <label>{ev}<select id="ev"></select></label>
+        <label>{checked}<select id="checked"></select></label>
+        <label>{dom_label}<select id="dom"></select></label>
+      </div>
+    </details>
   </form>
   <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="reset">{reset}</button></div>
   <p class="note">{note} <a href="{evidence_href}">{evidence_link}</a></p>
   <ul id="list"></ul>
+  <p class="morebar"><button type="button" id="showmore" hidden></button></p>
   <noscript><p>{none}</p></noscript>
 </main>
 <script type="application/json" id="data">{data}</script>
@@ -671,8 +683,11 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
     }
     return it[key] === value;
   }
-  function render() {
+  // The list shows one page of results at a time, so a phone does not have to draw several hundred cards at once.
+  var PAGE = 24, limit = PAGE;
+  function render(more) {
     var list = document.getElementById("list"), term = fold(q.value.trim()), shown = 0, state = new URLSearchParams();
+    if (!more) limit = PAGE;
     list.textContent = "";
     var picked = {};
     Object.keys(fields).forEach(function (key) { picked[key] = document.getElementById(key).value; if (picked[key]) state.set(key, picked[key]); });
@@ -691,6 +706,7 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
         if (!aud || aud.task !== it.tasks[0]) return;
       }
       shown++;
+      if (shown > limit) return;
       var li = document.createElement("li"); if (it.type === "question") li.className = "question";
       var meta = document.createElement("div"); meta.className = "meta";
       function tag(text, cls) { var s = document.createElement("span"); s.className = "tag" + (cls ? " " + cls : ""); s.textContent = text; meta.appendChild(s); }
@@ -717,9 +733,14 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
       list.appendChild(li);
     });
     document.getElementById("count").textContent = shown + " " + T.count;
+    var btn = document.getElementById("showmore");
+    btn.hidden = shown <= limit;
+    btn.textContent = T.show_more + " (" + Math.min(PAGE, shown - limit) + " / " + (shown - limit) + ")";
     if (!shown) { var e = document.createElement("li"); e.className = "empty"; e.style.border = "0"; e.style.background = "none"; e.textContent = T.none; list.appendChild(e); }
   }
-  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang", "dom"].forEach(function (id) { document.getElementById(id).addEventListener("input", render); });
+  ["q", "task", "aud", "pillar", "type", "stage", "ev", "checked", "lang", "dom"].forEach(function (id) { document.getElementById(id).addEventListener("input", function () { render(); }); });
+  document.getElementById("showmore").addEventListener("click", function () { limit += PAGE; render(true); });
+  if (["pillar", "stage", "ev", "checked", "dom"].some(function (k) { return document.getElementById(k).value; })) document.getElementById("morefilters").open = true;
   document.getElementById("reset").addEventListener("click", function () { q.value = ""; Object.keys(fields).forEach(function (k) { document.getElementById(k).value = ""; }); render(); });
   render();
 })();
