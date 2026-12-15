@@ -249,7 +249,7 @@ PROBLEMS = [
     {"id": "decisions", "ar": "دعم القرار التشغيلي", "en": "Supporting operational decision-making",
      "d_ar": "مدير ينتظر تقريراً، ومعرفة موزعة بين الملفات والأنظمة، وكاميرات لا يشاهدها أحد.",
      "d_en": "A manager waiting for a report, knowledge scattered across files and systems, and cameras nobody watches.",
-     "refs": ["06-case-studies-saudi-tamimi-markets-askbaba", "scenario:4", "startup:7", "startup:8", "06-case-studies-saudi-kfsh-patient-flow", "challenge:5"]},
+     "refs": ["06-case-studies-saudi-tamimi-markets-askbaba", "scenario:4", "startup:7", "startup:8", "startup:13", "06-case-studies-saudi-kfsh-patient-flow", "challenge:5"]},
     {"id": "risk", "ar": "الامتثال ومكافحة الاحتيال والأمن", "en": "Compliance, fraud and security",
      "d_ar": "تنبيهات لا تنتهي، ومحللون قليلون، ومتطلبات رقابية تشتد، وقرارات يجب أن تبقى قابلة للتدقيق.",
      "d_en": "Endless alerts, few analysts, tightening regulatory requirements, and decisions that must stay auditable.",
@@ -257,7 +257,7 @@ PROBLEMS = [
     {"id": "sovereign", "ar": "الذكاء الاصطناعي مع بقاء البيانات داخل المملكة", "en": "AI with data kept in the Kingdom",
      "d_ar": "جهات لا تستطيع إرسال بياناتها إلى سحابة خارجية، ومشاريع تتوقف عند مراجعة الأمن والبيانات.",
      "d_en": "Organizations that cannot send their data to an outside cloud, and projects that stall at the security and data review.",
-     "refs": ["startup:12", "06-case-studies-saudi-alsaif-gallery", "06-case-studies-saudi-humain-replit", "06-case-studies-saudi-aramco-digital-orbitronai"]},
+     "refs": ["startup:12", "startup:13", "06-case-studies-saudi-alsaif-gallery", "06-case-studies-saudi-humain-replit", "06-case-studies-saudi-aramco-digital-orbitronai"]},
 ]
 
 # ---------------------------------------------------------------- the resource finder on the Start here page
