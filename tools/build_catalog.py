@@ -315,8 +315,8 @@ def collect():
                           aud=["investor", "researcher", "founder", "startup"], tasks=["cases", "company"], nature="published"))
     items.append(item("06-case-studies/saudi-agentic-startups.md", "cases", "guide-sa",
                       t_en="Saudi agentic AI startup case studies",
-                      d_ar="اثنتا عشرة دراسة حالة ريادية لشركات ناشئة سعودية، واثنا عشر تحدياً تطبيقياً ببيانات مختلقة. أغلب المصادر مواد الشركات نفسها.",
-                      d_en="Twelve entrepreneurial case studies of Saudi startups and twelve founder challenges on invented data. Mostly company-sourced.",
+                      d_ar="ثلاث عشرة دراسة حالة ريادية لشركات ناشئة سعودية، واثنا عشر تحدياً تطبيقياً ببيانات مختلقة. أغلب المصادر مواد الشركات نفسها.",
+                      d_en="Thirteen entrepreneurial case studies of Saudi startups and twelve founder challenges on invented data. Mostly company-sourced.",
                       stages=["discover", "validate", "build", "commercialise"], aud=["founder", "startup", "student", "trainer", "researcher", "investor"],
                       tasks=["cases", "company", "opportunity"], nature="published"))
     items.append(item("06-case-studies/illustrative-scenarios.md", "cases", "case", aud=["trainer", "student"], tasks=["sme"], nature="illustrative",

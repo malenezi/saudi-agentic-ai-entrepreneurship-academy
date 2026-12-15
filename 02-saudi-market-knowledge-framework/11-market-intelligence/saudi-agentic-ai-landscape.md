@@ -4,13 +4,13 @@
 
 [المجال 11: ذكاء السوق](README.ar.md) · [دراسات حالة الشركات الناشئة السعودية](../../06-case-studies/saudi-agentic-startups.md) · [سجل المصادر](../../SOURCES.md)
 
-آخر تحقق من المصادر: **10 ديسمبر 2026** · مرجع يُستخدم وحده · **ليس استشارة استثمارية، ولا تقييماً للشركات، ولا توصية بالتعامل معها**
+آخر تحقق من المصادر: **10 ديسمبر 2026**، وأُضيفت DataLexing في **15 ديسمبر 2026** · مرجع يُستخدم وحده · **ليس استشارة استثمارية، ولا تقييماً للشركات، ولا توصية بالتعامل معها**
 
-> **قاعدة هذه الصفحة.** كل معلومة عن شركة لها رقم في [سجل المصادر](../../SOURCES.md) (A275 إلى A300، وB76 وB77، وC54 وC55، والمداخل السابقة A101 إلى A105 وA169 إلى A173 وA179). ما لم نجده نكتب أمامه «غير متحقق علناً». وكل رقم عن أداء أو عملاء أو نتائج **معلن من الشركة نفسها أو من مزوّدها** ما لم يُذكر غير ذلك؛ لا توجد في هذه الصفحة نتيجة تحقق منها طرف مستقل.
+> **قاعدة هذه الصفحة.** كل معلومة عن شركة لها رقم في [سجل المصادر](../../SOURCES.md) (A275 إلى A303، وB76 وB77، وC54 وC55، والمداخل السابقة A101 إلى A105 وA169 إلى A173 وA179). ما لم نجده نكتب أمامه «غير متحقق علناً». وكل رقم عن أداء أو عملاء أو نتائج **معلن من الشركة نفسها أو من مزوّدها** ما لم يُذكر غير ذلك؛ لا توجد في هذه الصفحة نتيجة تحقق منها طرف مستقل.
 
 ## لماذا هذه الصفحة
 
-المؤسس الذي يبني وكيلاً في المملكة يحتاج أن يعرف من سبقه: ماذا يبيع، ولمن، وما الذي أثبته فعلاً. هذه الصفحة سجل لثلاث وثلاثين شركة فُحصت في ديسمبر 2026، وتقسيم للسوق إلى تسع شرائح، ورادار من أربع عشرة فرصة مرتبط بالمشروع الختامي. وهي تخدم مراحل الرحلة الست هكذا:
+المؤسس الذي يبني وكيلاً في المملكة يحتاج أن يعرف من سبقه: ماذا يبيع، ولمن، وما الذي أثبته فعلاً. هذه الصفحة سجل لأربع وثلاثين شركة فُحصت في ديسمبر 2026، وتقسيم للسوق إلى تسع شرائح، ورادار من أربع عشرة فرصة مرتبط بالمشروع الختامي. وهي تخدم مراحل الرحلة الست هكذا:
 
 | المرحلة | ما تأخذه من هذه الصفحة | الأداة التي تكمل بها |
 |---|---|---|
@@ -87,6 +87,7 @@
 | 31 | Velents.ai | سعودية، بفريق سعودي ومصري | Mohamed Gaber وAbdulaziz Almuhaydib | شركة ناشئة | 1.5 مليون دولار من مستثمرين ملائكيين (أكتوبر 2025) | A173 |
 | 32 | Cycls | الرياض | 2021 | شركة ناشئة | مليون دولار ما قبل البذرة (أكتوبر 2023) | A179 |
 | 33 | Operater (QPioneers سابقاً) | الرياض | 2025 | شركة ناشئة | جولة أولى من Q Fund، القيمة غير معلنة (ديسمبر 2025) | A179 |
+| 34 | [DataLexing](https://www.datalexing.com/) | الرياض | 2018، Rayan Alfaheid وAbdulelah Alganas | شركة ناشئة | 3 ملايين دولار بذرة بقيادة Sadu Capital ومشاركة Impact46 (نوفمبر 2022) | A301 |
 
 ### ب. القدرات والتصنيف
 
@@ -125,6 +126,7 @@
 | 31 | Velents.ai | «موظف» عربي يرد على المكالمات وواتساب ويتابع الطلبات وينفذ مهام | غ.م | غ.م | ب | منخفضة |
 | 32 | Cycls | أربعة وكلاء عامة ومتخصصة على سحابة داخل المملكة | غ.م | غ.م | هـ | منخفضة |
 | 33 | Operater | مساعد للمؤسسين اسمه QP Agent | غ.م | غ.م | هـ | منخفضة |
+| 34 | DataLexing | «نظام عمل» يجمع جداول ونماذج ولوحات مؤشرات وسير عمل ثابتاً؛ وAI Builder ينشئ تقريراً أو مساحة عمل من وصف مكتوب؛ و«Agent AI» مسمّى في الموقع دون وصف لما ينفّذه (A302) | غ.م | شهادات من «جهة حكومية» غير مسمّاة؛ أرقام الانتشار من الشركة ومتباينة بين صفحاتها؛ سعر معلن بالريال | د | متوسطة |
 
 **الحصيلة:** أ: 2 · ب: 14 · ج: 4 · د: 4 · هـ: 9 (منها شركة واحدة الفئة المقصودة فيها ج). شركة واحدة من الثلاث والثلاثين عاملة في المملكة وليست سعودية التأسيس (ZIWO)، وشركة نقلت مقرها إليها حديثاً (Shaffra).
 
@@ -160,6 +162,7 @@
 | ZIWO | ب، مع وسم «عاملة في المملكة» | أُسست في دبي ومقرها هناك؛ لها مكتب في الرياض |
 | Nuxera AI | د | منتجها تدوين وترميز توليدي، والقرار السريري للطبيب؛ لا وكيل ينفّذ |
 | Intelmatix | د | ذكاء قرار بتوصيات؛ لم نجد في مصدر أولي وصفاً لتنفيذ آلي |
+| DataLexing | د رغم تسمية «Agent AI» | الموقع يسمّي الوكيل ولا يصف فعلاً ينفّذه في نظام؛ الموصوف جداول وتقارير وسير عمل ثابت. منظّم Black Hat MEA وصفها بشركة أدوات تحليل بيانات ([A303](../../SOURCES.md)). يرتفع تصنيفها بأول وصف منشور للأفعال والضوابط |
 | 009 وGaia | هـ رغم تصميمهما الوكيلي الواضح | لا عميل مسمّى ولا نشر معلن بعد؛ يرتفع تصنيفهما بأول نشر موثّق |
 | Curacel، HeyBreez، Neutrinos، Kodamai | **استُبعدت من السجل** | شركات أجنبية تخدم عملاء سعوديين (التعاونية، والراجحي للتكافل، والمطاحن الأولى) أو تعمل في المنطقة من خارج المملكة؛ تُذكر منافسين وبدائل في الرادار ([A300](../../SOURCES.md)) |
 | DOO، Intella، Maqsam، AIYAH، vminds.ai، ETHAI | **لم تُفحص** | ظهرت في البحث ولم تُجمع لها مصادر كافية في هذه الجولة؛ مرشحة للجولة القادمة |
@@ -171,7 +174,7 @@
 | 1. النماذج الأساسية والبنية التحتية | Takween (ج)، DEEP.SA (ج)، Think (ج)، Newera.ai (ج)، Cycls (هـ) | الحجة المشتركة: معالجة داخل المملكة. لا يُقاس أداء أي منها علناً خارج بلسم |
 | 2. منصات الوكلاء والتنسيق والتكامل | Unifonic (ب)، Wittify.ai (ب)، Newera Core (ج)، Wathba (هـ) | Wathba وحدها تستهدف طبقة الربط بالخدمات المحلية، ولم تُطلق |
 | 3. تجربة العملاء والوكلاء المحادثون | Nabrah، Mawj، Sawt، Lucidya، Velents.ai، Shaffra، ZIWO (كلها ب) | **أكثر الشرائح ازدحاماً**: سبع شركات على الأقل، أغلبها وكلاء صوت بلهجات خليجية |
-| 4. وكلاء العمليات للمنشآت الكبيرة والصغيرة | 009 (هـ)، Gaia (هـ)، Orhan.ai (هـ)، Mantiqi (د)، Sanad.ai (د)، TabSense (ب)، Intelmatix (د)، BRKZ (ب) | كثير من الوعد وقليل من النشر الموثّق؛ لا منتج جاهز مسعّر لعمليات المنشأة الصغيرة الإدارية |
+| 4. وكلاء العمليات للمنشآت الكبيرة والصغيرة | 009 (هـ)، Gaia (هـ)، Orhan.ai (هـ)، Mantiqi (د)، Sanad.ai (د)، TabSense (ب)، Intelmatix (د)، BRKZ (ب)، DataLexing (د) | كثير من الوعد وقليل من النشر الموثّق؛ لا منتج **وكيلي** جاهز مسعّر لعمليات المنشأة الصغيرة الإدارية (DataLexing مسعّرة بالريال، وما تصفه أتمتة لا وكيل) |
 | 5. المال والتأمين والتقنية التنظيمية | MOZN (أ)، MABIEN (ب)، DESAISIV (هـ)، Najeeb.ai (هـ)، Newera GRC (ج) | الشريحة الوحيدة التي فيها تقدير محللين مستقلين (MOZN) |
 | 6. الذكاء الصناعي والمادي | RIME (ب)، Nommas.ai (هـ)، 009 في قطاعاتها الصناعية | المصدر الوحيد للأرقام هو الشركات |
 | 7. الأمن السيبراني ومراكز العمليات | COGNNA (أ) | شركة واحدة في سجلنا؛ لا يعني ذلك أن الشريحة خالية |
@@ -185,7 +188,7 @@
 1. **الاستضافة داخل المملكة حجة بيع شبه عامة.** تذكرها Takween وNewera.ai وGaia وMawj وNabrah و009 وCycls وDEEP.SA. لم تعد ميزة فارقة وحدها.
 2. **الضوابط البشرية تُباع جزءاً من المنتج في القطاعات المنظمة.** MOZN («الوكلاء لا يغلقون الحالات»)، و009 (اعتماد المسؤول)، وGaia (إحالة الإجراءات الخطرة)، وUnifonic (مراجعة القرارات عالية الأثر).
 3. **وكلاء الصوت بلهجات خليجية هي الشريحة الأكثر ازدحاماً**، وفيها جولات بذرة صغيرة (مليون إلى مليوني دولار) ومستثمرون يتكررون (SEEDRA وImpact46).
-4. **العملاء المسمّون نادرون.** من 33 شركة، أقل من نصفها يسمّي عميلاً أو شريكاً، وقليل منها يربط الاسم بنتيجة.
+4. **العملاء المسمّون نادرون.** من 34 شركة، أقل من نصفها يسمّي عميلاً أو شريكاً، وقليل منها يربط الاسم بنتيجة.
 5. **كل أرقام النتائج معلنة ذاتياً.** نسب الحل، وخفض التوقف، وأعداد العملاء.
 6. **الصيغة الهجينة شائعة:** منصة مع خدمة مُدارة أو مهندسين عند العميل (COGNNA، MOZN، Mantiqi). البيع في المملكة يمر بالتنفيذ لا بالاشتراك وحده.
 
@@ -385,7 +388,7 @@
 
 **Saudi Agentic AI Market Landscape.** Sources last checked **10 December 2026**. A reference you can use on its own. This page is not investment advice and does not rate or endorse any company.
 
-**What it covers.** Thirty-three companies checked in December 2026: the 22 named in the brief, five found in research (Sawt, Mawj, DESAISIV, Najeeb.ai, BRKZ), and six already documented in the Academy and checked again (Think, Shaffra, TabSense, Velents.ai, Cycls, Operater). Each has an identity and funding row and a capability row. Categories: **A** confirmed agentic (multi-step agents with tools in a product that is sold, plus a named customer or an independent analyst assessment), **B** AI product with agentic capabilities shown by the company or the press, **C** infrastructure, **D** traditional AI, analytics, automation or integration services, **E** insufficient evidence. Confidence (high, medium, low) applies to the classification, not to product quality. Results: A 2 (MOZN, COGNNA), B 14, C 4, D 4, E 9. **No figure on this page has been independently verified;** outcome and customer figures are company-reported.
+**What it covers.** Thirty-four companies checked in December 2026: the 22 named in the brief, five found in research (Sawt, Mawj, DESAISIV, Najeeb.ai, BRKZ), six already documented in the Academy and checked again (Think, Shaffra, TabSense, Velents.ai, Cycls, Operater), and DataLexing, added on 15 December 2026 and classed D: its site names an "Agent AI" but describes tables, reports and fixed workflows. Each has an identity and funding row and a capability row. Categories: **A** confirmed agentic (multi-step agents with tools in a product that is sold, plus a named customer or an independent analyst assessment), **B** AI product with agentic capabilities shown by the company or the press, **C** infrastructure, **D** traditional AI, analytics, automation or integration services, **E** insufficient evidence. Confidence (high, medium, low) applies to the classification, not to product quality. Results: A 2 (MOZN, COGNNA), B 14, C 4, D 4, E 9. **No figure on this page has been independently verified;** outcome and customer figures are company-reported.
 
 **Areeb-3 on BALSAM.** The claim that Areeb-3 ranks "third globally and first in the Middle East" is not repeated. On BALSAM's version-2 table as read on 10 December 2026, Areeb-3 scored 0.593 on the overall average, tied with GLM-5 behind GPT-5.2 (0.596). The page shows no rank numbers or update date. The table ranks only the models that were evaluated, so the ranking is not global. Takween's homepage does not mention Areeb, so who developed the model is not publicly verified (B76, C54).
 

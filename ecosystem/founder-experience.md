@@ -51,7 +51,7 @@ Six self-contained experiences (`QUICK_WINS`). Steps and outputs are taken from 
 
 ## Cases by business problem
 
-Nine business problems (`PROBLEMS`) index the operating cases, the twelve Saudi startup case studies and their founder challenges, the illustrative scenarios and the reference venture. Every entry carries a label of the evidence behind it:
+Nine business problems (`PROBLEMS`) index the operating cases, the thirteen Saudi startup case studies and their founder challenges, the illustrative scenarios and the reference venture. Every entry carries a label of the evidence behind it:
 
 | Label | Meaning | Source of the label |
 |---|---|---|

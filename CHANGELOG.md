@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### DataLexing: a register entry and a thirteenth startup case (15 December 2026)
+
+- **[Landscape register](02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md):** DataLexing added as company 34, in the enterprise operations segment, classed **D** (analytics and workflow automation) with medium confidence. Its site names an "Agent AI" but describes tables, reports and fixed workflows; the class rises with the first published description of agent actions and controls.
+- **[Startup case studies](06-case-studies/saudi-agentic-startups.md):** case 13, a second comparison case on the same fourteen points. Its lesson: a feature called "Agent AI" is not evidence of an agent, and a published riyal price with national-product status is a sales channel in its own right. Listed on the cases page under two problems.
+- **Evidence:** funding and founding from press (A301); product, pricing and every sovereignty and compliance statement from the company's own pages, recorded as company statements with no certificate opened (A302); the company's adoption figures differ between its pages and are quoted as such, not as fact.
+- **Left out of the owner's draft:** four proposed modules, a multi-agent lab and a reference architecture (new curriculum); an invented government scenario; a founding story from 2007, a headcount and a proprietary-model claim that could not be checked; an NCA guideline reference that was not verified.
+
 ### Cases page redesigned; the reference keeps its name; ten points for institutions (15 December 2026)
 
 - **[`cases.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) (and `.en.html`) redesigned.** The nine problems open the page as tiles with their description and number of cases. Each market case is a card that shows where it is from (Saudi with its sector, global with its country, or a Saudi startup), what the agent does or the problem, the lesson, and the evidence behind it, with a colored edge for the evidence class. Invented teaching material (scenarios, founder challenges, the reference venture) sits in its own dashed block under each problem, so it is never read as a market case. Two switches (Saudi cases only, hide practice material) and the tiles filter the page; without script every section and link works as before.

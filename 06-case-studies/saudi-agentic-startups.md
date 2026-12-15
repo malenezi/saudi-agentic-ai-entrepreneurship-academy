@@ -4,13 +4,13 @@
 
 [فهرس دراسات الحالة](README.md) · [مشهد الذكاء الاصطناعي الوكيلي في السعودية](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md) · [سجل المصادر](../SOURCES.md)
 
-آخر تحقق من المصادر: **10 ديسمبر 2026** · اثنتا عشرة حالة واثنا عشر تحدياً تطبيقياً
+آخر تحقق من المصادر: **10 ديسمبر 2026**، وأُضيفت الحالة 13 في **15 ديسمبر 2026** · ثلاث عشرة حالة واثنا عشر تحدياً تطبيقياً
 
 > **اقرأ هذا أولاً.** هذه دراسات حالة ريادية، لا ملفات تعريفية بالشركات. كل واقعة لها رقم في [سجل المصادر](../SOURCES.md). أغلب المصادر **مواد الشركة نفسها** أو صحافة تنقل عنها، فلا تُعدّ أي حالة هنا متحققاً منها تحققاً مستقلاً. الفقرات الموسومة **«تفسير»** قراءة معمارية من المؤلف لما لم تنشره الشركة، وليست وقائع. الأسعار والأرقام في «الفرصة المجاورة» افتراضات للتعلم بالريال.
 
 ## لماذا هذه الحالات
 
-اختيرت اثنتا عشرة شركة من [سجل المشهد](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#سجل-الشركات) لتنوعها في القطاع والمعمارية ونموذج العمل والنضج، ولأن لكل منها درساً لا تعطيه غيرها:
+اختيرت ثلاث عشرة شركة من [سجل المشهد](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#سجل-الشركات) لتنوعها في القطاع والمعمارية ونموذج العمل والنضج، ولأن لكل منها درساً لا تعطيه غيرها:
 
 | # | الحالة | الشريحة | الفئة | النضج | الدرس الأساسي |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | 10 | [Nuxera AI](#10-nuxera-ai-حالة-مقارنة-ذكاء-توليدي-لا-وكيل) | الصحة | د | ما قبل البذرة | حالة مقارنة: قيمة كبيرة دون وكيل |
 | 11 | [Hatchio AI](#11-hatchio-ai-وكلاء-يبنون-المشاريع) | بناء المشاريع | ب | شركة ناشئة | الوثيقة ليست تحققاً من السوق |
 | 12 | [Takween وDEEP.SA](#12-takween-وdeepsa-البنية-السيادية) | البنية التحتية | ج | شركات ناشئة | السيادة شرط دخول، لا ميزة تنافسية كافية |
+| 13 | [DataLexing](#13-datalexing-حالة-مقارنة-منصة-عمل-تسمّي-الوكيل-ولا-تصفه) | عمليات المنشآت | د | شركة ناشئة | اسم «وكيل» في قائمة المزايا ليس وكيلاً؛ والسعر المعلن وصفة المنتج الوطني قناة بيع |
 
 الحالات 1 و7 و8 و12 تكمل صفحات قائمة في [مسارات الشركات](ventures/README.md) ولا تكررها: الصفحات هناك تسجل ما هو موثّق، وهنا التحليل الريادي.
 
@@ -259,6 +260,25 @@
 13. **الدرس.** الاستضافة المحلية **شرط دخول** لكثير من المشترين، لا سبب كافٍ لاختيارك. ولا تستشهد بترتيب على مؤشر دون نسخته وتاريخه.
 14. **فرصة مجاورة.** تطبيق وكيلي لقطاع واحد يعمل فوق بنية سيادية قائمة، بدل بناء بنية جديدة (انظر التحدي 12).
 
+## 13. DataLexing: حالة مقارنة، منصة عمل تسمّي الوكيل ولا تصفه
+
+**الفئة:** د · **الثقة:** متوسطة · **المصادر:** [A301](../SOURCES.md)، [A302](../SOURCES.md)، [A303](../SOURCES.md)
+
+1. **الخلفية.** شركة في الرياض أسسها Rayan Alfaheid وAbdulelah Alganas عام 2018، وأغلقت في نوفمبر 2022 جولة بذرة بثلاثة ملايين دولار بقيادة Sadu Capital ومشاركة Impact46. قدّمت نفسها حينها «منصة إنتاجية مدعومة بالبيانات»، وتقدّم نفسها اليوم «نظام عمل سعودياً قائماً على الذكاء الاصطناعي» باسم DataLexing 3.0.
+2. **المشكلة.** متخذ القرار ينتظر تقريراً يمر بتطبيقات ومنصات ومهندسي بيانات وتكاملات متعددة، وتُشكَّك دقته في الطريق، بحسب بيان الجولة.
+3. **ألم العميل.** بيانات تُدخل أكثر من مرة في أدوات لا يتصل بعضها ببعض، واشتراكات متفرقة، وجهات لا تريد أن تمر بياناتها بأدوات مستضافة خارج المملكة، بحسب تموضع الشركة.
+4. **المنتج.** مساحة عمل واحدة فيها جداول ونماذج ولوحات «كانبان» وتقارير حية وذكاء أعمال وسير عمل (Flow). وAI Builder ينشئ تقريراً أو مساحة عمل من وصف مكتوب. ويسمّي الموقع «DataLexing LLM» و«Agent AI» دون أن يصف ما يفعله أي منهما.
+5. **المعمارية.** **واقعة:** تُدخل البيانات مرة وتتوزع على سير العمل والتقارير، بحسب الموقع. **لم نجد في صفحات الشركة وصفاً لوكيل يختار خطوة أو ينفّذ فعلاً في نظام**؛ لذلك صُنّفت (د)، ويرتفع تصنيفها بأول وصف منشور للأفعال والضوابط.
+6. **سير العمل.** نموذج إدخال ← جدول ← سير عمل ← تقرير حي. مسار ثابت يرسمه المستخدم، وهذا تعريف الأتمتة في [منهج السجل](../02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md#ستة-أمور-لا-نخلط-بينها).
+7. **الإشراف.** غير متحقق علناً فيما يخص الوكلاء. الموقع يعلن عزل العمليات داخل مساحة العمل، وسجلات تدقيق في باقة المؤسسات.
+8. **العملاء والوصول.** شهادات من «جهة حكومية» غير مسمّاة، ولا عميل مسمّى في نص الموقع. القنوات: تسجيل ذاتي بسعر معلن، ومبيعات مؤسسية، ومشاركة في Black Hat MEA 2024 التي وصفها منظّمها بأنها شركة أدوات لتحليل البيانات وتصويرها.
+9. **الإيراد.** اشتراك شهري لكل مستخدم: 59 ريالاً لباقة Growth، و119 ريالاً لباقة Pro بحد أدنى خمسة مستخدمين، وباقة مؤسسات بسعر يُتفق عليه. وفي الموقع حاسبة تقارن الاشتراك بمجموع اشتراكات أدوات منفصلة.
+10. **الجذب.** أرقام من الشركة وحدها، **ومتباينة بين صفحاتها**: «أكثر من 220 منظمة و3,000 فريق في أكثر من 40 دولة» في الصفحة الرئيسية؛ و«أكثر من 200 شركة و21 قطاعاً حكومياً» في صفحة التعريف، التي تذكر في موضع آخر «أكثر من 5 قطاعات» و«أكثر من 5 دول» ثم «أكثر من 15 دولة». لا يُستشهد بأي منها رقماً مثبتاً.
+11. **الميزة.** يعلن الموقع الاستضافة والمعالجة داخل المملكة، ومنع تدريب مزوّدي النماذج على بيانات العملاء، والتوافق مع سياسات «سدايا» للذكاء الاصطناعي وإطار الهيئة الوطنية للأمن السيبراني، وشهادة ISO 27001، وعضوية «صُنع في السعودية»، والإدراج في القائمة الإلزامية للمنتجات الوطنية لدى هيئة المحتوى المحلي والمشتريات الحكومية. **كلها إفادات من الشركة؛ لم نفتح شهادة ولا صفحة جهة مانحة.**
+12. **المخاطر.** منافسة أدوات عمل عالمية بميزانيات أكبر؛ و«السيادة» حجة يكررها أغلب السوق (الحالة 12)؛ وتسمية «وكيل» دون وصف تدعو المشتري المدقق إلى سؤال لا جواب منشوراً عنه.
+13. **الدرس.** **اسم «Agent AI» في قائمة المزايا ليس دليلاً على وكيل.** اسأل: أي فعل ينفّذه، وفي أي نظام، وبأي صلاحية، ومن يوقفه؟ والدرس التجاري: سعر معلن بالريال مع صفة المنتج الوطني يفتحان باب المشتري الحكومي قبل أي حديث عن الذكاء الاصطناعي.
+14. **فرصة مجاورة.** وكيل واحد محدود فوق منصة عمل قائمة: يراقب مؤشراً في لوحة، ويفتح مهمة تصحيحية عند الانحراف، وينتظر موافقة المدير قبل إسنادها. يحتاج منفذ API، وهو متاح في باقتي Pro والمؤسسات.
+
 ---
 
 ## التحديات التطبيقية
@@ -437,6 +457,6 @@
 
 ## In English
 
-**Twelve case studies** of Saudi companies building AI and agentic AI, chosen for diversity in sector, architecture, business model and maturity: MOZN, COGNNA, Unifonic, Nabrah, Mawj, 009, Gaia, RIME, MABIEN, Nuxera AI (a comparison case: generative documentation, not an agent), Hatchio AI, and Takween with DEEP.SA. Each follows the same fourteen points, from background and customer pain to architecture, oversight, go-to-market, revenue, evidenced traction, advantage, risks, a lesson for founders and an adjacent opportunity. Facts carry a source number. Passages marked **"تفسير" (interpretation)** are the author's architectural reading, not company facts. Most sources are the companies' own materials or press that reports them, so **no case is independently verified**.
+**Thirteen case studies** of Saudi companies building AI and agentic AI, chosen for diversity in sector, architecture, business model and maturity: MOZN, COGNNA, Unifonic, Nabrah, Mawj, 009, Gaia, RIME, MABIEN, Nuxera AI (a comparison case: generative documentation, not an agent), Hatchio AI, Takween with DEEP.SA, and DataLexing (a second comparison case, added 15 December 2026: a work platform whose site names an "Agent AI" without describing what it does). Each follows the same fourteen points, from background and customer pain to architecture, oversight, go-to-market, revenue, evidenced traction, advantage, risks, a lesson for founders and an adjacent opportunity. Facts carry a source number. Passages marked **"تفسير" (interpretation)** are the author's architectural reading, not company facts. Most sources are the companies' own materials or press that reports them, so **no case is independently verified**.
 
 **Twelve founder challenges** turn the cases into hands-on work: a Saudi-dialect voice agent, an autonomous customer-care workflow, a physical-AI venture design, a governed fraud-investigation agent, an enterprise knowledge-and-action agent, a procurement workflow simulated on historical data before going live, a multi-agent industrial design, a supervised security triage agent, a local service-integration platform, an auditable insurance decision workflow, a specialized healthcare product, and a sovereign application that runs offline. Each defines the business problem, target customer, agent workflow, tools, MVP scope, deliverable, validation criteria, an indicative SAR price (an assumption), and security and governance requirements. All use invented data and the Academy's existing browser tools and n8n templates. None claims access to a company's systems or data.

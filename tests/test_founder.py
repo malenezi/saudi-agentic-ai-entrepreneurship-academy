@@ -130,7 +130,7 @@ class Data(unittest.TestCase):
             if not row["saudi"]:
                 self.assertIn(row["where"], build_founder.WHERE_EN, "no English label for " + row["where"])
         startups = read("06-case-studies", "saudi-agentic-startups.md").replace("**", "")
-        self.assertEqual(len(self.refs.lessons), 12)
+        self.assertEqual(len(self.refs.lessons), 13)
         for n, lesson in self.refs.lessons.items():
             self.assertIn(lesson, re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", startups), "startup %s" % n)
 
