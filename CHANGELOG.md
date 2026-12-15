@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Vision and mission: Arabic editorial refinement (15 December 2026)
+
+- **[Vision and mission](01-academy/vision-and-mission.md):** the introduction, vision and mission reworded in the owner's approved institutional Arabic, with no change of meaning. «التعريف» becomes «نبذة عن الأكاديمية» and the motto is set as a tagline. The English vision, mission and "What changed" paragraphs are aligned with the refined Arabic. The static page and the search index are rebuilt.
+
 ### DataLexing: a register entry and a thirteenth startup case (15 December 2026)
 
 - **[Landscape register](02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md):** DataLexing added as company 34, in the enterprise operations segment, classed **D** (analytics and workflow automation) with medium confidence. Its site names an "Agent AI" but describes tables, reports and fixed workflows; the class rises with the first published description of agent actions and controls.

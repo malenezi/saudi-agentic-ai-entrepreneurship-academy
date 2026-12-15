@@ -2,24 +2,24 @@
 
 # الرؤية والرسالة
 
-## التعريف
+## نبذة عن الأكاديمية
 
 **الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي**
-من المعرفة إلى تأسيس المشاريع، ومن استخدام الذكاء الاصطناعي إلى بناء الأعمال الذكية.
+*من المعرفة إلى تأسيس المشاريع، ومن استخدام الذكاء الاصطناعي إلى بناء الأعمال الذكية.*
 
-لم يعد الذكاء الاصطناعي أداة تجيب عن الأسئلة فحسب؛ بل صار «وكلاء» قادرين على التخطيط واستخدام الأدوات وتنفيذ مهام متعددة الخطوات ضمن حدود يرسمها الإنسان. هذا التحول يغيّر اقتصاديات تأسيس المشاريع: فريق صغير، أو مؤسس واحد، يستطيع اليوم أن يقدّم خدمة كانت تحتاج إلى قسم كامل.
+لم يعد الذكاء الاصطناعي مجرد أداة للإجابة عن الأسئلة، بل تطوّر ليصبح «وكلاء» قادرين على التخطيط، واستخدام الأدوات، وتنفيذ مهام متعددة الخطوات ضمن ضوابط يحددها الإنسان. يُعيد هذا التحول رسم اقتصاديات تأسيس المشاريع؛ إذ بات بإمكان فريق صغير —أو حتى مؤسس واحد— تقديم خدمات كانت تتطلب في السابق قسماً كاملاً.
 
-تهدف الأكاديمية إلى تمكين رواد الأعمال والمبتكرين وأصحاب المنشآت الصغيرة والمتوسطة في المملكة من استثمار هذا التحول: اكتشاف الفرص، والتحقق منها مع عملاء حقيقيين، وبناء الوكلاء، وتصميم نماذج الإيرادات، والإطلاق، ثم التوسع بحوكمة سليمة.
+تهدف الأكاديمية إلى تمكين رواد الأعمال، والمبتكرين، وأصحاب المنشآت الصغيرة والمتوسطة في المملكة من اغتنام هذا التحول؛ بدءاً من اكتشاف الفرص والتحقق منها مع عملاء حقيقيين، مروراً ببناء الوكلاء وتصميم نماذج الإيرادات، ووصولاً إلى الإطلاق والتوسع وفق حوكمة سليمة.
 
-تقدّم الأكاديمية نموذجاً تعليمياً مفتوح المصدر يجمع المعرفة التطبيقية والأدوات التقنية والمنهجيات الريادية ودراسات الحالة المرتبطة بالسوق السعودي. جميع المناهج والأدلة والقوالب منشورة للجميع، والمساهمة فيها مفتوحة.
+وتعتمد الأكاديمية نموذجاً تعليمياً مفتوح المصدر يجمع بين المعرفة التطبيقية، والأدوات التقنية، والمنهجيات الريادية، ودراسات الحالة المستمدة من السوق السعودي؛ حيث تُتاح جميع المناهج والأدلة والقوالب للعموم، مع فتح الباب أمام الجميع للمساهمة فيها وتطويرها.
 
 ## رؤيتنا
 
-أن نكون المرجع المفتوح الأول لكل من يريد تأسيس أو تشغيل أو تنمية مشروع قائم على الذكاء الاصطناعي الوكيلي في المملكة العربية السعودية.
+أن نكون المرجع المفتوح الأول لكل من يسعى إلى تأسيس مشروع قائم على الذكاء الاصطناعي الوكيلي، أو تشغيله، أو تنميته في المملكة العربية السعودية.
 
 ## رسالتنا
 
-تحويل تقنيات الذكاء الاصطناعي الوكيلي إلى فرص ريادية ومنتجات وخدمات ذات أثر اقتصادي مستدام، عبر محتوى عربي عملي مفتوح، مرتبط بالسوق والأنظمة ومسارات التمويل في المملكة.
+تحويل تقنيات الذكاء الاصطناعي الوكيلي إلى فرص ريادية، ومنتجات، وخدمات ذات أثر اقتصادي مستدام؛ وذلك عبر محتوى عربي تطبيقي مفتوح، يرتبط بواقع السوق، والأنظمة، ومسارات التمويل في المملكة.
 
 ## ما نؤمن به
 
@@ -45,11 +45,11 @@
 
 # Vision and mission (English)
 
-**Vision.** To be the leading open reference for anyone who wants to start, run or grow a business built on agentic AI in Saudi Arabia.
+**Vision.** To be the leading open reference for anyone seeking to establish, operate, or grow a venture built on agentic AI in the Kingdom of Saudi Arabia.
 
-**Mission.** To turn agentic AI into entrepreneurial opportunities, products and services with lasting economic impact, through practical, open, Arabic content tied to the Kingdom's market, regulations and funding pathways.
+**Mission.** To turn agentic AI technologies into entrepreneurial opportunities, products, and services with sustainable economic impact, through open, applied Arabic content grounded in the realities of the Kingdom's market, regulations, and funding pathways.
 
-**What changed.** AI has moved from answering questions to agents that plan, use tools and complete multi-step tasks within human-set limits. That changes the economics of starting a company: a small team, or a single founder, can now deliver a service that once needed a department.
+**What changed.** Artificial intelligence is no longer merely a tool for answering questions. It has evolved into agents capable of planning, using tools, and carrying out multi-step tasks within controls set by humans. This shift is redrawing the economics of venture creation: a small team, or even a single founder, can now deliver services that once required an entire department.
 
 **What we believe.** Entrepreneurship before technology. Arabic first. Local in substance. Open to all. Responsible by design: agents act within defined authority and people own consequential decisions.
 
