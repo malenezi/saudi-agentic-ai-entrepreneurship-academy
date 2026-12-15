@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+### Adoption layer: three pathways, the first 60 minutes, institutions, a shorter homepage (15 December 2026)
+
+- **Three pathways** lead the site: I want to explore, I want to build, I want to launch or transform a business ([`pathways.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) and `.en.html`). Each step points at existing catalog resources and continues into the six journeys and the quick wins, which keep their addresses. Five short routes by role sit on the same page. Where the academy does not fully support a step, the page says so; no content was written to fill a gap.
+- **Your first 60 minutes** ([`first-hour.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html) and `.en.html`): four steps (10, 15, 20 and 15 minutes) from existing resources. Each step says what the resources themselves state about their time; the fourth is flagged for review because no single resource supports it.
+- **For universities and organizations** ([`institutions.html`](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) and `.en.html`) with six delivery models, each labelled "existing plan" or "suggested", and the [institutional adoption package](08-community/institutional-adoption-package.md). No institution has delivered the material; the pages say so.
+- **Homepage** rebuilt in both languages around the pathways, with the agreed headline and two calls to action. The earlier sections are kept word for word in folds. Height fell from 13,875 to 6,402 px at desktop width and from 27,585 to 11,585 px on a phone.
+- **Navigation:** Home · Pathways · First 60 minutes · Resource library · Founder tools · Cases · Saudi market · Courses · For institutions · About, with the language switch in the bar on the landing pages.
+- **Library:** five filters visible and five folded; results in pages of 24; two filter columns on phones. The Arabic library page fell from 127,930 to under 9,000 px at 390 px.
+- **Fixes:** an empty favicon on the landing and library pages (they caused a 404); the banner no longer pushes the entry points down on phones.
+- **Builder and checks:** `tools/build_pathways.py`, `tools/pathways_data.py`, `make pathways`, a CI step and [`tests/test_pathways.py`](tests/test_pathways.py).
+- **Docs:** [`reports/adoption-transformation-report.md`](reports/adoption-transformation-report.md) (audit, architecture, mapping, backlog, risks) and [`ecosystem/adoption-strategy.md`](ecosystem/adoption-strategy.md) (outreach, repurposing, ambassadors, demonstrations, challenge pilot, measurement, validation plan, 90-day roadmap; all proposed, none carried out).
+- **Not changed:** no course, framework, tool or agent added; no file moved, renamed or deleted; no registration, payment or tracking; version, freeze and cohort status.
+
 ### Search, domain tags, English browser tools and founder sessions (10 December 2026)
 
 - **Search:** [`assets/site/search-core.js`](assets/site/search-core.js) ranks the library and the Start here finder with BM25, a light Arabic stemmer and 239 Arabic/English synonym pairs drawn from the course glossaries. Each result shows the words that matched. No dependency, nothing sent.

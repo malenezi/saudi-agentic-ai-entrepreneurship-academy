@@ -20,6 +20,8 @@ All three read the same index, `catalog/catalog.json`. The founder pages hold no
 
 ## Navigation
 
+> **Updated 15 December 2026.** The bar now has ten items: Home · Pathways · First 60 minutes · Resource library · Founder tools · Cases · Saudi market · Courses · For institutions · About. "Start here" and "Quick wins" keep their addresses and are reached from the homepage and from each pathway. See the [adoption transformation report](../reports/adoption-transformation-report.md). The text below describes the bar as it was on 10 December.
+
 One list of nine sections, defined once in `tools/site_nav.py` and used by every builder (static pages, landing pages, library, hub, diagnostic, venture toolkit, method library, founder pages) and by the hand-written `tools.html`:
 
 Home · Start here · Resource library · Quick wins · Founder tools · Cases by problem · Saudi market · Structured learning · About

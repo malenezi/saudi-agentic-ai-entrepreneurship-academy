@@ -69,7 +69,7 @@ class LandingPage(unittest.TestCase):
                     href = href[len("read.html?p="):]  # the reader shows a Markdown file of the repository
                 else:
                     href = href.split("?", 1)[0]  # explore.html?aud=sme is a filtered view of explore.html
-                if not href.startswith("http"):
+                if not href.startswith(("http", "data:")):  # data: is the empty favicon, which stops a request for /favicon.ico
                     self.assertTrue(os.path.exists(os.path.join(ROOT, href)), "%s: %s" % (name, href))
 
     def test_the_two_landing_pages_link_each_other_and_declare_their_language(self):
