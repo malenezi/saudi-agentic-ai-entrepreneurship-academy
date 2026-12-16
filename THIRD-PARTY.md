@@ -16,6 +16,7 @@ One exception, outside teaching and testing: the builder of the video series in 
 | Markdown renderer for the site's reader | `assets/vendor/marked.min.js`, loaded by `read.html` | [marked](https://github.com/markedjs/marked) 15.0.12, copied unchanged from the npm package, MIT; its copyright notice is kept at the top of the file |
 | Academy brand assets | `assets/brand/` | Made for this repository; CC BY 4.0 with the rest of the content |
 | Video series | `assets/videos/*.mp4` | Made for this repository from `tools/video_series/`; CC BY 4.0. Three outside components are inside the rendered files: see the next table |
+| Opening photograph of one reference article | `assets/articles/low-fidelity-design-sketchbook.jpg` | Supplied by the Academy's author on 16 December 2026 as a licensed image (original file name `licensed-image.jpeg`). **Not covered by CC BY 4.0**; source and licence terms not yet recorded. See [`assets/articles/README.md`](assets/articles/README.md) |
 
 ## Adapted text
 

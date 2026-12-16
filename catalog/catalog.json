@@ -10579,6 +10579,38 @@
    "dom": []
   },
   {
+   "id": "03-courses-low-fidelity-design-guide",
+   "p": "03-courses/low-fidelity-design-guide.md",
+   "pillar": "academy",
+   "type": "pathway",
+   "t_ar": "اطلبوا تصميماً منخفض الدقة، مبكراً ودائماً: كيف توفّرون أسابيع من التطوير قبل كتابة أول سطر برمجي؟",
+   "t_en": "Ask for low-fidelity design, early and always: saving weeks of development before the first line of code",
+   "d_ar": "مقال مرجعي: درجة دقة التصميم ثمنٌ للتعلّم؛ ثلاث درجات وثلاثة أسئلة، وجلسة التجريد، وموضع الذكاء الاصطناعي والوكلاء، ودورة عمل من خمس مراحل.",
+   "d_en": "Reference article: design fidelity as the price of learning; three levels and three questions, the strip-down session, where AI and agents fit, and a five-stage cycle.",
+   "stages": [
+    "validate",
+    "build"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "developer",
+    "incubator",
+    "trainer"
+   ],
+   "tasks": [
+    "opportunity"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/03-courses/low-fidelity-design-guide.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": []
+  },
+  {
    "id": "03-courses-01-opportunity-syllabus",
    "p": "03-courses/01-opportunity/syllabus.md",
    "pillar": "academy",
