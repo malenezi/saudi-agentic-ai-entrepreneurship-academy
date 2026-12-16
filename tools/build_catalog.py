@@ -343,6 +343,12 @@ def collect():
                       d_en="Reference article: five capabilities for turning a product into paying customers, with a 14-day validation plan.",
                       stages=["validate", "commercialise"], aud=["founder", "startup", "developer", "incubator", "trainer"],
                       tasks=["opportunity", "sell"]))
+    # A reference article across the courses: design fidelity as the cost of learning, before and during the build.
+    items.append(item("03-courses/low-fidelity-design-guide.md", "academy", "pathway",
+                      d_ar="مقال مرجعي: درجة دقة التصميم ثمنٌ للتعلّم؛ ثلاث درجات وثلاثة أسئلة، وجلسة التجريد، وموضع الذكاء الاصطناعي والوكلاء، ودورة عمل من خمس مراحل.",
+                      d_en="Reference article: design fidelity as the price of learning; three levels and three questions, the strip-down session, where AI and agents fit, and a five-stage cycle.",
+                      stages=["validate", "build"], aud=["founder", "startup", "developer", "incubator", "trainer"],
+                      tasks=["opportunity"]))
 
     # Pillar 8: opportunities and community.
     for rel, aud in [("opportunities/README.md", ["sme", "founder", "startup", "incubator"]), ("challenge/README.md", ["founder", "startup", "incubator"]),
@@ -793,6 +799,7 @@ def knowledge(data):
             "- [إطار المعرفة بالسوق السعودي](../02-saudi-market-knowledge-framework/README.md): الأنظمة والجهات والتمويل والقطاعات.",
             "- [مكتبة المنهجيات والنماذج](../library.html): بطاقة لكل منهجية تستخدمها الدروس.",
             "- [من Builder إلى Founder Closer](../03-courses/founder-closer-guide.md): مقال مرجعي في التحقق التجاري والتوزيع وإغلاق القرار، يحيل إلى دروس المقررين 1 و3.",
+            "- [اطلبوا تصميماً منخفض الدقة، مبكراً ودائماً](../03-courses/low-fidelity-design-guide.md): مقال مرجعي في درجة دقة التصميم وتكلفة التعلّم قبل البناء، يحيل إلى دروس المقررات 1 و2 و3.",
             "- [مسرد المقرر 1](../03-courses/01-opportunity/glossary.md) و[مسرد المقرر 2](../03-courses/02-build/glossary.md).", "",
             "</div>", "", "## In English", "",
             "The 28 lessons of the four courses, regrouped by topic so that each can be read on its own, without enrolling or "
