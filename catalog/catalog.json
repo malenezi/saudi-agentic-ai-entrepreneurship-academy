@@ -5311,6 +5311,34 @@
    "dom": []
   },
   {
+   "id": "05-agentic-ai-lab-exercises-a5-handover-check",
+   "p": "05-agentic-ai-lab/exercises/a5-handover-check.md",
+   "pillar": "lab",
+   "type": "exercise",
+   "t_ar": "A5: هل آخر فحص يخصّ النسخة التي بين يديك؟",
+   "t_en": "A5: Does the last check belong to the version in your hands?",
+   "d_ar": "المساعد البرمجي يسلّمك النموذج الأولي ومعه جملة مطمئنة: «اكتمل العمل ونجح الفحص». والجملة قد تكون صادقة وقت كتابتها، ثم يتغيّر الملف بعدها. نتيجة الفحص تخص الملف الذي فُحص، لا الملف الذي يحمل اسمه اليوم. هذا التمرين يدرّبك على سؤال واحد تطرحه قبل أن يرى أي مستخدم نموذجك: هل آخر فحص ناجح مسجَّل يخص النسخة التي بين يديّ الآن؟",
+   "d_en": "",
+   "stages": [
+    "build"
+   ],
+   "aud": [
+    "student",
+    "developer",
+    "founder"
+   ],
+   "tasks": [],
+   "ev": "documented",
+   "nature": "",
+   "time_en": "45 minutes",
+   "href": "pages/05-agentic-ai-lab/exercises/a5-handover-check.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": []
+  },
+  {
    "id": "05-agentic-ai-lab-exercises-b1-agent-messages-in-arabic",
    "p": "05-agentic-ai-lab/exercises/b1-agent-messages-in-arabic.md",
    "pillar": "lab",

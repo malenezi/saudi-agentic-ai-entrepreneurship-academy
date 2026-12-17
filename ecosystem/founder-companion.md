@@ -12,7 +12,7 @@
 
 | Layer | Status | Where |
 |---|---|---|
-| Resource index with metadata | **Implemented** | `catalog/catalog.json` (428 resources, built by `tools/build_catalog.py`) |
+| Resource index with metadata | **Implemented** | `catalog/catalog.json` (429 resources, built by `tools/build_catalog.py`) |
 | Problem and output fields for retrieval | **Implemented** where the repository states them | `problem_*`, `use_*`, `out_ar`, `time_*` in the catalog |
 | Intent routing to six journeys | **Implemented** | `tools/founder_data.py` (`INTENT_WORDS`) |
 | Ranked word search (option B) | **Implemented** | `assets/site/search-core.js`, used by the library (inlined) and the finder (`assets/site/finder.js`) |

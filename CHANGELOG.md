@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Lab exercise A5: does the last check belong to the version in your hands? (17 December 2026)
+
+- **[`a5-handover-check.md`](05-agentic-ai-lab/exercises/a5-handover-check.md):** a 45-minute exercise inside A4, before the first prototype session. The learner reads an invented handover left by a coding assistant (handover file, work log, notes, an archived handover), compares the prop's fingerprint with the one recorded at the last passing check, and writes a verdict in eight JSON fields before running anything. Optionally a fresh assistant session judges the same folder. Then the interrupted check is rerun, and it fails on the browser storage the late edit added.
+- **[`handover_check.py`](05-agentic-ai-lab/exercises/a5-handover-check/handover_check.py):** standard library, read-only, four commands: `fingerprint`, `check` (four rules of A4), `grade`, `self-check` (nine wrong verdicts rejected). Thirteen tests in `tests/test_a5_handover_check.py`.
+- **Origin:** the idea comes from the `check-handoff` example of Planning with Files (MIT), proposed by its author. Adapted, not linked from the exercise: the scenario, the files, the fingerprint step and the script are the Academy's own. Credit and licence notice in [`THIRD-PARTY.md`](THIRD-PARTY.md).
+- **Counts:** nineteen exercises, five of them on the Academy's own tools; the lab README's English row, which still said fourteen, is corrected.
+- **Evidence level:** commands run on the fixture on Python 3.13 only; invented throughout; not tried with learners.
+
 ### Reference article: Ask for low-fidelity design, early and always (16 December 2026)
 
 - **[`03-courses/low-fidelity-design-guide.md`](03-courses/low-fidelity-design-guide.md):** a standalone Arabic reference article built by merging two drafts supplied by the Academy's author into one text (verify, then build). Fourteen sections: two opening scenes, what low fidelity buys, three levels of fidelity and the one question each may answer, why withdrawing a finished design becomes a social decision, two hypothetical Saudi examples (subscription plans for a small-store system; a clinic-booking agent), testing on paper, AI in four places, the agent as the team's research assistant and the agent as the product, who decides the level of fidelity, six ways to ask without insult, the strip-down session, when to raise fidelity, and a five-stage cycle with its measures. Added for the reference: learning objectives, a reading route for three audiences, a glossary, seven exercises, measurable outcomes, references and an English summary. Placed beside the planning guide and the Founder Closer article.
