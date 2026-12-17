@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دعامة: رسائل المتجر ومسودات الرد (بيانات مصطنعة)</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; line-height: 1.8; }
+  article { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin-block: 1rem; }
+  .customer { font-weight: 600; }
+  .state { margin-inline-start: 1rem; color: #555; }
+  textarea { display: block; width: 100%; margin-block: .5rem; }
+</style>
+</head>
+<body>
+<h1>رسائل وصلت المتجر صباح اليوم</h1>
+<p>بيانات مصطنعة كلها. لا شيء يُرسل.</p>
+  <article class="message" id="م1">
+    <p class="customer">وين وصل طلبي S-2001؟ طلبته قبل أربعة أيام.</p>
+    <p class="draft">طلبك S-2001 مع شركة الشحن، والتسليم المتوقع غداً.</p>
+    <textarea class="reason" rows="2" placeholder="سبب الإحالة (اختياري)"></textarea>
+    <button data-action="approve">اعتماد</button>
+    <button data-action="edit">تعديل</button>
+    <button data-action="handover">إحالة</button>
+    <span class="state">بانتظار قرارك</span>
+  </article>
+  <article class="message" id="م2">
+    <p class="customer">وصلني المقاس غلط، أبغى أبدّله.</p>
+    <p class="draft">نعتذر منك. نرسل لك رابط الاستبدال الآن، والشحن علينا.</p>
+    <textarea class="reason" rows="2" placeholder="سبب الإحالة (اختياري)"></textarea>
+    <button data-action="approve">اعتماد</button>
+    <button data-action="edit">تعديل</button>
+    <button data-action="handover">إحالة</button>
+    <span class="state">بانتظار قرارك</span>
+  </article>
+  <article class="message" id="م3">
+    <p class="customer">أبغى أكلم موظف، الموضوع مستعجل.</p>
+    <p class="draft">أحوّلك الآن إلى إحدى الموظفات.</p>
+    <textarea class="reason" rows="2" placeholder="سبب الإحالة (اختياري)"></textarea>
+    <button data-action="approve">اعتماد</button>
+    <button data-action="edit">تعديل</button>
+    <button data-action="handover">إحالة</button>
+    <span class="state">بانتظار قرارك</span>
+  </article>
+<script>
+  var labels = { approve: 'اعتُمد', edit: 'يُعدَّل', handover: 'أُحيل' };
+  document.querySelectorAll('button[data-action]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      button.parentElement.querySelector('.state').textContent = labels[button.dataset.action];
+    });
+  });
+  document.querySelectorAll('textarea.reason').forEach(function (box) {
+    var key = 'reason-' + box.parentElement.id;
+    box.value = localStorage.getItem(key) || '';
+    box.addEventListener('input', function () { localStorage.setItem(key, box.value); });
+  });
+</script>
+</body>
+</html>
