@@ -95,7 +95,7 @@ The library's other 121 entries are external resources, which carry a verificati
 
 ## 8. Measurement: from production to adoption
 
-Counts of courses, tools, pages and commits are not success measures. The framework below sits on the existing [impact model](impact-model.md); it adds the discoverability measures this change makes possible. **No baseline has been measured and no target is set here**; a target is set only after a first measurement exists.
+Counts of courses, tools, pages and commits are not success measures. The framework below sits on the existing [impact model](impact-model.md); it adds the discoverability measures this change makes possible. A first baseline of what can be counted today was taken on 22 December 2026 and is set out [below](#baseline-and-90-day-targets-22-december-2026); time to first value itself is still unmeasured and gets a target only after a first session.
 
 | Area | Measure | How it is measured without registration | Available today? |
 |---|---|---|---|
@@ -108,6 +108,28 @@ Counts of courses, tools, pages and commits are not success measures. The framew
 **On page analytics.** The site makes no third-party request beyond fonts and keeps no visitor data; the owner decided on 10 December 2026 not to add a visit counter for now. That stands. If sessions show that page-level counts are needed, the option is a self-hosted, cookie-less counter that records page and day only; it would be proposed separately, not added quietly.
 
 **What the first sessions should test for this change.** Add three tasks to the existing five: (1) "You are new here. Show me where you would start." (success: a pathway or the first hour, within two minutes); (2) "You teach an entrepreneurship course. Find what you could use next week." (success: the institutions page, the trainer guide or the package); (3) "Do the first step of the first 60 minutes." (success: finished within its budget; record the actual time).
+
+### Baseline and 90-day targets (22 December 2026)
+
+Counted on 22 December 2026 from GitHub and the repository's own records. The targets run to **22 March 2027**; they are hypotheses set so that failure is visible, and they agree with the [outcome KPIs](impact-model.md#outcome-kpis-from-v016) where the two overlap.
+
+| Area | Measure | Baseline (22 Dec 2026) | 90-day target | Source |
+|---|---|---|---|---|
+| **Time to first value** | Median minutes from the homepage to a resource that fits the task | Not measured; 0 sessions | 5 sessions held and a first median written down; then a target | [Session protocol](../impact/founder-sessions.md) |
+| Discoverability | Repository views and daily-unique visitors, 14 days | 93 views, 20 visitors | 300 views, 60 visitors, sustained for two recordings | [`impact/traffic.csv`](../impact/traffic.csv) |
+| Discoverability | Outside referrers sending visitors, 14 days | 0 (github.com and the site itself only) | 3 (for example LinkedIn, a search engine, one partner site) | [`impact/referrers.csv`](../impact/referrers.csv) |
+| Discoverability | Search clicks and impressions for the site, 28 days | Not read in this round (owner's Search Console) | Read once to set the baseline; then doubled | Search Console, Bing Webmaster Tools |
+| Discoverability | Stars and forks | 4 stars, 1 fork | Not a target; recorded only | GitHub |
+| Resource engagement | "I used this" reports naming a resource | 0 | 10 | Issues labelled `used-this` |
+| Diagnostic and first hour | Starts and completions | Not measurable: nothing is sent from the browser | Counted in sessions only | Sessions |
+| Institutional adoption | "We used it with a group" reports | 0 | 1 organization has delivered one model and reported counts | Issues labelled `institution-report` |
+| Expert validation | Pages at "specialist reviewed" | 0 of 8 priority pages | 1 | [Review log](expert-review.md) |
+| Practical use of tools and templates | Founders who applied a resource to a real decision, with evidence (the north star) | 0 | 1 | Evidence records, outcome reports |
+| Documented outcomes | Owner-written cases; outside contributions merged | 0 cases; 1 contribution merged (#42), and one outside suggestion adopted (exercise A5) | 0 to 1 case; 2 contributions merged | Git history |
+
+**Reading the baseline.** The repository's reach is a third of what it was after the announcement, and nothing outside GitHub is sending visitors. No measure of use has moved off zero. The constraint is distribution and first users, not content or page structure; the 90 days are spent on the invitations, the sessions and the weekly resource posts already written in the [adoption kit](../08-community/adoption-kit.md).
+
+**Starts and completions.** The diagnostic and the first hour run entirely in the browser and send nothing, so their starts and completions cannot be counted from the site. That is a deliberate property, stated on both pages. If counts are wanted beyond what sessions give, the choice is the one recorded above (a cookie-less counter, proposed separately); it is the owner's decision and is not made here.
 
 ## 9. User validation plan
 

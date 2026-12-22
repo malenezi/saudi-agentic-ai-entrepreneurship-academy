@@ -86,6 +86,44 @@ Read in the owner's Search Console on 4 December 2026:
 - The library's filters are in the address (`explore.html?type=external&q=تمويل`), so a filtered view is shareable too. Every resource already had its own static page; external records open on their hub card (`hub.html#SFH-001`).
 - One navigation on every generated page gives search engines and visitors the same internal links. Details in [the founder experience architecture](founder-experience.md).
 
+## Visibility round (22 December 2026)
+
+An audit of the repository page, both READMEs, the site's metadata and the two companion repositories, followed by the changes below. Nothing was added to the content.
+
+**Found in good order and left alone:** the About description, the site address and twenty topics on GitHub (the maximum); canonical addresses and `hreflang` pairs on the generated pages; the sitemap (606 addresses, served as valid XML); links between this repository, Riyada and Bayan in all six READMEs; the licence split between content and code.
+
+| Changed | Where |
+|---|---|
+| A social preview image, 1280 × 640, that states the offer and the three ways in and reads at thumbnail size; the banner was unreadable there | [`assets/brand/social-preview.png`](../assets/brand/social-preview.png), and a 75 KB JPEG as `og:image` on every page |
+| A real page icon; every page had an empty one, so tabs, bookmarks and search results showed nothing | `assets/brand/favicon-48.png`, `favicon-192.png` |
+| `og:image` size, Twitter card and `x-default` on the pages that lacked them (diagnostic, hub, library, venture toolkit, static pages); canonical and Open Graph on the methodology library and the workbook, which had none | The page builders in `tools/` |
+| Both READMEs open with the offer in one line, the three pathways as the first thing to click, the first hour, the diagnostic, the page for institutions and the review programme, then status badges | `README.md`, `README.en.md` |
+| Status badges are shown on GitHub only: the static pages leave them out, so the site still asks no other host for anything but its fonts | `<!-- github-only -->` blocks, `tools/build_pages.py` |
+| The citation file names both licences, the author's ORCID and the site address; the READMEs say what each licence covers and why GitHub's sidebar shows one | `CITATION.cff`, `LICENSE-CONTENT.md`, READMEs |
+| An issue chooser with direct links for newcomers and institutions, and a report form for organizations | `.github/ISSUE_TEMPLATE/` |
+
+**`robots.txt`, re-checked.** `malenezi.github.io/robots.txt` still answers 404, and so does the root of `malenezi.github.io` itself: there is no user site, so a root `robots.txt` naming the sitemap cannot be added from this repository. Crawlers read a missing file as "everything allowed", and the sitemap is submitted in Search Console and Bing directly, so nothing is lost.
+
+**Not done, on purpose.** GitHub Discussions stay off: with no reports and four stars, an empty forum would signal inactivity, and the issue forms already take questions without Git. The sitemap carries no `hreflang` entries, because every paired page already declares them in its head. The companions' READMEs are not touched: their links here are present and correct.
+
+### The owner's steps on GitHub
+
+1. **Social preview:** repository Settings → General → Social preview → Edit → upload `assets/brand/social-preview.png`. GitHub offers no other way to set it. Do the same on Riyada and Bayan only if each gets an image of its own.
+2. **Pin the three repositories** on the profile (Customize your pins): this repository first, then Riyada and Bayan.
+3. **Release:** the latest release, v0.16, is from 4 December; more than twenty pull requests have merged since. A v0.17 release would bring the release page level with the README.
+
+### Directories: prepared, not submitted
+
+Ordered by fit. Each list has its own rules; read its contribution guide before opening a pull request or filling its form, and send one at a time.
+
+| Directory | Why it fits | Entry to submit | Readiness |
+|---|---|---|---|
+| **SHMS, the Saudi OER network** (National eLearning Center) | A national repository of open educational resources in Arabic; the reference is CC BY 4.0, an open licence of the kind such repositories look for | The four courses and the knowledge framework as separate resources, each with its Arabic title, description, licence and link | Ready on the repository's side; needs the owner's account and SHMS's own metadata form |
+| **OER Commons** | The international OER library; accepts Arabic material and CC BY 4.0 | One record for the reference, one for the instructor kit | Ready; needs the owner's account |
+| **GitHub topic pages** (`agentic-ai`, `saudi-arabia`, `open-education`, `arabic`) | Already listed through the repository's topics; ranking there follows stars and activity | Nothing to submit | Listed |
+| **Curated lists of agent learning resources** (for example `awesome-agent-learning`, `awesome-agentic-engineering-resources`) | They list courses and guides, not only tools | One line: "Saudi Agentic AI Entrepreneurship Academy: an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: courses, labs, runnable agent templates and browser tools. CC BY 4.0 and Apache-2.0." | **Wait.** Such lists usually judge by use and stars; submit after the first reviews and "used this" reports, or the entry is likely to be declined |
+| **Curated lists of Arabic open-source and Arabic NLP resources** | Arabic-first material is scarce in them | The same line, in the list's language | The same condition; check that the list is still maintained first |
+
 ## Still to do
 
 Measure which questions bring visitors (once level 1 measurement allows it); add the site to Bing Webmaster Tools (the owner's sign-in); re-read the Search Console sitemap status after a week.

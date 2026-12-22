@@ -1,0 +1,72 @@
+name: We used it with a group · استخدمناه مع مجموعة
+description: A university, incubator, accelerator, support organization, community or trainer delivered a session or programme with the reference. Counts are enough; names are optional. · جهة أو مدرّب قدّم جلسة أو برنامجاً بموارد المرجع. تكفي الأعداد، والأسماء اختيارية
+title: "استخدام مؤسسي: "
+labels: ["institution-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **هذا البلاغ علني.** لا تكتب أسماء المشاركين ولا بياناتهم. اسم الجهة اختياري، ولا يُذكر في المرجع إلا بموافقتها المكتوبة. يُسجَّل البلاغ «مُدَّعى» إلى أن يرى مراجع دليله، كما في [سجل الأثر](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/impact/README.md).
+        **This issue is public.** No participant names or personal data. The organization's name is optional and is never listed in the reference without its written consent. A report is recorded as "claimed" until a reviewer has seen its evidence.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: نوع الجهة · Kind of organization
+      options:
+        - جامعة أو كلية · University or college
+        - مركز ريادة أعمال · Entrepreneurship centre
+        - حاضنة أو مسرّعة · Incubator or accelerator
+        - جهة داعمة للمنشآت الصغيرة والمتوسطة · SME support organization
+        - جمعية مهنية · Professional association
+        - مجتمع تقني أو مطوّرين · Developer or technology community
+        - مدرّب مستقل · Independent trainer
+        - غير ذلك · Other
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: نموذج التطبيق · Delivery model
+      description: كما في صفحة الجهات · As listed on the institutions page
+      options:
+        - تعريف في 60 دقيقة · A 60-minute introduction
+        - ورشة 90 دقيقة · A 90-minute workshop
+        - برنامج تمهيدي في أربعة أسابيع · A four-week introductory programme
+        - رحلة المشروع في اثني عشر أسبوعاً · The twelve-week venture journey
+        - فصل دراسي في خمسة عشر أسبوعاً · A fifteen-week semester
+        - إحالة إلى مورد بعينه · Pointing to one specific resource
+        - غير ذلك · Other
+    validations:
+      required: true
+  - type: input
+    id: resources
+    attributes:
+      label: الموارد التي استُخدمت · Resources used
+      description: أسماء الصفحات أو روابطها · Page names or links
+    validations:
+      required: true
+  - type: input
+    id: counts
+    attributes:
+      label: الأعداد · Counts
+      description: عدد الجلسات، وعدد المشاركين، وعدد من أتمّوا · Sessions held, participants, and how many finished
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: ما الذي حدث؟ · What happened?
+      description: ما نفع، وأين توقف المشاركون، وما ينقص. ما لم ينفع يهمّنا بالقدر نفسه · What worked, where participants stopped, what was missing. What did not work matters as much
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: اسم الجهة (اختياري) · Organization name (optional)
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: الموافقة · Consent
+      options:
+        - label: أوافق على ذكر الأعداد مجمّعةً في سجل الأثر، دون أسماء · The counts may appear, aggregated and without names, in the impact ledger
+          required: true

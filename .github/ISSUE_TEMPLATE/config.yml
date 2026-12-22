@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ابدأ من هنا · Start here
+    url: https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html
+    about: لست متأكداً من أين تبدأ؟ ثلاثة مداخل وأول 60 دقيقة · Not sure where to begin? Three ways in and a first 60 minutes.
+  - name: للجامعات والحاضنات والجهات الداعمة · For universities, incubators and support organizations
+    url: https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html
+    about: كيف تستخدم المرجع مع مجتمعك، وحقيبة التبنّي المؤسسي · How to use the reference with your community, and the adoption package.
+  - name: مسألة أمنية · Security issue
+    url: https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/security/policy
+    about: لا تفتح بلاغاً عاماً لمسألة أمنية · Please do not open a public issue for a security problem.

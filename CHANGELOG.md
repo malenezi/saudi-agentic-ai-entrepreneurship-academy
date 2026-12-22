@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Visibility, credibility and measurement: no new content (22 December 2026)
+
+- **Audit first.** The repository page, both READMEs, the site's metadata, the sitemap, the licences, the citation file, the issue forms, the measurement records and the two companion repositories were read as they stand. What was already in order (About text, topics, site address, canonical and `hreflang`, companion links) is left alone; the findings and the changes are in [`ecosystem/discoverability.md`](ecosystem/discoverability.md#visibility-round-22-december-2026).
+- **READMEs:** the first screen now states the offer, puts the three pathways (explore, build, launch) first with one link each, then the first 60 minutes, the diagnostic, the page for institutions and the review programme. Status badges added, shown on GitHub only. Nothing below the opening is removed.
+- **Social preview and icon:** [`assets/brand/social-preview.png`](assets/brand/social-preview.png) (1280 × 640) and a page icon cut from the banner. Every page's `og:image` is the new image; pages that lacked the image size, a Twitter card or `x-default` have them; the methodology library and the workbook have a canonical address and Open Graph for the first time.
+- **Licence and citation:** [`CITATION.cff`](CITATION.cff) names both licences (it named CC BY 4.0 alone while GitHub's sidebar showed Apache-2.0 alone), the author's ORCID and the site address. The READMEs say what each licence covers. No licence is changed.
+- **Contribution:** an issue chooser with direct links, and a ["We used it with a group"](.github/ISSUE_TEMPLATE/institution-report.yml) form for organizations and trainers, which is how institutional use is counted.
+- **Measurement:** GitHub traffic recorded again (93 views, 20 visitors in 14 days; no outside referrer), and a first [baseline with 90-day targets](ecosystem/adoption-strategy.md#baseline-and-90-day-targets-22-december-2026). Time to first value stays the lead measure and stays unmeasured until a first session is held. No analytics added.
+- **Prepared for the owner, not done:** uploading the social preview, pinning the repositories, directory submissions (SHMS and OER Commons first), a v0.17 release.
+- **Evidence level:** unchanged everywhere. No user, reviewer or institution is claimed.
+
 ### Lab exercise A5: does the last check belong to the version in your hands? (17 December 2026)
 
 - **[`a5-handover-check.md`](05-agentic-ai-lab/exercises/a5-handover-check.md):** a 45-minute exercise inside A4, before the first prototype session. The learner reads an invented handover left by a coding assistant (handover file, work log, notes, an archived handover), compares the prop's fingerprint with the one recorded at the last passing check, and writes a verdict in eight JSON fields before running anything. Optionally a fresh assistant session judges the same folder. Then the interrupted check is rerun, and it fails on the browser storage the late edit added.
