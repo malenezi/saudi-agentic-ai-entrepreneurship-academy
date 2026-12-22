@@ -6,7 +6,34 @@
 
 **Saudi Agentic AI Entrepreneurship Academy (SAAEA)** · [English](README.en.md)
 
+<!-- github-only -->
+<p align="center">
+<a href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"><img alt="Website" src="https://img.shields.io/badge/live%20site-malenezi.github.io-0a2540?style=flat-square"></a>
+<a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/malenezi/saudi-agentic-ai-entrepreneurship-academy?style=flat-square&color=1fb6c1&label=release"></a>
+<a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/malenezi/saudi-agentic-ai-entrepreneurship-academy/ci.yml?branch=main&style=flat-square&label=checks"></a>
+<a href="LICENSE-CONTENT.md"><img alt="Content licence: CC BY 4.0" src="https://img.shields.io/badge/content-CC%20BY%204.0-1fb6c1?style=flat-square"></a>
+<a href="LICENSE"><img alt="Code licence: Apache-2.0" src="https://img.shields.io/badge/code-Apache--2.0-1fb6c1?style=flat-square"></a>
+<a href="CITATION.cff"><img alt="Cite this work" src="https://img.shields.io/badge/cite-CITATION.cff-0a2540?style=flat-square"></a>
+</p>
+<!-- /github-only -->
+
+> **ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.**
+>
 > مرجع مفتوح لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة، محتواه باللغة العربية أساساً: يُستخدم اليوم، دون تسجيل ودون انتظار فوج، لاكتشاف الفرص، وتصميم حلول الذكاء الاصطناعي القائمة على الوكلاء (Agentic AI) وبنائها، وتأسيس مشاريع قابلة للتشغيل والتوسع في السوق السعودي.
+
+### اختر مدخلك
+
+| [أريد أن أستكشف](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#explore) | [أريد أن أبني](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#build) | [أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#launch) |
+|---|---|---|
+| تعرف ما الوكيل الذكي وما ليس وكيلاً، وأين تقع الفرص في السوق السعودي، وكيف تتحول مشكلة متكررة إلى مشروع | تشغّل وكيلاً على جهازك، ثم تصمم وكيلك لعمل حقيقي، وتختبره وتقيّمه قبل أن تعرضه على أحد | تنتقل من فرصة محددة إلى نموذج عمل وسعر تعرف أساسه، وتعرف ما يلزمك نظامياً في المملكة، وكيف يدخل الوكيل منشأة قائمة دون أن يعطّلها |
+| **[ابدأ الاستكشاف ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#explore)** | **[ابدأ البناء ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#build)** | **[ابدأ الإطلاق ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#launch)** |
+
+- **لديك ساعة واحدة؟** [أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية.
+- **لديك مشروع؟** [شخّص جاهزيته](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) في نحو عشرين دقيقة.
+- **تمثّل جامعة أو حاضنة أو جهة داعمة؟** [صفحة الجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
+- **مختص يراجع؟** [برنامج المراجعة المتخصصة](ecosystem/expert-review.md).
+
+مجاناً، دون تسجيل، ومفتوح المصدر: المحتوى برخصة [CC BY 4.0](LICENSE-CONTENT.md) والشيفرة برخصة [Apache-2.0](LICENSE).
 
 نحو ثلثي المنشآت في المملكة لم تبدأ بعد في توظيف الذكاء الاصطناعي، وأغلب ما يجده من يريد أن يبني لها حلولاً محتوى عام بالإنجليزية لا يراعي أنظمة المملكة وسياقها. هذا المرجع يسد تلك الفجوة مجاناً: يأخذ رائد الأعمال أو صاحب المنشأة أو المطوّر من مشكلة حقيقية لدى منشأة سعودية إلى وكيل يعمل وعميل يدفع، ويعود إليه في كل مرحلة يحتاج فيها إلى معرفة أو أداة.
 
@@ -16,7 +43,7 @@
 
 ## ابدأ من هنا
 
-**جديد على المرجع؟** اختر أحد [المسارات الثلاثة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) (أريد أن أستكشف، أريد أن أبني، أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة)، أو ابدأ بـ[أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية. وللجامعات والحاضنات والمدرّبين صفحة [للجامعات والجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
+المداخل الثلاثة أعلاه تكفي للبداية. ومن أراد الوصول إلى مورد بعينه فهذه أبرز موارد المرجع، ولكل منها صفحة قائمة بذاتها تصلح للمشاركة:
 
 | | المدخل | المخرج الرئيس |
 |---|---|---|
@@ -46,7 +73,7 @@
 
 أسّسها ويشرف عليها **أ.د. ممدوح العنزي** مبادرةً شخصية مستقلة، وتتطور بمساهمات المجتمع.
 
-**الحالة:** الإصدار 0.16، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) بعد رفع تجميد المحتوى، ومعه تحسينات لم تُصدر بعد في رقم جديد: تجربة المؤسس، والبحث المرتَّب، والأدوات بالإنجليزية ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 10 ديسمبر 2026
+**الحالة:** الإصدار 0.16، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) بعد رفع تجميد المحتوى، ومعه تحسينات لم تُصدر بعد في رقم جديد: تجربة المؤسس، والبحث المرتَّب، والأدوات بالإنجليزية ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 22 ديسمبر 2026
 
 | زيارتك الأولى؟ | تريد التصفح على الموقع؟ | تريد المساهمة؟ |
 |---|---|---|
@@ -298,10 +325,21 @@ flowchart LR
 
 ## الترخيص والاستشهاد
 
-- المحتوى التعليمي: [CC BY 4.0](LICENSE-CONTENT.md)
-- الشيفرة البرمجية: [Apache-2.0](LICENSE)
-- مواد الأطراف الأخرى: [THIRD-PARTY.md](THIRD-PARTY.md)
-- للاستشهاد بالأكاديمية: [CITATION.cff](CITATION.cff) · للإبلاغ عن مسألة أمنية: [SECURITY.md](SECURITY.md)
+رخصتان، بحسب نوع المادة:
+
+| المادة | الرخصة | ما تشمله |
+|---|---|---|
+| المحتوى التعليمي | [CC BY 4.0](LICENSE-CONTENT.md) | المقررات والدروس والأدلة وإطار المعرفة والقوالب ودراسات الحالة والعروض والفيديوهات والوثائق. لك أن تنسخها وتعدّلها لأي غرض، ومنه التجاري، بشرط نسبتها إلى مصدرها |
+| الشيفرة البرمجية الأصلية | [Apache-2.0](LICENSE) | كل ما في `tools/` و`tests/` و`assets/site/`، وشيفرة المختبرات وقوالب الوكلاء وأدوات المتصفح |
+| مواد الأطراف الأخرى | شروط أصحابها | مدرجة بمصدرها ورخصتها في [THIRD-PARTY.md](THIRD-PARTY.md) |
+
+يعرض GitHub في الشريط الجانبي رخصة Apache-2.0 وحدها لأنه يقرأ ملف `LICENSE` فقط؛ ورخصة المحتوى أعلاه سارية كما هي، وملف [`CITATION.cff`](CITATION.cff) يذكر الرخصتين.
+
+**للاستشهاد:** استخدم زر **Cite this repository** في الشريط الجانبي على GitHub (بصيغة APA أو BibTeX، من ملف [`CITATION.cff`](CITATION.cff))، أو:
+
+> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.16). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
+
+**المراجعات والاعتمادات.** لم تعتمد المرجعَ أي جهة خارجية، ولم تُسجَّل له مراجعة متخصصة حتى الآن؛ و[سجل المراجعات](ecosystem/expert-review.md) هو الموضع الذي تظهر فيه كل مراجعة باسم صاحبها وتاريخها ونطاقها متى تمّت. وللإبلاغ عن مسألة أمنية: [SECURITY.md](SECURITY.md).
 
 ## تنبيه
 

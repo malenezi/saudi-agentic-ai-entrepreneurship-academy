@@ -16,4 +16,4 @@ You may share and adapt the material for any purpose, including commercially, pr
 
 </div>
 
-**Not covered:** third-party names, trademarks, official documents and model licences referenced here remain the property of their owners and are governed by their own terms. Original software in this repository is licensed separately under [Apache-2.0](LICENSE).
+**Not covered:** third-party names, trademarks, official documents and model licences referenced here remain the property of their owners and are governed by their own terms. Original software in this repository (everything in `tools/`, `tests/` and `assets/site/`, the lab code, the agent templates' code and the browser tools) is licensed separately under [Apache-2.0](LICENSE). Material adapted from other projects is listed with its own licence in [THIRD-PARTY.md](THIRD-PARTY.md).

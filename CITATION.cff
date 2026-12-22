@@ -5,8 +5,9 @@ type: dataset
 authors:
   - family-names: Alenezi
     given-names: Mamdouh
+    orcid: "https://orcid.org/0000-0001-6852-1206"
 repository-code: "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
-url: "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
+url: "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
 abstract: "An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: a Saudi market knowledge framework, a readiness diagnostic, browser tools, question guides, founder templates and agents, labs, a methodology library, and an optional four-course academy. An independent personal initiative."
 keywords:
   - agentic AI
@@ -14,6 +15,10 @@ keywords:
   - Saudi Arabia
   - Arabic
   - open educational resources
-license: CC-BY-4.0
+# Two licences, by kind of material: educational content is CC BY 4.0 (LICENSE-CONTENT.md) and original
+# software is Apache-2.0 (LICENSE). Third-party material keeps its own terms (THIRD-PARTY.md).
+license:
+  - CC-BY-4.0
+  - Apache-2.0
 version: "0.16"
 date-released: "2026-12-04"

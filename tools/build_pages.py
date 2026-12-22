@@ -28,6 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "pages"
 REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
 SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
+GITHUB_ONLY = re.compile(r"<!-- github-only -->.*?<!-- /github-only -->\n?", re.S)
 SKIP = {".git", ".github", "node_modules", "__pycache__", "pages"}
 
 # The top bar comes from tools/site_nav.py, the one navigation every builder shares.
@@ -45,8 +46,13 @@ PAGE = '''<!doctype html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{site}assets/brand/saaea-banner.jpg">
-<link rel="icon" href="data:,">
+<meta property="og:image" content="{site}assets/brand/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="{up}assets/brand/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="{up}assets/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="{up}assets/brand/favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -159,7 +165,9 @@ def render(mds):
     node = shutil.which("node")
     if not node:
         raise SystemExit("build_pages.py needs Node 18 or newer (node was not found on PATH)")
-    request = {"pages": [{"path": p, "text": (ROOT / p).read_text(encoding="utf-8")} for p in mds], "known": mds, "repo": REPO}
+    # Blocks between <!-- github-only --> markers (status badges served by other hosts) are for the GitHub page of a
+    # file. They are left out of the static page, so the site still asks no other host for anything but its fonts.
+    request = {"pages": [{"path": p, "text": GITHUB_ONLY.sub("", (ROOT / p).read_text(encoding="utf-8"))} for p in mds], "known": mds, "repo": REPO}
     result = subprocess.run([node, str(ROOT / "tools" / "render_markdown.js")], input=json.dumps(request),
                             capture_output=True, text=True, encoding="utf-8", check=True)
     pages = json.loads(result.stdout)

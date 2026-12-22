@@ -4,7 +4,34 @@
 
 **الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي** · [العربية](README.md)
 
+<!-- github-only -->
+<p align="center">
+<a href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html"><img alt="Website" src="https://img.shields.io/badge/live%20site-malenezi.github.io-0a2540?style=flat-square"></a>
+<a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/malenezi/saudi-agentic-ai-entrepreneurship-academy?style=flat-square&color=1fb6c1&label=release"></a>
+<a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/malenezi/saudi-agentic-ai-entrepreneurship-academy/ci.yml?branch=main&style=flat-square&label=checks"></a>
+<a href="LICENSE-CONTENT.md"><img alt="Content licence: CC BY 4.0" src="https://img.shields.io/badge/content-CC%20BY%204.0-1fb6c1?style=flat-square"></a>
+<a href="LICENSE"><img alt="Code licence: Apache-2.0" src="https://img.shields.io/badge/code-Apache--2.0-1fb6c1?style=flat-square"></a>
+<a href="CITATION.cff"><img alt="Cite this work" src="https://img.shields.io/badge/cite-CITATION.cff-0a2540?style=flat-square"></a>
+</p>
+<!-- /github-only -->
+
+> **Build your AI business. Start here.**
+>
 > An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: usable today, with no registration and no cohort to wait for, to find opportunities, design and build agentic AI solutions, and found ventures that can operate and grow in the Saudi market.
+
+### Choose your way in
+
+| [I want to explore](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore) | [I want to build](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build) | [I want to launch or transform a business](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch) |
+|---|---|---|
+| Know what an AI agent is and is not, where the opportunities lie in the Saudi market, and how a recurring problem becomes a venture | Run an agent on your own computer, then design your own for real work, and test and evaluate it before showing it to anyone | Move from a defined opportunity to a business model and a price you can justify, know what Saudi regulation requires of you, and bring an agent into an existing business without disrupting it |
+| **[Start exploring →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore)** | **[Start building →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build)** | **[Start launching →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch)** |
+
+- **One hour to spare?** [Your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that leave you with a defined problem, a first solution concept and a next step.
+- **Already have a venture?** [Diagnose its readiness](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) in about twenty minutes.
+- **A university, incubator or support organization?** The page [for institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html) and the [institutional adoption package](08-community/institutional-adoption-package.md).
+- **A specialist who can review a page?** The [specialist review programme](ecosystem/expert-review.md#english).
+
+Free, no sign-up, open source: content under [CC BY 4.0](LICENSE-CONTENT.md), code under [Apache-2.0](LICENSE).
 
 Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and founders who want to serve them find guidance that is generic, in English, and silent on Saudi regulation. SAAEA closes that gap for free: it takes a founder, an SME owner or a developer from a real problem inside a Saudi business to a working agent and a paying customer, and it is there to come back to at every step.
 
@@ -14,7 +41,7 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 
 ## Start here
 
-**New to the reference?** Choose one of the [three pathways](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html) (I want to explore, I want to build, I want to launch or transform a business), or begin with [your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that leave you with a defined problem, a first solution concept and a next step. Universities, incubators and trainers have a page [for institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html) and an [institutional adoption package](08-community/institutional-adoption-package.md).
+The three ways in above are enough to begin. To reach one resource directly, these are the strongest, each on a page of its own that can be shared by itself:
 
 | | Entry point | What you leave with |
 |---|---|---|
@@ -44,7 +71,7 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 
 The guides are written in Arabic, with English terms. Founded and maintained by **Prof. Mamdouh Alenezi** as an independent personal initiative, and developed with community contributions.
 
-**Status:** v0.16, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted, plus improvements not yet released under a new number: the founder experience, ranked search and English tools ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 10 December 2026
+**Status:** v0.16, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted, plus improvements not yet released under a new number: the founder experience, ranked search and English tools ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 22 December 2026
 
 | First visit? | Browsing on the site? | Want to contribute? |
 |---|---|---|
@@ -294,10 +321,21 @@ Details and conditions are in [CONTRIBUTING.md](CONTRIBUTING.md) and the [code o
 
 ## Licence and citation
 
-- Educational content: [CC BY 4.0](LICENSE-CONTENT.md)
-- Code: [Apache-2.0](LICENSE)
-- Third-party material: [THIRD-PARTY.md](THIRD-PARTY.md)
-- To cite the Academy: [CITATION.cff](CITATION.cff) · To report a security issue: [SECURITY.md](SECURITY.md)
+Two licences, by kind of material:
+
+| Material | Licence | What it covers |
+|---|---|---|
+| Educational content | [CC BY 4.0](LICENSE-CONTENT.md) | Courses, lessons, guides, the knowledge framework, templates, case studies, decks, videos and documentation. Share and adapt for any purpose, including commercially, with attribution |
+| Original software | [Apache-2.0](LICENSE) | Everything in `tools/`, `tests/` and `assets/site/`, the lab code, the agent templates' code and the browser tools |
+| Third-party material | Its own terms | Listed with its source and licence in [THIRD-PARTY.md](THIRD-PARTY.md) |
+
+GitHub's sidebar shows Apache-2.0 alone because it reads only the `LICENSE` file; the content licence above applies all the same, and [`CITATION.cff`](CITATION.cff) names both.
+
+**To cite:** use **Cite this repository** in GitHub's sidebar (APA or BibTeX, generated from [`CITATION.cff`](CITATION.cff)), or:
+
+> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.16). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
+
+**Reviews and endorsements.** No external organization has endorsed the reference and no specialist review is on record yet; the [review log](ecosystem/expert-review.md#english) is where a review appears, with the reviewer's name, date and scope, once one is done. To report a security issue: [SECURITY.md](SECURITY.md).
 
 ## Disclaimer
 
