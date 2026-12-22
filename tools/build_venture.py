@@ -168,8 +168,13 @@ HEAD = '''<!doctype html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{site}assets/brand/saaea-banner.jpg">
-<link rel="icon" href="data:,">
+<meta property="og:image" content="{site}assets/brand/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/brand/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="../assets/brand/favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -217,6 +222,10 @@ FOOTER_EN = ('Content <bdi>CC BY 4.0</bdi>, code <bdi>Apache-2.0</bdi>. An indep
 
 def page(name, title, description, body, current, lang="ar", scripts=(), alternates=""):
     ar = lang == "ar"
+    # The Arabic page is the default for a language neither page declares.
+    for line in alternates.splitlines():
+        if 'hreflang="ar"' in line and "x-default" not in alternates:
+            alternates += line.replace('hreflang="ar"', 'hreflang="x-default"') + "\n"
     nav = site_nav.links("ar" if ar else "en", "../", site_nav.section_of(current))
     other = name.replace(".en.html", ".html") if not ar else name[:-5] + ".en.html"
     has_other = other != name and (other in ("index.html", "index.en.html") or other[:-5].split(".")[0] in TOOLS)
