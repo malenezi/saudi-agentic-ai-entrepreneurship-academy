@@ -73,7 +73,7 @@
 
 أسّسها ويشرف عليها **أ.د. ممدوح العنزي** مبادرةً شخصية مستقلة، وتتطور بمساهمات المجتمع.
 
-**الحالة:** الإصدار 0.16، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) بعد رفع تجميد المحتوى، ومعه تحسينات لم تُصدر بعد في رقم جديد: تجربة المؤسس، والبحث المرتَّب، والأدوات بالإنجليزية ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 22 ديسمبر 2026
+**الحالة:** الإصدار 0.17، مرجع مفتوح للإضافة وفق [سياسة المحتوى](ROADMAP.md#content-policy-from-v015) ([سجل التغييرات](CHANGELOG.md) · [خارطة الطريق](ROADMAP.md) · [جاهزية الإصدار](RELEASE-READINESS.md)) · آخر مراجعة: 22 ديسمبر 2026
 
 | زيارتك الأولى؟ | تريد التصفح على الموقع؟ | تريد المساهمة؟ |
 |---|---|---|
@@ -337,7 +337,7 @@ flowchart LR
 
 **للاستشهاد:** استخدم زر **Cite this repository** في الشريط الجانبي على GitHub (بصيغة APA أو BibTeX، من ملف [`CITATION.cff`](CITATION.cff))، أو:
 
-> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.16). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
+> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.17). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
 
 **المراجعات والاعتمادات.** لم تعتمد المرجعَ أي جهة خارجية، ولم تُسجَّل له مراجعة متخصصة حتى الآن؛ و[سجل المراجعات](ecosystem/expert-review.md) هو الموضع الذي تظهر فيه كل مراجعة باسم صاحبها وتاريخها ونطاقها متى تمّت. وللإبلاغ عن مسألة أمنية: [SECURITY.md](SECURITY.md).
 

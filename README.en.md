@@ -71,7 +71,7 @@ The three ways in above are enough to begin. To reach one resource directly, the
 
 The guides are written in Arabic, with English terms. Founded and maintained by **Prof. Mamdouh Alenezi** as an independent personal initiative, and developed with community contributions.
 
-**Status:** v0.16, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) now that the content freeze is lifted, plus improvements not yet released under a new number: the founder experience, ranked search and English tools ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 22 December 2026
+**Status:** v0.17, open to new content under the [content policy](ROADMAP.md#content-policy-from-v015) ([changelog](CHANGELOG.md) · [roadmap](ROADMAP.md) · [release readiness](RELEASE-READINESS.md)) · Last reviewed: 22 December 2026
 
 | First visit? | Browsing on the site? | Want to contribute? |
 |---|---|---|
@@ -333,7 +333,7 @@ GitHub's sidebar shows Apache-2.0 alone because it reads only the `LICENSE` file
 
 **To cite:** use **Cite this repository** in GitHub's sidebar (APA or BibTeX, generated from [`CITATION.cff`](CITATION.cff)), or:
 
-> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.16). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
+> Alenezi, M. (2026). *Saudi Agentic AI Entrepreneurship Academy (SAAEA)* (Version 0.17). https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/
 
 **Reviews and endorsements.** No external organization has endorsed the reference and no specialist review is on record yet; the [review log](ecosystem/expert-review.md#english) is where a review appears, with the reviewer's name, date and scope, once one is done. To report a security issue: [SECURITY.md](SECURITY.md).
 
