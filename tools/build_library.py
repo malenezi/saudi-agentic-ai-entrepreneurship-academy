@@ -215,6 +215,19 @@ PAGE = r'''<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مكتبة المنهجيات والنماذج · SAAEA</title>
 <meta name="description" content="بطاقة موحّدة لكل نموذج ومنهجية يحتاج إليها رائد الأعمال: من اكتشاف الفرصة إلى بناء الوكيل الذكي والإطلاق والتوسع، مع مصدر كل نموذج.">
+<link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="مكتبة المنهجيات والنماذج">
+<meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html">
+<meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
