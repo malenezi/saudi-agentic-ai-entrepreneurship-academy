@@ -110,7 +110,7 @@ An audit of the repository page, both READMEs, the site's metadata and the two c
 
 1. **Social preview:** repository Settings → General → Social preview → Edit → upload `assets/brand/social-preview.png`. GitHub offers no other way to set it. Do the same on Riyada and Bayan only if each gets an image of its own.
 2. **Pin the three repositories** on the profile (Customize your pins): this repository first, then Riyada and Bayan.
-3. **Release:** the latest release, v0.16, is from 4 December; more than twenty pull requests have merged since. A v0.17 release would bring the release page level with the README.
+3. **Release:** done on 22 December 2026 (v0.17), on the owner's word.
 
 ### Directories: prepared, not submitted
 

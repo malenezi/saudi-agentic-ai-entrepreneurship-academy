@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## v0.17 (2026-12-22)
+
+Adoption before content: everything merged since v0.16, from the venture evidence record and the Venture Toolkit to the founder experience, the three pathways, the first 60 minutes, the page for institutions and the visibility round. Nothing in it has been tried with users or a business, and nothing has been reviewed by a specialist.
 
 ### Visibility, credibility and measurement: no new content (22 December 2026)
 
