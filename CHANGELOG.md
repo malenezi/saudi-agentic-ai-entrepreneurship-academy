@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### Foundational article: Building Businesses Around Real Needs (24 December 2026)
+
+- **[`01-academy/building-around-real-needs.md`](01-academy/building-around-real-needs.md):** the Academy's approach, written by its founder in Arabic and English and published in full in both: the need before the technology, three levels of solution (automation, generative and predictive AI, agentic AI), sector examples from the Kingdom, when a business needs an agent and when it should avoid one, the economics, autonomy in four stages, the NEED-to-VALUE framework, what a founder should learn, and a closing institutional message (mission, guiding principle, promise).
+- **Placed beside the vision and mission, not in the courses.** It states the approach behind all four courses and changes no hours, deliverable or pathway step. Linked from [`vision-and-mission.md`](01-academy/vision-and-mission.md) in both languages, the knowledge base reference list and the catalogue (430 resources).
+- **Edits to the author's text:** formatting only, plus the Academy's name and the term «الذكاء الاصطناعي الوكيلي» written as on the other pages. The adopted mission in `vision-and-mission.md` is unchanged; the article's own mission wording stands in the article.
+- **Evidence level:** every example and number is illustrative; no market statistic or specific regulatory claim, so no entries in `SOURCES.md`. NEED-to-VALUE is the author's framework and has not been tried with learners or businesses; it has no card in the methodology library yet.
+
 ## v0.17 (2026-12-22)
 
 Adoption before content: everything merged since v0.16, from the venture evidence record and the Venture Toolkit to the founder experience, the three pathways, the first 60 minutes, the page for institutions and the visibility round. Nothing in it has been tried with users or a business, and nothing has been reviewed by a specialist.

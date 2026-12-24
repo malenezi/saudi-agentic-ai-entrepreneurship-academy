@@ -31,6 +31,8 @@
 | مفتوح للجميع | لا رسوم، ولا حواجز، والترخيص يسمح بإعادة الاستخدام |
 | مسؤول | الوكيل يعمل ضمن صلاحيات محددة، والإنسان يملك القرار المؤثر |
 
+**المنهج بالتفصيل:** [بناء المشاريع حول الاحتياجات الحقيقية](building-around-real-needs.md): مقال تأسيسي يشرح متى يحتاج المشروع الذكاء الاصطناعي، ومتى يحتاج وكيلاً، ومتى لا يحتاج أياً منهما، مع منهجية NEED-to-VALUE.
+
 ## موقع الأكاديمية في المنظومة
 
 الأكاديمية **طبقة ما قبل الاحتضان**: يأتي المتعلم بفكرة أو بمشكلة، ويخرج بوكيل يعمل، ونموذج تجاري، وجاهزية امتثال، ودليل طلب من عميل. بعدها يصبح مرشحاً أقوى للحاضنات والمسرعات والصناديق العاملة في المملكة. نحن لا ننافس هذه الجهات، بل نرفع جاهزية من يتقدم إليها.
@@ -52,6 +54,8 @@
 **What changed.** Artificial intelligence is no longer merely a tool for answering questions. It has evolved into agents capable of planning, using tools, and carrying out multi-step tasks within controls set by humans. This shift is redrawing the economics of venture creation: a small team, or even a single founder, can now deliver services that once required an entire department.
 
 **What we believe.** Entrepreneurship before technology. Arabic first. Local in substance. Open to all. Responsible by design: agents act within defined authority and people own consequential decisions.
+
+**The approach in full.** [Building Businesses Around Real Needs](building-around-real-needs.md): a foundational article, in Arabic and English, on when a business needs AI, when it needs an agent and when it needs neither, with the NEED-to-VALUE framework.
 
 **Where we sit.** The academy is a **pre-incubation layer**. A learner arrives with an idea or a problem and leaves with a working agent, a business model, compliance readiness and evidence of customer demand, which makes them a stronger applicant to the incubators, accelerators and funds operating in the Kingdom. We do not compete with those organisations; we raise the readiness of the founders who apply to them.
 
