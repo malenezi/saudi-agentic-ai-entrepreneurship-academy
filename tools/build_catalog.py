@@ -337,6 +337,12 @@ def collect():
                      ("03-courses/TRAINER-GUIDE.md", ["trainer", "incubator"]), ("03-courses/LEARNER-GUIDE.md", ["student"]),
                      ("03-courses/founder-planning-guide.md", ["founder", "startup"]), ("03-courses/assessment-standard.md", ["trainer"])]:
         items.append(item(rel, "academy", "pathway", aud=aud, tasks=["company"] if "journey" in rel or "planning" in rel else []))
+    # The Academy's approach, by its founder, in both languages: need first, the simplest effective technology, agents only when justified.
+    items.append(item("01-academy/building-around-real-needs.md", "academy", "pathway",
+                      d_ar="مقال تأسيسي: ابدأ بالاحتياج لا بالتقنية؛ ثلاثة مستويات للحلول، ومتى يحتاج المشروع وكيلاً ومتى يتجنبه، واقتصاديات الوكلاء، والاستقلالية المتدرجة، ومنهجية NEED-to-VALUE.",
+                      d_en="Foundational article: start from the need, not the technology; three levels of solution, when a business needs an agent and when to avoid one, agent economics, staged autonomy, and the NEED-to-VALUE framework.",
+                      stages=["discover", "validate", "build"], aud=["founder", "startup", "student", "trainer", "incubator"],
+                      tasks=["opportunity", "sme"]))
     # A reference article across the courses: commercial validation, distribution, closing, and a 14-day plan.
     items.append(item("03-courses/founder-closer-guide.md", "academy", "pathway",
                       d_ar="مقال مرجعي: القدرات الخمس لتحويل المنتج إلى عملاء يدفعون، وخطة تحقق تجاري في 14 يوماً.",
@@ -804,6 +810,7 @@ def knowledge(data):
     out += ["## موارد مرجعية تكمل الدروس", "",
             "- [إطار المعرفة بالسوق السعودي](../02-saudi-market-knowledge-framework/README.md): الأنظمة والجهات والتمويل والقطاعات.",
             "- [مكتبة المنهجيات والنماذج](../library.html): بطاقة لكل منهجية تستخدمها الدروس.",
+            "- [بناء المشاريع حول الاحتياجات الحقيقية](../01-academy/building-around-real-needs.md): مقال تأسيسي في منهج الأكاديمية: الاحتياج أولاً، ثم أبسط تقنية فعالة، والوكلاء عند وجود مبرر.",
             "- [من Builder إلى Founder Closer](../03-courses/founder-closer-guide.md): مقال مرجعي في التحقق التجاري والتوزيع وإغلاق القرار، يحيل إلى دروس المقررين 1 و3.",
             "- [اطلبوا تصميماً منخفض الدقة، مبكراً ودائماً](../03-courses/low-fidelity-design-guide.md): مقال مرجعي في درجة دقة التصميم وتكلفة التعلّم قبل البناء، يحيل إلى دروس المقررات 1 و2 و3.",
             "- [مسرد المقرر 1](../03-courses/01-opportunity/glossary.md) و[مسرد المقرر 2](../03-courses/02-build/glossary.md).", "",

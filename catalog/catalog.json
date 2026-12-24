@@ -10575,6 +10575,42 @@
    "dom": []
   },
   {
+   "id": "01-academy-building-around-real-needs",
+   "p": "01-academy/building-around-real-needs.md",
+   "pillar": "academy",
+   "type": "pathway",
+   "t_ar": "بناء المشاريع حول الاحتياجات الحقيقية: منهج عملي لاستخدام الذكاء الاصطناعي والذكاء الاصطناعي الوكيلي في ريادة الأعمال",
+   "t_en": "Building Businesses Around Real Needs: A Practical Approach to AI and Agentic AI in Entrepreneurship",
+   "d_ar": "مقال تأسيسي: ابدأ بالاحتياج لا بالتقنية؛ ثلاثة مستويات للحلول، ومتى يحتاج المشروع وكيلاً ومتى يتجنبه، واقتصاديات الوكلاء، والاستقلالية المتدرجة، ومنهجية NEED-to-VALUE.",
+   "d_en": "Foundational article: start from the need, not the technology; three levels of solution, when a business needs an agent and when to avoid one, agent economics, staged autonomy, and the NEED-to-VALUE framework.",
+   "stages": [
+    "discover",
+    "validate",
+    "build"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "student",
+    "trainer",
+    "incubator"
+   ],
+   "tasks": [
+    "opportunity",
+    "sme"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/01-academy/building-around-real-needs.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": [
+    "02"
+   ]
+  },
+  {
    "id": "03-courses-founder-closer-guide",
    "p": "03-courses/founder-closer-guide.md",
    "pillar": "academy",
