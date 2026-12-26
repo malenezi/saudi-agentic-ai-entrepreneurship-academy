@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Eight companies from the SVC brief added to the register, with a teardown question each (26 December 2026)
+
+- **Register, 34 to 42 companies:** [`saudi-agentic-ai-landscape.md`](02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md) now holds Astra Nova, Ula.me, Elevatus, almatar, Rewaa, OmniOps, Governata and Sahl, each with identity, funding, what the product does, stated human oversight, customers, class and confidence. Classes: Elevatus and Rewaa B, OmniOps C, the other five D. The ninth company in the owner's draft, THINK AI, is Think, in the register since November.
+- **From the owner's draft of 26 December 2026**, checked first. Kept: the idea of learning from these companies, turned into a teardown table (one question per company, tied to an existing tool). Corrected: "Sahl" in SVC's brief is under AI governance, which fits the compliance platform getsahl.io, not the real-estate platform the draft described; the match is an inference and is marked as one. Not used: descriptions of agents or learning outcomes that no source supports (C56).
+- **Not adopted here:** a separate casebook (the case-study library and its fourteen-point format already exist), five new learning tracks (the roadmap adds no courses), and founders in residence, mentorship, a demo day and partner roles (each needs an agreement with a company; none exists, and none is claimed).
+- **Sources:** A316 to A323, B78 and C56 in [`SOURCES.md`](SOURCES.md). The funding guide's section on companies named in the brief is corrected in both languages.
+- **Not done here:** no new case study, no version change and no release.
+
 ### Saudi AI venture funding: a reading of SVC's December 2026 brief (26 December 2026)
 
 - **New guide in the funding domain, in both languages:** [`saudi-ai-vc-funding.md`](02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.md) and its [Arabic twin](02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.ar.md). It restates the figures of SVC's *The Evolution of the AI VC Landscape in Saudi Arabia* (released 21 December 2026, with SDAIA and HUMAIN) with the page each comes from: 237 Saudi AI venture deals worth $785 million from 2020 to 16 September 2026, by year, stage and sub-sector, beside the region and the world.

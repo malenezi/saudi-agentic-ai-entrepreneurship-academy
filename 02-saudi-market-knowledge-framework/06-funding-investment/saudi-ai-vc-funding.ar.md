@@ -111,7 +111,7 @@
 
 ## 9. الشركات التي يسمّيها التقرير
 
-Unifonic وLucidya وMozn وCOGNNA وIntelmatix واردة في [سجل الشركات](../11-market-intelligence/saudi-agentic-ai-landscape.md) لدى الأكاديمية، ولكلٍّ منها مصادرها. أما بقية ما يسمّيه التقرير (Astra Nova وUla.me وElevatus وalmatar وRewaa وTHINK AI وOmniops وGovernata وSahl) فلم تتحقق منها الأكاديمية؛ وهي مذكورة هنا كما أوردها التقرير فحسب، ومرشّحة للسجل.
+كل شركة يسمّيها التقرير واردة في [سجل الشركات](../11-market-intelligence/saudi-agentic-ai-landscape.md) لدى الأكاديمية، ولكلٍّ منها مصادرها وفئة تبيّن مدى وكيلية منتجها. كانت Unifonic وLucidya وMozn وCOGNNA وIntelmatix وThink (THINK AI في التقرير) في السجل من قبل؛ وأُضيفت Astra Nova وUla.me وElevatus وalmatar وRewaa وOmniOps وGovernata وSahl في 26 ديسمبر 2026، مع سؤال تفكيك لكل منها.
 
 ## 10. كيف تساهم
 
