@@ -26,18 +26,22 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
 <link rel="stylesheet" href="assets/site/page.css">
 <link rel="stylesheet" href="assets/site/founder.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "The three pathways: Explore, Build, Launch", "inLanguage": "en", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "isAccessibleForFree": true, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "I want to explore", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore"}, {"@type": "ListItem", "position": 2, "name": "I want to build", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build"}, {"@type": "ListItem", "position": 3, "name": "I want to launch or transform a business", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch"}]}}</script>
 </head>
-<body class="founder en">
+<body class="founder wide en">
 <a class="skip" href="#main">Skip to content</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.en.html">Saudi Agentic AI Entrepreneurship Academy</a>
+    <a class="brand" href="index.en.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">Saudi Agentic AI Entrepreneurship Academy</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="Site search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="Search page titles" aria-label="Search page titles" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
     <nav aria-label="Sections">
       <a href="index.en.html">Home</a>
       <a href="pathways.en.html" aria-current="true">Pathways</a>
@@ -49,19 +53,16 @@
       <a href="pages/03-courses/README.html">Courses</a>
       <a href="institutions.en.html">For institutions</a>
       <a href="pages/START-HERE.html">About</a>
-      <a href="pathways.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
+      <a class="lang" href="pathways.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
     </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="Search page titles" aria-label="Search page titles" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
   </div>
-</div>
-<header class="hero"><div class="wrap">
+</header>
+<main id="main">
+<div class="hero"><div class="wrap">
   <h1>Choose your pathway</h1>
   <p class="lead">You do not need to know how the reference is organized. Choose what you want to get done and follow its steps in order: each one opens existing resources that work on their own, free and without registration.</p>
-</div></header>
-<main id="main" class="wrap">
+</div></div>
+<div class="wrap">
   <section aria-labelledby="h-pick">
     <h2 id="h-pick">Three pathways</h2>
     <ol class="intents three">
@@ -235,9 +236,24 @@
     </section>
   </section>
   <p class="tell">Used something on this page? <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">Tell us what happened, even if it did not help</a>.</p>
+</div>
 </main>
-<footer>
-  <div class="wrap">Content under CC BY 4.0, code under Apache-2.0. An independent personal initiative that represents no organization. Educational content, not legal, tax or financial advice. This page adds no content: everything on it points to an existing resource.</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>Saudi Agentic AI Entrepreneurship Academy <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>An open, Arabic-first Saudi reference for agentic AI entrepreneurship and for building entrepreneurial capability in the agentic AI economy. An independent personal initiative founded and led by Prof. Mamdouh Alenezi.</p>
+    <nav aria-label="Reference links">
+      <a href="pathways.en.html">The three pathways</a>
+      <a href="explore.en.html">Resource library</a>
+      <a href="pages/03-courses/README.html">Courses</a>
+      <a href="pages/README.en.html">About</a>
+      <a href="pages/ecosystem/governance.html">Evidence and transparency</a>
+      <a href="pages/SOURCES.html">Sources register</a>
+      <a href="pages/CONTRIBUTING.html">Contribute</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">Repository on GitHub</a>
+    </nav>
+    <p class="foot-note">Content under CC BY 4.0, code under Apache-2.0. An independent personal initiative that represents no organization. Educational content, not legal, tax or financial advice. This page adds no content: everything on it points to an existing resource.</p>
+    <p class="legal">Content under CC BY 4.0; code under Apache-2.0. Not a government body, and holds no accreditation. Educational content, not legal, tax or financial advice.</p>
+  </div>
 </footer>
 <script src="assets/site/page.js" defer></script>
 </body>

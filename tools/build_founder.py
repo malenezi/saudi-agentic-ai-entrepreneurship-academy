@@ -21,6 +21,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_catalog  # noqa: E402
 import founder_data as F  # noqa: E402
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -217,36 +218,14 @@ HEAD = '''<!doctype html>
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site/page.css">
-<link rel="stylesheet" href="assets/site/founder.css">
+{assets}
 <script type="application/ld+json">{ld}</script>
 </head>
-<body class="founder {lang}">
-<a class="skip" href="#main">{skip}</a>
-<div class="top">
-  <div class="wrap">
-    <a class="brand" href="{home}">{brand}</a>
-    <nav aria-label="{navlabel}">
-{nav}
-      <a href="{other_page}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
-    </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="{search}" aria-label="{search}" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
-  </div>
-</div>
+<body class="founder wide {lang}">
+{header}
 '''
 
-FOOT = '''<footer>
-  <div class="wrap">{footer}</div>
-</footer>
+FOOT = '''{footer}
 <script src="assets/site/page.js" defer></script>
 {scripts}</body>
 </html>
@@ -259,9 +238,8 @@ def head(name, lang, title, desc, me, pair, ld):
     values = {"name": name, "lang": lang, "dir": ui["dir"], "title": e(title), "desc": e(desc), "site": SITE, "me": me,
               "ar_page": ar_page, "en_page": en_page, "brand": e(ui["brand"]), "locale": "ar_SA" if lang == "ar" else "en_US",
               "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "skip": ui["skip"],
-              "home": "index.html" if lang == "ar" else "index.en.html", "navlabel": ui["nav"],
-              "nav": site_nav.links(lang, "", me), "other_page": en_page if lang == "ar" else ar_page, "other": ui["other"],
-              "other_dir": "ltr" if lang == "ar" else "rtl", "other_label": ui["other_label"], "search": e(ui["search"])}
+              "assets": chrome.assets("", ("founder.css",), lang),
+              "header": chrome.header(lang, "", me, en_page if lang == "ar" else ar_page)}
     out = HEAD
     for k, v in values.items():
         out = out.replace("{%s}" % k, str(v))
@@ -269,7 +247,7 @@ def head(name, lang, title, desc, me, pair, ld):
 
 
 def foot(lang, scripts=""):
-    return FOOT.replace("{footer}", UI[lang]["footer"]).replace("{scripts}", scripts)
+    return FOOT.replace("{footer}", chrome.footer(lang, "", UI[lang]["footer"])).replace("{scripts}", scripts)
 
 
 def tell(lang):
@@ -348,8 +326,8 @@ def start_page(lang, R):
           "mainEntity": {"@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": i, "name": j["ar" if ar else "en"], "url": SITE + me + "#" + j["id"]} for i, j in enumerate(F.JOURNEYS, 1)]}}
     out = [head("Start here", lang, ui["title"], ui["desc"], me, pair, ld)]
-    out.append('<header class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></header>\n' % (e(ui["h1"]), e(ui["lead"])))
-    out.append('<main id="main" class="wrap">\n  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents">\n' % e(ui["pick"]))
+    out.append('<main id="main">\n<div class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></div>\n' % (e(ui["h1"]), e(ui["lead"])))
+    out.append('<div class="wrap">\n  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents">\n' % e(ui["pick"]))
     for i, j in enumerate(F.JOURNEYS, 1):
         out.append('      <li><a href="#%s"><span class="n">%d</span><span class="t">%s</span><span class="d">%s</span></a></li>\n'
                    % (j["id"], i, e(j["ar" if ar else "en"]), e(j["goal_ar" if ar else "goal_en"])))
@@ -379,7 +357,7 @@ def start_page(lang, R):
         out.append('    <p class="next"><span>%s</span> <a class="btn" href="%s">%s</a></p>\n' % (e(ui["next"]), href, e(label)))
         out.append('    <h3>%s</h3>\n    %s\n  </section>\n' % (e(ui["learn"]), cards(j["learn"], lang, R, short=True)))
     out.append(tell(lang))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     data = {"items": finder_index(R, lang), "journeys": [[j["id"], j["ar" if ar else "en"]] for j in F.JOURNEYS],
             "words": F.INTENT_WORDS, "lang": lang, "synonyms": R.data["synonyms"],
             "ui": {"why": "لماذا: يطابق" if ar else "Why: matches", "none": "لم نجد مورداً يطابق كلماتك. جرّب كلمات أخرى، أو ابحث في مكتبة الموارد." if ar else
@@ -418,8 +396,8 @@ def qw_page(lang, R):
           "mainEntity": {"@type": "ItemList", "itemListElement": [
               {"@type": "ListItem", "position": i, "name": q["ar" if ar else "en"], "url": SITE + me + "#" + q["id"]} for i, q in enumerate(F.QUICK_WINS, 1)]}}
     out = [head("Quick wins", lang, ui["title"], ui["desc"], me, pair, ld)]
-    out.append('<header class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></header>\n' % (e(ui["h1"]), e(ui["lead"])))
-    out.append('<main id="main" class="wrap">\n  <p class="honest">%s</p>\n  <section aria-labelledby="h-index">\n    <h2 id="h-index">%s</h2>\n    <ol class="intents">\n' % (e(ui["honest"]), e(ui["index"])))
+    out.append('<main id="main">\n<div class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></div>\n' % (e(ui["h1"]), e(ui["lead"])))
+    out.append('<div class="wrap">\n  <p class="honest">%s</p>\n  <section aria-labelledby="h-index">\n    <h2 id="h-index">%s</h2>\n    <ol class="intents">\n' % (e(ui["honest"]), e(ui["index"])))
     for i, q in enumerate(F.QUICK_WINS, 1):
         time = q["time_ar" if ar else "time_en"]
         out.append('      <li><a href="#%s"><span class="n">%d</span><span class="t">%s</span><span class="d">%s</span>%s</a></li>\n'
@@ -449,7 +427,7 @@ def qw_page(lang, R):
         out.append('    <div class="out"><h3>%s</h3><p>%s</p></div>\n' % (e(ui["out"]), e(q["out_ar" if ar else "out_en"])))
         out.append('    <h3>%s</h3>\n    %s\n  </section>\n' % (e(ui["deeper"]), cards(q["deeper"], lang, R, short=True)))
     out.append(tell(lang))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     out.append(foot(lang))
     return "".join(out)
 
@@ -582,8 +560,8 @@ def cases_page(lang, R):
         refs = [R.get(x) for x in p["refs"]]
         groups.append((p, [r for r in refs if r["badge"][2] != "x"], [r for r in refs if r["badge"][2] == "x"]))
     out = [head("Cases by problem", lang, ui["title"], ui["desc"], me, pair, ld)]
-    out.append('<header class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></header>\n' % (e(ui["h1"]), e(ui["lead"])))
-    out.append('<main id="main" class="wrap casespage">\n')
+    out.append('<main id="main">\n<div class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></div>\n' % (e(ui["h1"]), e(ui["lead"])))
+    out.append('<div class="wrap casespage">\n')
     # The problems: the first choice on the page. Links without script; filter buttons with it.
     out.append('  <section id="problems" aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ul class="problems">\n' % e(ui["pick"]))
     for i, (p, market, practice) in enumerate(groups, 1):
@@ -612,7 +590,7 @@ def cases_page(lang, R):
             out.append('    <div class="practice">\n      <h3>%s</h3>\n      <ul>%s</ul>\n    </div>\n' % (e(cu["practice"]), "".join(practice_item(r, lang) for r in practice)))
         out.append('    <p class="totop"><a href="#problems">%s</a></p>\n  </section>\n' % e(cu["top"]))
     out.append(tell(lang))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     out.append(foot(lang, '<script src="assets/site/cases.js" defer></script>\n'))
     return "".join(out)
 

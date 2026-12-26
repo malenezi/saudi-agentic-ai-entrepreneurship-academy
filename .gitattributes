@@ -14,3 +14,7 @@ explore.html linguist-generated=true
 explore.en.html linguist-generated=true
 catalog/catalog.json linguist-generated=true
 sitemap.xml linguist-generated=true
+# Written by tools/build_site.py (26 December 2026).
+llms.txt linguist-generated=true
+# Font files, from the Fontsource packages (SIL Open Font License 1.1).
+assets/fonts/** linguist-vendored=true

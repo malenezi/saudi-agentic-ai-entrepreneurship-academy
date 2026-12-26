@@ -25,6 +25,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import catalog_data as D  # noqa: E402
 import venture_data as V  # noqa: E402
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -555,6 +556,8 @@ EXPLORE = r'''<!doctype html>
 <link rel="alternate" hreflang="en" href="{site}explore.en.html">
 <link rel="alternate" hreflang="x-default" href="{site}explore.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{site_name}">
+<meta property="og:locale" content="{locale}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
@@ -562,72 +565,17 @@ EXPLORE = r'''<!doctype html>
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root { --bg: #f8fafc; --ink: #1e293b; --deep: #0f172a; --muted: #475569; --line: #e2e8f0; --card: #fff; --accent: #d97706; --accent-ink: #b45309; --accent-soft: #fef3c7; --ok: #15803d;
-  --font: {font}; --display: "Noto Kufi Arabic", "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif; }
-*, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.8 var(--font); overflow-wrap: break-word; }
-a { color: var(--accent-ink); text-underline-offset: 4px; }
-a:focus-visible, select:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.skip { position: absolute; inset-inline-start: -9999px; } .skip:focus { inset-inline-start: 12px; inset-block-start: 12px; background: #fff; padding: 8px 14px; z-index: 9; }
-.wrap { max-inline-size: 1180px; margin-inline: auto; padding-inline: 24px; }
-.top { background: var(--deep); color: #e2e8f0; }
-.top .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; padding-block: 12px; font-size: 15px; }
-.top a { color: #e2e8f0; text-decoration: none; } .top a:hover, .top a[aria-current] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
-.top .brand { font-weight: 700; color: #fff; margin-inline-end: auto; }
-header.page { background: var(--ink); color: #f8fafc; padding-block: 32px 28px; }
-h1 { font: 700 clamp(26px, 3.4vw, 36px)/1.4 var(--display); margin: 0; }
-header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
-.filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 12px; padding-block: 22px 8px; }
-.filters label { display: grid; gap: 4px; font-size: 14px; font-weight: 600; color: var(--muted); }
-.filters input, .filters select { font: inherit; font-size: 15.5px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: var(--ink); min-inline-size: 0; }
-.filters .q { grid-column: 1 / -1; }
-.morefilters { grid-column: 1 / -1; }
-.morefilters summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--accent-ink); padding-block: 6px; inline-size: fit-content; }
-.filters.inner { padding-block: 8px 0; }
-.morebar { text-align: center; margin: -24px 0 48px; }
-.morebar button { font: inherit; font-weight: 700; background: var(--accent-ink); color: #fff; border: 0; border-radius: 999px; padding: 10px 26px; cursor: pointer; }
-.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-size: 15px; color: var(--muted); padding-block: 6px 14px; border-block-end: 1px solid var(--line); }
-.bar button { font: inherit; font-size: 14.5px; background: none; border: 1px solid #cbd5e1; border-radius: 999px; padding: 4px 14px; cursor: pointer; color: var(--ink); }
-.note { font-size: 14.5px; color: var(--muted); margin: 14px 0 0; }
-#list { list-style: none; padding: 0; margin: 18px 0 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
-#list li { background: var(--card); border: 1px solid var(--line); border-block-start: 4px solid var(--accent); border-radius: 14px; padding: 14px 18px; display: grid; gap: 4px; align-content: start; }
-#list li.question { border-block-start-color: var(--ink); background: #f1f5f9; }
-#list .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; }
-#list .tag { background: var(--accent-soft); color: #78350f; border-radius: 999px; padding: 1px 10px; font-weight: 600; }
-#list .tag.ev { background: #e2e8f0; color: var(--ink); }
-#list .tag.ev.tested { background: #dcfce7; color: #14532d; }
-#list .tag.nat { background: #fff; border: 1px solid #cbd5e1; color: var(--muted); }
-#list a.t { font: 700 18px/1.6 var(--display); text-decoration: none; color: var(--ink); }
-#list a.t:hover { color: var(--accent-ink); text-decoration: underline; }
-#list .d { font-size: 15.5px; color: var(--muted); margin: 0; line-height: 1.75; }
-#list .alt { font-size: 14px; color: var(--muted); }
-#list .x { font-size: 14.5px; margin: 0; line-height: 1.7; color: var(--ink); }
-#list .x b { color: var(--muted); font-weight: 600; }
-#list .why { color: var(--accent-ink); font-size: 13.5px; }
-.empty { padding: 30px 0; color: var(--muted); }
-@media (max-width: 520px) { body { font-size: 16px; } .wrap { padding-inline: 16px; }  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 720px) { .top .wrap { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; } }
-</style>
+{chrome_assets}
+<script type="application/ld+json">{ld}</script>
 </head>
-<body>
-<a class="skip" href="#list">{skip}</a>
-<nav class="top" aria-label="SAAEA"><div class="wrap">
-  <a class="brand" href="{home_href}">SAAEA</a>
-{navlinks}
-  <a href="{other_href}" lang="{other_lang}" dir="{other_dir}" hreflang="{other_lang}">{other}</a>
-</div></nav>
-<header class="page"><div class="wrap">
+<body class="catalog wide">
+{chrome_header}
+<main id="main">
+<div class="hero"><div class="wrap">
   <h1>{h1}</h1>
-  <p>{lead}</p>
-</div></header>
-<main class="wrap">
+  <p class="lead">{lead}</p>
+</div></div>
+<div class="wrap">
   <form class="filters" role="search" onsubmit="return false">
     <label class="q">{q}<input id="q" type="search" dir="auto" autocomplete="off"></label>
     <label>{task}<select id="task"></select></label>
@@ -650,7 +598,9 @@ header.page p { color: #cbd5e1; margin: 8px 0 0; max-inline-size: 75ch; }
   <ul id="list"></ul>
   <p class="morebar"><button type="button" id="showmore" hidden></button></p>
   <noscript><p>{none}</p></noscript>
+</div>
 </main>
+{chrome_footer}
 <script type="application/json" id="data">{data}</script>
 <script>
 {search_core}
@@ -784,7 +734,14 @@ def explore(data, lang):
     for key, value in values.items():
         safe = value if key in ("font",) else html.escape(value, quote=True)
         page = page.replace("{%s}" % key, safe)
-    page = page.replace("{navlinks}", site_nav.links(lang, "", "explore.html" if lang == "ar" else "explore.en.html", "  "))
+    me, other = ("explore.html", "explore.en.html") if lang == "ar" else ("explore.en.html", "explore.html")
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": ui["h1"], "description": ui["desc"], "url": SITE + me,
+          "inLanguage": lang, "isPartOf": chrome.PART_OF, "publisher": {"@id": chrome.ORG_ID}}
+    page = page.replace("{ld}", json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
+    page = page.replace("{site_name}", html.escape(chrome.NAME[lang])).replace("{locale}", "ar_SA" if lang == "ar" else "en_US")
+    page = page.replace("{chrome_assets}", chrome.assets("", ("catalog.css",), lang))
+    page = page.replace("{chrome_header}", chrome.header(lang, "", me, other, search=False))
+    page = page.replace("{chrome_footer}", chrome.footer(lang, ""))
     page = page.replace("{search_core}", (ROOT / "assets" / "site" / "search-core.js").read_text(encoding="utf-8").strip())
     return page.replace("{ui}", js_ui).replace("{data}", blob)
 

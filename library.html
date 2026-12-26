@@ -22,59 +22,20 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root { --bg: #f8fafc; --ink: #1e293b; --deep: #0f172a; --muted: #475569; --line: #e2e8f0; --card: #ffffff; --accent: #d97706; --accent-ink: #b45309; --accent-soft: #fef3c7;
-  --font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif; --font-en: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --display-ar: "Noto Kufi Arabic", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; }
-*, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.9 var(--font-ar); overflow-wrap: break-word; }
-[lang="en"] { font-family: var(--font-en); line-height: 1.6; }
-a { color: var(--accent-ink); text-underline-offset: 4px; }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-.wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 24px; }
-header { background: var(--ink); color: #f8fafc; padding-block: 36px 30px; }
-header a { color: #fcd34d; }
-h1, h2 { font-family: var(--display-ar); line-height: 1.5; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(26px, 3.6vw, 38px); }
-header p { color: #e2e8f0; margin: 10px 0 0; max-inline-size: 68ch; }
-header .crumb { font-size: 15.5px; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
-header .crumb a { text-decoration: none; } header .crumb a:hover { text-decoration: underline; }
-.note { background: var(--accent-soft); border-inline-start: 5px solid var(--accent); padding: 12px 18px; border-radius: 12px; margin-block: 28px 0; font-size: 16px; }
-.filters { margin-block: 28px 0; display: grid; gap: 14px; }
-.filters input { inline-size: 100%; font: inherit; padding: 10px 16px; border: 1px solid #94a3b8; border-radius: 12px; background: var(--card); color: var(--ink); }
-fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-legend { float: inline-start; font-weight: 600; font-size: 16px; margin-inline-end: 10px; padding: 0; }
-.chip { font: 500 15.5px/1.6 var(--font-ar); padding: 5px 14px; border-radius: 999px; border: 1px solid #94a3b8; background: var(--card); color: var(--ink); cursor: pointer; }
-.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-.count { color: var(--muted); font-size: 16px; margin: 20px 0 0; }
-.grid { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
-.grid a { display: grid; gap: 4px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-block-start: 5px solid var(--accent); border-radius: 16px; padding: 18px 20px; text-decoration: none; color: var(--ink); }
-.grid a:hover { box-shadow: 0 10px 24px rgb(15 23 42 / .10); }
-.grid li.academy a { border-block-start-color: var(--ink); }
-.grid .meta { font-size: 14.5px; font-weight: 600; color: var(--accent-ink); }
-.grid .t { font: 700 20px/1.6 var(--display-ar); }
-.grid .en { font-size: 15px; color: var(--muted); }
-.grid .d { font-size: 16px; line-height: 1.8; color: var(--muted); }
-.grid .tags { font-size: 14.5px; color: var(--muted); margin-block-start: 6px; }
-.planned { margin-block: 44px 0; }
-.planned h2 { font-size: 24px; }
-.planned p { color: var(--muted); max-inline-size: 78ch; }
-.planned dl { margin: 12px 0 0; }
-.planned dt { font-weight: 600; margin-block-start: 12px; }
-.planned dd { margin: 0; color: var(--muted); font-size: 16px; }
-footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); padding-block: 24px 44px; color: var(--muted); font-size: 15px; }
-[hidden] { display: none !important; }
-@media (max-width: 520px) { body { font-size: 17px; } .wrap { padding-inline: 18px; } }
-@media print { .filters { display: none; } header { background: none; color: var(--ink); } header p { color: var(--ink); } }
-</style>
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-kufi-arabic-arabic-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
+<link rel="stylesheet" href="assets/site/page.css">
+<link rel="stylesheet" href="assets/site/library.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "مكتبة المنهجيات والنماذج", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html", "isPartOf": {"@type": "WebSite", "@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#website", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "publisher": {"@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#organization"}, "description": "بطاقة موحّدة لكل نموذج ومنهجية يحتاج إليها رائد الأعمال: من اكتشاف الفرصة إلى بناء الوكيل الذكي والإطلاق والتوسع، مع مصدر كل نموذج."}</script>
 </head>
-<body>
-<header>
+<body class="library wide">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="top">
   <div class="wrap">
-    <nav class="crumb" aria-label="أقسام الأكاديمية">
+    <a class="brand" href="index.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <nav aria-label="أقسام المرجع">
       <a href="index.html">الرئيسية</a>
       <a href="pathways.html">المسارات</a>
       <a href="first-hour.html">أول 60 دقيقة</a>
@@ -85,13 +46,18 @@ footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); pa
       <a href="pages/03-courses/README.html">المقررات</a>
       <a href="institutions.html">للجهات</a>
       <a href="pages/START-HERE.html">عن المرجع</a>
-      <a href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
+      <a class="lang" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
     </nav>
-    <h1>مكتبة المنهجيات والنماذج</h1>
-    <p>أي نموذج تحتاج إليه الآن، وما المخرج المطلوب منه، وكيف يعينك وكيل ذكي على تطبيقه؟ لكل نموذج بطاقة موحّدة ومصدر موثّق. <bdi lang="en" dir="ltr">Methodology and framework library: one standard card per model, in Arabic with English terms.</bdi></p>
   </div>
 </header>
-<main class="wrap">
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <h1>مكتبة المنهجيات والنماذج</h1>
+    <p class="lead">أي نموذج تحتاج إليه الآن، وما المخرج المطلوب منه، وكيف يعينك وكيل ذكي على تطبيقه؟ لكل نموذج بطاقة موحّدة ومصدر موثّق. <bdi lang="en" dir="ltr">Methodology and framework library: one standard card per model, in Arabic with English terms.</bdi></p>
+  </div>
+</div>
+<div class="wrap">
   <p class="note">في المكتبة الآن <bdi dir="ltr">87</bdi> بطاقة، و<bdi dir="ltr">39</bdi> نموذجاً تُكتب بطاقاتها تباعاً. لم تُجرَّب البطاقات مع متدربين حتى الآن، وأمثلتها توضيحية. اللوحات والقوالب التي يملكها غيرنا نصفها ونحيل إليها ولا ننسخها.</p>
   <form class="filters" role="search" aria-label="تصفية البطاقات" onsubmit="return false">
     <input type="search" id="q" placeholder="ابحث باسم النموذج بالعربية أو الإنجليزية" aria-label="ابحث في البطاقات">
@@ -202,9 +168,24 @@ footer { margin-block-start: 48px; border-block-start: 1px solid var(--line); pa
       <dt>الحوكمة والأمن والتوسع التجاري</dt><dd lang="en" dir="ltr">AI Governance Framework · NIST AI RMF · ISO/IEC 42001 · STRIDE · OWASP Top 10 for LLM Applications · Principle of Least Privilege · Zero Trust Architecture · Agent Lifecycle Governance · Total Cost of Ownership · Return on Investment · Customer Acquisition Cost · Customer Lifetime Value · Cohort and Retention Analysis · SaaS Financial Modeling · Ansoff Matrix · Crossing the Chasm</dd>
     </dl>
   </section>
+</div>
 </main>
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi lang="en" dir="ltr">CC BY 4.0</bdi>. <a href="read.html?p=09-methodology-library/README.md">فهرس المكتبة وقواعدها</a> · <a href="read.html?p=SOURCES.md">سجل المصادر</a> · <a href="read.html?p=CONTRIBUTING.md">أضف بطاقة</a></div>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.</p>
+    <nav aria-label="روابط المرجع">
+      <a href="pathways.html">المسارات الثلاثة</a>
+      <a href="explore.html">مكتبة الموارد</a>
+      <a href="pages/03-courses/README.html">المقررات</a>
+      <a href="pages/START-HERE.html">عن المرجع</a>
+      <a href="pages/ecosystem/governance.html">الجاهزية والشفافية</a>
+      <a href="pages/SOURCES.html">سجل المصادر</a>
+      <a href="pages/CONTRIBUTING.html">ساهم</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">المستودع على GitHub</a>
+    </nav>
+    <p class="foot-note"><a href="pages/09-methodology-library/README.html">فهرس المكتبة وقواعدها</a> · اللوحات والقوالب التي يملكها غيرنا نصفها ونحيل إليها ولا ننسخها.</p>
+    <p class="legal">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. لا تمثل أي جهة حكومية ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+  </div>
 </footer>
 <script>
 (function () {

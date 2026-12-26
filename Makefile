@@ -1,7 +1,7 @@
-.PHONY: check links opportunities evidence twins figures diagnostic hub venture founder pathways pages test rtl companions
+.PHONY: check links opportunities evidence twins figures diagnostic hub venture founder pathways pages chrome test rtl companions
 
 # Everything CI runs. Python 3.9 or newer, standard library only; Node 18 or newer for the static pages.
-check: links opportunities evidence twins figures diagnostic hub venture founder pathways pages test rtl companions
+check: links opportunities evidence twins figures diagnostic hub venture founder pathways pages chrome test rtl companions
 
 links:
 	python3 tools/check_repo.py
@@ -38,6 +38,10 @@ pathways:
 pages:
 	python3 tools/build_pages.py --check
 
+# The hand-written pages (tools, reader, workbook) carry the same header, footer and style links as the generated ones.
+chrome:
+	python3 tools/build_chrome.py --check
+
 test:
 	python3 -m unittest discover -s tests
 
@@ -46,7 +50,7 @@ test:
 # copied here; CI checks it out beside this repository. Locally: clone Bayan next to this folder, or pass BAYAN=path.
 BAYAN ?= ../bayan
 RTL_PAGES = index.html index.en.html pathways.html pathways.en.html first-hour.html first-hour.en.html institutions.html institutions.en.html start.html start.en.html quick-wins.html quick-wins.en.html cases.html cases.en.html diagnostic.html diagnostic.en.html hub.html hub.en.html explore.html explore.en.html \
-	tools.html library.html read.html workbook pages venture
+	tools.html tools.en.html library.html read.html workbook pages venture
 
 rtl:
 	@if [ -f "$(BAYAN)/shared/scripts/bidi_lint.py" ]; then \

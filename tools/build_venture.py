@@ -18,6 +18,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 import venture_data as V  # noqa: E402
 import venture_en as VE  # noqa: E402
@@ -164,7 +165,8 @@ HEAD = '''<!doctype html>
 <meta name="description" content="{description}">
 <link rel="canonical" href="{canonical}">
 {alternates}<meta property="og:type" content="website">
-<meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:site_name" content="{site_name}">
+<meta property="og:locale" content="{locale}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}">
@@ -172,33 +174,14 @@ HEAD = '''<!doctype html>
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="../assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="../assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="../assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site/page.css">
-<link rel="stylesheet" href="../assets/site/tools.css">
-<link rel="stylesheet" href="../assets/site/venture.css">
+{chrome_assets}
+<script type="application/ld+json">{ld}</script>
 </head>
 <body>
-<a class="skip" href="#doc">{skip}</a>
-<div class="top">
-  <div class="wrap">
-    <a class="brand" href="../{home}">{brand}</a>
-    <nav aria-label="{navlabel}">
-{nav}
-{otherlink}    </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="{search}" aria-label="{search}" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
-  </div>
-</div>
+{chrome_header}
 
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc" id="doc" tabindex="-1">
 '''
 
@@ -206,9 +189,7 @@ FOOT = '''    </article>
   </main>
 </div>
 
-<footer>
-  <div class="wrap">{footer}</div>
-</footer>
+{footer}
 <script src="../assets/site/page.js" defer></script>
 {scripts}</body>
 </html>
@@ -226,18 +207,21 @@ def page(name, title, description, body, current, lang="ar", scripts=(), alterna
     for line in alternates.splitlines():
         if 'hreflang="ar"' in line and "x-default" not in alternates:
             alternates += line.replace('hreflang="ar"', 'hreflang="x-default"') + "\n"
-    nav = site_nav.links("ar" if ar else "en", "../", site_nav.section_of(current))
     other = name.replace(".en.html", ".html") if not ar else name[:-5] + ".en.html"
     has_other = other != name and (other in ("index.html", "index.en.html") or other[:-5].split(".")[0] in TOOLS)
-    otherlink = ('      <a href="%s" lang="%s" dir="%s" hreflang="%s">%s</a>\n' % (other, "en" if ar else "ar", "ltr" if ar else "rtl", "en" if ar else "ar",
-                 "English" if ar else "العربية")) if has_other else ""
+    code = "ar" if ar else "en"
     head = HEAD.format(lang=lang, dir="rtl" if ar else "ltr", title=esc(title), description=esc(description), canonical=SITE + "venture/" + name,
-                       alternates=alternates, site=SITE, skip="انتقل إلى المحتوى" if ar else "Skip to content", home="index.html" if ar else "index.en.html",
-                       navlabel="أقسام الأكاديمية" if ar else "Sections", nav=nav, otherlink=otherlink,
-                       brand="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي" if ar else "Saudi Agentic AI Entrepreneurship Academy",
-                       search="ابحث في عناوين الصفحات" if ar else "Search page titles")
+                       alternates=alternates, site=SITE, site_name=esc(chrome.NAME[code]), locale="ar_SA" if ar else "en_US",
+                       ld=json.dumps({"@context": "https://schema.org", "@type": "WebApplication" if name not in ("index.html", "index.en.html") else "CollectionPage",
+                                      "name": title, "description": description, "url": SITE + "venture/" + name, "inLanguage": code,
+                                      "isAccessibleForFree": True, "isPartOf": chrome.PART_OF, "publisher": {"@id": chrome.ORG_ID},
+                                      **({"applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)",
+                                          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}} if name not in ("index.html", "index.en.html") else {})},
+                                     ensure_ascii=False).replace("</", "<\\/"),
+                       chrome_assets=chrome.assets("../", ("tools.css", "venture.css"), code),
+                       chrome_header=chrome.header(code, "../", site_nav.section_of(current), ("venture/" + other) if has_other else "", skip_to="doc"))
     tags = "".join('<script src="../assets/site/%s" defer></script>\n' % s for s in scripts)
-    return head + body + FOOT.format(footer=FOOTER_AR if ar else FOOTER_EN, scripts=tags)
+    return head + body + FOOT.format(footer=chrome.footer(code, "../", FOOTER_AR if ar else FOOTER_EN), scripts=tags)
 
 
 READY = ('      <p class="ready"><span class="lvl tested">مختبَر تقنياً</span> حساباتها تتحقق منها اختبارات آلية على كل تغيير. '
@@ -289,7 +273,7 @@ def rows_html(tid, rows):
     head = "".join('<th scope="col">%s<small lang="en" dir="ltr">%s</small></th>' % (esc(c["ar"]), esc(c["en"])) for c in rows["cols"])
     body = "\n".join(row_html(tid, rows, i + 1, v) for i, v in enumerate(rows["defaults"]))
     template = row_html(tid, rows, "{n}", {})
-    return ('<div class="rows" data-rows="%s" data-max="%d">\n<div class="scroll"><table class="grid"><thead><tr>%s</tr></thead><tbody>\n%s\n</tbody></table></div>\n'
+    return ('<div class="rows" data-rows="%s" data-max="%d">\n<div class="scroll" tabindex="0"><table class="grid"><thead><tr>%s</tr></thead><tbody>\n%s\n</tbody></table></div>\n'
             '<template>%s</template>\n<p class="btns"><button type="button" class="add">%s</button><button type="button" class="del">احذف آخر سطر</button></p>\n</div>'
             % (rows["key"], rows["max"], head, body, template, esc(rows["add_ar"])))
 
@@ -341,7 +325,7 @@ def tool_page(t, data):
         <div class="in">
 {inputs}
         </div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" aria-live="polite" tabindex="0"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" class="print">اطبع</button></p>
       </form>
 {privacy}
@@ -420,7 +404,7 @@ def rows_html_en(tid, rows):
         defaults.append(v)
     head = "".join('<th scope="col">%s</th>' % esc(cap(c["en"])) for c in rows["cols"])
     body = "\n".join(one(i + 1, v) for i, v in enumerate(defaults))
-    return ('<div class="rows" data-rows="%s" data-max="%d">\n<div class="scroll"><table class="grid"><thead><tr>%s</tr></thead><tbody>\n%s\n</tbody></table></div>\n'
+    return ('<div class="rows" data-rows="%s" data-max="%d">\n<div class="scroll" tabindex="0"><table class="grid"><thead><tr>%s</tr></thead><tbody>\n%s\n</tbody></table></div>\n'
             '<template>%s</template>\n<p class="btns"><button type="button" class="add">%s</button><button type="button" class="del">Remove the last row</button></p>\n</div>'
             % (rows["key"], rows["max"], head, body, one("{n}", {}), esc(e["add"])))
 
@@ -466,7 +450,7 @@ def tool_page_en(t, data):
         <div class="in">
 {inputs}
         </div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" aria-live="polite" tabindex="0"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" class="print">Print</button></p>
       </form>
 {privacy}

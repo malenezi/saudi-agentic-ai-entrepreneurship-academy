@@ -1,0 +1,34 @@
+# Saudi Agentic AI Entrepreneurship Academy (SAAEA)
+
+> The Saudi Agentic AI Entrepreneurship Academy (SAAEA) is an open, Arabic-first Saudi reference for agentic AI entrepreneurship and for building entrepreneurial capability in the agentic AI economy. An independent personal initiative founded and led by Prof. Mamdouh Alenezi.
+
+Arabic name: الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي. الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA) مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.
+
+Everything is free to use without registration. Content is licensed CC BY 4.0 and code Apache-2.0. SAAEA is not a government body and holds no accreditation; its regulatory pages cite official sources with check dates and have not been reviewed by a lawyer. The courses have not yet been piloted with a cohort. Most pages are in Arabic; the main entry pages also exist in English.
+
+## Start
+
+- [Home (Arabic)](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/): the three pathways: explore, build, launch
+- [Home (English)](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html): the same page in English
+- [Pathways](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html): ordered steps for each of the three pathways
+- [Your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that end with a defined business problem and a next step
+- [About and reading order](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/START-HERE.html): what the Academy is and how its parts fit
+
+## Reference
+
+- [Resource library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html): every resource, searchable and filterable
+- [Saudi market knowledge framework](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/02-saudi-market-knowledge-framework/README.html): 12 domains of Saudi regulation and market knowledge, each with official sources
+- [Courses](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/README.html): four courses, 28 lessons, from finding an opportunity to scaling and governing
+- [Founder tools](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.en.html): browser tools along a six-stage venture journey; nothing typed leaves the browser
+- [Readiness diagnostic](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html): a 30-question self-assessment for a venture in the Saudi market
+- [Founder resource hub](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html): curated external resources for founders in Saudi Arabia
+- [Cases by business problem](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html): 15 cases, 8 of them Saudi
+- [Methodology library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html): 87 standard cards for business and agent-design methods
+- [Agentic AI lab](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html): runnable labs, agent templates and exercises
+
+## About the project
+
+- [Evidence and transparency](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/ecosystem/governance.html): what each readiness level means and what has not been tested
+- [Sources register](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/SOURCES.html): every official source cited, with the date it was checked
+- [For institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html): how a university, incubator or programme can use the material
+- [Repository](https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy): source, issues and contribution guide

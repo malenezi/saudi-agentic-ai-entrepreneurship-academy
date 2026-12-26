@@ -18,6 +18,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_hub  # noqa: E402
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -147,30 +148,13 @@ PAGE = '''<!doctype html>
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site/page.css">
-<link rel="stylesheet" href="assets/site/tools.css">
-<link rel="stylesheet" href="assets/site/ssrd.css">
+{chrome_assets}
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
-<a class="skip" href="#doc">{skip}</a>
-<div class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">SAAEA</a>
-    <nav aria-label="SAAEA">
-{navlinks}
-      <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
-    </nav>
-  </div>
-</div>
+{chrome_header}
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc" id="doc" tabindex="-1">
       <h1>{h1}</h1>
       <p class="lede">{lede}</p>
@@ -217,7 +201,7 @@ PAGE = '''<!doctype html>
     </article>
   </main>
 </div>
-<footer><div class="wrap">{footer}</div></footer>
+{chrome_footer}
 <script type="application/json" id="ssrd-model">{model}</script>
 <script type="application/json" id="ssrd-scenarios">{scenarios}</script>
 <script type="application/json" id="ssrd-ui">{ui}</script>
@@ -306,7 +290,9 @@ def page(model, scenarios, lang):
         out = out.replace("{%s}" % key, html.escape(value, quote=True))
     out = out.replace("{limits}", "\n".join("          <li>%s</li>" % html.escape(x) for x in ui["limits"]))
     out = out.replace("{ld}", json.dumps(ld, ensure_ascii=False))
-    out = out.replace("{navlinks}", site_nav.links(lang, "", "start.html" if lang == "ar" else "start.en.html"))
+    out = out.replace("{chrome_assets}", chrome.assets("", ("tools.css", "ssrd.css"), lang))
+    out = out.replace("{chrome_header}", chrome.header(lang, "", "", "diagnostic.en.html" if lang == "ar" else "diagnostic.html", skip_to="doc"))
+    out = out.replace("{chrome_footer}", chrome.footer(lang, "", html.escape(ui["footer"])))
     hub = build_hub.diagnostic_index(build_hub.load()[0])
     return out.replace("{model}", blob(model)).replace("{scenarios}", blob(scenarios)).replace("{ui}", blob(ui)).replace("{hub}", blob(hub))
 

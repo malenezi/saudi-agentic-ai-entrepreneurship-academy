@@ -5,12 +5,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>القوالب القابلة للتشغيل · Runnable agent templates (n8n) · SAAEA</title>
-<meta name="description" content="Status: Published in v0.9 (20 November 2026) · Imported and run in n8n 2.35.7 with the simulated model · Webhooks ask for a header token since 23 November 2026 · Instructions run once with a real…">
+<meta name="description" content="خمسة ملفات تستوردها في n8n فتعمل بعد خطوة واحدة، هي إنشاء رمز نقطة الاستقبال: نسخة قابلة للتشغيل من كل قالب وكيل. تعمل دون مفتاح ودون تكلفة ودون اتصال…">
 <link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:locale" content="ar_SA">
 <meta property="og:title" content="القوالب القابلة للتشغيل · Runnable agent templates (n8n)">
-<meta property="og:description" content="Status: Published in v0.9 (20 November 2026) · Imported and run in n8n 2.35.7 with the simulated model · Webhooks ask for a header token since 23 November 2026 · Instructions run once with a real…">
+<meta property="og:description" content="خمسة ملفات تستوردها في n8n فتعمل بعد خطوة واحدة، هي إنشاء رمز نقطة الاستقبال: نسخة قابلة للتشغيل من كل قالب وكيل. تعمل دون مفتاح ودون تكلفة ودون اتصال…">
 <meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html">
 <meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/social-preview.jpg">
 <meta property="og:image:width" content="1280">
@@ -19,18 +20,23 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../../../../assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../../../../assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="../../../../assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="../../../../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../../../assets/fonts/noto-kufi-arabic-arabic-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../../../../assets/site/fonts.css">
 <link rel="stylesheet" href="../../../../assets/site/page.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "القوالب القابلة للتشغيل · Runnable agent templates (n8n)", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "agent-templates", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/README.html"}, {"@type": "ListItem", "position": 4, "name": "القوالب القابلة للتشغيل · Runnable agent templates (n8n)", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html", "description": "خمسة ملفات تستوردها في n8n فتعمل بعد خطوة واحدة، هي إنشاء رمز نقطة الاستقبال: نسخة قابلة للتشغيل من كل قالب وكيل. تعمل دون مفتاح ودون تكلفة ودون اتصال…", "isPartOf": {"@type": "WebSite", "@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#website", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi", "@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#founder"}, "publisher": {"@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#organization"}, "name": "القوالب القابلة للتشغيل · Runnable agent templates (n8n)"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "agent-templates", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/README.html"}, {"@type": "ListItem", "position": 4, "name": "القوالب القابلة للتشغيل · Runnable agent templates (n8n)", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/agent-templates/workflows/README.html"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#doc">انتقل إلى المحتوى</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="../../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
-    <nav aria-label="أقسام الأكاديمية">
+    <a class="brand" href="../../../../index.html"><img src="../../../../assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="بحث في الموقع">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+    <nav aria-label="أقسام المرجع">
       <a href="../../../../index.html">الرئيسية</a>
       <a href="../../../../pathways.html">المسارات</a>
       <a href="../../../../first-hour.html">أول 60 دقيقة</a>
@@ -41,17 +47,14 @@
       <a href="../../../../pages/03-courses/README.html">المقررات</a>
       <a href="../../../../institutions.html">للجهات</a>
       <a href="../../../../pages/START-HERE.html">عن المرجع</a>
+      <a class="lang" href="../../../../index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
     </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
   </div>
-</div>
+</header>
 
 <div class="wrap">
-  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><a href="../../../../pages/05-agentic-ai-lab/agent-templates/README.html" dir="ltr">agent-templates</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">workflows</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/agent-templates/workflows/README.md" rel="noopener">الملف على GitHub</a></nav>
-  <main>
+  <nav class="crumbs" aria-label="موضع الصفحة"><ol><li><a href="../../../../index.html">الرئيسية</a></li><li><a href="../../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a></li><li><a href="../../../../pages/05-agentic-ai-lab/agent-templates/README.html" dir="ltr">agent-templates</a></li><li><span dir="ltr">workflows</span></li><li aria-current="page"><span dir="ltr">README.md</span></li></ol><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/agent-templates/workflows/README.md" rel="noopener">الملف على GitHub</a></nav>
+  <main id="main">
     <p class="ready" role="note"><span class="lvl tested">مختبَر تقنياً</span> تشغّله اختبارات آلية أو تشغيلات مسجَّلة، على بيانات مختلقة · <span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="القوالب-القابلة-للتشغيل--runnable-agent-templates-n8n" dir="auto">القوالب القابلة للتشغيل · Runnable agent templates (n8n)</h1>
@@ -63,7 +66,7 @@
 <p dir="auto"><strong>ما هذه الملفات وما ليست.</strong> هي <strong>قلب الوكيل</strong>: استقبال رسالة، فهمها، ثم قرار يُفرض بالشيفرة. ليست منتجاً جاهزاً: لا قناة واتساب، ولا تقويم، ولا نظام عملاء، ولا دفتر أستاذ موصول. البيانات كلها مختلقة. ونقاط الاستقبال (Webhook) <strong>تطلب رمزاً في ترويسة الطلب</strong> ولا تجيب قبل أن تنشئ اعتماده (انظر «رمز نقطة الاستقبال»). الرمز يثبت أن المرسل يعرفه، ولا يثبت أن الرسالة جاءت من قناتك: عند الربط بقناة حقيقية تحقق من توقيع مزوّدها أيضاً.</p>
 </blockquote>
 <h2 id="الملفات" dir="auto">الملفات</h2>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 1"><table>
 <thead>
 <tr>
 <th dir="auto">القالب</th>
@@ -103,7 +106,7 @@
 <div dir="rtl">
 
 <p dir="auto"><strong>يلزم القوالب كلها:</strong> n8n (الإصدار 2.35 يحتاج Node.js 22.22 أو أحدث) وطرفية، ورمز نقطة الاستقبال (<a href="#%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84">التشغيل</a>). لا مفتاح ولا حساب عند مزوّد نموذج، لأن النموذج الافتراضي محاكٍ. الأوقات تقدير للتخطيط لأول تشغيل بعد تثبيت n8n، لم تُقَس مع مستخدمين. وكل القوالب <strong>مختبَرة تقنياً</strong> على بيانات مختلقة، ولم تُربط بقناة ولا منشأة.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 2"><table>
 <thead>
 <tr>
 <th dir="auto">القالب</th>
@@ -150,13 +153,13 @@
 <h2 id="بنية-واحدة-للجميع" dir="auto">بنية واحدة للجميع</h2>
 </div>
 
-<pre dir="ltr"><code>Webhook -&gt; Config -&gt; Prepare -&gt; Real model? -&gt; Simulated model ---------------------------------------&gt; Decide -&gt; Respond
+<pre tabindex="0" dir="ltr"><code>Webhook -&gt; Config -&gt; Prepare -&gt; Real model? -&gt; Simulated model ---------------------------------------&gt; Decide -&gt; Respond
                                             -&gt; Model (HTTP) -&gt; Check model output -&gt; Retry model? -&gt; Decide
                                                                                                   -&gt; Model retry (HTTP) -&gt; Decide
 </code></pre>
 <div dir="rtl">
 
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 3"><table>
 <thead>
 <tr>
 <th dir="auto">العقدة</th>
@@ -192,7 +195,7 @@
 <h2 id="التشغيل" dir="auto">التشغيل</h2>
 </div>
 
-<pre dir="ltr"><code class="language-bash"># 1. Install and import (n8n 2.35 needs Node.js 22.22 or newer; check n8n&#39;s own requirements). Or use the editor: Workflows -&gt; Import from File.
+<pre tabindex="0" dir="ltr"><code class="language-bash"># 1. Install and import (n8n 2.35 needs Node.js 22.22 or newer; check n8n&#39;s own requirements). Or use the editor: Workflows -&gt; Import from File.
 npm install n8n
 npx n8n import:workflow --input=05-agentic-ai-lab/agent-templates/workflows/01-whatsapp-customer-service.n8n.json
 python3 tools/n8n_webhook_credential.py    # writes a new token to saaea-webhook-credential.json and prints it once
@@ -210,7 +213,7 @@ curl -s -X POST http://localhost:5678/webhook/saaea-customer-service \
 
 <h3 id="رمز-نقطة-الاستقبال" dir="auto">رمز نقطة الاستقبال</h3>
 <p dir="auto">كل عقدة Webhook في الملفات الستة مضبوطة على <strong>Header Auth</strong> في n8n، وتشير إلى اعتماد اسمه <code dir="ltr">SAAEA webhook token</code>. الملف يحمل <strong>اسم الاعتماد لا قيمته</strong>: لا سرّ في المستودع. والاعتماد يُحفظ مشفّراً داخل n8n.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 4"><table>
 <thead>
 <tr>
 <th dir="auto">الحالة</th>
@@ -234,7 +237,7 @@ curl -s -X POST http://localhost:5678/webhook/saaea-customer-service \
 <p dir="auto"><strong>أو من سطر الأوامر:</strong> الأمران في الأعلى. البرنامج يولّد رمزاً جديداً في كل مرة ويكتبه نصاً صريحاً في ملف: استورده ثم احذفه. الملف مستثنى من git.</p>
 <p dir="auto">غيّر الرمز إن ظهر في سجل أو لقطة شاشة أو محادثة. ولا تضعه في Config ولا في أي ملف من المستودع.</p>
 <h3 id="جرّب" dir="auto">جرّب</h3>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 5"><table>
 <thead>
 <tr>
 <th dir="auto">القالب</th>
@@ -274,7 +277,7 @@ curl -s -X POST http://localhost:5678/webhook/saaea-customer-service \
 <p dir="auto"><code dir="ltr">tools/reality_run.py</code> يرسل قائمة رسائل إلى نقطة الاستقبال وهي تعمل، رسالةً رسالة، ويكتب سطراً لكل رسالة: متى أُرسلت، وكم استغرق الجواب، وما الذي فعله الوكيل، وأي قاعدة في الكود حسمت، وبصمة للرسالة وبصمة للرد. أُضيف في 25 نوفمبر 2026.</p>
 </div>
 
-<pre dir="ltr"><code class="language-bash">D=05-agentic-ai-lab/datasets/ecommerce-store
+<pre tabindex="0" dir="ltr"><code class="language-bash">D=05-agentic-ai-lab/datasets/ecommerce-store
 # The invented store&#39;s 85 messages against a running n8n, with a verdict for each
 python3 tools/reality_run.py run http://localhost:5678/webhook/saaea-customer-service \
   --requests $D/requests.json --expect store --config-file $D/template-1-config.json --token &lt;the token&gt; --log run.jsonl
@@ -322,7 +325,7 @@ python3 tools/reality_run.py serve 05-agentic-ai-lab/agent-templates/workflows/0
 <p dir="auto"><strong>تشغيل جديد بالنموذج المحلي بعد الفحص، 25 نوفمبر 2026</strong> (<a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.html">السجل</a>): 58 من 85 رسالة من المتجر المختلق، و«تصرّف وحده» في 4 مكان 11، وحالات الفشل 22 صحيحة و6 تصرّف فيها وحده مكان 17 و11. الفحص عمل على أجوبة جديدة، والنموذج لم يملأ <code dir="ltr">also</code> هذه المرة أيضاً. وظهر خطأ جديد: كتب النموذج مفتاح الموضوع مكان النية في 10 رسائل فأُحيلت. خارج n8n، وتشغيل واحد.</p>
 <p dir="auto">حدّه: الفحص لا يعرف إلا الكلمات التي كتبتها في Config. طلب ثانٍ بصياغة ليست فيها يمرّ كما كان، وهذا ما حدث في عشر من حالات الفشل الثلاثين (الأرقام في <a href="../../../../pages/05-agentic-ai-lab/agent-templates/workflows/real-model-runs/README.html">سجل التشغيل</a>). جُرّب خارج n8n فقط، بأجوبة النموذج المسجّلة وبأجوبة مكتوبة؛ لم يُستورد في n8n بعد هذا التعديل ولم يُشغَّل بنموذج من جديد.</p>
 <h2 id="ما-تحققنا-منه-وما-لم-نتحقق-منه" dir="auto">ما تحققنا منه، وما لم نتحقق منه</h2>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 6"><table>
 <thead>
 <tr>
 <th dir="auto">الفحص</th>
@@ -372,12 +375,12 @@ python3 tools/reality_run.py serve 05-agentic-ai-lab/agent-templates/workflows/0
 <p dir="auto">الملفات <code dir="ltr">*.n8n.json</code> <strong>مبنية</strong>: لا تعدّلها باليد إن أردت المساهمة. عدّل المصدر في <code dir="ltr">src/</code> ثم ابنِ:</p>
 </div>
 
-<pre dir="ltr"><code class="language-bash">python3 tools/build_n8n_workflows.py     # rebuild the six workflows
+<pre tabindex="0" dir="ltr"><code class="language-bash">python3 tools/build_n8n_workflows.py     # rebuild the six workflows
 make check                               # runs every case (needs Node.js for the logic tests)
 </code></pre>
 <div dir="rtl">
 
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 7"><table>
 <thead>
 <tr>
 <th dir="auto">المسار</th>
@@ -428,8 +431,22 @@ make check                               # runs every case (needs Node.js for th
   </main>
 </div>
 
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.</p>
+    <nav aria-label="روابط المرجع">
+      <a href="../../../../pathways.html">المسارات الثلاثة</a>
+      <a href="../../../../explore.html">مكتبة الموارد</a>
+      <a href="../../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../../pages/START-HERE.html">عن المرجع</a>
+      <a href="../../../../pages/ecosystem/governance.html">الجاهزية والشفافية</a>
+      <a href="../../../../pages/SOURCES.html">سجل المصادر</a>
+      <a href="../../../../pages/CONTRIBUTING.html">ساهم</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">المستودع على GitHub</a>
+    </nav>
+    <p class="foot-note">هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</p>
+    <p class="legal">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. لا تمثل أي جهة حكومية ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+  </div>
 </footer>
 <script src="../../../../assets/site/page.js" defer></script>
 </body>

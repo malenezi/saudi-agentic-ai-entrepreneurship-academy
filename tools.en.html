@@ -23,22 +23,28 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
+<!-- chrome:assets -->
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
 <link rel="stylesheet" href="assets/site/page.css">
 <link rel="stylesheet" href="assets/site/tools.css">
-<style>body { font-family: var(--font-en); } .doc h1, .doc h2 { font-family: var(--font-en); } [lang="ar"] { font-family: var(--font-ar); }</style>
+<!-- /chrome:assets -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "SAAEA browser tools", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "inLanguage": "en", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0"}, "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html", "license": "https://www.apache.org/licenses/LICENSE-2.0"}</script>
 </head>
 <body>
+<!-- chrome:header -->
 <a class="skip" href="#doc">Skip to content</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.en.html">Saudi Agentic AI Entrepreneurship Academy</a>
+    <a class="brand" href="index.en.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">Saudi Agentic AI Entrepreneurship Academy</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="Site search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="Search page titles" aria-label="Search page titles" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
     <nav aria-label="Sections">
       <a href="index.en.html">Home</a>
       <a href="pathways.en.html">Pathways</a>
@@ -50,17 +56,14 @@
       <a href="pages/03-courses/README.html">Courses</a>
       <a href="institutions.en.html">For institutions</a>
       <a href="pages/START-HERE.html">About</a>
-      <a href="tools.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
+      <a class="lang" href="tools.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
     </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="Search page titles" aria-label="Search page titles" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
   </div>
-</div>
+</header>
+<!-- /chrome:header -->
 
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc" id="doc" tabindex="-1">
       <h1>Tools that run in your browser</h1>
       <p class="lede">Five tools from the <a href="pages/04-entrepreneur-toolkit/README.html">entrepreneur's toolkit</a> that you can use now, with no sign-up and nothing to install. Every calculation runs in your browser; nothing you type is sent or stored. Reload the page to get the defaults back.</p>
@@ -80,25 +83,25 @@
         <h2>1. Which opportunity first? Agent opportunity assessment</h2>
         <p>List up to three candidate tasks, each a verb and an object (&ldquo;answering booking questions&rdquo;), and score each honestly from 1 to 5. The tool weights the scores, drops anything the stop check stops, and asks whether the work needs an agent at all. <b>Time:</b> about twenty minutes. <b>Main output:</b> the chosen candidate and what to prove first.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" onclick="window.print()">Print</button></p>
-        <p class="links">Full template: <a href="pages/04-entrepreneur-toolkit/02-ai-opportunity-assessment.html">AI opportunity assessment</a> · Next step: <a href="pages/guides/01-discover-and-validate-an-opportunity.html">validate the opportunity with interviews</a> <span lang="ar">(Arabic)</span> · For business owners: <a href="pages/guides/02-agentic-ai-in-your-business.html">where can an agent help?</a> <span lang="ar">(Arabic)</span></p>
+        <p class="links">Full template: <a href="pages/04-entrepreneur-toolkit/02-ai-opportunity-assessment.html">AI opportunity assessment</a> · Next step: <a href="pages/guides/01-discover-and-validate-an-opportunity.html">validate the opportunity with interviews</a> <span lang="ar" dir="rtl">(Arabic)</span> · For business owners: <a href="pages/guides/02-agentic-ai-in-your-business.html">where can an agent help?</a> <span lang="ar" dir="rtl">(Arabic)</span></p>
       </form>
 
       <form class="tool" id="cost" onsubmit="return false">
         <h2>2. What does a resolved task cost, and do you make money on it?</h2>
         <p>The cost of one attempt is not enough: failed attempts and escalations to a person are part of the cost of every task that succeeds. Use one currency throughout. <b>Main output:</b> the cost per resolved task, the margin, and how both move with the success rate.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" onclick="window.print()">Print</button></p>
-        <p class="links">Explained in: <a href="pages/04-entrepreneur-toolkit/06-unit-economics.html">unit economics</a> · Guide: <a href="pages/guides/05-price-an-agent-and-estimate-economics.html">what does an agent cost, and what should I charge?</a> <span lang="ar">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py">cost_per_resolved_task.py</a></p>
+        <p class="links">Explained in: <a href="pages/04-entrepreneur-toolkit/06-unit-economics.html">unit economics</a> · Guide: <a href="pages/guides/05-price-an-agent-and-estimate-economics.html">what does an agent cost, and what should I charge?</a> <span lang="ar" dir="rtl">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py">cost_per_resolved_task.py</a></p>
       </form>
 
       <form class="tool" id="return" onsubmit="return false">
         <h2>3. What does my customer really save? Customer return</h2>
         <p>This is your customer's question, not yours. The real saving counts what stays with their staff: tasks that come back to them and replies they approve. Every number here is the customer's own, measured in their workflow. <b>Main output:</b> the apparent and real saving, and the payback period.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" onclick="window.print()">Print</button></p>
         <p class="links">What you write with the customer next: <a href="pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">paid pilot terms sheet</a> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/buyer_return.py">buyer_return.py</a></p>
       </form>
@@ -107,18 +110,18 @@
         <h2>4. Where does my outreach stall? First customers funnel</h2>
         <p>Enter your actual counts from section five of the first ten customers plan: how many you contacted, who replied, whom you met, to whom you offered a pilot, who started one, and who pays. <b>Main output:</b> the weakest step, and how many organizations you need to contact to reach your target.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" onclick="window.print()">Print</button></p>
-        <p class="links">Template: <a href="pages/04-entrepreneur-toolkit/11-first-ten-customers-plan.html">first ten customers plan</a> · Guide: <a href="pages/guides/10-take-an-agentic-product-to-market.html">how do I sell to my first customers?</a> <span lang="ar">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/first_customers_funnel.py">first_customers_funnel.py</a></p>
+        <p class="links">Template: <a href="pages/04-entrepreneur-toolkit/11-first-ten-customers-plan.html">first ten customers plan</a> · Guide: <a href="pages/guides/10-take-an-agentic-product-to-market.html">how do I sell to my first customers?</a> <span lang="ar" dir="rtl">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/first_customers_funnel.py">first_customers_funnel.py</a></p>
       </form>
 
       <form class="tool" id="dilution" onsubmit="return false">
         <h2>5. What is left after funding rounds? Dilution</h2>
         <p>For each round: the investment, the pre-money valuation, and any employee option pool created before it (which dilutes only the existing holders). <b>Main output:</b> the founders' share after each round.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">Copy the result</button><button type="button" onclick="window.print()">Print</button></p>
-        <p class="links">What an investor checks: <a href="pages/04-entrepreneur-toolkit/12-agentic-due-diligence-pack.html">technical due diligence pack</a> · Guide: <a href="pages/guides/06-start-an-ai-native-company.html">starting and funding an agent-based company</a> <span lang="ar">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/round_dilution.py">round_dilution.py</a></p>
+        <p class="links">What an investor checks: <a href="pages/04-entrepreneur-toolkit/12-agentic-due-diligence-pack.html">technical due diligence pack</a> · Guide: <a href="pages/guides/06-start-an-ai-native-company.html">starting and funding an agent-based company</a> <span lang="ar" dir="rtl">(Arabic)</span> · Script: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/round_dilution.py">round_dilution.py</a></p>
       </form>
 
       <section class="tell" aria-labelledby="h-tell">
@@ -130,9 +133,25 @@
   </main>
 </div>
 
-<footer>
-  <div class="wrap">Content under CC BY 4.0, code under Apache-2.0. An independent personal initiative that represents no organization. The tools only calculate what you enter; they are not financial, legal or tax advice.</div>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>Saudi Agentic AI Entrepreneurship Academy <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>An open, Arabic-first Saudi reference for agentic AI entrepreneurship and for building entrepreneurial capability in the agentic AI economy. An independent personal initiative founded and led by Prof. Mamdouh Alenezi.</p>
+    <nav aria-label="Reference links">
+      <a href="pathways.en.html">The three pathways</a>
+      <a href="explore.en.html">Resource library</a>
+      <a href="pages/03-courses/README.html">Courses</a>
+      <a href="pages/README.en.html">About</a>
+      <a href="pages/ecosystem/governance.html">Evidence and transparency</a>
+      <a href="pages/SOURCES.html">Sources register</a>
+      <a href="pages/CONTRIBUTING.html">Contribute</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">Repository on GitHub</a>
+    </nav>
+    <p class="foot-note">The tools compute only what you type, and send nothing you enter.</p>
+    <p class="legal">Content under CC BY 4.0; code under Apache-2.0. Not a government body, and holds no accreditation. Educational content, not legal, tax or financial advice.</p>
+  </div>
 </footer>
+<!-- /chrome:footer -->
 <script src="assets/site/page.js" defer></script>
 <script src="assets/site/tools-core.js" defer></script>
 <script src="assets/site/tools.js" defer></script>

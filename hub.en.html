@@ -24,9 +24,9 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
 <link rel="stylesheet" href="assets/site/page.css">
 <link rel="stylesheet" href="assets/site/tools.css">
 <link rel="stylesheet" href="assets/site/hub.css">
@@ -34,10 +34,14 @@
 </head>
 <body>
 <a class="skip" href="#doc">Skip to content</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.en.html">SAAEA</a>
-    <nav aria-label="SAAEA">
+    <a class="brand" href="index.en.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">Saudi Agentic AI Entrepreneurship Academy</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="Site search">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="Search page titles" aria-label="Search page titles" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+    <nav aria-label="Sections">
       <a href="index.en.html">Home</a>
       <a href="pathways.en.html">Pathways</a>
       <a href="first-hour.en.html">First 60 minutes</a>
@@ -48,12 +52,12 @@
       <a href="pages/03-courses/README.html">Courses</a>
       <a href="institutions.en.html">For institutions</a>
       <a href="pages/START-HERE.html">About</a>
-      <a href="hub.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
+      <a class="lang" href="hub.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
     </nav>
   </div>
-</div>
+</header>
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc hub" id="doc" tabindex="-1">
       <h1>Saudi Founder Resource Hub</h1>
       <p class="lede">Resources outside this reference, chosen because each lets you take a concrete step. For each: the problem it solves, how to use it, eligibility and cost as the provider states them, and when we checked. Start from your need in the founder journeys, or filter the catalogue.</p>
@@ -2395,7 +2399,23 @@
     </article>
   </main>
 </div>
-<footer><div class="wrap">Content CC BY 4.0, code Apache-2.0. An independent personal initiative that represents, and is endorsed by, no organization. A listing is neither a recommendation nor a promise that you qualify.</div></footer>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>Saudi Agentic AI Entrepreneurship Academy <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>An open, Arabic-first Saudi reference for agentic AI entrepreneurship and for building entrepreneurial capability in the agentic AI economy. An independent personal initiative founded and led by Prof. Mamdouh Alenezi.</p>
+    <nav aria-label="Reference links">
+      <a href="pathways.en.html">The three pathways</a>
+      <a href="explore.en.html">Resource library</a>
+      <a href="pages/03-courses/README.html">Courses</a>
+      <a href="pages/README.en.html">About</a>
+      <a href="pages/ecosystem/governance.html">Evidence and transparency</a>
+      <a href="pages/SOURCES.html">Sources register</a>
+      <a href="pages/CONTRIBUTING.html">Contribute</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">Repository on GitHub</a>
+    </nav>
+    <p class="foot-note">Content CC BY 4.0, code Apache-2.0. An independent personal initiative that represents, and is endorsed by, no organization. A listing is neither a recommendation nor a promise that you qualify.</p>
+    <p class="legal">Content under CC BY 4.0; code under Apache-2.0. Not a government body, and holds no accreditation. Educational content, not legal, tax or financial advice.</p>
+  </div>
+</footer>
 <script type="application/json" id="hub-ui">{"lang": "en", "fresh": "Within 90 days", "due": "Due for review", "stale": "Older than 180 days", "freshDays": 90, "staleDays": 180, "q": {"P1": "What evidence do you have that the problem is real?", "P2": "Have you seen the workflow you want to improve with your own eyes?", "P3": "Do you know how often the problem occurs and what it costs?", "P4": "How well do you know your target sector in the Kingdom?", "P5": "Have you checked that the problem needs an AI agent at all?", "C1": "Who is your customer, and who decides to buy?", "C2": "Has anyone shown willingness to pay?", "C3": "Do you know what the customer compares you with?", "C4": "Is your value proposition written down and tested?", "C5": "Does your solution handle customers in their own language and dialect?", "B1": "Is your business model written down?", "B2": "Do you know the cost of one resolved task?", "B3": "Do you have a tested pricing hypothesis?", "B4": "Do you know what your customer really saves?", "B5": "Does your funding plan fit your stage?", "T1": "Is the scope of your first product defined?", "T2": "Where is your prototype?", "T3": "How do you know the agent does its job?", "T4": "What stops the agent from doing what it must not?", "T5": "Do you know where data goes and who your providers are?", "S1": "Have you checked whether your activity is regulated or needs a licence?", "S2": "Are you prepared for personal data protection?", "S3": "What is your legal set-up for trading and invoicing?", "S4": "Do you know your position on VAT and e-invoicing?", "S5": "Have you put together the compliance file buyers ask for?", "E1": "How much time and team does the venture have?", "E2": "Do you have a plan to reach your first customers?", "E3": "How is the trial with a customer run?", "E4": "How do you plan and decide?", "E5": "Do you track the venture's numbers?"}}</script>
 <script src="assets/site/hub.js" defer></script>
 </body>

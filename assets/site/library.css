@@ -1,0 +1,28 @@
+/* SAAEA · the methodology library (library.html; built by tools/build_library.py), on top of page.css.
+   Licence: Apache-2.0. */
+.library .note { margin-block: 28px 0; }
+.library .filters { margin-block: 28px 0; display: grid; gap: 14px; }
+.library .filters input { inline-size: 100%; min-block-size: 44px; padding: 10px 16px; }
+.library fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.library legend { float: inline-start; font-weight: 600; font-size: var(--text-md); margin-inline-end: 10px; padding: 0; }
+.chip { font: 600 var(--text-sm)/1.6 var(--font); min-block-size: 36px; padding: 5px 14px; border-radius: var(--r-pill); border: 1px solid var(--control-line); background: var(--card); color: var(--ink); cursor: pointer; }
+.chip:hover { border-color: var(--teal-700); }
+.chip[aria-pressed="true"] { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+.count { color: var(--muted); font-size: var(--text-md); margin: 20px 0 0; }
+.library .grid { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.library .grid a { display: grid; gap: 4px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px 20px; text-decoration: none; color: var(--ink);
+  transition: border-color var(--ease), box-shadow var(--ease); }
+.library .grid a:hover, .library .grid a:focus-visible { border-color: var(--teal-500); box-shadow: var(--shadow-2); }
+.library .grid li.academy a { border-block-start: 3px solid var(--navy-900); }
+.library .grid .meta { font-size: var(--text-sm); font-weight: 600; color: var(--teal-700); }
+.library .grid .t { font: 700 1.1875rem/1.6 var(--font); }
+.library .grid .en { font-size: var(--text-sm); color: var(--muted); }
+.library .grid .d { font-size: var(--text-md); line-height: 1.8; color: var(--muted); }
+.library .grid .tags { font-size: var(--text-sm); color: var(--muted); margin-block-start: 6px; }
+.planned { margin-block: 48px 0; }
+.planned h2 { font-size: var(--text-2xl); margin: 0; }
+.planned p { color: var(--muted); max-inline-size: 78ch; }
+.planned dl { margin: 12px 0 0; }
+.planned dt { font-weight: 600; margin-block-start: 12px; }
+.planned dd { margin: 0; color: var(--muted); font-size: var(--text-md); }
+@media print { .library .filters { display: none; } }
