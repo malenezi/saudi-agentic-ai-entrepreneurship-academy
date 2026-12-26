@@ -18,7 +18,7 @@
 |---|---|
 | [Sectors and opportunities](sectors-and-opportunities.md) | Eight sector briefs written as hypotheses to test |
 
-## Four verified numbers
+## Verified numbers
 
 | Indicator | Figure | Year | Source |
 |---|---|---|---|
@@ -26,6 +26,7 @@
 | Venture capital raised | $1.72 billion, 257 deals, up 145% | 2025 | A2 |
 | Monsha'at AI Incubator first cohort | 33 startups, eight sectors | 2026 | A3 |
 | Commercial registrations (SME Monitor) | 1.7 million | Q2 2025 | A8 |
+| Venture deals in Saudi AI companies (SVC) | 237 deals, $785 million; 70 deals and $232 million in 2025 | 2020 to 16 September 2026 | A310; read with [its limits](../06-funding-investment/saudi-ai-vc-funding.md) |
 
 ## Saudi AI Startup Opportunity Map (format)
 

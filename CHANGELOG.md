@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Saudi AI venture funding: a reading of SVC's December 2026 brief (26 December 2026)
+
+- **New guide in the funding domain, in both languages:** [`saudi-ai-vc-funding.md`](02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.md) and its [Arabic twin](02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.ar.md). It restates the figures of SVC's *The Evolution of the AI VC Landscape in Saudi Arabia* (released 21 December 2026, with SDAIA and HUMAIN) with the page each comes from: 237 Saudi AI venture deals worth $785 million from 2020 to 16 September 2026, by year, stage and sub-sector, beside the region and the world.
+- **The report is linked, not hosted.** It is SVC's publication and states no licence for redistribution, so the repository carries no copy of the PDFs; the guide links to both language editions on svc.com.sa and quotes nothing from them.
+- **Limits stated beside the numbers:** 101 of the 237 rounds carry an assumed value (32% of the total), two years are dominated by one to three rounds, 2026 is a part year, and the market-size figures are third-party forecasts the brief cites. The section for founders is marked as the Academy's reading, not the report's findings, and has not been tried with founders.
+- **Sources:** A309 to A315 in [`SOURCES.md`](SOURCES.md), read from the full report in both languages on 26 December 2026. Nine companies the brief names are not in the Academy's register and are listed as unchecked.
+- **Linked from** the funding domain index and guide, the market-intelligence index (verified numbers) and the landscape page, in both languages; the resource library now lists 431 resources. The Arabic market-intelligence index named SVC wrongly; it now reads «الشركة السعودية للاستثمار الجريء».
+- **Not done here:** no version change and no release; no new hub record (the hub is in maintenance mode and already lists SVC).
+
 ### Design system, shared header and footer, self-hosted fonts, SEO and GEO pass (26 December 2026)
 
 - **One design system for every page.** [`assets/site/page.css`](assets/site/page.css) now holds the tokens (color, type, space, radius), base type, the site header and footer, long-form content and the shared components; the page-type sheets use tokens only. The inline `<style>` blocks of the landing pages, the resource library, the methodology library, the reader and the workbook moved into sheets. Reference: [`assets/site/README.md`](assets/site/README.md).

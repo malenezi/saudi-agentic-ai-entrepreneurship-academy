@@ -2,7 +2,7 @@
 
 النسخة العربية: [README.ar.md](README.ar.md)
 
-**Status:** Two guides and a verified directory published · Last reviewed 18 November 2026 · Educational, not financial advice
+**Status:** Three guides and a verified directory published · Last reviewed 18 November 2026 · Educational, not financial advice
 
 <div dir="rtl">
 
@@ -18,6 +18,7 @@
 |---|---|
 | [Funding and investment](funding-and-investment.md) | Choosing a path, the landscape by type, investor questions, data room |
 | [Startup ecosystem directory](startup-ecosystem.md) | Who does what, and when to approach them |
+| [Saudi AI venture funding: a reading of SVC's brief](saudi-ai-vc-funding.md) | How many AI rounds close in the Kingdom, at what stage and size, how firm the numbers are, and what a founder can take from them |
 | [دليل برامج التمويل والدعم](funding-directory.md) | One entry per programme with a verification status and the date its official page was opened. In Arabic. Since 20 November 2026 it lists verified entries only: 31 verified, and one that its operator marks inactive |
 
 ## Verified facts
@@ -27,6 +28,7 @@
 | Saudi startups raised $1.72 billion across 257 deals in 2025, up 145% | [SOURCES.md](../../SOURCES.md) A2 |
 | Monsha'at's AI Incubator graduated 33 startups from its first six-month cohort in June 2026 | A3 |
 | Red Sea Global and Bunat Ventures announced an AI fund aiming at about 25 startups over three years | A4 |
+| Saudi AI companies closed 237 venture deals worth $785 million from 2020 to 16 September 2026; 83.5% of the deals came before Series A (SVC; about a third of the value is estimated) | A310, A311, A312 |
 
 ## Directory rule
 
