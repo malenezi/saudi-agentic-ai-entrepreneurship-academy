@@ -188,7 +188,7 @@ class Landing(unittest.TestCase):
         self.assertIn("<h1>ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.</h1>", arabic)
         self.assertIn("<h1>Build Your AI Business. Start Here.</h1>", english)
         for page in (arabic, english):
-            hero = page[page.index("<header>"):page.index("</header>")]
+            hero = page[page.index('<div class="hero home-hero">'):page.index('<div class="wrap">\n  <section')]  # the hero band, inside <main>
             self.assertEqual(len(re.findall(r'class="btn', hero)), 2)
 
     def test_earlier_sections_are_kept_and_folded(self):

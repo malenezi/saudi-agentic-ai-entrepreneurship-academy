@@ -244,7 +244,7 @@
 
   R.pricing = function (x) {
     var r = V.pricing(x.fields), names = { subscription: L("اشتراك بحد", "Capped subscription"), usage: L("لكل مهمة", "Per task"), outcome: L("لكل نتيجة", "Per outcome"), hybrid: L("هجين", "Hybrid") };
-    var html = '<div class="scroll"><table class="res small"><tr><th>' + L("النموذج", "Model") + "</th><th>" + L("الإيراد عند حجمه", "Revenue at volume") + "</th><th>" + L("الهامش", "Margin") + "</th><th>" +
+    var html = '<div class="scroll" tabindex="0"><table class="res small"><tr><th>' + L("النموذج", "Model") + "</th><th>" + L("الإيراد عند حجمه", "Revenue at volume") + "</th><th>" + L("الهامش", "Margin") + "</th><th>" +
       L("السعر الفعلي للمهمة", "Effective price per task") + "</th><th>" + L("عند نصف الحجم", "At half volume") + "</th><th>" + L("عند مرة ونصف", "At 1.5× volume") + "</th><th>" + L("أسوأ هامش", "Worst margin") + "</th><th>" + L("من تكلفة العمل اليوم", "Of today's cost of the work") + "</th></tr>";
     var losing = [];
     Object.keys(names).forEach(function (k) {
@@ -275,7 +275,7 @@
       row(L("الإيراد السنوي المتكرر في آخر شهر", "Annual recurring revenue in the last month"), sar(r.end_arr))]);
     if (r.run_out !== null) html += p(L("ينفد النقد قبل نهاية المدة. قبل البحث عن تمويل، راجع الهامش للعميل والفقد: هما ما يحدد كم يكفيك النقد.",
                                         "Cash runs out before the end of the period. Before looking for funding, review the margin per customer and churn: they decide how long the cash lasts."), "bad");
-    html += "<details><summary>" + L("الجدول الشهري", "Monthly table") + '</summary><div class="scroll"><table class="res small"><tr><th>' + L("الشهر", "Month") + "</th><th>" + L("العملاء", "Customers") + "</th><th>" +
+    html += "<details><summary>" + L("الجدول الشهري", "Monthly table") + '</summary><div class="scroll" tabindex="0"><table class="res small"><tr><th>' + L("الشهر", "Month") + "</th><th>" + L("العملاء", "Customers") + "</th><th>" +
       L("الإيراد", "Revenue") + "</th><th>" + L("التكاليف", "Costs") + "</th><th>" + L("الربح", "Profit") + "</th><th>" + L("النقد", "Cash") + "</th></tr>" +
       r.rows.map(function (m) { return "<tr><td>" + ltr(String(m.month)) + "</td><td>" + ltr(num(m.customers, 1)) + "</td><td>" + ltr(n0.format(m.revenue)) + "</td><td>" + ltr(n0.format(m.variable + m.fixed)) + "</td><td>" + ltr(n0.format(m.profit)) + "</td><td>" + ltr(n0.format(m.cash)) + "</td></tr>"; }).join("") +
       "</table></div></details>";

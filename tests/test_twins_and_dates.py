@@ -43,7 +43,8 @@ class CheckDates(unittest.TestCase):
         self.assertGreaterEqual(sum(1 for p in dated if p.startswith("02-")), 30)
         self.assertFalse(any(p.startswith("guides/") for p in dated))  # a guide's review date is not a source check
         with open(os.path.join(ROOT, "pages", "02-saudi-market-knowledge-framework", "06-funding-investment", "funding-directory.html"), encoding="utf-8") as f:
-            self.assertIn("آخر تحقق شامل من المصادر: 20 نوفمبر 2026", f.read())
+            # The page is written in English, so its status line is in English (tools/build_pages.py, 26 December 2026).
+            self.assertIn("Sources last checked in full: 20 November 2026", f.read())
 
     def test_the_directory_can_filter_by_check_age(self):
         for name in ("explore.html", "explore.en.html"):

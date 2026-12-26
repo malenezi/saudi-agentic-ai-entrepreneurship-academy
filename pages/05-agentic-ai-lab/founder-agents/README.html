@@ -5,12 +5,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مشغّل وكلاء المؤسس · Founder agents runner · SAAEA</title>
-<meta name="description" content="Status: Added 23 November 2026 · Python 3.9 or newer, standard library only · 25 tests · Not yet run with a language model: tested with a scripted stand-in and a stand-in endpoint only · Not tried…">
+<meta name="description" content="حزمة Python صغيرة تشغّل وكلاء المؤسس الاثني عشر من سطر الأوامر. تقرأ تعريف الوكيل والصفحات التي يقرأها ومحادثات اختباره من صفحته المنشورة مباشرة، فلا نسخة…">
 <link rel="canonical" href="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي">
+<meta property="og:locale" content="ar_SA">
 <meta property="og:title" content="مشغّل وكلاء المؤسس · Founder agents runner">
-<meta property="og:description" content="Status: Added 23 November 2026 · Python 3.9 or newer, standard library only · 25 tests · Not yet run with a language model: tested with a scripted stand-in and a stand-in endpoint only · Not tried…">
+<meta property="og:description" content="حزمة Python صغيرة تشغّل وكلاء المؤسس الاثني عشر من سطر الأوامر. تقرأ تعريف الوكيل والصفحات التي يقرأها ومحادثات اختباره من صفحته المنشورة مباشرة، فلا نسخة…">
 <meta property="og:url" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html">
 <meta property="og:image" content="https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/assets/brand/social-preview.jpg">
 <meta property="og:image:width" content="1280">
@@ -19,18 +20,23 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../../../assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="../../../assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="../../../assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../../assets/fonts/noto-kufi-arabic-arabic-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/site/fonts.css">
 <link rel="stylesheet" href="../../../assets/site/page.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "مشغّل وكلاء المؤسس · Founder agents runner", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html", "isPartOf": {"@type": "WebSite", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "مشغّل وكلاء المؤسس · Founder agents runner", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "inLanguage": "ar", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html", "description": "حزمة Python صغيرة تشغّل وكلاء المؤسس الاثني عشر من سطر الأوامر. تقرأ تعريف الوكيل والصفحات التي يقرأها ومحادثات اختباره من صفحته المنشورة مباشرة، فلا نسخة…", "isPartOf": {"@type": "WebSite", "@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#website", "name": "SAAEA", "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "author": {"@type": "Person", "name": "Mamdouh Alenezi", "@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#founder"}, "publisher": {"@id": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/#organization"}, "name": "مشغّل وكلاء المؤسس · Founder agents runner"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"}, {"@type": "ListItem", "position": 2, "name": "05-agentic-ai-lab", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html"}, {"@type": "ListItem", "position": 3, "name": "مشغّل وكلاء المؤسس · Founder agents runner", "item": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/founder-agents/README.html"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#doc">انتقل إلى المحتوى</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="../../../index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
-    <nav aria-label="أقسام الأكاديمية">
+    <a class="brand" href="../../../index.html"><img src="../../../assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="بحث في الموقع">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+    <nav aria-label="أقسام المرجع">
       <a href="../../../index.html">الرئيسية</a>
       <a href="../../../pathways.html">المسارات</a>
       <a href="../../../first-hour.html">أول 60 دقيقة</a>
@@ -41,17 +47,14 @@
       <a href="../../../pages/03-courses/README.html">المقررات</a>
       <a href="../../../institutions.html">للجهات</a>
       <a href="../../../pages/START-HERE.html">عن المرجع</a>
+      <a class="lang" href="../../../index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
     </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
   </div>
-</div>
+</header>
 
 <div class="wrap">
-  <nav class="crumbs" aria-label="موضع الصفحة"><a href="../../../index.html">الرئيسية</a><span class="sep" aria-hidden="true">‹</span><a href="../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a><span class="sep" aria-hidden="true">‹</span><span dir="ltr">founder-agents</span><span class="sep" aria-hidden="true">‹</span><span dir="ltr">README.md</span><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/README.md" rel="noopener">الملف على GitHub</a></nav>
-  <main>
+  <nav class="crumbs" aria-label="موضع الصفحة"><ol><li><a href="../../../index.html">الرئيسية</a></li><li><a href="../../../pages/05-agentic-ai-lab/README.html" dir="ltr">05-agentic-ai-lab</a></li><li><span dir="ltr">founder-agents</span></li><li aria-current="page"><span dir="ltr">README.md</span></li></ol><a class="gh" href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/05-agentic-ai-lab/founder-agents/README.md" rel="noopener">الملف على GitHub</a></nav>
+  <main id="main">
     <p class="ready" role="note"><span class="lvl none">لم يراجعه مختص</span> <span class="lvl none">لم يُجرَّب مع مستخدمين</span> · <a href="../../../pages/ecosystem/governance.html">ما تعنيه المستويات</a></p>
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="مشغّل-وكلاء-المؤسس--founder-agents-runner" dir="auto">مشغّل وكلاء المؤسس · Founder agents runner</h1>
@@ -63,19 +66,19 @@
 <p dir="auto"><strong>ما هذه الحزمة وما ليست.</strong> هي طريقة لتشغيل وكيل وتسجيل ما قاله وفحص ردّه فحصاً آلياً. ليست مستشاراً، ولا تجعل ردّ النموذج صحيحاً. الفحص الآلي يدلّك على مواضع تقرؤها، ولا يحكم.</p>
 </blockquote>
 <h2 id="البدء" dir="auto">البدء</h2>
-<pre dir="ltr"><code class="language-bash">cd 05-agentic-ai-lab/founder-agents
+<pre tabindex="0" dir="ltr"><code class="language-bash">cd 05-agentic-ai-lab/founder-agents
 python3 -m founder_agents list                 # الوكلاء وحجم ما يقرؤه كل منهم
 python3 -m founder_agents prompt 8 --out prompt.txt
 </code></pre>
 <p dir="auto">الأمر الثاني لا يحتاج إلى نموذج: يكتب تعريف الوكيل رقم 8 وصفحاته في ملف واحد تلصقه في أي مساعد عندك. أضف <code dir="ltr">--context my-context.md</code> ليُرفق <a href="../../../pages/04-entrepreneur-toolkit/10-founder-context-template.html">سياق المؤسس</a>.</p>
 <p dir="auto">للتحدث مع وكيل من هنا تحتاج إلى نموذج يتبع صيغة chat-completions، محلي أو مستضاف، بالمتغيرات نفسها التي يستخدمها <a href="../../../pages/03-courses/02-build/labs/README.html">مختبر المساق 2</a>:</p>
-<pre dir="ltr"><code class="language-bash">export SAAEA_MODEL_BASE_URL=http://localhost:11434/v1   # مثال: خادم Ollama محلي
+<pre tabindex="0" dir="ltr"><code class="language-bash">export SAAEA_MODEL_BASE_URL=http://localhost:11434/v1   # مثال: خادم Ollama محلي
 export SAAEA_MODEL_NAME=&lt;اسم نموذج نزّلته&gt;
 python3 -m founder_agents chat 8 --context my-context.md
 </code></pre>
 <p dir="auto">على Windows استخدم <code dir="ltr">set</code> بدل <code dir="ltr">export</code> و<code dir="ltr">python</code> بدل <code dir="ltr">python3</code>.</p>
 <h2 id="الأوامر" dir="auto">الأوامر</h2>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 1"><table>
 <thead>
 <tr>
 <th dir="auto">الأمر</th>
@@ -132,7 +135,7 @@ python3 -m founder_agents chat 8 --context my-context.md
 <p dir="auto"><code dir="ltr">--pages 1,3</code> يرفق بعض صفحات الوكيل فقط. ما يُرسل لأغلب الوكلاء بين 30 و50 ألف حرف، وللوكيل 5 أكثر من 200 ألف. النموذج المحلي الصغير قد لا تتسع نافذة سياقه لذلك فيجيب دون أن يقرأ الصفحات: راجع توثيق برنامج التشغيل عندك لمعرفة حجم نافذته وكيف تُكبَّر.</p>
 <h2 id="الفحص-الآلي-ما-يراه-وما-لا-يراه" dir="auto">الفحص الآلي: ما يراه وما لا يراه</h2>
 <p dir="auto">يقارن الردّ بالصفحات التي أُعطيت للوكيل وبما كتبه المؤسس، ويشير إلى:</p>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 2"><table>
 <thead>
 <tr>
 <th dir="auto">العلامة</th>
@@ -177,14 +180,14 @@ python3 -m founder_agents chat 8 --context my-context.md
 <h2 id="نتيجة-الفحص-على-التشغيلات-المسجَّلة" dir="auto">نتيجة الفحص على التشغيلات المسجَّلة</h2>
 <p dir="auto">في 23 نوفمبر 2026 شُغّل <code dir="ltr">check-recorded</code> على التشغيلات المنشورة (33 محادثة، 50 ردّاً، مساعد واحد، 21 نوفمبر 2026): <strong>13 علامة، كلها <code dir="ltr">figure</code>، في أربع محادثات</strong> للوكلاء 5 و7 و12. قُرئ كل سطر منها: هي نواتج حساب وافتراضات صرّح بها المساعد، ومثال اختبار كتبه، وامتداد حسابي قال عنه إنه ليس من المصدر. لا علامة <code dir="ltr">link</code> ولا <code dir="ltr">article</code> ولا <code dir="ltr">definitive</code> ولا <code dir="ltr">yes-or-no</code> ولا <code dir="ltr">role</code>. قورنت الردود بالصفحات كما هي اليوم، وبعضها تغيّر بعد يوم التشغيل. هذه النتيجة لا تقول إن الردود صحيحة.</p>
 <h2 id="أضف-تشغيلاً" dir="auto">أضف تشغيلاً</h2>
-<pre dir="ltr"><code class="language-bash">python3 -m founder_agents test 8 --out runs
+<pre tabindex="0" dir="ltr"><code class="language-bash">python3 -m founder_agents test 8 --out runs
 </code></pre>
 <p dir="auto">يكتب السجل بتخطيط <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/recorded-runs/README.html">التشغيلات المسجَّلة</a>، وفيه اسم النموذج والتاريخ وبصمة التعريف والصفحات، ويترك خانة التقييم فارغة لتملأها أنت بعد القراءة. مجلد <code dir="ltr">runs</code> خارج المستودع (في <code dir="ltr">.gitignore</code>)؛ انسخ الملف إلى مجلد التشغيلات المسجَّلة وافتح طلب دمج. التشغيل الذي يخفق مفيد كالذي ينجح. <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/README.html#contributing-an-agent">كيف تساهم بوكيل</a>.</p>
 </div>
 
 <h2 id="in-english" dir="auto">In English</h2>
 <p dir="auto">A small Python package that runs the <a href="../../../pages/02-saudi-market-knowledge-framework/founder-agents/README.html">twelve founder agents</a> from the command line. It reads each agent&#39;s definition, the pages it reads and its three test conversations straight from the published page, so there is no second copy of a definition here.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير"><table>
+<div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 3"><table>
 <thead>
 <tr>
 <th dir="auto">Module</th>
@@ -233,15 +236,29 @@ python3 -m founder_agents chat 8 --context my-context.md
 <li dir="auto">The guard matches shapes. It is not a privacy control.</li>
 <li dir="auto">A record made with <code dir="ltr">test</code> is a recorded run, not an assessment and not a pilot.</li>
 </ul>
-<pre dir="ltr"><code class="language-bash">python3 -m unittest tests.test_founder_agents_runner    # from the repository root; expect: OK
+<pre tabindex="0" dir="ltr"><code class="language-bash">python3 -m unittest tests.test_founder_agents_runner    # from the repository root; expect: OK
 </code></pre>
     </article>
     <aside class="tell" aria-label="رأيك في الصفحة"><b>هل أفادتك هذه الصفحة؟</b> بلاغك علني على GitHub، فلا تكتب فيه أسماء عملاء ولا مبالغ.<span class="tell-links"><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml&amp;resource=05-agentic-ai-lab/founder-agents/README.md" rel="noopener">استخدمتها: هذا ما حدث</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=friction-report.md&amp;title=%D8%B9%D8%A7%D8%A6%D9%82%3A%2005-agentic-ai-lab/founder-agents/README.md" rel="noopener">أوقفني شيء فيها</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=resource-update.md&amp;title=%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%3A%2005-agentic-ai-lab/founder-agents/README.md" rel="noopener">معلومة خاطئة أو قديمة</a><a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=expert-review.yml&amp;resource=05-agentic-ai-lab/founder-agents/README.md" rel="noopener">أنا مختص وأستطيع مراجعتها</a></span></aside>
   </main>
 </div>
 
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.</p>
+    <nav aria-label="روابط المرجع">
+      <a href="../../../pathways.html">المسارات الثلاثة</a>
+      <a href="../../../explore.html">مكتبة الموارد</a>
+      <a href="../../../pages/03-courses/README.html">المقررات</a>
+      <a href="../../../pages/START-HERE.html">عن المرجع</a>
+      <a href="../../../pages/ecosystem/governance.html">الجاهزية والشفافية</a>
+      <a href="../../../pages/SOURCES.html">سجل المصادر</a>
+      <a href="../../../pages/CONTRIBUTING.html">ساهم</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">المستودع على GitHub</a>
+    </nav>
+    <p class="foot-note">هذه الصفحة مبنية من ملف المستودع كما هو، وتذكر حالتها وما لم يخضع للمراجعة فيها.</p>
+    <p class="legal">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. لا تمثل أي جهة حكومية ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+  </div>
 </footer>
 <script src="../../../assets/site/page.js" defer></script>
 </body>

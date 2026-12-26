@@ -1,0 +1,35 @@
+/* SAAEA · the venture workbook (workbook/index.html, hand-written), on top of page.css. Licence: Apache-2.0. */
+.workbook .top { position: static; }
+.workbook .wrap { max-inline-size: 980px; }
+.workbook .top .wrap, .workbook .site-foot .wrap { max-inline-size: var(--w-page); }
+.workbook .hero .en { font-size: var(--text-sm); color: var(--on-dark-faint); }
+.workbook .note { margin-block: 24px 0; font-size: var(--text-sm); }
+.workbook .bar { position: sticky; inset-block-start: 0; z-index: 2; background: var(--bg); border-block-end: 1px solid var(--line); padding-block: 12px; }
+.workbook .bar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.workbook .bar label { font-weight: 600; }
+.workbook .bar input[type="text"] { flex: 1 1 220px; }
+.workbook input[type="text"], .workbook textarea { padding: 8px 12px; inline-size: 100%; }
+.workbook textarea { min-block-size: 44px; resize: vertical; line-height: 1.7; }
+.workbook button { font: 600 var(--text-sm) var(--font); min-block-size: 44px; border: 2px solid var(--accent-ink); border-radius: var(--r-md); padding: 8px 18px; background: var(--accent-ink); color: #fff; cursor: pointer; }
+.workbook button:hover { background: var(--amber-800); border-color: var(--amber-800); }
+.workbook button.ghost { background: transparent; color: var(--ink); border-color: var(--control-line); }
+.workbook button.ghost:hover { background: var(--surface); border-color: var(--ink); }
+.meter { flex: 1 1 100%; display: flex; align-items: center; gap: 12px; font-size: var(--text-sm); color: var(--muted); }
+.workbook progress { flex: 1; block-size: 12px; accent-color: var(--ok); }
+.workbook section { background: var(--card); border: 1px solid var(--line); border-block-start: 3px solid var(--teal-500); border-radius: var(--r-lg); padding: 20px 22px; margin-block-start: 24px; }
+.workbook section.done { border-block-start-color: var(--ok); }
+.workbook section h2 { font-size: var(--text-xl); margin: 0; }
+.workbook section .q { color: var(--muted); margin: 2px 0 0; }
+.workbook section .q span { display: block; font-size: var(--text-sm); text-align: end; }
+.workbook section .links { font-size: var(--text-sm); margin: 6px 0 0; }
+.workbook .count { font: 600 var(--text-xs) var(--font-en); background: var(--teal-50); color: var(--teal-800); border-radius: var(--r-pill); padding: 2px 12px; margin-inline: 12px; white-space: nowrap; display: inline-block; }
+.workbook section.done .count { background: var(--ok-soft); color: var(--ok-ink); }
+ol.gates { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 12px; }
+ol.gates li { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: start; border-block-start: 1px solid var(--line); padding-block-start: 12px; }
+ol.gates input[type="checkbox"] { inline-size: 24px; block-size: 24px; margin-block-start: 6px; accent-color: var(--ok); }
+ol.gates .t { font-weight: 600; }
+ol.gates .h { display: block; font-weight: 400; font-size: var(--text-sm); color: var(--muted); }
+ol.gates textarea { grid-column: 2; }
+.workbook .warn { color: var(--danger); font-size: var(--text-sm); grid-column: 2; margin: 0; }
+#status { font-size: var(--text-sm); color: var(--muted); min-block-size: 1.9em; }
+@media print { .workbook .bar, .workbook .note, .workbook button { display: none; } .workbook section { break-inside: avoid; } }

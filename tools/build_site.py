@@ -18,12 +18,19 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_slides as slides  # noqa: E402
 import build_catalog  # noqa: E402
 import site_bodies  # noqa: E402
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 import venture_data  # noqa: E402
 
 ROOT = slides.ROOT
 REPO = "https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy"
 SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"  # canonical address on GitHub Pages
+
+# What is particular to the landing pages, under the shared footer.
+FOOT_NOTE = {
+    "ar": 'محرك العروض من «بيان» برخصة <bdi dir="ltr" lang="en">MIT</bdi>. لم تُجرَّب المقررات مع فوج حتى الآن، ولم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني.',
+    "en": "The slide engine is from Bayan, under MIT. The courses have not been piloted with a cohort, and the regulatory content has not been reviewed by a lawyer, a tax adviser or a security specialist.",
+}
 
 PAGE = r'''<!doctype html>
 <!--
@@ -53,166 +60,9 @@ PAGE = r'''<!doctype html>
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا: أستكشف، أبني، أُطلق. المرجع المفتوح لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة (SAAEA)">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root { --bg: #f8fafc; --ink: #1e293b; --deep: #0f172a; --muted: #475569; --line: #e2e8f0; --card: #ffffff; --accent: #d97706; --accent-ink: #b45309; --accent-soft: #fef3c7;
-  --ok: #15803d; --wait: #475569;
-  --font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif; --font-en: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --display-ar: "Noto Kufi Arabic", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; }
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-block-start: 16px; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.9 var(--font-ar); overflow-wrap: break-word; }
-[lang="en"] { font-family: var(--font-en); line-height: 1.6; }
-a { color: var(--accent-ink); text-underline-offset: 4px; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-.skip { position: absolute; inset-inline-start: -9999px; }
-.skip:focus { inset-inline-start: 12px; inset-block-start: 12px; background: var(--card); padding: 8px 14px; z-index: 30; }
-.wrap { max-inline-size: 1080px; margin-inline: auto; padding-inline: 24px; }
-header { background: var(--ink); color: #f8fafc; }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: center; padding-block: 44px 36px; }
-.hero img { display: block; inline-size: 100%; block-size: auto; border-radius: 16px; box-shadow: 0 18px 40px rgb(2 6 23 / .45); }
-h1, h2, h3 { font-family: var(--display-ar); line-height: 1.5; margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(26px, 3.6vw, 40px); }
-header p { color: #cbd5e1; margin: 12px 0 0; max-inline-size: 62ch; }
-header .eyebrow { color: #fcd34d; font-weight: 600; font-size: 15px; margin: 0 0 10px; }
-header .lead { color: #f1f5f9; font-size: clamp(18px, 1.7vw, 20px); margin-block-start: 16px; }
-header .en, header .ar { color: #94a3b8; font-size: 16px; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block-start: 26px; }
-.btn { display: inline-block; padding: 10px 22px; border-radius: 999px; border: 2px solid var(--accent-ink); background: var(--accent-ink); color: #fff; font-weight: 600; text-decoration: none; }
-.btn.ghost { background: transparent; border-color: #64748b; color: #f8fafc; }
-.btn.line { background: transparent; color: var(--accent-ink); }
-.stats { list-style: none; margin: 0; padding: 0 0 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 12px; }
-.stats li { background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); border-radius: 14px; padding: 12px 16px; display: grid; }
-.stats b { font: 700 30px/1.3 var(--font-en); color: #fff; }
-.stats span { font-size: 15px; line-height: 1.6; color: #cbd5e1; }
-.sitenav { background: var(--deep); border-block-end: 1px solid #1e293b; }
-.sitenav .wrap { display: flex; flex-wrap: wrap; gap: 4px 18px; padding-block: 10px; font-size: 15px; }
-.sitenav a { color: #cbd5e1; text-decoration: none; padding-block: 3px; }
-.sitenav a:hover, .sitenav a[aria-current] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
-@media (max-width: 720px) { .sitenav .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; white-space: nowrap; } }
-.subnav { background: var(--deep); }
-.subnav .wrap { display: flex; gap: 6px 22px; flex-wrap: wrap; padding-block: 10px; font-size: 15.5px; }
-.subnav a { color: #e2e8f0; text-decoration: none; padding-block: 4px; }
-.subnav a:hover { color: #fff; box-shadow: 0 2px 0 var(--accent); }
-.note { background: var(--accent-soft); border-inline-start: 5px solid var(--accent); padding: 14px 20px; border-radius: 12px; margin-block: 32px 0; font-size: 16px; }
-section { padding-block: 44px 8px; }
-h2 { font-size: clamp(24px, 3vw, 28px); }
-h2 + p, h3 + p { color: var(--muted); margin: 6px 0 0; max-inline-size: 75ch; }
-h3 { font-size: 21px; margin-block-start: 36px; }
-.src { font-size: 14.5px; color: var(--muted); margin: 10px 0 0; }
-.grid { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
-.grid a, .grid .card { display: grid; gap: 2px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-block-start: 5px solid var(--accent); border-radius: 16px; padding: 18px 20px; text-decoration: none; color: var(--ink); }
-.grid a { transition: transform .15s, box-shadow .15s; }
-.grid a:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgb(15 23 42 / .10); }
-.grid .num { font: 600 15px var(--font-en); color: var(--accent-ink); }
-.grid .meta { font-size: 15px; font-weight: 600; color: var(--accent-ink); }
-.grid .t { font: 700 20px/1.6 var(--display-ar); }
-.grid .en, .grid .n, .grid .d { font-size: 15px; color: var(--muted); }
-.grid .d { font-size: 16px; line-height: 1.8; }
-.grid .en { text-align: end; }
-.grid.four { grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
-.videos { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 20px; }
-.videos li { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
-.videos video { display: block; inline-size: 100%; aspect-ratio: 16 / 9; background: #061b36; }
-.videos .cap { display: grid; gap: 2px; padding: 14px 20px 18px; }
-.videos .meta { font-size: 15px; font-weight: 600; color: var(--accent-ink); }
-.videos .t { font: 700 20px/1.6 var(--display-ar); }
-.videos .d { font-size: 16px; line-height: 1.8; color: var(--muted); }
-.start a, .start .card { border-block-start-color: var(--ink); }
-.state .card { gap: 8px; }
-.state .ok { border-block-start-color: var(--ok); }
-.state .wait { border-block-start-color: var(--wait); }
-.state ul { margin: 0; padding-inline-start: 1.2em; font-size: 16px; line-height: 1.8; color: var(--muted); }
-.state li + li { margin-block-start: 6px; }
-.grid.six { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
-.grid.six a { padding: 12px 16px; border-block-start-width: 3px; }
-.grid.six .t { font-size: 17px; }
-.grid .k { font: 600 13px var(--font-en); color: var(--muted); }
-.chips { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.chips a { display: grid; gap: 0; padding: 10px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); }
-.chips a:hover { border-color: var(--accent); }
-.chips b { font-size: 16.5px; }
-.chips span { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
-.levels { inline-size: 100%; border-collapse: collapse; margin-block-start: 16px; font-size: 16px; background: var(--card); border-radius: 12px; overflow: hidden; }
-.levels th, .levels td { text-align: start; padding: 10px 14px; border-block-end: 1px solid var(--line); vertical-align: top; }
-.levels th { background: #f1f5f9; font-size: 15px; }
-.levels td:last-child { color: var(--muted); white-space: nowrap; }
-.overview figure { margin: 24px 0 0; }
-.overview .frame { border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 10px 28px rgb(15 23 42 / .08); overflow: hidden; }
-.overview .frame a { display: block; }
-.overview .frame a:focus-visible { outline-offset: -3px; }
-.overview img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; }
-.overview figcaption { font-size: 15px; line-height: 1.8; color: var(--muted); margin-block-start: 12px; }
-.overview figcaption .links { display: block; font-weight: 600; }
-.overview .hint { display: none; }
-@media (max-width: 720px) { .overview .frame { overflow-x: auto; overscroll-behavior-x: contain; } .overview .frame a { inline-size: max-content; } .overview img { inline-size: 960px; max-inline-size: none; } .overview .hint { display: block; font-size: 14px; color: var(--muted); margin: 8px 0 0; } }
-@media (max-width: 640px) { .levels td:last-child { white-space: normal; } .levels th, .levels td { padding: 9px 10px; overflow-wrap: anywhere; } }
-.more { margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; }
-.tagline { font: 700 20px/1.6 var(--display-ar); color: #fcd34d; }
-header .free { font-size: 15.5px; color: #cbd5e1; margin-block-start: 14px; }
-.sitenav .lang { margin-inline-start: auto; font-weight: 600; color: #fff; }
-.paths { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 18px; }
-.paths a { display: grid; gap: 8px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-block-start: 8px solid var(--accent); border-radius: 18px; padding: 22px 24px 20px; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
-.paths a:hover, .paths a:focus-visible { transform: translateY(-3px); box-shadow: 0 14px 30px rgb(15 23 42 / .14); }
-.paths .p2 { border-block-start-color: #0f766e; }
-.paths .p3 { border-block-start-color: var(--deep); }
-.paths .k { display: grid; place-items: center; inline-size: 40px; block-size: 40px; border-radius: 50%; background: var(--accent-ink); color: #fff; font: 700 19px/1 var(--font-en); }
-.paths .p2 .k { background: #0f766e; }
-.paths .p3 .k { background: var(--deep); }
-.paths .t { font: 700 23px/1.5 var(--display-ar); }
-.paths .d { font-size: 16.5px; line-height: 1.8; color: var(--ink); }
-.paths .who { font-size: 14.5px; color: var(--muted); }
-.paths .go { margin-block-start: 6px; font-weight: 700; color: var(--accent-ink); text-decoration: underline; text-underline-offset: 4px; }
-.paths .p2 .go { color: #0f766e; }
-.paths .p3 .go { color: var(--deep); }
-.hour { list-style: none; padding: 0; margin: 22px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; counter-reset: step; }
-.hour a { display: grid; gap: 2px; align-content: start; block-size: 100%; background: var(--card); border: 1px solid var(--line); border-inline-start: 5px solid var(--accent); border-radius: 14px; padding: 14px 18px; text-decoration: none; color: var(--ink); }
-.hour a:hover, .hour a:focus-visible { border-color: var(--accent); }
-.hour .k { font-size: 14.5px; font-weight: 700; color: var(--accent-ink); }
-.hour .t { font: 700 18.5px/1.6 var(--display-ar); }
-.hour .d { font-size: 15.5px; line-height: 1.75; color: var(--muted); }
-.first .actions { margin-block-start: 20px; }
-.band { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 30px 28px 26px; margin-block-start: 44px; }
-.band.cta { background: var(--ink); border-color: var(--ink); color: #f8fafc; text-align: center; }
-.band.cta h2 + p { color: #e2e8f0; margin-inline: auto; }
-.band.cta .actions { justify-content: center; }
-.band.cta .btn.line { color: #f8fafc; border-color: #94a3b8; }
-.band.cta .src, .band.cta .src a { color: #cbd5e1; }
-.all { padding-block-end: 0; }
-.fold { padding-block: 10px 0; }
-.fold > details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0 20px; }
-.fold > details[open] { padding-block-end: 22px; }
-.fold summary { cursor: pointer; padding-block: 14px; list-style-position: inside; }
-.fold summary h2 { display: inline; font-size: 20px; }
-.fold summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
-.fold summary:hover h2 { color: var(--accent-ink); }
-footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); padding-block: 28px 48px; color: var(--muted); font-size: 15px; }
-@media (min-width: 900px) { .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 44px; padding-block: 56px 40px; } }
-@media (max-width: 899px) { .hero img { display: none; } .hero { padding-block: 32px 28px; } }
-@media (max-width: 520px) { body { font-size: 17px; } .wrap { padding-inline: 18px; } .actions .btn { flex: 1 1 auto; text-align: center; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .grid a, .paths a { transition: none; } .paths a:hover { transform: none; } }
-@media print { .subnav, .sitenav, .actions, .skip { display: none; } .fold > details { border: 0; padding: 0; } header { background: none; color: var(--ink); } header p, header .lead, .stats b, .stats span { color: var(--ink); } }
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي",
-  "alternateName": ["SAAEA", "Saudi Agentic AI Entrepreneurship Academy"],
-  "url": "{S}",
-  "inLanguage": ["ar", "en"],
-  "description": "مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في السعودية. مبادرة شخصية مستقلة.",
-  "isAccessibleForFree": true,
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "author": { "@type": "Person", "name": "ممدوح العنزي", "alternateName": "Mamdouh Alenezi" },
-  "keywords": ["الذكاء الاصطناعي الوكيلي", "الذكاء الاصطناعي القائم على الوكلاء", "ريادة الأعمال بالذكاء الاصطناعي", "بناء الوكلاء الأذكياء", "تأسيس الشركات التقنية", "الذكاء الاصطناعي في السعودية", "أنظمة الذكاء الاصطناعي في السعودية", "Agentic AI", "AI agents", "Saudi Arabia"]
-}
-</script>
+{ASSETS}
+<link rel="alternate" type="text/plain" href="{S}llms.txt" title="llms.txt">
+{LD_SITE}
 {LD_GUIDES}
 </head>
 {BODY}
@@ -220,8 +70,6 @@ footer { margin-block-start: 56px; border-block-start: 1px solid var(--line); pa
 '''
 
 # The English landing page. Same identity and the same links; the decks are listed by their English titles.
-STYLE = PAGE[PAGE.index("<style>") + len("<style>"):PAGE.index("</style>")]
-
 PAGE_EN = r'''<!doctype html>
 <!--
   SAAEA · English landing page for GitHub Pages.
@@ -250,22 +98,9 @@ PAGE_EN = r'''<!doctype html>
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Build your AI business. Start here: explore, build, launch. The open, Arabic-first reference for agentic AI entrepreneurship in Saudi Arabia (SAAEA)">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>{STYLE}
-/* English page: Latin type for the page, Arabic type for Arabic names. */
-body { font: 17px/1.7 var(--font-en); }
-h1, h2, h3, .grid .t, .paths .t, .hour .t, .tagline { font-family: var(--font-en); line-height: 1.35; }
-[lang="ar"] { font-family: var(--font-ar); line-height: 1.9; }
-header .ar { font-size: 17px; }
-.grid .ar { font-size: 15px; color: var(--muted); text-align: end; }
-.grid .lang { font: 600 13px var(--font-en); color: var(--accent-ink); }
-.chips a, .levels { font-family: var(--font-en); }
-</style>
+{ASSETS}
+<link rel="alternate" type="text/plain" href="{S}llms.txt" title="llms.txt">
+{LD_SITE}
 {LD_GUIDES}
 </head>
 {BODY}
@@ -356,9 +191,12 @@ def fill(page, make, lang):
     data = build_catalog.catalog()
     n = build_catalog.counts(data)
     page = page.replace("{BODY}", site_bodies.BODY_AR if lang == "ar" else site_bodies.BODY_EN)
-    page = page.replace("{SITENAV}", site_nav.links(lang, "", "index.html" if lang == "ar" else "index.en.html", "  "))
-    page = page.replace("{LANGLINK}", '  <a class="lang" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>' if lang == "ar" else
-                        '  <a class="lang" href="index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>')
+    me, other = ("index.html", "index.en.html") if lang == "ar" else ("index.en.html", "index.html")
+    page = page.replace("{ASSETS}", chrome.assets("", ("home.css",), lang))
+    page = page.replace("{HEADER}", chrome.header(lang, "", me, other))
+    page = page.replace("{FOOTER}", chrome.footer(lang, "", FOOT_NOTE[lang]))
+    graph = {"@context": "https://schema.org", "@graph": [chrome.website(lang), chrome.organization()]}
+    page = page.replace("{LD_SITE}", '<script type="application/ld+json">%s</script>' % json.dumps(graph, ensure_ascii=False).replace("</", "<\\/"))
     for key, value in lists(lang, data).items():
         page = page.replace(key, value)
     numbers = {"{N_DOMAINS}": n["domains"], "{N_TEMPLATES}": n["templates"], "{N_CALC}": n.get("calculator", 0),
@@ -384,7 +222,7 @@ def build():
 
 
 def build_en():
-    return fill(PAGE_EN.replace("{STYLE}", STYLE), cards_en, "en")
+    return fill(PAGE_EN, cards_en, "en")
 
 
 SKIP = {".git", ".github", "node_modules", "__pycache__"}
@@ -427,13 +265,51 @@ def sitemap():
         if SKIP.intersection(rel.parts):
             continue
         urls.append("pages/" + rel.as_posix()[:-3] + ".html")
+    for folder, items in slides.COURSES.values():
+        urls += ["%s/%s" % (folder, out_name) for _src, out_name, _title, _en in items]
     rows = ["  <url><loc>%s</loc></url>" % esc(SITE + u) for u in urls]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % "\n".join(rows)
 
 
+def llms():
+    """llms.txt: a short, plain description of the Academy and its main pages for AI answer engines, in the words
+    of tools/site_chrome.py. A project site cannot place it at the host root, so the landing pages link to it."""
+    n = build_catalog.counts(build_catalog.catalog())
+    link = lambda label, target, note: "- [%s](%s%s): %s" % (label, SITE, target, note)  # noqa: E731
+    lines = ["# Saudi Agentic AI Entrepreneurship Academy (SAAEA)", "",
+             "> " + chrome.ABOUT["en"], "",
+             "Arabic name: " + chrome.NAME["ar"] + ". " + chrome.ABOUT["ar"], "",
+             "Everything is free to use without registration. Content is licensed CC BY 4.0 and code Apache-2.0. "
+             "SAAEA is not a government body and holds no accreditation; its regulatory pages cite official sources with check dates "
+             "and have not been reviewed by a lawyer. The courses have not yet been piloted with a cohort. "
+             "Most pages are in Arabic; the main entry pages also exist in English.", "",
+             "## Start", "",
+             link("Home (Arabic)", "", "the three pathways: explore, build, launch"),
+             link("Home (English)", "index.en.html", "the same page in English"),
+             link("Pathways", "pathways.en.html", "ordered steps for each of the three pathways"),
+             link("Your first 60 minutes", "first-hour.en.html", "four steps that end with a defined business problem and a next step"),
+             link("About and reading order", "pages/START-HERE.html", "what the Academy is and how its parts fit"), "",
+             "## Reference", "",
+             link("Resource library", "explore.en.html", "every resource, searchable and filterable"),
+             link("Saudi market knowledge framework", "pages/02-saudi-market-knowledge-framework/README.html", "%d domains of Saudi regulation and market knowledge, each with official sources" % n["domains"]),
+             link("Courses", "pages/03-courses/README.html", "four courses, %d lessons, from finding an opportunity to scaling and governing" % n.get("lesson", 0)),
+             link("Founder tools", "venture/index.en.html", "browser tools along a six-stage venture journey; nothing typed leaves the browser"),
+             link("Readiness diagnostic", "diagnostic.en.html", "a 30-question self-assessment for a venture in the Saudi market"),
+             link("Founder resource hub", "hub.en.html", "curated external resources for founders in Saudi Arabia"),
+             link("Cases by business problem", "cases.en.html", "%d cases, %d of them Saudi" % (n["cases"], n["saudi_cases"])),
+             link("Methodology library", "library.html", "%d standard cards for business and agent-design methods" % n.get("method", 0)),
+             link("Agentic AI lab", "pages/05-agentic-ai-lab/README.html", "runnable labs, agent templates and exercises"), "",
+             "## About the project", "",
+             link("Evidence and transparency", "pages/ecosystem/governance.html", "what each readiness level means and what has not been tested"),
+             link("Sources register", "pages/SOURCES.html", "every official source cited, with the date it was checked"),
+             link("For institutions", "institutions.en.html", "how a university, incubator or programme can use the material"),
+             "- [Repository](%s): source, issues and contribution guide" % REPO, ""]
+    return "\n".join(lines)
+
+
 def main(argv):
     targets = [(ROOT / "index.html", build()), (ROOT / "index.en.html", build_en()), (ROOT / "site-index.json", site_index()),
-               (ROOT / "sitemap.xml", sitemap())]
+               (ROOT / "sitemap.xml", sitemap()), (ROOT / "llms.txt", llms())]
     if "--check" in argv:
         stale = [out.name for out, text in targets if not out.exists() or out.read_text(encoding="utf-8") != text]
         print("index.html, index.en.html, site-index.json and sitemap.xml are up to date" if not stale else "out of date: " + ", ".join(stale))

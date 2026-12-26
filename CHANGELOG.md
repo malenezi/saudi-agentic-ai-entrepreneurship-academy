@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Design system, shared header and footer, self-hosted fonts, SEO and GEO pass (26 December 2026)
+
+- **One design system for every page.** [`assets/site/page.css`](assets/site/page.css) now holds the tokens (color, type, space, radius), base type, the site header and footer, long-form content and the shared components; the page-type sheets use tokens only. The inline `<style>` blocks of the landing pages, the resource library, the methodology library, the reader and the workbook moved into sheets. Reference: [`assets/site/README.md`](assets/site/README.md).
+- **Palette aligned with the banner.** Navy and teal from the Academy's banner for surfaces, links and focus; the amber the site has always used is kept as the one accent (primary button, current section, callouts). No content changed.
+- **Fonts served by the site.** IBM Plex Sans Arabic, IBM Plex Sans, Noto Kufi Arabic (titles only) and IBM Plex Mono, in the three weights the system uses, from `assets/fonts/` (SIL OFL 1.1). No page asks another host for anything.
+- **One header and one footer**, written by [`tools/site_chrome.py`](tools/site_chrome.py) for every builder and kept on the hand-written pages by [`tools/build_chrome.py`](tools/build_chrome.py) (`make chrome`). Before: five different headers.
+- **Static pages:** a page written in English gets the English header, footer and status lines and `lang="en" dir="ltr"`; one `<h1>` per page (a twin title becomes a subtitle, a second-language part opens with an `<h2>`; the Markdown files are unchanged); breadcrumbs as a list; text blocks keep a reading measure of 72 characters.
+- **Search engines:** a unique title and description on every page (descriptions skip status lines and stop at 160 characters); `hreflang` between a framework page and its Arabic twin; `og:locale`; Organization and WebSite data on the landing pages, Course on the four course pages, LearningResource on lessons, WebApplication on the venture tools, CollectionPage on the libraries; the decks carry a description and a canonical address and are in the sitemap; [`llms.txt`](llms.txt) describes the Academy for answer engines.
+- **Accessibility:** text pairs checked against WCAG 2.2 AA and field borders against 3:1 by [`tests/test_design_system.py`](tests/test_design_system.py); visible focus ring on every control; buttons at least 44 px high; one banner, one main and one footer landmark per page.
+- **Not done here:** no version change and no release; `robots.txt` cannot be served from a project site (see the report in the pull request).
+
 ### Foundational article: Building Businesses Around Real Needs (24 December 2026)
 
 - **[`01-academy/building-around-real-needs.md`](01-academy/building-around-real-needs.md):** the Academy's approach, written by its founder in Arabic and English and published in full in both: the need before the technology, three levels of solution (automation, generative and predictive AI, agentic AI), sector examples from the Kingdom, when a business needs an agent and when it should avoid one, the economics, autonomy in four stages, the NEED-to-VALUE framework, what a founder should learn, and a closing institutional message (mission, guiding principle, promise).

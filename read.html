@@ -7,7 +7,7 @@
   Address: read.html?p=<path to a .md file from the repository root>
   Licence: Apache-2.0 (this page), CC BY 4.0 (the content it shows).
 -->
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-root="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,115 +20,70 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
+<!-- chrome:assets -->
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root { --bg: #f8fafc; --ink: #1e293b; --muted: #475569; --line: #e2e8f0; --card: #ffffff; --accent: #d97706; --accent-ink: #b45309; --accent-soft: #fef3c7;
-  --font-ar: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif; --font-en: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --display-ar: "Noto Kufi Arabic", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace; }
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-block-start: 84px; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.9 var(--font-ar); overflow-wrap: break-word; }
-a { color: var(--accent-ink); text-underline-offset: 4px; }
-a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-.wrap { max-inline-size: 920px; margin-inline: auto; padding-inline: 24px; }
-.skip { position: absolute; inset-inline-start: -9999px; }
-.skip:focus { inset-inline-start: 12px; inset-block-start: 12px; background: var(--card); padding: 8px 14px; z-index: 30; }
-
-.top { position: sticky; inset-block-start: 0; z-index: 20; background: var(--ink); color: #f8fafc; }
-.top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding-block: 10px; max-inline-size: 1180px; }
-.brand { font-family: var(--display-ar); font-weight: 700; font-size: 17px; color: #f8fafc; text-decoration: none; margin-inline-end: auto; }
-.top nav { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; }
-.top nav a { color: #cbd5e1; text-decoration: none; padding-block: 4px; }
-.top nav a:hover, .top nav a[aria-current="true"] { color: #fff; box-shadow: 0 2px 0 var(--accent); }
-.search { position: relative; flex: 1 1 220px; max-inline-size: 320px; }
-.search input { inline-size: 100%; font: inherit; font-size: 15px; padding: 6px 14px; border-radius: 999px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; }
-.search input::placeholder { color: #94a3b8; }
-.results { position: absolute; inset-inline: 0; inset-block-start: calc(100% + 6px); background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px;
-  box-shadow: 0 12px 30px rgba(15, 23, 42, .18); max-block-size: 60vh; overflow: auto; margin: 0; padding: 6px; list-style: none; }
-.results[hidden] { display: none; }
-.results a { display: block; padding: 8px 12px; border-radius: 8px; text-decoration: none; color: var(--ink); line-height: 1.6; }
-.results a:hover, .results a:focus { background: var(--accent-soft); }
-.results small { display: block; color: var(--muted); font-size: 13px; }
-.results .none { padding: 8px 12px; color: var(--muted); }
-
-.crumbs { font-size: 14px; color: var(--muted); padding-block: 18px 0; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
-.crumbs a { color: var(--muted); }
-.crumbs .sep { color: #94a3b8; }
-.crumbs .gh { margin-inline-start: auto; }
-
-main { padding-block: 8px 72px; min-block-size: 60vh; }
-.doc h1, .doc h2, .doc h3, .doc h4 { font-family: var(--display-ar); line-height: 1.55; margin: 1.6em 0 .5em; }
-.doc h1 { font-size: clamp(24px, 3.6vw, 34px); margin-block-start: .6em; }
-.doc h2 { font-size: 24px; padding-block-end: 6px; border-block-end: 2px solid var(--line); }
-.doc h3 { font-size: 20px; }
-.doc h4 { font-size: 18px; }
-.doc p, .doc ul, .doc ol, .doc blockquote, .doc table, .doc pre { margin-block: 0 1.1em; }
-.doc ul, .doc ol { padding-inline-start: 1.5em; }
-.doc li { margin-block: .25em; }
-.doc blockquote { margin-inline: 0; padding: 12px 18px; background: var(--accent-soft); border-inline-start: 4px solid var(--accent); border-radius: 8px; }
-.doc blockquote > :last-child { margin-block-end: 0; }
-.doc hr { border: 0; border-block-start: 1px solid var(--line); margin-block: 2em; }
-.doc img { max-inline-size: 100%; block-size: auto; border-radius: 10px; }
-.doc code { font-family: var(--mono); font-size: .88em; background: #eef2f7; padding: 1px 6px; border-radius: 5px; }
-.doc pre { text-align: start; background: #0f172a; color: #e2e8f0; padding: 16px 18px; border-radius: 12px; overflow: auto; line-height: 1.7; }
-.doc pre code { background: none; padding: 0; font-size: 14.5px; color: inherit; white-space: pre; }
-.doc pre[data-rtl] { font-family: var(--font-ar); }
-.doc pre[data-rtl] code { font-family: inherit; white-space: pre-wrap; font-size: 16px; }
-.scroll { overflow-x: auto; margin-block: 0 1.1em; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
-.doc table { border-collapse: collapse; inline-size: 100%; margin: 0; font-size: 16px; line-height: 1.7; }
-.doc th, .doc td { padding: 9px 14px; border-block-end: 1px solid var(--line); text-align: start; vertical-align: top; }
-.doc th { background: #f1f5f9; font-weight: 600; white-space: nowrap; }
-.doc tr:last-child td { border-block-end: 0; }
-.doc [dir="ltr"] { font-family: var(--font-en); }
-.doc :is(h1, h2, h3, h4, p, li, td, th)[dir="auto"] { text-align: start; }
-.state { padding-block: 60px; color: var(--muted); text-align: center; }
-.state a { font-weight: 600; }
-
-footer { border-block-start: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 14.5px; padding-block: 22px; }
-@media (max-width: 720px) { .top { position: static; } html { scroll-padding-block-start: 12px; } body { font-size: 17px; } }
-@media print { .top, .crumbs, footer { display: none; } body { background: #fff; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-kufi-arabic-arabic-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
+<link rel="stylesheet" href="assets/site/page.css">
+<!-- /chrome:assets -->
 </head>
 <body>
+<!-- chrome:header -->
 <a class="skip" href="#doc">انتقل إلى المحتوى</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
-    <nav aria-label="أقسام الأكاديمية">
-      <a href="index.html">الرئيسية</a>
-      <a href="read.html?p=guides/README.md" data-root="guides/">أدلة الأسئلة</a>
-      <a href="explore.html">استكشف الموارد</a>
-      <a href="read.html?p=02-saudi-market-knowledge-framework/README.md" data-root="02-saudi-market-knowledge-framework/">إطار السوق السعودي</a>
-      <a href="read.html?p=04-entrepreneur-toolkit/README.md" data-root="04-entrepreneur-toolkit/">حقيبة المؤسس</a>
-      <a href="read.html?p=05-agentic-ai-lab/README.md" data-root="05-agentic-ai-lab/">المختبر</a>
-      <a href="read.html?p=06-case-studies/README.md" data-root="06-case-studies/">دراسات الحالة</a>
-      <a href="library.html">المنهجيات</a>
-      <a href="read.html?p=03-courses/README.md" data-root="03-courses/">المقررات</a>
-      <a href="read.html?p=08-community/README.md" data-root="08-community/">المجتمع</a>
-    </nav>
-    <div class="search" role="search">
+    <a class="brand" href="index.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="بحث في الموقع">
       <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
       <ul class="results" id="results" hidden></ul>
     </div>
+    <nav aria-label="أقسام المرجع">
+      <a href="index.html">الرئيسية</a>
+      <a href="pathways.html">المسارات</a>
+      <a href="first-hour.html">أول 60 دقيقة</a>
+      <a href="explore.html">مكتبة الموارد</a>
+      <a href="venture/index.html">أدوات المؤسس</a>
+      <a href="cases.html">الحالات</a>
+      <a href="pages/02-saudi-market-knowledge-framework/README.html">السوق السعودي</a>
+      <a href="pages/03-courses/README.html">المقررات</a>
+      <a href="institutions.html">للجهات</a>
+      <a href="pages/START-HERE.html">عن المرجع</a>
+      <a class="lang" href="index.en.html" lang="en" dir="ltr" hreflang="en">English</a>
+    </nav>
   </div>
-</div>
+</header>
+<!-- /chrome:header -->
 
 <div class="wrap">
-  <div class="crumbs" id="crumbs" aria-label="موضع الصفحة"></div>
-  <main>
+  <nav class="crumbs" id="crumbs" aria-label="موضع الصفحة"></nav>
+  <main id="main">
     <article class="doc" id="doc" tabindex="-1"><p class="state">جارٍ فتح الصفحة…</p></article>
   </main>
 </div>
 
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية. تعرض هذه الصفحة ملفات المستودع كما هي، وتذكر كل صفحة حالتها وما لم يخضع للمراجعة فيها.</div>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.</p>
+    <nav aria-label="روابط المرجع">
+      <a href="pathways.html">المسارات الثلاثة</a>
+      <a href="explore.html">مكتبة الموارد</a>
+      <a href="pages/03-courses/README.html">المقررات</a>
+      <a href="pages/START-HERE.html">عن المرجع</a>
+      <a href="pages/ecosystem/governance.html">الجاهزية والشفافية</a>
+      <a href="pages/SOURCES.html">سجل المصادر</a>
+      <a href="pages/CONTRIBUTING.html">ساهم</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">المستودع على GitHub</a>
+    </nav>
+    <p class="foot-note">هذه الصفحة تعرض ملف المستودع كما هو، وتذكر حالته وما لم يخضع للمراجعة فيه.</p>
+    <p class="legal">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. لا تمثل أي جهة حكومية ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+  </div>
 </footer>
+<!-- /chrome:footer -->
 
 <script src="assets/vendor/marked.min.js"></script>
 <script>

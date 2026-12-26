@@ -19,6 +19,7 @@ import urllib.parse
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import site_chrome as chrome  # noqa: E402
 import site_nav  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -412,30 +413,13 @@ def page(res, jour, lang):
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site/page.css">
-<link rel="stylesheet" href="assets/site/tools.css">
-<link rel="stylesheet" href="assets/site/hub.css">
+{chrome_assets}
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
-<a class="skip" href="#doc">{skip}</a>
-<div class="top">
-  <div class="wrap">
-    <a class="brand" href="{home_href}">SAAEA</a>
-    <nav aria-label="SAAEA">
-{navlinks}
-      <a href="{other_href}" lang="{other}" dir="{other_dir}" hreflang="{other}">{other_label}</a>
-    </nav>
-  </div>
-</div>
+{chrome_header}
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc hub" id="doc" tabindex="-1">
       <h1>{title}</h1>
       <p class="lede">{lede}</p>
@@ -472,7 +456,7 @@ def page(res, jour, lang):
     </article>
   </main>
 </div>
-<footer><div class="wrap">{footer}</div></footer>
+{chrome_footer}
 <script type="application/json" id="hub-ui">{ui_json}</script>
 <script src="assets/site/hub.js" defer></script>
 </body>
@@ -486,7 +470,9 @@ def page(res, jour, lang):
                                                   "freshDays": FRESH_DAYS, "staleDays": STALE_DAYS,
                                                   "q": {k: v[0 if lang == "ar" else 1] for k, v in QTITLE.items()}}, ensure_ascii=False).replace("</", "<\\/"),
               "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "journeys": journeys(jour, res, lang, ui),
-              "navlinks": site_nav.links(lang, "", "explore.html" if lang == "ar" else "explore.en.html")}
+              "chrome_assets": chrome.assets("", ("tools.css", "hub.css"), lang),
+              "chrome_header": chrome.header(lang, "", "explore.html" if lang == "ar" else "explore.en.html", other, skip_to="doc"),
+              "chrome_footer": chrome.footer(lang, "", e(ui["footer"]))}
     for k, v in simple.items():
         tpl = tpl.replace("{%s}" % k, v)
     return tpl.replace("{cards}", "\n".join(card(r, lang, ui) for r in recs))

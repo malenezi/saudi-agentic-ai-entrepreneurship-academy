@@ -90,7 +90,7 @@ def page_ld(ui, lang, me, names):
 
 
 def hero(ui, extra=""):
-    return '<header class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n%s</div></header>\n' % (e(ui["h1"]), e(ui["lead"]), extra)
+    return '<main id="main">\n<div class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n%s</div></div>\n' % (e(ui["h1"]), e(ui["lead"]), extra)
 
 
 # ---------------------------------------------------------------- the three pathways
@@ -126,7 +126,7 @@ def pathways_page(lang, R):
     names = {p["id"]: p[k] for p in P.PATHWAYS}
     out = [head("The three pathways", lang, ui["title"], ui["desc"], me, pair, page_ld(ui, lang, me, [(p["id"], p[k]) for p in P.PATHWAYS]))]
     out.append(hero(ui))
-    out.append('<main id="main" class="wrap">\n  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents three">\n' % e(ui["pick"]))
+    out.append('<div class="wrap">\n  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents three">\n' % e(ui["pick"]))
     for i, p in enumerate(P.PATHWAYS, 1):
         out.append('      <li><a href="#%s"><span class="n">%d</span><span class="t">%s</span><span class="d">%s</span></a></li>\n'
                    % (p["id"], i, e(p[k]), e(p["who_" + k])))
@@ -158,7 +158,7 @@ def pathways_page(lang, R):
         out.append("    </section>\n")
     out.append("  </section>\n")
     out.append(BF.tell(lang))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     out.append(BF.foot(lang))
     return "".join(out)
 
@@ -203,7 +203,7 @@ def first_page(lang, R):
     ld["timeRequired"] = "PT60M"
     out = [head("Your first 60 minutes", lang, ui["title"], ui["desc"], me, pair, ld)]
     out.append(hero(ui))
-    out.append('<main id="main" class="wrap">\n  <ol class="hour" aria-label="%s">\n' % e(ui["h1"]))
+    out.append('<div class="wrap">\n  <ol class="hour" aria-label="%s">\n' % e(ui["h1"]))
     for n, s in enumerate(P.FIRST, 1):
         out.append('    <li><a href="#%s"><span class="n">%d</span><span class="t">%s</span><span class="time">%s</span></a></li>\n'
                    % (s["id"], n, e(s[k]), minutes(s["minutes"], lang)))
@@ -223,7 +223,7 @@ def first_page(lang, R):
                    % (paths, p["id"], i, e(p[k]), e(p["goal_" + k])))
     out.append("    </ol>\n  </section>\n")
     out.append(BF.tell(lang))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     out.append(BF.foot(lang))
     return "".join(out)
 
@@ -301,7 +301,7 @@ def institutions_page(lang, R):
     package = card(P.PACKAGE, lang, R)
     out.append(hero(ui, '  <p class="hero-actions"><a class="btn" href="#models">%s</a> <a class="btn ghost" href="%s">%s</a></p>\n'
                     % (e(ui["models_h"]), e(P.PACKAGE["href_ar" if ar else "href_en"]), e(ui["package"]))))
-    out.append('<main id="main" class="wrap">\n')
+    out.append('<div class="wrap">\n')
     out.append('  <section class="journey" id="what" aria-labelledby="h-what">\n    <h2 id="h-what">%s</h2>\n    <p class="goal">%s</p>\n    <p class="honest">%s</p>\n    <h3>%s</h3>\n    <ul class="chips plain">%s</ul>\n  </section>\n'
                % (e(ui["what_h"]), e(what), e(ui["indep"]), e(ui["who_h"]), "".join("<li><span>%s</span></li>" % e(x) for x in ui["who"])))
     out.append('  <section class="journey" id="why" aria-labelledby="h-why">\n    <h2 id="h-why">%s</h2>\n    <dl class="why">\n%s    </dl>\n  </section>\n'
@@ -333,7 +333,7 @@ def institutions_page(lang, R):
                % (e(ui["not_h"]), "".join("<li>%s</li>" % e(x) for x in ui["not"])))
     out.append('  <section class="journey" id="talk" aria-labelledby="h-talk">\n    <h2 id="h-talk">%s</h2>\n    <p class="goal">%s</p>\n    <p class="hero-actions"><a class="btn" href="%s/issues/new?template=idea-or-question.md">%s</a> <a class="btn line" href="%s">%s</a> <a class="btn line" href="pages/CONTRIBUTING.html">%s</a></p>\n  </section>\n'
                % (e(ui["talk_h"]), e(ui["talk"]), REPO, e(ui["ask"]), BF.FEEDBACK, e(ui["used"]), e(ui["contrib"])))
-    out.append("</main>\n")
+    out.append("</div>\n</main>\n")
     out.append(BF.foot(lang))
     return "".join(out)
 

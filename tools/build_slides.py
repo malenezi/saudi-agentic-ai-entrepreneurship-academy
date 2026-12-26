@@ -71,7 +71,7 @@ COURSES = {
 def motif():
     """Sadu-style diamonds at the outer edge that loosen into a node-and-arrow graph."""
     parts = ['<div class="motif" aria-hidden="true"><svg viewBox="0 0 760 520" fill="none">']
-    gold, white = "#d97706", "#f8fafc"
+    gold, white = "#d97706", "#f4f7fa"
     # Sadu band: rows of diamonds and zigzags along the outer edge.
     for r, y in enumerate(range(26, 520, 52)):
         for c, x in enumerate(range(760 - 26, 430, -52)):
@@ -88,7 +88,7 @@ def motif():
         (x1, y1), (x2, y2) = nodes[a], nodes[b]
         parts.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="3" opacity=".7"/>' % (x1, y1, x2, y2, white))
     for i, (x, y) in enumerate(nodes):
-        fill = gold if i in (0, 3) else "#1e293b"
+        fill = gold if i in (0, 3) else "#0a2a4a"
         parts.append('<circle cx="%d" cy="%d" r="%d" fill="%s" stroke="%s" stroke-width="4"/>' % (x, y, 18 if i in (0, 3) else 13, fill, gold if i not in (0, 3) else white))
     parts.append('</svg></div>')
     return "".join(parts)
@@ -104,8 +104,13 @@ def expand(src):
     return src
 
 
-def render(course, src_name, title, en, fragment, template):
+SITE = "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/"
+
+
+def render(course, src_name, title, en, fragment, template, address=""):
     html = template.replace("{{COURSE}}", course).replace("{{TITLE}}", title)
+    html = html.replace("{{DESC}}", "عرض تقديمي من الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): %s. %s." % (title.replace(" | ", ": "), en))
+    html = html.replace("{{CANONICAL}}", SITE + address)
     html = html.replace("{{MODULE_EN}}", en).replace("{{SRC}}", src_name)
     return html.replace("{{SLIDES}}", expand(fragment))
 
@@ -119,7 +124,7 @@ def decks(only=None):
         base = ROOT / folder
         for src_name, out_name, title, en in items:
             src = base / "src" / src_name
-            html = render(course, src_name, title, en, src.read_text(encoding="utf-8"), template)
+            html = render(course, src_name, title, en, src.read_text(encoding="utf-8"), template, folder + "/" + out_name)
             yield course, src, base / out_name, html
 
 

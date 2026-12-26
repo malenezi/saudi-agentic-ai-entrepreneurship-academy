@@ -245,9 +245,9 @@
 
     function editable(id, list, cols, blank, addLabel) {
       var box = document.getElementById(id); box.textContent = "";
-      var wrap = el("div", { "class": "scroll" }), tb = el("table", { "class": "grid" }), head = el("tr");
+      var wrap = el("div", { "class": "scroll", tabindex: "0" }), tb = el("table", { "class": "grid" }), head = el("tr");
       cols.forEach(function (c) { head.appendChild(el("th", { scope: "col" }, c[1])); });
-      head.appendChild(el("th", { scope: "col" }, ""));
+      head.appendChild(el("td", {}, ""));
       var thead = el("thead"); thead.appendChild(head); tb.appendChild(thead);
       var body = el("tbody");
       list.forEach(function (item, i) {

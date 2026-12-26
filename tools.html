@@ -23,22 +23,30 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
+<!-- chrome:assets -->
 <link rel="icon" type="image/png" sizes="48x48" href="assets/brand/favicon-48.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/brand/favicon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a2a4a">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/noto-kufi-arabic-arabic-700-normal.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site/fonts.css">
 <link rel="stylesheet" href="assets/site/page.css">
 <link rel="stylesheet" href="assets/site/tools.css">
+<!-- /chrome:assets -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "أدوات SAAEA في المتصفح", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0"}, "url": "https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html", "license": "https://www.apache.org/licenses/LICENSE-2.0"}</script>
 </head>
 <body>
+<!-- chrome:header -->
 <a class="skip" href="#doc">انتقل إلى المحتوى</a>
-<div class="top">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</a>
-    <nav aria-label="أقسام الأكاديمية">
+    <a class="brand" href="index.html"><img src="assets/brand/favicon-48.png" alt="" width="32" height="32"><span class="full">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي</span><span class="short" lang="en" dir="ltr">SAAEA</span></a>
+    <div class="search" role="search" aria-label="بحث في الموقع">
+      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
+      <ul class="results" id="results" hidden></ul>
+    </div>
+    <nav aria-label="أقسام المرجع">
       <a href="index.html">الرئيسية</a>
       <a href="pathways.html">المسارات</a>
       <a href="first-hour.html">أول 60 دقيقة</a>
@@ -49,17 +57,14 @@
       <a href="pages/03-courses/README.html">المقررات</a>
       <a href="institutions.html">للجهات</a>
       <a href="pages/START-HERE.html">عن المرجع</a>
-      <a href="tools.en.html" lang="en" dir="ltr" hreflang="en">English</a>
+      <a class="lang" href="tools.en.html" lang="en" dir="ltr" hreflang="en">English</a>
     </nav>
-    <div class="search" role="search">
-      <input id="q" type="search" dir="auto" autocomplete="off" placeholder="ابحث في عناوين الصفحات" aria-label="ابحث في عناوين الصفحات" aria-controls="results">
-      <ul class="results" id="results" hidden></ul>
-    </div>
   </div>
-</div>
+</header>
+<!-- /chrome:header -->
 
 <div class="wrap">
-  <main>
+  <main id="main">
     <article class="doc" id="doc" tabindex="-1">
       <h1>أدوات تعمل في متصفحك</h1>
       <p class="lede">خمس أدوات من <a href="pages/04-entrepreneur-toolkit/README.html">حقيبة المؤسس</a>، تستخدمها الآن دون تسجيل ودون تثبيت أي برنامج. كل حساب يجري في متصفحك، ولا يُرسل أي رقم تدخله ولا يُحفظ. أعد تحميل الصفحة تَعُد القيم الافتراضية.</p>
@@ -80,7 +85,7 @@
         <h2>1. أي فرصة أبدأ بها؟ تقييم فرص الوكلاء</h2>
         <p>اذكر حتى ثلاثة أعمال مرشحة، كل منها فعل ومفعول («الرد على استفسارات الحجز»)، وقيّم كلاً منها من 1 إلى 5 بصدق. الأداة تجمع الدرجات بالأوزان، وتستبعد ما يوقفه فحص الإيقاف، وتسأل هل العمل يحتاج وكيلاً أصلاً. <b>الوقت:</b> نحو عشرين دقيقة. <b>المخرج الرئيس:</b> المرشح المختار وما يجب إثباته أولاً.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
         <p class="links">القالب كاملاً: <a href="pages/04-entrepreneur-toolkit/02-ai-opportunity-assessment.html">تقييم فرص الوكلاء</a> · الخطوة التالية: <a href="pages/guides/01-discover-and-validate-an-opportunity.html">تحقّق من الفرصة بالمقابلات</a> · لصاحب المنشأة: <a href="pages/guides/02-agentic-ai-in-your-business.html">أين يفيدني الوكيل؟</a></p>
       </form>
@@ -89,7 +94,7 @@
         <h2>2. كم تكلّف المهمة المنجزة؟ وهل تربح منها؟</h2>
         <p>تكلفة المحاولة لا تكفي: المحاولات الفاشلة والتصعيد إلى موظف جزء من تكلفة كل مهمة تنجح. ضع أرقامك بعملة واحدة. <b>المخرج الرئيس:</b> تكلفة المهمة المنجزة، والهامش، وحساسيتهما لنسبة النجاح.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
         <p class="links">الشرح: <a href="pages/04-entrepreneur-toolkit/06-unit-economics.html">اقتصاديات الوحدة</a> · الدليل: <a href="pages/guides/05-price-an-agent-and-estimate-economics.html">كم تكلّف خدمة الوكيل وبكم أبيعها؟</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/cost_per_resolved_task.py" dir="ltr">cost_per_resolved_task.py</a></p>
       </form>
@@ -98,7 +103,7 @@
         <h2>3. كم يوفّر عميلي فعلاً؟ العائد عند العميل</h2>
         <p>هذا سؤال العميل لا سؤالك. الوفر الحقيقي يحسب ما يبقى على موظفيه: المهام التي تعود إليهم، والردود التي يعتمدونها. كل رقم هنا رقم العميل نفسه، مَقيس في سير عمله. <b>المخرج الرئيس:</b> الوفر الظاهر والحقيقي، ومدة الاسترداد.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
         <p class="links">ما يُكتب مع العميل بعدها: <a href="pages/04-entrepreneur-toolkit/14-paid-pilot-terms-sheet.html">ورقة شروط التجربة التشغيلية المدفوعة</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/buyer_return.py" dir="ltr">buyer_return.py</a></p>
       </form>
@@ -107,7 +112,7 @@
         <h2>4. أين يتعطّل وصولي إلى العملاء؟ قمع العملاء الأوائل</h2>
         <p>ضع أعدادك الفعلية من القسم الخامس في خطة أول عشرة عملاء: من تواصلت معهم، ومن ردّ، ومن قابلت، ومن عرضت عليه تجربة، ومن بدأها، ومن يدفع. <b>المخرج الرئيس:</b> أضعف خطوة، وكم جهة تحتاج إلى التواصل معها لتبلغ هدفك.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
         <p class="links">القالب: <a href="pages/04-entrepreneur-toolkit/11-first-ten-customers-plan.html">خطة أول عشرة عملاء</a> · الدليل: <a href="pages/guides/10-take-an-agentic-product-to-market.html">كيف أبيع لأول عملائي؟</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/first_customers_funnel.py" dir="ltr">first_customers_funnel.py</a></p>
       </form>
@@ -116,7 +121,7 @@
         <h2>5. كم يبقى لي بعد جولات التمويل؟ تخفيف الملكية</h2>
         <p>لكل جولة: مبلغ الاستثمار، والتقييم قبله، ومجمع خيارات الموظفين إن أُنشئ قبلها (وهو يخفّف حصص الملاك الحاليين وحدهم). <b>المخرج الرئيس:</b> حصة المؤسسين بعد كل جولة.</p>
         <div class="in"></div>
-        <div class="out" aria-live="polite"></div>
+        <div class="out" tabindex="0" aria-live="polite"></div>
         <p class="btns"><button type="button" class="copy">انسخ النتيجة</button><button type="button" onclick="window.print()">اطبع</button></p>
         <p class="links">ما يفحصه المستثمر: <a href="pages/04-entrepreneur-toolkit/12-agentic-due-diligence-pack.html">ملف الفحص التقني</a> · الدليل: <a href="pages/guides/06-start-an-ai-native-company.html">تأسيس شركة قائمة على الوكلاء وتمويلها</a> · السكربت: <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/blob/main/04-entrepreneur-toolkit/round_dilution.py" dir="ltr">round_dilution.py</a></p>
       </form>
@@ -130,9 +135,25 @@
   </main>
 </div>
 
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. مبادرة شخصية مستقلة، لا تمثل أي جهة. الأدوات تحسب ما تدخله فقط، وليست استشارة مالية أو نظامية أو ضريبية.</div>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="about"><b>الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></b>مرجع سعودي مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي وبناء القدرات الريادية في اقتصاد الوكلاء الأذكياء. مبادرة شخصية مستقلة أسسها ويشرف عليها أ.د. ممدوح العنزي.</p>
+    <nav aria-label="روابط المرجع">
+      <a href="pathways.html">المسارات الثلاثة</a>
+      <a href="explore.html">مكتبة الموارد</a>
+      <a href="pages/03-courses/README.html">المقررات</a>
+      <a href="pages/START-HERE.html">عن المرجع</a>
+      <a href="pages/ecosystem/governance.html">الجاهزية والشفافية</a>
+      <a href="pages/SOURCES.html">سجل المصادر</a>
+      <a href="pages/CONTRIBUTING.html">ساهم</a>
+      <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy" rel="noopener">المستودع على GitHub</a>
+    </nav>
+    <p class="foot-note">الأدوات تحسب ما تدخله فقط، ولا تُرسل شيئاً مما تكتبه.</p>
+    <p class="legal">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>. لا تمثل أي جهة حكومية ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
+  </div>
 </footer>
+<!-- /chrome:footer -->
 <script src="assets/site/page.js" defer></script>
 <script src="assets/site/tools-core.js" defer></script>
 <script src="assets/site/tools.js" defer></script>

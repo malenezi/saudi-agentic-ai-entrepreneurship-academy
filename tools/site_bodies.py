@@ -12,14 +12,11 @@ Placeholders in braces are filled by tools/build_site.py: counts and lists come 
     python3 tools/build_site.py
 """
 
-BODY_AR = r'''<body>
-<a class="skip" href="#main">انتقل إلى المحتوى</a>
-<nav class="sitenav" aria-label="أقسام المرجع"><div class="wrap">
-{SITENAV}
-{LANGLINK}
-</div></nav>
-<header>
-  <div class="wrap hero">
+BODY_AR = r'''<body class="home wide">
+{HEADER}
+<main id="main">
+<div class="hero home-hero">
+  <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي <bdi dir="ltr" lang="en">(SAAEA)</bdi></p>
       <h1>ابنِ مشروعك بالذكاء الاصطناعي. ابدأ من هنا.</h1>
@@ -33,8 +30,8 @@ BODY_AR = r'''<body>
     </div>
     <img src="assets/brand/saaea-banner.jpg" alt="شعار الأكاديمية السعودية لريادة الأعمال بالذكاء الاصطناعي الوكيلي (SAAEA): تعلّم، ابنِ، انطلق" width="1024" height="576">
   </div>
-</header>
-<main class="wrap" id="main">
+</div>
+<div class="wrap">
   <section class="choose" aria-labelledby="h-journey">
     <h2 id="h-journey">اختر مسارك</h2>
     <p>ثلاثة مداخل بحسب ما تريد إنجازه. كل مسار خطوات مرتبة، وكل خطوة تفتح موارد قائمة تُستخدم وحدها.</p>
@@ -331,10 +328,10 @@ BODY_AR = r'''<body>
     </ul>
     </details>
   </section>
+</div>
 </main>
-<footer>
-  <div class="wrap">المحتوى برخصة <bdi dir="ltr" lang="en">CC BY 4.0</bdi>، والبرامج برخصة <bdi dir="ltr" lang="en">Apache-2.0</bdi>، ومحرك العروض من «بيان» برخصة <bdi dir="ltr" lang="en">MIT</bdi>. مبادرة شخصية مستقلة. لم تُجرَّب المقررات مع فوج حتى الآن، ولم يراجع المحتوى التنظيمي محامٍ ولا مستشار ضريبي ولا مختص أمني.</div>
-</footer>
+{FOOTER}
+<script src="assets/site/page.js" defer></script>
 <script>
 /* A link to a section inside a folded part of the page opens that part. */
 (function () {
@@ -351,14 +348,11 @@ BODY_AR = r'''<body>
 </body>'''
 
 
-BODY_EN = r'''<body>
-<a class="skip" href="#main">Skip to content</a>
-<nav class="sitenav" aria-label="Sections"><div class="wrap">
-{SITENAV}
-{LANGLINK}
-</div></nav>
-<header>
-  <div class="wrap hero">
+BODY_EN = r'''<body class="home wide">
+{HEADER}
+<main id="main">
+<div class="hero home-hero">
+  <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Saudi Agentic AI Entrepreneurship Academy (SAAEA)</p>
       <h1>Build Your AI Business. Start Here.</h1>
@@ -372,8 +366,8 @@ BODY_EN = r'''<body>
     </div>
     <img src="assets/brand/saaea-banner.jpg" alt="Saudi Agentic AI Entrepreneurship Academy (SAAEA): learn, build, launch" width="1024" height="576">
   </div>
-</header>
-<main class="wrap" id="main">
+</div>
+<div class="wrap">
   <section class="choose" aria-labelledby="h-journey">
     <h2 id="h-journey">Choose your journey</h2>
     <p>Three ways in, by what you want to get done. Each pathway is a set of ordered steps, and every step opens existing resources that work on their own.</p>
@@ -665,10 +659,10 @@ BODY_EN = r'''<body>
     </ul>
     </details>
   </section>
+</div>
 </main>
-<footer>
-  <div class="wrap">Content under CC BY 4.0; code under Apache-2.0. The slide engine is from Bayan, under MIT. An independent personal initiative. The courses have not been piloted with a cohort, and the regulatory content has not been reviewed by a lawyer, a tax adviser or a security specialist.</div>
-</footer>
+{FOOTER}
+<script src="assets/site/page.js" defer></script>
 <script>
 /* A link to a section inside a folded part of the page opens that part. */
 (function () {
