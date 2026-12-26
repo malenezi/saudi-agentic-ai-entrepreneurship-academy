@@ -19,7 +19,7 @@ class Twins(unittest.TestCase):
     def test_every_twin_pair_agrees(self):
         result = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "check_twins.py")], capture_output=True, text=True)
         self.assertEqual(result.returncode, 0, result.stdout)
-        self.assertIn("13 twin pair(s) checked", result.stdout)
+        self.assertIn("14 twin pair(s) checked", result.stdout)
 
     def test_the_checker_catches_a_figure_changed_in_one_language(self):
         with tempfile.TemporaryDirectory() as d:

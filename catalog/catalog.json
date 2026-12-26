@@ -3911,6 +3911,41 @@
    "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/funding-and-investment.ar.html"
   },
   {
+   "id": "02-saudi-market-knowledge-framework-06-funding-investment-saudi-ai-vc-funding",
+   "p": "02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.md",
+   "pillar": "saudi",
+   "type": "guide-sa",
+   "t_ar": "تمويل الاستثمار الجريء في الذكاء الاصطناعي بالسعودية: قراءة في تقرير SVC",
+   "t_en": "Saudi AI venture funding: a reading of SVC's 2026 brief",
+   "d_ar": "",
+   "d_en": "",
+   "stages": [],
+   "aud": [
+    "founder",
+    "startup",
+    "sme",
+    "consultant",
+    "researcher",
+    "incubator"
+   ],
+   "tasks": [
+    "company"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": [
+    "06",
+    "11"
+   ],
+   "checked": "2026-12-26",
+   "href_ar": "pages/02-saudi-market-knowledge-framework/06-funding-investment/saudi-ai-vc-funding.ar.html"
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-07-intellectual-property-ip-for-agentic-founders",
    "p": "02-saudi-market-knowledge-framework/07-intellectual-property/ip-for-agentic-founders.md",
    "pillar": "saudi",
@@ -4083,6 +4118,7 @@
     "en"
    ],
    "dom": [
+    "06",
     "11",
     "12"
    ]
@@ -4827,6 +4863,7 @@
     "en"
    ],
    "dom": [
+    "06",
     "10",
     "11"
    ],

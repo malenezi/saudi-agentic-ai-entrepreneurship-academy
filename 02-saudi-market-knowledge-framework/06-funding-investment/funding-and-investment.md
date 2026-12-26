@@ -31,7 +31,7 @@ Last reviewed: 16 November 2026. This is orientation, not financial advice. Conf
 | AI-dedicated capital | Red Sea Global and Bunat Ventures announced an AI venture fund in January 2026 aiming to back about 25 AI startups over three years, pre-seed to growth, with access to Red Sea Global sites as live test environments | Sign of sector-specific capital; check investment criteria directly |
 | Lending and guarantees | Social Development Bank; Kafalah financing guarantees with the SME Bank; NTDP's Lendtech and Loan Guarantee | For businesses with revenue or a clear repayment path |
 
-Market context: Saudi startups raised $1.72 billion in 2025 across 257 deals, up 145% year on year, according to MAGNiTT ([SOURCES.md](../../SOURCES.md), A2).
+Market context: Saudi startups raised $1.72 billion in 2025 across 257 deals, up 145% year on year, according to MAGNiTT ([SOURCES.md](../../SOURCES.md), A2). For AI companies alone, SVC counts 237 venture deals worth $785 million from 2020 to 16 September 2026, more than four in five of them before Series A (A310, A311): see [Saudi AI venture funding](saudi-ai-vc-funding.md). The two figures come from different providers and definitions and should not be divided one by the other.
 
 ## 3. What investors ask an agentic startup
 
