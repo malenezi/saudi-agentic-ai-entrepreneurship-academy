@@ -117,7 +117,7 @@ From page 18 (A315). SVC was established in 2018 and is a subsidiary of the SME 
 
 ## 9. Companies the brief names
 
-Unifonic, Lucidya, Mozn, COGNNA and Intelmatix are already in the Academy's [company register](../11-market-intelligence/saudi-agentic-ai-landscape.md), each with its own sources. The others the brief names (Astra Nova, Ula.me, Elevatus, almatar, Rewaa, THINK AI, Omniops, Governata, Sahl) have not been checked by the Academy; they appear here only as the brief reports them and are candidates for the register.
+Every company the brief names is in the Academy's [company register](../11-market-intelligence/saudi-agentic-ai-landscape.md), each with its own sources and a class for how agentic its product is. Unifonic, Lucidya, Mozn, COGNNA, Intelmatix and Think (THINK AI in the brief) were there before; Astra Nova, Ula.me, Elevatus, almatar, Rewaa, OmniOps, Governata and Sahl were added on 26 December 2026, with a teardown question for each.
 
 ## 10. How to contribute
 
