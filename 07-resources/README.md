@@ -15,6 +15,8 @@ Last reviewed: 16 November 2026. A short, curated list. Links point to organisat
 | [Riyada · ريادة](https://github.com/malenezi/riyada) | Nine installable founder skills, a seven-layer context pack with a linter, eighteen bilingual templates, four workflows and a financial model builder. Country-neutral |
 | [Bayan · بيان](https://github.com/malenezi/bayan) | Four Arabic-first skills for bilingual websites, HTML decks, RTL audits and UX writing, with two linters |
 
+**Skills and open-source tools from outside · مهارات وأدوات مفتوحة من خارج المرجع.** Installable agent skills, a map of twenty founder skills to the Academy's resources, and outside open-source tools, each read from its own repository with its licence: [founder-skills-directory.md](founder-skills-directory.md).
+
 Both are by the Academy's author and work on their own. How they map to the courses, which template to use when two are similar, and what was checked: [companion-repositories.md](companion-repositories.md). Hands-on use: [lab exercises](../05-agentic-ai-lab/exercises/README.md).
 
 ## 1. Official Saudi sources · المصادر الرسمية

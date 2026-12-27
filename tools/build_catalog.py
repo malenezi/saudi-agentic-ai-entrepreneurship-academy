@@ -299,6 +299,13 @@ def collect():
                                  ("05-agentic-ai-lab/datasets/ecommerce-store/README.md", "lab", ["evaluate", "first-agent"], "tested"),
                                  ("05-agentic-ai-lab/agent-templates/workflows/README.md", "lab", ["integrate", "first-agent"], "tested")]:
         items.append(item(rel, "lab", kind, stages=["build"], aud=["developer", "startup"], tasks=tasks, ev=ev))
+    # Skills and open-source tools by other authors, each read from its own repository; links only, nothing copied.
+    items.append(item("07-resources/founder-skills-directory.md", "lab", "register",
+                      d_ar="مهارات تُثبَّت في وكيلك، وخريطة لعشرين مهارة ريادية تدل على مورد المرجع ثم ما يكمله، وأدوات مفتوحة المصدر من خارج المرجع؛ لكل منها ترخيصه وتاريخ قراءته.",
+                      d_en="Installable agent skills, a map of twenty founder skills to the Academy's resources and what complements them, and outside open-source tools; each with its licence and the date it was read.",
+                      stages=["discover", "validate", "build", "commercialise", "scale"],
+                      aud=["founder", "startup", "developer", "student", "incubator", "trainer"],
+                      tasks=["opportunity", "first-agent", "sell"]))
 
     # Pillar 5: cases.
     for rel in rels("06-case-studies/saudi/*.md") + rels("06-case-studies/global/*.md"):
