@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Open skills and tools directory for founders (27 December 2026)
+
+- **New page:** [`07-resources/founder-skills-directory.md`](07-resources/founder-skills-directory.md), Arabic first with an English part. Three things in one place: 19 installable agent skills and 2 skill directories from six outside repositories (anthropics/skills, obra/superpowers, mattpocock/skills, pbakaus/impeccable, and the ComposioHQ and kodustech lists); a map of twenty founder skills across the catalog's six stages, each pointing first to the Academy's own template, lab skill or method card, then to Riyada, then to an outside tool where one was verified; and seven outside open-source tools with type, licence, what each needs and its last commit.
+- **From the owner's list of 27 December 2026**, checked first. Every repository was cloned and read on that date (licence file, skill folders, README); two Saudi validation resources were read from their pages (Salla's search behaviour tool; Monsha'at's feasibility study model, listed in place of a Social Development Bank template that was not found). Nothing was run, and nothing is copied: the page links only.
+- **Labelled as they are:** GPT Researcher and OpenBusiness are documented projects with a licence file; CaseKit, preseed-lab, VentureValuator, AI Startup Launchpad and DeepRecon are early personal projects, three of them stating MIT in the README without a licence file. OpenBusiness analyses an existing company, so it is listed for competitor study rather than for shaping one's own idea.
+- **Not added:** seven items from the list that arrived without a link and could not be found or confirmed (an Arabic canvas builder, Brand Code, Takteek, Darb, a Lean Canvas repository, Arabic.AI's "Sadu", "AI Skills for Founders"); the page names each with the reason.
+- **Sources:** A324 to A338, B79 and C57 in [`SOURCES.md`](SOURCES.md).
+- **Linked from** the resources page, the lab's skills page and the resource library, which now lists 432 resources. No hub record (the hub is in maintenance mode), no version change and no release.
+
 ### Eight companies from the SVC brief added to the register, with a teardown question each (26 December 2026)
 
 - **Register, 34 to 42 companies:** [`saudi-agentic-ai-landscape.md`](02-saudi-market-knowledge-framework/11-market-intelligence/saudi-agentic-ai-landscape.md) now holds Astra Nova, Ula.me, Elevatus, almatar, Rewaa, OmniOps, Governata and Sahl, each with identity, funding, what the product does, stated human oversight, customers, class and confidence. Classes: Elevatus and Rewaa B, OmniOps C, the other five D. The ninth company in the owner's draft, THINK AI, is Think, in the register since November.

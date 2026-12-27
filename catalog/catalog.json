@@ -4443,6 +4443,48 @@
    "dom": []
   },
   {
+   "id": "07-resources-founder-skills-directory",
+   "p": "07-resources/founder-skills-directory.md",
+   "pillar": "lab",
+   "type": "register",
+   "t_ar": "دليل المهارات والأدوات المفتوحة للمؤسس",
+   "t_en": "Open skills and tools directory for founders",
+   "d_ar": "مهارات تُثبَّت في وكيلك، وخريطة لعشرين مهارة ريادية تدل على مورد المرجع ثم ما يكمله، وأدوات مفتوحة المصدر من خارج المرجع؛ لكل منها ترخيصه وتاريخ قراءته.",
+   "d_en": "Installable agent skills, a map of twenty founder skills to the Academy's resources and what complements them, and outside open-source tools; each with its licence and the date it was read.",
+   "stages": [
+    "discover",
+    "validate",
+    "build",
+    "commercialise",
+    "scale"
+   ],
+   "aud": [
+    "founder",
+    "startup",
+    "developer",
+    "student",
+    "incubator",
+    "trainer"
+   ],
+   "tasks": [
+    "opportunity",
+    "first-agent",
+    "sell"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/07-resources/founder-skills-directory.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": [
+    "03",
+    "06",
+    "11"
+   ]
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-01-business-establishment-readme",
    "p": "02-saudi-market-knowledge-framework/01-business-establishment/README.md",
    "pillar": "saudi",
