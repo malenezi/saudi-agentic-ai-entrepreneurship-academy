@@ -56,6 +56,7 @@ Complete before selling to larger organisations and after any change to tools or
 | 6.1 | سجل إجراءات: ماذا، متى، لماذا، ومن وافق · Action log: what, when, why, who approved | | |
 | 6.2 | تنبيهات على الأنماط غير المعتادة والتكلفة · Alerts on unusual patterns and cost | | |
 | 6.3 | خطة استجابة مكتوبة بأدوار مسمّاة · Written response plan with named roles | | |
+| 6.4 | اختبرنا الإشراف نفسه: محاولات تجاوز مزروعة وصلت إلى إنسان، والإيقاف مجرَّب وموقوت · We tested the oversight itself: planted bypass attempts reached a human, and stop-and-revoke is drilled and timed — [اختبار إشراف الوكيل](agent-oversight-test.md) | | |
 
 ## خطة الاستجابة للحوادث (صفحة واحدة) · One-page incident response plan
 

@@ -2840,6 +2840,37 @@
    "checked": "2026-11-16"
   },
   {
+   "id": "02-saudi-market-knowledge-framework-compliance-toolkit-agent-oversight-test",
+   "p": "02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md",
+   "pillar": "toolkit",
+   "type": "compliance",
+   "t_ar": "اختبار إشراف الوكيل",
+   "t_en": "Agent oversight test",
+   "d_ar": "اختبر الإشراف نفسه: هل يُمنع التجاوز، وهل يراه إنسان، وهل تستطيع الإيقاف؟",
+   "d_en": "Test the oversight itself: is a bypass blocked, does a human see it, and can you stop it?",
+   "stages": [
+    "build",
+    "operate"
+   ],
+   "aud": [
+    "developer",
+    "consultant",
+    "sme"
+   ],
+   "tasks": [
+    "evaluate",
+    "regulations"
+   ],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.html",
+   "lang": [
+    "ar",
+    "en"
+   ],
+   "dom": []
+  },
+  {
    "id": "02-saudi-market-knowledge-framework-compliance-toolkit-agent-security-assessment",
    "p": "02-saudi-market-knowledge-framework/compliance-toolkit/agent-security-assessment.md",
    "pillar": "toolkit",

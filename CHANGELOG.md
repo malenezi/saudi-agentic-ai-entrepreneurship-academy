@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Agent oversight test: test the oversight, not only the agent (28 December 2026)
+
+- **New page:** [`02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md`](02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md), Arabic first with English beside it. A fill-in exercise that complements the human-oversight matrix and the agent security assessment without repeating them: inventory every running agent, try to make the agent expand itself, try level-C and level-D actions four ways, plant known suspicious attempts and count how many reach a human, then drill stop-and-revoke against the clock. Any "no" on self-expansion or blocking stops launch until fixed and retested.
+- **Prompted by a publication, at the owner's request.** METR's independent assessment of Anthropic's internal agent control and monitoring systems (22 December 2026) is the occasion, and its limits are stated on the page: it examines opportunity, not intent; it records classifier circumventions with no evidence of malicious purpose; and many of the vulnerabilities had been partly mitigated after testing ended. The page takes METR's test question, not its result. Source A339 in [`SOURCES.md`](SOURCES.md), read 28 December 2026.
+- **Evidence level:** documented only. Not tried with learners, founders or a business, and not a security assessment.
+- **Linked from** Guide 7, step 5, and item 6.4 of the agent security assessment; the resource library now lists 433 resources. **No hub record:** the hub is in maintenance mode since v0.16 and this page answers no hub gap, so the maintenance rule is not engaged. No version change and no release.
+
 ### Open skills and tools directory for founders (27 December 2026)
 
 - **New page:** [`07-resources/founder-skills-directory.md`](07-resources/founder-skills-directory.md), Arabic first with an English part. Three things in one place: 19 installable agent skills and 2 skill directories from six outside repositories (anthropics/skills, obra/superpowers, mattpocock/skills, pbakaus/impeccable, and the ComposioHQ and kodustech lists); a map of twenty founder skills across the catalog's six stages, each pointing first to the Academy's own template, lab skill or method card, then to Riyada, then to an outside tool where one was verified; and seven outside open-source tools with type, licence, what each needs and its last commit.
