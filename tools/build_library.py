@@ -177,8 +177,9 @@ def readme(registry):
     spec = LIB / "diagrams" / "diagrams.json"
     if spec.exists():
         drawn = json.loads(spec.read_text(encoding="utf-8"))["diagrams"]
-        out += ["## مخططات المكتبة", "", "%d مخططات من رسم الأكاديمية، بأمثلة توضيحية. تُرسم بأداة `tools/build_diagrams.py` من ملف نصي واحد "
-                "([diagrams.json](diagrams/diagrams.json))، فيُعدَّل المخطط بتعديل النص، ولا صورة منقولة من موقع آخر." % len(drawn), ""]
+        out += ["## مخططات المكتبة", "", "%d %s من رسم الأكاديمية، بأمثلة توضيحية. تُرسم بأداة `tools/build_diagrams.py` من ملف نصي واحد "
+                "([diagrams.json](diagrams/diagrams.json))، فيُعدَّل المخطط بتعديل النص، ولا صورة منقولة من موقع آخر."
+                % (len(drawn), "مخططات" if 3 <= len(drawn) % 100 <= 10 else "مخططاً"), ""]
         for diagram in drawn:
             out.append("- [%s](diagrams/%s.svg)" % (diagram["title_ar"], diagram["id"]))
         out.append("")

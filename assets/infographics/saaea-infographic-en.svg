@@ -111,7 +111,7 @@
 <circle cx="110.0" cy="756.5" r="15" fill="#e3f3f6" stroke="#bfe0e6" stroke-width="1.2"/>
 <g transform="translate(101.0,747.5) scale(0.750)" fill="none" stroke="#1e8e99" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></g>
 <text x="138.0" y="762.5" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#061b36" text-anchor="start" >Methodology Library</text>
-<text x="608.0" y="762.5" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end" >87 cards · 15 diagrams</text>
+<text x="608.0" y="762.5" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end" >87 cards · 16 diagrams</text>
 <circle cx="110.0" cy="794.0" r="15" fill="#e3f3f6" stroke="#bfe0e6" stroke-width="1.2"/>
 <g transform="translate(101.0,785.0) scale(0.750)" fill="none" stroke="#1e8e99" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9.5L12 4.5 2 9.5l10 5z"/><path d="M6 11.5v5c3.5 2.5 8.5 2.5 12 0v-5"/><path d="M22 9.5v6"/></g>
 <text x="138.0" y="800.0" font-family="IBM Plex Sans, Segoe UI, sans-serif" font-size="16" font-weight="650" fill="#061b36" text-anchor="start" >Academy &amp; Learning Pathways</text>
