@@ -146,7 +146,7 @@
 
 ## مخططات المكتبة
 
-15 مخططات من رسم الأكاديمية، بأمثلة توضيحية. تُرسم بأداة `tools/build_diagrams.py` من ملف نصي واحد ([diagrams.json](diagrams/diagrams.json))، فيُعدَّل المخطط بتعديل النص، ولا صورة منقولة من موقع آخر.
+16 مخططاً من رسم الأكاديمية، بأمثلة توضيحية. تُرسم بأداة `tools/build_diagrams.py` من ملف نصي واحد ([diagrams.json](diagrams/diagrams.json))، فيُعدَّل المخطط بتعديل النص، ولا صورة منقولة من موقع آخر.
 
 - [مخطط الفئات: مطابقة فواتير الموردين](diagrams/class-diagram.svg)
 - [مخطط التسلسل: سؤال عن حالة طلب](diagrams/sequence-diagram.svg)
@@ -163,6 +163,7 @@
 - [مخطط آلة الحالات: فاتورة مورّد](diagrams/state-machine-diagram.svg)
 - [نموذج C4: مخطط سياق النظام](diagrams/c4-model.svg)
 - [دورة حياة البيانات: خمس مراحل وسؤال لكل مرحلة](diagrams/data-lifecycle.svg)
+- [مهندس المنتج يملك الحلقة كلها، لا خطوة البناء وحدها](diagrams/product-engineer-loop.svg)
 
 ## كيف تُضاف بطاقة
 

@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### Product-engineer loop figure in the MVP card (29 December 2026)
+
+- **New section and diagram** in [`09-methodology-library/cards/minimum-viable-product.md`](09-methodology-library/cards/minimum-viable-product.md): "من يملك الحلقة؟" — notice where the pain is and whose it is, choose the smallest thing that helps, build with agents, test against the written pass mark, release to one customer and then widen, measure whether the people served are better off, then return to noticing. The diagram ([`product-engineer-loop.svg`](09-methodology-library/diagrams/product-engineer-loop.svg), generated from `diagrams.json`) marks the build step as the one where build agents work and where a ticket-taking engineer stops; the decisions in the other five steps stay human.
+- **Two agents kept apart:** the section says the build agents are not the agent shipped to customers. That agent's actions are governed by the human-oversight matrix and its oversight is tried by the agent oversight test. The narrow release ("one customer, then widen", the card's own rule) is described as a narrow measured release that comes after shadow mode, not as shadow mode: in shadow mode nothing reaches anyone.
+- **Corrected in the same card:** the illustrative example said that in shadow mode the employee sends or edits the agent's reply. That is controlled evaluation. It now matches the shadow-mode card and Lesson 3.6: the agent writes and sends nothing, the employee answers as usual, and the two are compared.
+- **Idea adapted, wording and drawing the Academy's own:** the owner brought an English sketch of this loop on 29 December 2026; its author and licence are unknown, and a search on 30 December did not find its source. A first draft translated the sketch's captions almost word for word. Because the licence is unknown, the captions, the title and the English summary were rewritten in the card's own terms (the written pass mark, one customer first), and no image or sentence is taken from the sketch. What is kept is the idea and the order of the six steps, and the card's source section says where the idea came from. If the author is identified, the credit goes in `SOURCES.md`.
+- **Diagram builder:** a node in a grid diagram may carry a `note`, one short line drawn above its box. Used once here.
+- **Grammar:** the library index wrote «15 مخططات»; `tools/build_library.py` now writes «مخططاً» for counts from 11 up and «مخططات» for 3 to 10.
+- **Infographic exports:** the PNG and WebP files were re-exported from the two SVG files so the images show 16 diagrams like the text.
+- **No new page and no hub record:** the section sits inside an existing card, and the hub remains in maintenance mode. Evidence level unchanged: documented, not tried with founders. No version change and no release.
+
 ### Agent oversight test: test the oversight, not only the agent (28 December 2026)
 
 - **New page:** [`02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md`](02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md), Arabic first with English beside it. A fill-in exercise that complements the human-oversight matrix and the agent security assessment without repeating them: inventory every running agent, try to make the agent expand itself, try level-C and level-D actions four ways, plant known suspicious attempts and count how many reach a human, then drill stop-and-revoke against the clock. Any "no" on self-expansion or blocking stops launch until fixed and retested.

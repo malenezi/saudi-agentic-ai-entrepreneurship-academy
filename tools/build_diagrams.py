@@ -10,6 +10,7 @@ The specification is 09-methodology-library/diagrams/diagrams.json. Two kinds of
 
   grid      boxes placed on columns and rows, joined by arrows; optional horizontal lanes (one per row).
             A node may carry a `body`: lines of code-like text under its title (class attributes, table fields).
+            A node may carry a `note`: one short line drawn above the box, for a remark about that step.
   sequence  participants across the top, messages down the page.
 
 Every diagram has an Arabic title, an English title and an `alt` sentence that the card uses as the image's text.
@@ -123,6 +124,8 @@ def grid(d):
             body.append('<rect x="%.1f" y="%.1f" width="%d" height="%.1f" rx="6" fill="#ffffff" stroke="%s" stroke-width="1.8" stroke-dasharray="7 4"/>' % (x, y, w, h, ACCENT))
         else:
             body.append('<rect x="%.1f" y="%.1f" width="%d" height="%.1f" rx="8" fill="%s" stroke="%s" stroke-width="1.6"/>' % (x, y, w, h, fill, stroke))
+        if n.get("note"):
+            body.append(text(cx, y - 9, n["note"], 12, 600, ACCENT, ltr=n.get("ltr", False)))
         ink = "#ffffff" if shape == "actor" else INK
         ltr = bool(n.get("body")) or n.get("ltr", False)
         for i, part in enumerate(n["text"]):

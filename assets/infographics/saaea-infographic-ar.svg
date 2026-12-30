@@ -111,7 +111,7 @@
 <circle cx="1810.0" cy="756.5" r="15" fill="#e3f3f6" stroke="#bfe0e6" stroke-width="1.2"/>
 <g transform="translate(1801.0,747.5) scale(0.750)" fill="none" stroke="#1e8e99" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></g>
 <text x="1782.0" y="762.5" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="16" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" >مكتبة المنهجيات والنماذج</text>
-<text x="1312.0" y="762.5" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end" direction="rtl" unicode-bidi="embed" >87 بطاقة و15 مخططاً</text>
+<text x="1312.0" y="762.5" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end" direction="rtl" unicode-bidi="embed" >87 بطاقة و16 مخططاً</text>
 <circle cx="1810.0" cy="794.0" r="15" fill="#e3f3f6" stroke="#bfe0e6" stroke-width="1.2"/>
 <g transform="translate(1801.0,785.0) scale(0.750)" fill="none" stroke="#1e8e99" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9.5L12 4.5 2 9.5l10 5z"/><path d="M6 11.5v5c3.5 2.5 8.5 2.5 12 0v-5"/><path d="M22 9.5v6"/></g>
 <text x="1782.0" y="800.0" font-family="IBM Plex Sans Arabic, Noto Sans Arabic, sans-serif" font-size="16" font-weight="600" fill="#061b36" text-anchor="start" direction="rtl" unicode-bidi="embed" >الأكاديمية ومسارات التعلّم</text>
