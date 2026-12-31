@@ -6,9 +6,9 @@
 
 بطاقة موحّدة لكل نموذج أو منهجية يحتاج إليها رائد الأعمال في رحلته: ما غرضه، ومتى يُستخدم ومتى لا يُستخدم، وخطواته، وقالبه، ومثال توضيحي، وكيف يعين الوكيل الذكي على تطبيقه، وأين يرد في مقررات الأكاديمية وأدواتها.
 
-> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به. والمكتبة مغلقة عند عددها الحالي إلى أن يُنجَز أول فوج. · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. Closed at its current count until a first cohort has run.*
+> **مرجع يُستخدم وحده.** لا يُشترط أن تسلك [رحلة المشروع](../journey/README.md) لتنتفع به. ولا تُضاف بطاقة إلا وفق [سياسة المحتوى](../ROADMAP.md#content-policy-from-v015). · *A reference you can use on its own; the [venture journey](../journey/README.md) is optional. A card is added only under the [content policy](../ROADMAP.md#content-policy-from-v015).*
 
-**في المكتبة الآن 87 بطاقة، و39 نموذجاً مسمّى لم تُكتب بطاقته.** تصفّحها في [صفحة المكتبة](../library.html) بحسب المرحلة والمجال والمستوى.
+**في المكتبة الآن 88 بطاقة، و39 نموذجاً مسمّى لم تُكتب بطاقته.** تصفّحها في [صفحة المكتبة](../library.html) بحسب المرحلة والمجال والمستوى.
 
 **ثلاث قواعد:**
 
@@ -36,6 +36,7 @@
 | [تقييم الوكيل](cards/agent-evaluation.md) (Agent Evaluation) | منهجية | 2، 4 | معروف عالمياً | مجموعة حالات لها نتيجة صحيحة معروفة، يُشغَّل عليها الوكيل بعد كل تغيير، ليُعرف بالأرقام هل تحسّن أم تراجع. |
 | [اقتصاديات الوحدة](cards/unit-economics.md) (Unit Economics) | نموذج | 1، 3 | معروف عالمياً | هل يربح المشروع من الوحدة الواحدة؟ وفي المشاريع القائمة على الوكلاء الوحدة هي المهمة المنجزة. |
 | [استراتيجية دخول السوق](cards/go-to-market.md) (Go-to-Market Strategy (GTM)) | إطار عمل | 3، 4 | معروف عالمياً | خطة الوصول إلى العملاء وإقناعهم بالشراء: مَن أولاً، وعبر أي قناة، وبأي عرض، وكيف يُقاس التقدم. |
+| [من الاحتياج إلى القيمة](cards/need-to-value.md) (NEED-to-VALUE) | إطار عمل | 1، 2، 3، 4 | من تطوير الأكاديمية | تسعة قرارات بترتيبها، من التثبت من الاحتياج إلى التوسع، والوكيل فيها أحد البدائل لا نقطة البداية. |
 | [تقييم فرص الوكلاء](cards/agent-opportunity-assessment.md) (Agent Opportunity Assessment) | أداة أو قالب | 1 | من تطوير الأكاديمية | مفاضلة بين مهام مرشحة بتسعة معايير موزونة وأربعة أسئلة إيقاف، ثم سؤال: هل تحتاج وكيلاً أصلاً؟ |
 | [نموذج العمل للمشاريع القائمة على الوكلاء](cards/agent-business-model-canvas.md) (Agent Business Model Canvas) | أداة أو قالب | 3 | من تطوير الأكاديمية | قالب نموذج العمل بما يخص المشاريع القائمة على الوكلاء: تقسيم العمل، واقتصاديات المهمة، والثقة والحوكمة، ونموذج التسعير. |
 | [الترقيم الدلالي للإصدارات](cards/semantic-versioning.md) (Semantic Versioning) | أداة أو قالب | 3، 4 | معروف عالمياً | ثلاثة أرقام تقول ما تغيّر: الأول لتغيير يكسر التوافق، والثاني لإضافة متوافقة، والثالث لإصلاح. |
@@ -175,7 +176,7 @@
 
 One standard card per framework, method or model a founder needs on the way from an opportunity to a growing venture: purpose, when to use it and when not to, steps, a blank template, an illustrative example, how an AI agent helps apply it, and where the Academy's courses and tools use it. Cards are written in Arabic with English terms.
 
-**87 cards so far; 39 more are listed by name and are written in batches.** Browse them on the [library page](../library.html).
+**88 cards so far; 39 more are listed by name and are written in batches.** Browse them on the [library page](../library.html).
 
 Three rules: no card for a known model without a source in the [source register](../SOURCES.md); other people's canvases are described and linked, never copied; a model developed by the Academy is labelled as such and is not presented as a standard. No card has been tried with learners. What was left out of the original proposal is in [not-adopted.md](not-adopted.md).
 
@@ -196,6 +197,7 @@ Three rules: no card for a known model without a source in the [source register]
 | [Unit Economics](cards/unit-economics.md) | Model | Essential | 1, 3 | Does the venture earn on one unit? In an agentic venture the unit is the resolved task. |
 | [Go-to-Market Strategy (GTM)](cards/go-to-market.md) | Framework | Essential | 3, 4 | The plan for reaching customers and convincing them to buy: who first, through which channel, with what offer, measured how. |
 | [Platform-First Market Entry](cards/platform-first-entry.md) | Method | Practitioner | 3, 4 | Start inside the platform the merchant runs, Salla or Zid: a private app for one store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers. |
+| [NEED-to-VALUE](cards/need-to-value.md) | Framework | Essential | 1, 2, 3, 4 | Nine decisions in order, from confirming the need to expanding, in which an agent is one alternative and not the starting point. |
 | [Agent Opportunity Assessment](cards/agent-opportunity-assessment.md) | Tool or template | Essential | 1 | Compare candidate tasks on nine weighted criteria and four stop checks, then ask whether an agent is needed at all. |
 | [Agent Business Model Canvas](cards/agent-business-model-canvas.md) | Tool or template | Essential | 3 | A business model template with what is specific to agentic ventures: division of labour, task economics, trust and governance, pricing model. |
 | [Agent Capability Matrix](cards/agent-capability-matrix.md) | Tool or template | Practitioner | 2 | What the agent must be able to do for the task, where each capability comes from, and the evidence that it works. |

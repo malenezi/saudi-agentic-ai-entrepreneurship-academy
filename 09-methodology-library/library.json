@@ -360,6 +360,30 @@
       "summary_en": "Start inside the platform the merchant runs, Salla or Zid: a private app for one store, then a public listing, one internal contract with an adapter per platform, and pivot triggers with numbers."
     },
     {
+      "id": "need-to-value",
+      "ar": "من الاحتياج إلى القيمة",
+      "en": "NEED-to-VALUE",
+      "domain": "opportunity",
+      "type": "framework",
+      "tier": "essential",
+      "origin": "academy",
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sources": [],
+      "licence": "Developed by the Academy; CC BY 4.0.",
+      "used_in": [
+        "01-academy/building-around-real-needs.md",
+        "guides/02-agentic-ai-in-your-business.md",
+        "04-entrepreneur-toolkit/02-ai-opportunity-assessment.md"
+      ],
+      "summary_ar": "تسعة قرارات بترتيبها، من التثبت من الاحتياج إلى التوسع، والوكيل فيها أحد البدائل لا نقطة البداية.",
+      "summary_en": "Nine decisions in order, from confirming the need to expanding, in which an agent is one alternative and not the starting point."
+    },
+    {
       "id": "agent-opportunity-assessment",
       "ar": "تقييم فرص الوكلاء",
       "en": "Agent Opportunity Assessment",

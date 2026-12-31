@@ -8331,6 +8331,39 @@
    "dom": []
   },
   {
+   "id": "09-methodology-library-cards-need-to-value",
+   "p": "09-methodology-library/cards/need-to-value.md",
+   "pillar": "methods",
+   "type": "method",
+   "t_ar": "من الاحتياج إلى القيمة",
+   "t_en": "NEED-to-VALUE",
+   "d_ar": "تسعة قرارات بترتيبها، من التثبت من الاحتياج إلى التوسع، والوكيل فيها أحد البدائل لا نقطة البداية.",
+   "d_en": "Nine decisions in order, from confirming the need to expanding, in which an agent is one alternative and not the starting point.",
+   "stages": [
+    "discover",
+    "validate",
+    "build",
+    "commercialise",
+    "operate",
+    "scale"
+   ],
+   "aud": [
+    "researcher",
+    "consultant",
+    "student",
+    "founder",
+    "trainer"
+   ],
+   "tasks": [],
+   "ev": "documented",
+   "nature": "",
+   "href": "pages/09-methodology-library/cards/need-to-value.html",
+   "lang": [
+    "ar"
+   ],
+   "dom": []
+  },
+  {
    "id": "09-methodology-library-cards-agent-opportunity-assessment",
    "p": "09-methodology-library/cards/agent-opportunity-assessment.md",
    "pillar": "methods",

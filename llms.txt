@@ -27,7 +27,7 @@ Everything is free to use without registration. Content is licensed CC BY 4.0 an
 - [Courses](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/README.html): four courses, 28 lessons, from finding an opportunity to scaling and governing
 - [Founder tools](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.en.html): browser tools along a six-stage venture journey; nothing typed leaves the browser
 - [Cases by business problem](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html): 15 cases, 8 of them Saudi
-- [Methodology library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html): 87 standard cards for business and agent-design methods
+- [Methodology library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html): 88 standard cards for business and agent-design methods
 - [Agentic AI lab](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html): runnable labs, agent templates and exercises
 
 ## About the project

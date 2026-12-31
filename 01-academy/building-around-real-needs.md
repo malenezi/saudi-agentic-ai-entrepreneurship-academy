@@ -435,6 +435,7 @@
 - [الوحدة 1.6: التقييم والاقتصاديات الأولى](../03-courses/01-opportunity/lessons/1-6-scoring-and-economics.md): حساب جدوى الفرصة (القسم 6).
 - [الوحدة 2.6: ضوابط الحماية والموافقة البشرية](../03-courses/02-build/lessons/2-6-guardrails-and-human-approval.md) و[دليل حوكمة الوكلاء الأذكياء في المملكة](../02-saudi-market-knowledge-framework/02-ai-regulations/agentic-ai-governance-playbook.ar.md): الصلاحيات والتصعيد (القسم 7).
 - [رحلة المشروع](../journey/README.md) و[دليل المؤسس للتخطيط](../03-courses/founder-planning-guide.md): المسار العملي الذي تطبَّق فيه المنهجية (القسم 8).
+- [بطاقة «من الاحتياج إلى القيمة»](../09-methodology-library/cards/need-to-value.md): المنهجية في صفحة واحدة، بقالب يُملأ ومثال (القسم 8).
 - [تشخيص جاهزية المشروع](../diagnostic.html) و[مكتبة المنهجيات والنماذج](../library.html).
 
 </div>
@@ -865,6 +866,7 @@ The future belongs not to businesses that use the most AI, but to businesses tha
 
 ## In the reference
 
+- The [NEED-to-VALUE card](../09-methodology-library/cards/need-to-value.md) (in Arabic): the framework on one page, with a fill-in template and an example (section 8).
 - [Vision and mission](vision-and-mission.md): the Academy's adopted vision, mission and beliefs.
 - [I run a business: where can an agent help?](../guides/02-agentic-ai-in-your-business.md): a practical guide to the question in sections 4 and 5.
 - Lessons [1.1](../03-courses/01-opportunity/lessons/1-1-from-chatbots-to-agents.md) (automation, AI and agents), [1.6](../03-courses/01-opportunity/lessons/1-6-scoring-and-economics.md) (economics) and [2.6](../03-courses/02-build/lessons/2-6-guardrails-and-human-approval.md) (guardrails and human approval).

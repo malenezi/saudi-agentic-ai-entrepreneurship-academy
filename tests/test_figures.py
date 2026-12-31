@@ -29,7 +29,8 @@ class Claims(unittest.TestCase):
         self.assertEqual(check_figures.problems(), [])
 
     def test_a_stale_count_is_caught(self):
-        counts = dict(check_figures.truth(), method=88)
+        counts = check_figures.truth()
+        counts["method"] += 1
         found = check_figures.problems(counts=counts)
         self.assertTrue(found)
         self.assertTrue(all("method" in line for line in found))

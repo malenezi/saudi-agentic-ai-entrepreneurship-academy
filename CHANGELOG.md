@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### NEED-to-VALUE methodology card (31 December 2026)
+
+- **New card,** the library's 88th: [`need-to-value.md`](09-methodology-library/cards/need-to-value.md), in the standard twelve sections, with a one-page fill-in template of nine decisions and an illustrative example. It closes the gap stated when the article was published on 24 December. Card and [article](01-academy/building-around-real-needs.md) link to each other in both languages.
+- **Labelled as what it is:** the framework of the Academy's founder, not a recognized standard, and not tried with learners or businesses.
+- **Counts:** 88 cards and 434 resources in the READMEs, the identity and architecture pages and the infographic (SVG, PNG and WebP; only the changed digit differs in the images).
+- **Corrected in the library index:** it still said the library is closed at its count until a first cohort has run. That rule ended with the content freeze in v0.15; the index now points to the content policy.
+
 ### CST source and supplier assurance in the agent oversight test (31 December 2026)
 
 - **New subsection in part 1 of the [agent oversight test](02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md):** «ما يرثه الوكيل من مورّديه» / "What the agent inherits from its suppliers". A fill-in table of five kinds of component (external model, APIs and connectors, software libraries, data sources, hosting platform) and three checks. The six numbered parts and the verdict rule are unchanged.

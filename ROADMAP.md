@@ -326,7 +326,7 @@ The content freeze ended with v0.15 on 3 December 2026. New content is admitted 
 
 **The Resource Hub is in maintenance mode from v0.16.** Rechecks continue as [`hub/maintenance.md`](hub/maintenance.md) sets out; a new record is admitted only for a gap a founder or the diagnostic has shown.
 
-**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may be written one at a time under this policy, when a user asks for one; card 87, platform-first market entry, was written at the owner's request on 5 December 2026; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
+**The methodology library** closed at 86 cards under the freeze. Its 39 waiting names may be written one at a time under this policy, when a user asks for one; card 87, platform-first market entry, was written at the owner's request on 5 December 2026, and card 88, NEED-to-VALUE, on 31 December 2026 for the framework in the founder's own article; the methodology agents remain unbuilt until a user asks for one. The `frozen-content` label is retired; no issue carried it.
 
 ## Content freeze (26 November 2026)
 
