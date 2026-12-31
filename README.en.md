@@ -19,6 +19,8 @@
 >
 > An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: usable today, with no registration and no cohort to wait for, to find opportunities, design and build agentic AI solutions, and found ventures that can operate and grow in the Saudi market.
 
+<a id="choose-your-way-in"></a>
+
 ### Where do you start? Three doors
 
 | [**Diagnose my venture**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | [**I have a question**](guides/README.md#in-english) | [**Find a program or funder**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) |
@@ -36,6 +38,8 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 <p align="center"><a href="assets/infographics/saaea-infographic-en.png"><img src="assets/infographics/saaea-infographic-en.webp" alt="SAAEA infographic: a path from knowledge to an opportunity, an AI agent, a paying customer and a sustainable venture in four stages separated by evidence gates, the eight pillars, the four courses, six differences from conventional AI education, and the readiness levels reached today" width="100%"></a></p>
 
 <p align="center"><sub>SAAEA at a glance: from knowledge to a sustainable venture, with the four stages and their gates, the eight pillars, the courses, what sets the reference apart, and its readiness levels as of v0.16. Select the image for full size · <a href="assets/infographics/saaea-infographic-en.svg">Source file (SVG)</a></sub></p>
+
+<a id="start-here"></a>
 
 ## Behind each door
 
