@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### CST source and supplier assurance in the agent oversight test (31 December 2026)
+
+- **New subsection in part 1 of the [agent oversight test](02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md):** «ما يرثه الوكيل من مورّديه» / "What the agent inherits from its suppliers". A fill-in table of five kinds of component (external model, APIs and connectors, software libraries, data sources, hosting platform) and three checks. The six numbered parts and the verdict rule are unchanged.
+- **Saudi primary source beside METR:** CST's *Cybersecurity Risks in AI Adoption*, read on its own page on 31 December 2026 (A340 in [`SOURCES.md`](SOURCES.md)).
+- **How it is cited:** the paper covers the communications, space and technology sectors, recommends practice rather than setting a mandatory regime, and carries a disclaimer that it does not represent CST's official views or regulatory directions. The page says all three.
+- **Evidence level unchanged:** documented, not tried with founders. Not reviewed by a security specialist.
+
 ### Three front doors (31 December 2026)
 
 - **One way in, three doors:** «شخّص مشروعك» (the readiness diagnostic), «عندي سؤال» (the ten question guides) and «ابحث عن برنامج أو ممول» (the Founder Resource Hub), Arabic first with English beside it. They lead both landing pages, both READMEs, `START-HERE.md`, `llms.txt`, the site header and the footer, and stand at the top of `start.html`.
