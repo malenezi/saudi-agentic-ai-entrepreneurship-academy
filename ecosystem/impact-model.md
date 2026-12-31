@@ -42,7 +42,7 @@ The [roadmap](../ROADMAP.md#outcome-kpis) replaces content counts with these. Ea
 | Saudi cases written by their owners | 5 | Documented | 0 | 0–1 | 1+ |
 | Outside contributions merged | 5 | Git history | 1 | 2 | 2+ |
 | Median first response to an issue | — | Measured | not yet measured | ≤ 7 days | ≤ 7 days |
-| Hub records checked within 180 days | — | Measured | 100% | 100% | 100% |
+| Hub records within their re-verification window (90 days for the top 30, a year for the rest; 180 days for all until 31 December 2026) | — | Measured | 100% | 100% | 100% |
 | **Guardrails:** unverified claims; privacy incidents | — | — | 0 | 0 | 0 |
 
 **The north star is level 3, not level 2,** because a report that someone opened a page says little; a decision taken with a resource is the first sign of real value. **Horizon 5's long-term measures** sit at level 4: venture survival at 12 and 24 months, solutions still in use at 6 and 12 months, paying customers, and savings against a baseline.

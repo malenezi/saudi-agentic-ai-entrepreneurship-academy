@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Re-verification rule for the Resource Hub (31 December 2026)
+
+- **The rule,** in [`hub/maintenance.md`](hub/maintenance.md), Arabic and English: the thirty records with the highest priority scores are re-verified every quarter, the rest once a year. A record past its window is labelled stale to visitors until the provider's page is opened again.
+- **How the thirty are chosen:** the hub's existing score out of 21; ties go to funding and founder-support programs, then to government sources.
+- **On the hub pages:** each record shows its age in days and whether it is within its window, due (last 30 days) or stale, and its review cycle in the details. The freshness filter uses the same three states. `build_hub.py --due`, which the weekly workflow prints, follows the same windows.
+- **What it replaces:** one window for all records (due after 90 days, stale after 180). This is stricter for the thirty and looser for the other 91. The roadmap's KPI is reworded to match. The funding directory's own 90-day flag is unchanged.
+- **No record was re-verified, added or removed** in this change.
+
 ### NEED-to-VALUE methodology card (31 December 2026)
 
 - **New card,** the library's 88th: [`need-to-value.md`](09-methodology-library/cards/need-to-value.md), in the standard twelve sections, with a one-page fill-in template of nine decisions and an illustrative example. It closes the gap stated when the article was published on 24 December. Card and [article](01-academy/building-around-real-needs.md) link to each other in both languages.

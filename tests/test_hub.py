@@ -99,10 +99,24 @@ class Records(unittest.TestCase):
         shortlist = [r for r in self.res["resources"] if build_hub.tier(r) == "A"]
         self.assertLess(len(shortlist), len(self.res["resources"]) / 2, "the shortlist must stay selective")
 
-    def test_due_lists_old_records(self):
-        rows = build_hub.due(self.res, today=datetime.date(2027, 6, 1))
-        self.assertEqual(len(rows), len(self.res["resources"]))
-        self.assertTrue(all(row[0] > 90 for row in rows))
+    def test_thirty_records_are_reviewed_quarterly_and_the_rest_yearly(self):
+        often = build_hub.quarterly(self.res)
+        self.assertEqual(len(often), 30)
+        score = {r["id"]: sum(r["score"].values()) for r in self.res["resources"]}
+        self.assertGreaterEqual(min(score[i] for i in often), max(score[i] for i in score if i not in often))
+        page = read("hub.html")
+        self.assertEqual((page.count('data-window="90"'), page.count('data-window="365"')), (30, len(score) - 30))
+
+    def test_due_follows_each_records_window(self):
+        often = build_hub.quarterly(self.res)
+        last = max(datetime.date.fromisoformat(r["verification"]["date"]) for r in self.res["resources"])
+        verified = {r["id"] for r in self.res["resources"] if r["verification"]["status"] == "verified"}
+        after = lambda days: {row[1]: row[3] for row in build_hub.due(self.res, today=last + datetime.timedelta(days=days))}
+        quarter = after(91)
+        self.assertTrue(all(quarter[i] == "stale" for i in often))
+        self.assertEqual(set(quarter) & (verified - often), set())
+        self.assertTrue(all(state == "stale" for state in after(366).values()))
+        self.assertEqual(len(after(366)), len(self.res["resources"]))
 
 
 class Pages(unittest.TestCase):

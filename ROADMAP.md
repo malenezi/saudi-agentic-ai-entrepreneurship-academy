@@ -307,7 +307,7 @@ Each KPI states its [impact-model level](ecosystem/impact-model.md) and evidence
 | Real venture evidence records (at any level) | 4 | Validated in CI | 0 | 0 | 1 (pilot zero) |
 | Outside contributions merged | 5 | Git history | 1 | 2 | 2 or more |
 | Median first response to an issue | — | Measured | not yet measured | 7 days or less | 7 days or less |
-| Hub records checked within 180 days | — | Measured | 100% | 100% | 100% |
+| Hub records within their re-verification window (90 days for the top 30, a year for the rest; 180 days for all until 31 December 2026) | — | Measured | 100% | 100% | 100% |
 | **Guardrails:** unverified claims; privacy incidents | — | — | 0 | 0 | 0 |
 
 **No longer progress measures:** counts of records, pages, cards, lessons, releases and commits. They stay in the [changelog](CHANGELOG.md).

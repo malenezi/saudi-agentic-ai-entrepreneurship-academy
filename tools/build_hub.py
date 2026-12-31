@@ -5,7 +5,7 @@
 
     python3 tools/build_hub.py            validate, then write hub.html, hub.en.html and hub/catalogue.md
     python3 tools/build_hub.py --check    validate and fail if an output is out of date (CI)
-    python3 tools/build_hub.py --due      list records whose last check is older than 90 days (maintenance)
+    python3 tools/build_hub.py --due      list records past, or in the last 30 days of, their re-verification window
 
 Standard library only. The pages work without JavaScript; assets/site/hub.js adds search, filters and the
 freshness label, which it works out in the browser so the page does not go stale between builds.
@@ -63,12 +63,22 @@ REQUIRED = ["id", "category", "subcategory", "name_ar", "name_en", "provider_ar"
             "cost", "cost_ar", "cost_en", "language", "prerequisites_ar", "prerequisites_en", "source_type", "geography",
             "verification", "applications", "related", "score"]
 TIER_A, TIER_B = 19, 15
-FRESH_DAYS, STALE_DAYS = 90, 180
+# Re-verification windows in days (hub/maintenance.md): the thirty records most relevant to founders every quarter, the
+# rest once a year. A record is "due" in the last DUE_DAYS of its window and "stale" after it.
+QUARTERLY, WINDOW_Q, WINDOW_Y, DUE_DAYS = 30, 90, 365, 30
 
 
 def tier(rec):
     total = sum(rec["score"].values())
     return "A" if total >= TIER_A else "B" if total >= TIER_B else "C"
+
+
+def quarterly(res):
+    """The IDs re-verified every quarter: the thirty highest priority scores. Ties go to funding and founder support
+    (their terms and dates change most), then to government sources, then to the lower ID."""
+    ranked = sorted(res["resources"], key=lambda r: (-sum(r["score"].values()), r["category"] not in ("funding", "support"),
+                                                     r["source_type"] != "government", r["id"]))
+    return {r["id"] for r in ranked[:QUARTERLY]}
 
 
 def model():
@@ -249,7 +259,7 @@ UI = {
            "journeys_h": "رحلات المؤسس: ابدأ من حاجتك", "with_saaea": "واستعمل معها من المرجع:",
            "catalog_h": "الفهرس", "search": "ابحث", "search_ph": "اسم، جهة، أو كلمة", "all": "الكل",
            "f_cat": "الفئة", "f_stage": "المرحلة", "f_aud": "من أنت", "f_cost": "التكلفة", "f_geo": "النطاق", "f_fresh": "حداثة التحقق", "f_tier": "الأولوية",
-           "fresh": "خلال 90 يوماً", "due": "حان موعد مراجعته", "stale": "أقدم من 180 يوماً", "tier_a": "المختصر الأعلى قيمة", "tier_all": "كل الموارد",
+           "fresh": "ضمن مدة المراجعة", "due": "حان موعد مراجعته", "stale": "متقادم: تجاوز مدة المراجعة", "cycle": "دورة المراجعة", "cycle_q": "كل ثلاثة أشهر", "cycle_y": "كل سنة", "tier_a": "المختصر الأعلى قيمة", "tier_all": "كل الموارد",
            "count": "مورد", "none": "لا مورد يطابق هذه التصفية.", "reset": "مسح التصفية",
            "problem": "يحل", "use": "كيف تستعمله", "elig": "الأهلية كما وردت", "cost": "التكلفة", "prereq": "تحتاج قبله",
            "lang": "لغات صفحات الجهة التي قرأناها", "stages": "المرحلة", "provider": "الجهة", "checked": "آخر تحقق", "how": "طريقة التحقق", "note": "ملاحظة التحقق",
@@ -270,7 +280,7 @@ UI = {
            "journeys_h": "Founder journeys: start from your need", "with_saaea": "Use with these SAAEA resources:",
            "catalog_h": "Catalogue", "search": "Search", "search_ph": "Name, provider or keyword", "all": "All",
            "f_cat": "Category", "f_stage": "Stage", "f_aud": "You are", "f_cost": "Cost", "f_geo": "Scope", "f_fresh": "Checked", "f_tier": "Priority",
-           "fresh": "Within 90 days", "due": "Due for review", "stale": "Older than 180 days", "tier_a": "Highest-value shortlist", "tier_all": "All resources",
+           "fresh": "Within its review window", "due": "Due for review", "stale": "Stale: past its review window", "cycle": "Review cycle", "cycle_q": "Every quarter", "cycle_y": "Every year", "tier_a": "Highest-value shortlist", "tier_all": "All resources",
            "count": "resources", "none": "No resource matches these filters.", "reset": "Clear filters",
            "problem": "Solves", "use": "How to use it", "elig": "Eligibility as stated", "cost": "Cost", "prereq": "You need first",
            "lang": "Languages of the provider pages we read", "stages": "Stage", "provider": "Provider", "checked": "Last checked", "how": "How checked", "note": "Verification note",
@@ -310,15 +320,15 @@ def page_url(rec, lang):
     return rec.get("url_ar", rec["url"]) if lang == "ar" else rec["url"]
 
 
-def card(rec, lang, ui):
+def card(rec, lang, ui, often=False):
     L = lang
     name, other = (rec["name_ar"], rec["name_en"]) if L == "ar" else (rec["name_en"], rec["name_ar"])
     v = rec["verification"]
     total, t = sum(rec["score"].values()), tier(rec)
     text = " ".join([rec["name_ar"], rec["name_en"], rec["provider_ar"], rec["provider_en"], rec["subcategory"], rec["desc_" + L], rec["problem_" + L]]).lower()
-    attrs = 'id="%s" class="res tier-%s" data-cat="%s" data-stages="%s" data-aud="%s" data-cost="%s" data-geo="%s" data-date="%s" data-tier="%s" data-gaps="%s" data-text="%s"' % (
+    attrs = 'id="%s" class="res tier-%s" data-cat="%s" data-stages="%s" data-aud="%s" data-cost="%s" data-geo="%s" data-date="%s" data-window="%d" data-tier="%s" data-gaps="%s" data-text="%s"' % (
         e(rec["id"]), t, e(rec["category"]), e(" ".join(rec["stages"])), e(" ".join(rec["audience"])), e(rec["cost"]), e(rec["geography"]),
-        e(v["date"]), t, e(" ".join(rec.get("gaps", []))), e(text))
+        e(v["date"]), WINDOW_Q if often else WINDOW_Y, t, e(" ".join(rec.get("gaps", []))), e(text))
     chips = ['<span class="chip cat">%s</span>' % e(label(CATEGORIES, rec["category"], L)),
              '<span class="chip">%s</span>' % e(GEO[rec["geography"]][0 if L == "ar" else 1]),
              '<span class="chip">%s</span>' % e(label(COSTS, rec["cost"], L))]
@@ -330,7 +340,8 @@ def card(rec, lang, ui):
             (ui["elig"], rec["eligibility_" + L]), (ui["cost"], rec["cost_" + L]), (ui["prereq"], rec["prerequisites_" + L]),
             (ui["lang"], "، ".join(LANGS[L][x] for x in rec["language"]) if L == "ar" else ", ".join(LANGS[L][x] for x in rec["language"])),
             (ui["apps"], ui["apps_ns"] if rec["applications"] == "not-stated" else rec["applications"]),
-            (ui["how"], METHODS[v["method"]][0 if L == "ar" else 1] + (" · " + ui["in_fd"] if rec.get("funding_directory") else ""))]
+            (ui["how"], METHODS[v["method"]][0 if L == "ar" else 1] + (" · " + ui["in_fd"] if rec.get("funding_directory") else "")),
+            (ui["cycle"], ui["cycle_q"] if often else ui["cycle_y"])]
     if rec.get("gaps"):
         rows.insert(0, (ui["gaps_label"], " · ".join("%s %s" % (g, QTITLE[g][0 if L == "ar" else 1]) for g in rec["gaps"])))
     if v.get("note"):
@@ -465,10 +476,11 @@ def page(res, jour, lang):
 """
     for k, v in fmt(ui, lang, me, other).items():
         tpl = tpl.replace("{%s}" % k, v)
+    often = quarterly(res)
     simple = {"o_cat": options(CATEGORIES, lang), "o_stage": options(STAGES, lang), "o_aud": options(AUDIENCES, lang),
               "o_cost": options(COSTS, lang), "o_geo": options([(k, v[0], v[1]) for k, v in GEO.items()], lang), "n": str(len(recs)),
               "docs": docs, "ui_json": json.dumps({"lang": lang, "fresh": ui["fresh"], "due": ui["due"], "stale": ui["stale"],
-                                                  "freshDays": FRESH_DAYS, "staleDays": STALE_DAYS,
+                                                  "dueDays": DUE_DAYS,
                                                   "q": {k: v[0 if lang == "ar" else 1] for k, v in QTITLE.items()}}, ensure_ascii=False).replace("</", "<\\/"),
               "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "journeys": journeys(jour, res, lang, ui),
               "chrome_assets": chrome.assets("", ("tools.css", "hub.css"), lang),
@@ -476,7 +488,7 @@ def page(res, jour, lang):
               "chrome_footer": chrome.footer(lang, "", e(ui["footer"])), "inside": site_nav.inside(lang, "hub")}
     for k, v in simple.items():
         tpl = tpl.replace("{%s}" % k, v)
-    return tpl.replace("{cards}", "\n".join(card(r, lang, ui) for r in recs))
+    return tpl.replace("{cards}", "\n".join(card(r, lang, ui, r["id"] in often) for r in recs))
 
 
 def fmt(ui, lang, me, other):
@@ -489,7 +501,7 @@ def fmt(ui, lang, me, other):
 
 def catalogue_md(res, jour):
     """One readable page listing every record, for review and for the external link check."""
-    recs = res["resources"]
+    recs, often = res["resources"], quarterly(res)
     out = ["# فهرس مركز موارد المؤسس · Founder Resource Hub catalogue", "",
            "<!-- Generated by tools/build_hub.py from hub/resources.json. Edit the JSON, not this file. -->", "",
            "%d resources. Browse and filter them on [hub.html](../hub.html) ([English](../hub.en.html)). Method: [README](README.md). "
@@ -499,12 +511,12 @@ def catalogue_md(res, jour):
         rows = [r for r in recs if r["category"] == c[0]]
         if not rows:
             continue
-        out += ["## %s · %s" % (c[1], c[2]), "", "| ID | Resource | Provider | Stages | Cost | Checked | Status | Score |", "|---|---|---|---|---|---|---|---|"]
+        out += ["## %s · %s" % (c[1], c[2]), "", "| ID | Resource | Provider | Stages | Cost | Checked | Review | Status | Score |", "|---|---|---|---|---|---|---|---|---|"]
         for r in sorted(rows, key=lambda x: x["id"]):
             v = r["verification"]
-            out.append("| %s | [%s](%s) · %s | %s | %s | %s | %s (%s) | %s | %d %s |" % (
+            out.append("| %s | [%s](%s) · %s | %s | %s | %s | %s (%s) | %s | %s | %d %s |" % (
                 r["id"], r["name_en"], r["url"], r["name_ar"], r["provider_en"], ", ".join(r["stages"]), r["cost"],
-                v["date"], v["method"], STATUSES[v["status"]][1], sum(r["score"].values()), tier(r)))
+                v["date"], v["method"], "quarterly" if r["id"] in often else "yearly", STATUSES[v["status"]][1], sum(r["score"].values()), tier(r)))
         out.append("")
     out += ["## Journeys", ""]
     for j in jour["journeys"]:
@@ -542,12 +554,15 @@ def outputs():
 
 
 def due(res, today=None):
+    """Records to re-open now: in the last DUE_DAYS of their window, past it, or not fully verified."""
     today = today or datetime.date.today()
-    rows = []
+    often, rows = quarterly(res), []
     for r in res["resources"]:
         age = (today - datetime.date.fromisoformat(r["verification"]["date"])).days
-        if age > FRESH_DAYS or r["verification"]["status"] != "verified":
-            rows.append((age, r["id"], r["name_en"], r["verification"]["status"], r["url"]))
+        window = WINDOW_Q if r["id"] in often else WINDOW_Y
+        if age > window - DUE_DAYS or r["verification"]["status"] != "verified":
+            state = "stale" if age > window else "due" if age > window - DUE_DAYS else r["verification"]["status"]
+            rows.append((age, r["id"], r["name_en"], state, r["url"]))
     return sorted(rows, reverse=True)
 
 

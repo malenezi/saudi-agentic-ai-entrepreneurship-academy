@@ -58,6 +58,14 @@
     <article class="doc" id="doc" tabindex="-1">
 <h1 id="changelog" dir="auto">Changelog</h1>
 <h2 id="unreleased" dir="auto">Unreleased</h2>
+<h3 id="re-verification-rule-for-the-resource-hub-31-december-2026" dir="auto">Re-verification rule for the Resource Hub (31 December 2026)</h3>
+<ul>
+<li dir="auto"><strong>The rule,</strong> in <a href="../pages/hub/maintenance.html"><code dir="ltr">hub/maintenance.md</code></a>, Arabic and English: the thirty records with the highest priority scores are re-verified every quarter, the rest once a year. A record past its window is labelled stale to visitors until the provider&#39;s page is opened again.</li>
+<li dir="auto"><strong>How the thirty are chosen:</strong> the hub&#39;s existing score out of 21; ties go to funding and founder-support programs, then to government sources.</li>
+<li dir="auto"><strong>On the hub pages:</strong> each record shows its age in days and whether it is within its window, due (last 30 days) or stale, and its review cycle in the details. The freshness filter uses the same three states. <code dir="ltr">build_hub.py --due</code>, which the weekly workflow prints, follows the same windows.</li>
+<li dir="auto"><strong>What it replaces:</strong> one window for all records (due after 90 days, stale after 180). This is stricter for the thirty and looser for the other 91. The roadmap&#39;s KPI is reworded to match. The funding directory&#39;s own 90-day flag is unchanged.</li>
+<li dir="auto"><strong>No record was re-verified, added or removed</strong> in this change.</li>
+</ul>
 <h3 id="need-to-value-methodology-card-31-december-2026" dir="auto">NEED-to-VALUE methodology card (31 December 2026)</h3>
 <ul>
 <li dir="auto"><strong>New card,</strong> the library&#39;s 88th: <a href="../pages/09-methodology-library/cards/need-to-value.html"><code dir="ltr">need-to-value.md</code></a>, in the standard twelve sections, with a one-page fill-in template of nine decisions and an illustrative example. It closes the gap stated when the article was published on 24 December. Card and <a href="../pages/01-academy/building-around-real-needs.html">article</a> link to each other in both languages.</li>
