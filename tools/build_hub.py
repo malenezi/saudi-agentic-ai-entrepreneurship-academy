@@ -448,6 +448,7 @@ def page(res, jour, lang):
 {cards}
         </ul>
       </section>
+      {inside}
       <section class="about" aria-labelledby="h-a">
         <h2 id="h-a">{about_h}</h2>
         <p>{about}</p>
@@ -471,8 +472,8 @@ def page(res, jour, lang):
                                                   "q": {k: v[0 if lang == "ar" else 1] for k, v in QTITLE.items()}}, ensure_ascii=False).replace("</", "<\\/"),
               "ld": json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), "journeys": journeys(jour, res, lang, ui),
               "chrome_assets": chrome.assets("", ("tools.css", "hub.css"), lang),
-              "chrome_header": chrome.header(lang, "", "explore.html" if lang == "ar" else "explore.en.html", other, skip_to="doc"),
-              "chrome_footer": chrome.footer(lang, "", e(ui["footer"]))}
+              "chrome_header": chrome.header(lang, "", "hub.html" if lang == "ar" else "hub.en.html", other, skip_to="doc"),
+              "chrome_footer": chrome.footer(lang, "", e(ui["footer"])), "inside": site_nav.inside(lang, "hub")}
     for k, v in simple.items():
         tpl = tpl.replace("{%s}" % k, v)
     return tpl.replace("{cards}", "\n".join(card(r, lang, ui) for r in recs))

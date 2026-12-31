@@ -3,7 +3,7 @@
 """The adoption layer: the three pathways, the first 60 minutes, the page for institutions and the landing pages.
 
 What these tests hold: the pages are current; every link resolves to a file and every in-site anchor to an id; the
-three pathways lead the landing pages and nothing the earlier landing page linked to was dropped; the first hour
+three front doors lead the landing pages and the pathways and first hour are reached from inside them; the first hour
 adds up to sixty minutes and flags the step no resource supports; no page claims a partnership, a delivered
 programme or a test that has not happened; and the pages load no script of their own and keep no data.
 """
@@ -175,13 +175,31 @@ class Institutions(unittest.TestCase):
 
 
 class Landing(unittest.TestCase):
-    def test_the_three_pathways_lead_the_page(self):
-        for name, paths in (("index.html", "pathways.html"), ("index.en.html", "pathways.en.html")):
+    def test_three_doors_lead_the_page_and_the_pathways_sit_inside(self):
+        """Three front doors since 31 December 2026; the pathways and the first hour are folds below them."""
+        for name, lang, paths in (("index.html", "ar", "pathways.html"), ("index.en.html", "en", "pathways.en.html")):
             page = read(name)
-            first = [page.index('href="%s#%s"' % (paths, pid)) for pid in ("explore", "build", "launch")]
-            self.assertEqual(first, sorted(first), name)
-            self.assertLess(first[-1], page.index('id="h-first"'), name)
-            self.assertLess(page.index('id="h-first"'), page.index('id="h-explore"'), name)
+            block = page[page.index('<section class="choose"'):]
+            block = block[:block.index("</section>")]
+            targets = [d[1] if lang == "ar" else d[3] for d in site_nav.DOORS]
+            self.assertEqual(re.findall(r'<li><a class="p\d" href="([^"]+)"', block), targets, name)
+            for hid in ("h-pathways", "h-first"):
+                at = page.index('<h2 id="%s">' % hid)
+                self.assertEqual(page.rfind("<summary>", 0, at), at - len("<summary>"), "%s: %s is not a fold" % (name, hid))
+            for pid in ("explore", "build", "launch"):
+                self.assertGreater(page.index('href="%s#%s"' % (paths, pid)), page.index('id="h-explore"'), name)
+
+    def test_no_entry_page_leads_with_courses_or_the_frozen_components(self):
+        for name in LANDING:
+            page = read(name)
+            cats = page[page.index('class="grid four cats"'):]
+            cats = re.findall(r'<li><a href="([^"]+)"', cats[:cats.index("</ul>")])
+            self.assertEqual(cats[-1], "pages/03-courses/README.html", name)
+            for frozen in ("pages/opportunities/README.html", "pages/challenge/README.html"):
+                self.assertNotIn(frozen, page, name)
+        for frozen in ("opportunities/README.md", "challenge/README.md"):
+            self.assertIn(frozen, read("ROADMAP.md"))
+            self.assertIn(frozen, read("ecosystem", "README.md"))
 
     def test_the_agreed_headline_and_two_calls_to_action(self):
         arabic, english = read("index.html"), read("index.en.html")
@@ -245,13 +263,18 @@ class Naming(unittest.TestCase):
 
 
 class Navigation(unittest.TestCase):
-    def test_the_bar_names_the_pathways_the_first_hour_and_institutions(self):
-        for lang, names in (("ar", ("pathways.html", "first-hour.html", "institutions.html")),
-                            ("en", ("pathways.en.html", "first-hour.en.html", "institutions.en.html"))):
+    def test_the_bar_opens_with_the_three_doors(self):
+        for lang in ("ar", "en"):
             targets = [t for _label, t in site_nav.items(lang)]
-            for name in names:
-                self.assertIn(name, targets)
+            doors = [(d[1] if lang == "ar" else d[3]).split("#")[0] for d in site_nav.DOORS]
+            self.assertEqual(targets[1:4], doors)
             self.assertLessEqual(len(targets), 10)
+
+    def test_every_demoted_page_is_reached_from_inside_a_door(self):
+        for suffix in ("", ".en"):
+            inside = read("diagnostic%s.html" % suffix) + read("hub%s.html" % suffix) + read("pages", "guides", "README.html")
+            for name in ("pathways", "first-hour", "quick-wins", "cases", "start"):
+                self.assertRegex(inside, r'href="(?:\.\./)*%s%s\.html' % (name, re.escape(suffix)), name + suffix)
 
     def test_new_pages_show_the_shared_bar_in_order(self):
         for name in PAGES:

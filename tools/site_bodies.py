@@ -2,10 +2,12 @@
 # Licensed under the Apache License, Version 2.0
 """The bodies of the two landing pages, kept apart from tools/build_site.py so the generator stays readable.
 
-Order of a landing page (15 December 2026): the hero; the three pathways; the first 60 minutes; seven sections of
-the reference; who it serves; institutions; six featured resources; a closing call to action; evidence and
+Order of a landing page (31 December 2026): the hero; the three front doors; seven sections of the reference, the
+optional courses last; who it serves; institutions; six featured resources; a closing call to action; evidence and
 transparency; contributing. The detailed sections that made up the earlier page follow, word for word, each
-folded in a <details> element so the page is short to scan and nothing was removed.
+folded in a <details> element so the page is short to scan. The three pathways and the first 60 minutes, which led
+the page from 15 to 31 December, are the first two folds. The Opportunity Exchange and the Venture Challenge are
+linked from the roadmap, the ecosystem page and the READMEs until Horizon 4 opens them.
 
 Placeholders in braces are filled by tools/build_site.py: counts and lists come from the resource catalog
 (tools/build_catalog.py), the deck cards from tools/build_slides.py. Edit here, then run
@@ -23,7 +25,7 @@ BODY_AR = r'''<body class="home wide">
       <p class="lead">مرجع مفتوح ومجاني، محتواه باللغة العربية أساساً، يساعد رواد الأعمال والمطورين والمنشآت على اكتشاف الفرص وبناء وكلاء الذكاء الاصطناعي وتطوير مشاريع مستدامة في المملكة العربية السعودية.</p>
       <p class="tagline">تعلّم. ابنِ. أطلق.</p>
       <div class="actions">
-        <a class="btn" href="pathways.html">استكشف مسارات التعلّم</a>
+        <a class="btn" href="diagnostic.html">شخّص مشروعك</a>
         <a class="btn ghost" href="explore.html">تصفّح كل الموارد</a>
       </div>
       <p class="free">مجاناً، دون تسجيل، ودون انتظار فوج.</p>
@@ -33,43 +35,28 @@ BODY_AR = r'''<body class="home wide">
 </div>
 <div class="wrap">
   <section class="choose" aria-labelledby="h-journey">
-    <h2 id="h-journey">اختر مسارك</h2>
-    <p>ثلاثة مداخل بحسب ما تريد إنجازه. كل مسار خطوات مرتبة، وكل خطوة تفتح موارد قائمة تُستخدم وحدها.</p>
+    <h2 id="h-journey">من أين تبدأ؟</h2>
+    <p>ثلاثة أبواب. ادخل من أقربها إلى حالك اليوم، وبقية المرجع تصل إليها من داخلها.</p>
     <ul class="paths">
-      <li><a class="p1" href="pathways.html#explore"><span class="k">1</span><span class="t">أريد أن أستكشف</span><span class="d">افهم الوكلاء الأذكياء، واكتشف الفرص في السوق السعودي، وحدّد مشكلة تجارية تستحق الحل.</span><span class="who">للمبتدئين والطلاب ومن يستطلع الفرص</span><span class="go">ابدأ الاستكشاف</span></a></li>
-      <li><a class="p2" href="pathways.html#build"><span class="k">2</span><span class="t">أريد أن أبني</span><span class="d">شغّل وكيلاً على جهازك، ثم صمّم وكيلك لعمل حقيقي، واختبره وقيّمه في المختبرات.</span><span class="who">للمطورين والمؤسسين التقنيين</span><span class="go">ابدأ البناء</span></a></li>
-      <li><a class="p3" href="pathways.html#launch"><span class="k">3</span><span class="t">أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة</span><span class="d">من الفرصة إلى نموذج العمل والتكلفة والسعر، وما يلزمك نظامياً في المملكة، وإدخال الوكيل في منشأتك.</span><span class="who">لرواد الأعمال وأصحاب المنشآت والمديرين</span><span class="go">ابدأ الإطلاق</span></a></li>
+      <li><a class="p1" href="diagnostic.html"><span class="k">1</span><span class="t">شخّص مشروعك</span><span class="d">ثلاثون سؤالاً عن الأدلة التي بين يديك، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً. نحو عشرين دقيقة، ولا يُرسل أي جواب.</span><span class="who">لمن لديه فكرة أو مشروع ويريد أن يعرف ما ينقصه</span><span class="go">ابدأ التشخيص</span></a></li>
+      <li><a class="p2" href="pages/guides/README.html"><span class="k">2</span><span class="t">عندي سؤال</span><span class="d">عشرة أدلة، يبدأ كل منها من سؤال عملي: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس.</span><span class="who">لمن يعرف ما يريد إنجازه</span><span class="go">اختر سؤالك</span></a></li>
+      <li><a class="p3" href="hub.html"><span class="k">3</span><span class="t">ابحث عن برنامج أو ممول</span><span class="d"><bdi dir="ltr">{N_HUB}</bdi> مورداً خارجياً: أين تؤسس، ومن يموّل، وأي منصة للتوظيف والضريبة والمنافسات. لكل مورد تاريخ تحقق.</span><span class="who">لمن يبحث عن جهة أو تمويل أو منصة حكومية</span><span class="go">افتح مركز الموارد</span></a></li>
     </ul>
   </section>
 
   <p class="note">مبادرة شخصية مستقلة أسّسها ويشرف عليها أ.د. ممدوح العنزي. ليست جهة حكومية، ولا تمثل أي جهة، ولا تحمل اعتماد أي جهة. المحتوى تعليمي، وليس استشارة نظامية أو ضريبية أو مالية.</p>
 
-  <section class="first" aria-labelledby="h-first">
-    <h2 id="h-first">ابدأ من هنا: أول 60 دقيقة لك</h2>
-    <p>لا تحتاج إلى أن تفهم المرجع كله. أربع خطوات في ساعة واحدة، تخرج منها بمشكلة تجارية محددة، وتصور أولي لحل، وخطوة تالية واضحة.</p>
-    <ol class="hour">
-      <li><a href="first-hour.html#understand"><span class="k"><bdi dir="ltr">10</bdi> دقائق</span><span class="t">افهم الفرصة</span><span class="d">ما الوكيل الذكي، ولماذا يهم منشأة في المملكة.</span></a></li>
-      <li><a href="first-hour.html#problem"><span class="k"><bdi dir="ltr">15</bdi> دقيقة</span><span class="t">حدّد مشكلة تجارية</span><span class="d">قيّم عملين مرشحين في مقيّم الفرص.</span></a></li>
-      <li><a href="first-hour.html#solution"><span class="k"><bdi dir="ltr">20</bdi> دقيقة</span><span class="t">استكشف حلاً عملياً</span><span class="d">وكيل أم أتمتة؟ ثم انظر كيف يبدو حل كامل.</span></a></li>
-      <li><a href="first-hour.html#plan"><span class="k"><bdi dir="ltr">15</bdi> دقيقة</span><span class="t">ضع خطة خطوتك التالية</span><span class="d">اختر مسارك وخطوة واحدة بموعد.</span></a></li>
-    </ol>
-    <div class="actions">
-      <a class="btn" href="first-hour.html">ابدأ الساعة الأولى</a>
-    </div>
-    <p class="more"><a href="quick-wins.html">إنجازات عملية سريعة: ست تجارب في جلسة واحدة</a><a href="start.html">ست رحلات مفصّلة بحسب حاجتك</a></p>
-  </section>
-
   <section aria-labelledby="h-explore">
     <h2 id="h-explore">تصفّح المرجع</h2>
     <p>سبعة أقسام تعرفها من اسمها. كل ما فيها متاح اليوم، ويُستخدم كل مورد وحده.</p>
     <ul class="grid four cats">
-      <li><a href="pages/03-courses/README.html"><span class="t">المقررات</span><span class="d"><bdi dir="ltr">{N_LESSONS}</bdi> درساً في أربعة مقررات متتابعة، بعروضها التقديمية.</span></a></li>
       <li><a href="venture/index.html"><span class="t">أدوات عملية</span><span class="d">أدوات رحلة المشروع والحاسبات، تعمل في متصفحك ولا تُرسل ما تدخله.</span></a></li>
       <li><a href="pages/05-agentic-ai-lab/README.html"><span class="t">مختبرات الوكلاء الأذكياء</span><span class="d"><bdi dir="ltr">{N_LABS}</bdi> مختبرات تعمل دون مفتاح <bdi dir="ltr" lang="en">API</bdi>، وقوالب وكلاء قابلة للتشغيل، وتمارين.</span></a></li>
       <li><a href="library.html"><span class="t">أطر ومنهجيات الأعمال</span><span class="d"><bdi dir="ltr">{N_CARDS}</bdi> بطاقة منهجية، لكل منها مصدرها وقالبها ومثالها.</span></a></li>
       <li><a href="cases.html"><span class="t">دراسات الحالة</span><span class="d"><bdi dir="ltr">{N_CASES}</bdi> حالة تشغيل، <bdi dir="ltr">{N_SAUDI}</bdi> منها سعودية، مرتبة بحسب المشكلة التجارية.</span></a></li>
       <li><a href="pages/02-saudi-market-knowledge-framework/README.html"><span class="t">الأعمال والأنظمة في المملكة</span><span class="d"><bdi dir="ltr">{N_DOMAINS}</bdi> مجالاً، لكل معلومة فيها مصدر رسمي وتاريخ تحقق.</span></a></li>
       <li><a href="pages/04-entrepreneur-toolkit/README.html"><span class="t">موارد المؤسس</span><span class="d"><bdi dir="ltr">{N_TEMPLATES}</bdi> قالباً ثنائي اللغة، و<bdi dir="ltr">{N_AGENTS}</bdi> وكيلاً مساعداً للمؤسس.</span></a></li>
+      <li><a href="pages/03-courses/README.html"><span class="t">المقررات (اختيارية)</span><span class="d"><bdi dir="ltr">{N_LESSONS}</bdi> درساً في أربعة مقررات متتابعة، بعروضها التقديمية.</span></a></li>
     </ul>
     <p class="more"><a href="explore.html">كل الموارد في مكتبة واحدة تُبحث وتُصفّى</a></p>
   </section>
@@ -114,13 +101,13 @@ BODY_AR = r'''<body class="home wide">
 
   <section class="band cta" aria-labelledby="h-cta">
     <h2 id="h-cta">ابدأ رحلتك الآن</h2>
-    <p>ساعة واحدة تكفي لتعرف هل في مشكلتك مشروع.</p>
+    <p>اختر باباً واحداً، وابدأ منه اليوم.</p>
     <div class="actions">
-      <a class="btn" href="first-hour.html">ابدأ بأول 60 دقيقة</a>
-      <a class="btn line" href="pathways.html">اختر مسارك</a>
-      <a class="btn line" href="explore.html">تصفّح كل الموارد</a>
+      <a class="btn" href="diagnostic.html">شخّص مشروعك</a>
+      <a class="btn line" href="pages/guides/README.html">عندي سؤال</a>
+      <a class="btn line" href="hub.html">ابحث عن برنامج أو ممول</a>
     </div>
-    <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه المسارات لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
+    <p class="src">استخدمت شيئاً منها؟ <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">أخبرنا بما حدث</a>، ولو لم يفد. هذه المداخل لم تُجرَّب مع مستخدمين بعد، وبلاغك هو ما سيقول هل تنفع.</p>
   </section>
 
   <section class="state" aria-labelledby="h-state">
@@ -173,6 +160,33 @@ BODY_AR = r'''<body class="home wide">
   <section class="all" aria-labelledby="h-all">
     <h2 id="h-all">كل ما في المرجع</h2>
     <p>الأقسام التفصيلية كما كانت، مطوية ليسهل تصفحها. افتح ما تحتاج إليه.</p>
+  </section>
+  <section class="fold" aria-labelledby="h-pathways">
+    <details>
+      <summary><h2 id="h-pathways">المسارات الثلاثة: استكشف، ابنِ، أطلق</h2></summary>
+    <p>ثلاثة مداخل بحسب ما تريد إنجازه. كل مسار خطوات مرتبة، وكل خطوة تفتح موارد قائمة تُستخدم وحدها.</p>
+    <ul class="paths">
+      <li><a class="p1" href="pathways.html#explore"><span class="k">1</span><span class="t">أريد أن أستكشف</span><span class="d">افهم الوكلاء الأذكياء، واكتشف الفرص في السوق السعودي، وحدّد مشكلة تجارية تستحق الحل.</span><span class="who">للمبتدئين والطلاب ومن يستطلع الفرص</span><span class="go">ابدأ الاستكشاف</span></a></li>
+      <li><a class="p2" href="pathways.html#build"><span class="k">2</span><span class="t">أريد أن أبني</span><span class="d">شغّل وكيلاً على جهازك، ثم صمّم وكيلك لعمل حقيقي، واختبره وقيّمه في المختبرات.</span><span class="who">للمطورين والمؤسسين التقنيين</span><span class="go">ابدأ البناء</span></a></li>
+      <li><a class="p3" href="pathways.html#launch"><span class="k">3</span><span class="t">أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة</span><span class="d">من الفرصة إلى نموذج العمل والتكلفة والسعر، وما يلزمك نظامياً في المملكة، وإدخال الوكيل في منشأتك.</span><span class="who">لرواد الأعمال وأصحاب المنشآت والمديرين</span><span class="go">ابدأ الإطلاق</span></a></li>
+    </ul>
+    </details>
+  </section>
+  <section class="fold first" aria-labelledby="h-first">
+    <details>
+      <summary><h2 id="h-first">أول 60 دقيقة لك</h2></summary>
+    <p>لا تحتاج إلى أن تفهم المرجع كله. أربع خطوات في ساعة واحدة، تخرج منها بمشكلة تجارية محددة، وتصور أولي لحل، وخطوة تالية واضحة.</p>
+    <ol class="hour">
+      <li><a href="first-hour.html#understand"><span class="k"><bdi dir="ltr">10</bdi> دقائق</span><span class="t">افهم الفرصة</span><span class="d">ما الوكيل الذكي، ولماذا يهم منشأة في المملكة.</span></a></li>
+      <li><a href="first-hour.html#problem"><span class="k"><bdi dir="ltr">15</bdi> دقيقة</span><span class="t">حدّد مشكلة تجارية</span><span class="d">قيّم عملين مرشحين في مقيّم الفرص.</span></a></li>
+      <li><a href="first-hour.html#solution"><span class="k"><bdi dir="ltr">20</bdi> دقيقة</span><span class="t">استكشف حلاً عملياً</span><span class="d">وكيل أم أتمتة؟ ثم انظر كيف يبدو حل كامل.</span></a></li>
+      <li><a href="first-hour.html#plan"><span class="k"><bdi dir="ltr">15</bdi> دقيقة</span><span class="t">ضع خطة خطوتك التالية</span><span class="d">اختر مسارك وخطوة واحدة بموعد.</span></a></li>
+    </ol>
+    <div class="actions">
+      <a class="btn" href="first-hour.html">ابدأ الساعة الأولى</a>
+    </div>
+    <p class="more"><a href="quick-wins.html">إنجازات عملية سريعة: ست تجارب في جلسة واحدة</a><a href="start.html">ست رحلات مفصّلة بحسب حاجتك</a></p>
+    </details>
   </section>
   <section class="fold overview" aria-labelledby="h-overview">
     <details>
@@ -275,13 +289,11 @@ BODY_AR = r'''<body class="home wide">
   </section>
   <section class="fold" aria-labelledby="h-cases">
     <details>
-      <summary><h2 id="h-cases">الحالات والفرص</h2></summary>
-    <p>ما جرّبه غيرك في السوق، بمستوى الدليل في كل حالة؛ ومشكلات حقيقية تنتظر من يحلّها حين تصل.</p>
+      <summary><h2 id="h-cases">الحالات ومسارات الشركات</h2></summary>
+    <p>ما جرّبه غيرك في السوق، بمستوى الدليل في كل حالة.</p>
     <ul class="grid">
       <li><a href="read.html?p=06-case-studies/README.md"><span class="meta">من مصادر منشورة</span><span class="t">{N_CASES} حالة تشغيل، {N_SAUDI} منها سعودية</span><span class="d">مع مستوى الدليل في كل حالة. ما تعلنه شركة عن نفسها يُنسب إليها، ولا يُقدَّم نتيجةً تحقق منها أحد.</span></a></li>
       <li><a href="read.html?p=06-case-studies/ventures/README.md"><span class="meta">من مصادر منشورة</span><span class="t">مسارات شركات</span><span class="d">قرارات النمو والتمويل والتنظيم في شركات سعودية وإقليمية وعالمية تبني الوكلاء.</span></a></li>
-      <li><a href="read.html?p=opportunities/README.md"><span class="meta">فارغة حتى الآن</span><span class="t">منصة فرص الذكاء الاصطناعي الوكيلي</span><span class="d">سجل لمشكلات حقيقية من منشآت سعودية، يُكتب كل منها بصيغة واحدة وبثلاث درجات للسرية. لم تُسجَّل فيه أي فرصة بعد.</span></a></li>
-      <li><a href="read.html?p=challenge/README.md"><span class="meta">لم يُفتح بعد</span><span class="t">تحدي ريادة الأعمال في الذكاء الاصطناعي الوكيلي</span><span class="d">فوج يحوّل مشكلات المنصة إلى وكلاء يعملون ثم إلى عميل يدفع. لم يُنشر باب التسجيل، ولا مشاركين ولا منشآت مستضيفة بعد.</span></a></li>
     </ul>
     </details>
   </section>
@@ -359,7 +371,7 @@ BODY_EN = r'''<body class="home wide">
       <p class="lead">An open, free, Arabic-first reference helping entrepreneurs, developers and businesses discover opportunities, build AI agents and create sustainable businesses in Saudi Arabia.</p>
       <p class="tagline">Learn. Build. Launch.</p>
       <div class="actions">
-        <a class="btn" href="pathways.en.html">Explore Learning Pathways</a>
+        <a class="btn" href="diagnostic.en.html">Diagnose my venture</a>
         <a class="btn ghost" href="explore.en.html">Browse All Resources</a>
       </div>
       <p class="free">Free, with no registration and no cohort to wait for.</p>
@@ -369,43 +381,28 @@ BODY_EN = r'''<body class="home wide">
 </div>
 <div class="wrap">
   <section class="choose" aria-labelledby="h-journey">
-    <h2 id="h-journey">Choose your journey</h2>
-    <p>Three ways in, by what you want to get done. Each pathway is a set of ordered steps, and every step opens existing resources that work on their own.</p>
+    <h2 id="h-journey">Where do you start?</h2>
+    <p>Three doors. Take the one closest to where you are today; the rest of the reference is reached from inside them.</p>
     <ul class="paths">
-      <li><a class="p1" href="pathways.en.html#explore"><span class="k">1</span><span class="t">I want to explore</span><span class="d">Understand AI agents, discover opportunities in the Saudi market, and identify a business problem worth solving.</span><span class="who">For beginners, students and anyone exploring opportunities</span><span class="go">Start exploring</span></a></li>
-      <li><a class="p2" href="pathways.en.html#build"><span class="k">2</span><span class="t">I want to build</span><span class="d">Run an agent on your own machine, then design your own for real work, and test and evaluate it in the labs.</span><span class="who">For developers and technical founders</span><span class="go">Start building</span></a></li>
-      <li><a class="p3" href="pathways.en.html#launch"><span class="k">3</span><span class="t">I want to launch or transform a business</span><span class="d">From the opportunity to the business model, cost and price, what Saudi regulation requires, and bringing an agent into your business.</span><span class="who">For entrepreneurs, business owners and managers</span><span class="go">Start launching</span></a></li>
+      <li><a class="p1" href="diagnostic.en.html"><span class="k">1</span><span class="t">Diagnose my venture</span><span class="d">Thirty questions about the evidence you hold, then a report with the critical gaps for your stage and a 30-day plan. About twenty minutes; no answer is sent.</span><span class="who">For anyone with an idea or a venture who wants to know what is missing</span><span class="go">Start the diagnostic</span></a></li>
+      <li><a class="p2" href="pages/guides/README.html#in-english"><span class="k">2</span><span class="t">I have a question</span><span class="d">Ten guides, each starting from a practical question: three steps for one sitting that end in something concrete. In Arabic, with English summaries.</span><span class="who">For anyone who knows what they want to get done</span><span class="go">Choose your question</span></a></li>
+      <li><a class="p3" href="hub.en.html"><span class="k">3</span><span class="t">Find a program or funder</span><span class="d">{N_HUB} external resources: where to register, who funds what, and which platforms handle hiring, tax and tenders. Each carries the date it was checked.</span><span class="who">For anyone looking for an authority, funding or a government platform</span><span class="go">Open the resource hub</span></a></li>
     </ul>
   </section>
 
   <p class="note">An independent personal initiative, founded and maintained by Prof. Mamdouh Alenezi. It is not a government body and represents none. The content is educational, not legal, tax or financial advice. Most pages are written in Arabic with English terms; syllabi, the trainer guide, the framework's domain pages and the lab code are in English or in both.</p>
 
-  <section class="first" aria-labelledby="h-first">
-    <h2 id="h-first">Start here: your first 60 minutes</h2>
-    <p>You do not need to understand the whole reference. Four steps in one hour leave you with a defined business problem, a first solution concept and a clear next step.</p>
-    <ol class="hour">
-      <li><a href="first-hour.en.html#understand"><span class="k">10 minutes</span><span class="t">Understand the opportunity</span><span class="d">What an AI agent is, and why it matters to a Saudi business.</span></a></li>
-      <li><a href="first-hour.en.html#problem"><span class="k">15 minutes</span><span class="t">Identify a business problem</span><span class="d">Score two candidate workflows in the opportunity scorer.</span></a></li>
-      <li><a href="first-hour.en.html#solution"><span class="k">20 minutes</span><span class="t">Explore a practical solution</span><span class="d">Agent or automation? Then see what a complete solution looks like.</span></a></li>
-      <li><a href="first-hour.en.html#plan"><span class="k">15 minutes</span><span class="t">Create your next-step plan</span><span class="d">Choose your pathway and one next step with a date.</span></a></li>
-    </ol>
-    <div class="actions">
-      <a class="btn" href="first-hour.en.html">Start the first hour</a>
-    </div>
-    <p class="more"><a href="quick-wins.en.html">Quick wins: six experiences, one sitting each</a><a href="start.en.html">Six detailed journeys by need</a></p>
-  </section>
-
   <section aria-labelledby="h-explore">
     <h2 id="h-explore">Explore the reference</h2>
     <p>Seven sections you can recognize by name. Everything in them is available today, and each resource works on its own.</p>
     <ul class="grid four cats">
-      <li><a href="pages/03-courses/README.html"><span class="t">Courses</span><span class="d">{N_LESSONS} lessons in four sequential courses, with their slide decks.</span></a></li>
       <li><a href="venture/index.en.html"><span class="t">Practical tools</span><span class="d">Venture journey tools and calculators that run in your browser and send nothing you enter.</span></a></li>
       <li><a href="pages/05-agentic-ai-lab/README.html"><span class="t">AI agent labs</span><span class="d">{N_LABS} labs that run without an API key, runnable agent templates and exercises.</span></a></li>
       <li><a href="library.html"><span class="t">Business frameworks</span><span class="d">{N_CARDS} method cards, each with its source, template and example.</span></a></li>
       <li><a href="cases.en.html"><span class="t">Case studies</span><span class="d">{N_CASES} operating cases, {N_SAUDI} of them Saudi, arranged by business problem.</span></a></li>
       <li><a href="pages/02-saudi-market-knowledge-framework/README.html"><span class="t">Saudi business and regulatory knowledge</span><span class="d">{N_DOMAINS} domains, each fact with an official source and a verification date.</span></a></li>
       <li><a href="pages/04-entrepreneur-toolkit/README.html"><span class="t">Founder resources</span><span class="d">{N_TEMPLATES} bilingual templates and {N_AGENTS} founder agents.</span></a></li>
+      <li><a href="pages/03-courses/README.html"><span class="t">Courses (optional)</span><span class="d">{N_LESSONS} lessons in four sequential courses, with their slide decks.</span></a></li>
     </ul>
     <p class="more"><a href="explore.en.html">Everything in one searchable, filterable library</a></p>
   </section>
@@ -444,19 +441,19 @@ BODY_EN = r'''<body class="home wide">
       <li><a href="read.html?p=06-case-studies/reference-ventures/saudi-sme-order-operations/README.md"><span class="lang">Reference venture · invented, and labelled so</span><span class="t">An order operations agent for a small business</span><span class="d">The whole journey in one place, from problem to controlled pilot, with code, tests, a calculator and a pilot plan.</span></a></li>
       <li><a href="read.html?p=05-agentic-ai-lab/agent-templates/workflows/README.md"><span class="lang">Runnable templates · no code</span><span class="t">Five ready agents in n8n</span><span class="d">WhatsApp customer service, bookings, lead qualification, invoice reconciliation, tender summaries. With shadow mode and an audit log.</span></a></li>
       <li><a href="pages/guides/04-saudi-regulations-for-ai-founders.html"><span class="meta">You ask about rules</span><span class="t">Know what Saudi regulation asks of you</span><span class="d">A first regulatory position note, the source and verification date of each obligation, and questions for your lawyer.</span></a></li>
-      <li><a href="hub.en.html"><span class="meta">Looking for an authority or programme</span><span class="t">Saudi Founder Resource Hub</span><span class="d">Seventy-two verified, dated external resources: where to register, who funds what, which platforms handle hiring, tax and tenders, with eight journeys by need.</span></a></li>
+      <li><a href="hub.en.html"><span class="meta">Looking for an authority or programme</span><span class="t">Saudi Founder Resource Hub</span><span class="d">{N_HUB} dated external resources: where to register, who funds what, which platforms handle hiring, tax and tenders, with eight journeys by need.</span></a></li>
     </ul>
   </section>
 
   <section class="band cta" aria-labelledby="h-cta">
     <h2 id="h-cta">Start your journey now</h2>
-    <p>One hour is enough to learn whether your problem holds a venture.</p>
+    <p>Take one door and start today.</p>
     <div class="actions">
-      <a class="btn" href="first-hour.en.html">Start with your first 60 minutes</a>
-      <a class="btn line" href="pathways.en.html">Choose your pathway</a>
-      <a class="btn line" href="explore.en.html">Browse all resources</a>
+      <a class="btn" href="diagnostic.en.html">Diagnose my venture</a>
+      <a class="btn line" href="pages/guides/README.html#in-english">I have a question</a>
+      <a class="btn line" href="hub.en.html">Find a program or funder</a>
     </div>
-    <p class="src">Used something? <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">Tell us what happened</a>, even if it did not help. These pathways have not yet been tried with users, and your report is what will say whether they work.</p>
+    <p class="src">Used something? <a href="https://github.com/malenezi/saudi-agentic-ai-entrepreneurship-academy/issues/new?template=used-this.yml">Tell us what happened</a>, even if it did not help. These entry points have not yet been tried with users, and your report is what will say whether they work.</p>
   </section>
 
   <section class="state" aria-labelledby="h-state">
@@ -492,6 +489,33 @@ BODY_EN = r'''<body class="home wide">
   <section class="all" aria-labelledby="h-all">
     <h2 id="h-all">Everything in the reference</h2>
     <p>The detailed sections as they were, folded so they are easy to scan. Open what you need.</p>
+  </section>
+  <section class="fold" aria-labelledby="h-pathways">
+    <details>
+      <summary><h2 id="h-pathways">The three pathways: explore, build, launch</h2></summary>
+    <p>Three ways in, by what you want to get done. Each pathway is a set of ordered steps, and every step opens existing resources that work on their own.</p>
+    <ul class="paths">
+      <li><a class="p1" href="pathways.en.html#explore"><span class="k">1</span><span class="t">I want to explore</span><span class="d">Understand AI agents, discover opportunities in the Saudi market, and identify a business problem worth solving.</span><span class="who">For beginners, students and anyone exploring opportunities</span><span class="go">Start exploring</span></a></li>
+      <li><a class="p2" href="pathways.en.html#build"><span class="k">2</span><span class="t">I want to build</span><span class="d">Run an agent on your own machine, then design your own for real work, and test and evaluate it in the labs.</span><span class="who">For developers and technical founders</span><span class="go">Start building</span></a></li>
+      <li><a class="p3" href="pathways.en.html#launch"><span class="k">3</span><span class="t">I want to launch or transform a business</span><span class="d">From the opportunity to the business model, cost and price, what Saudi regulation requires, and bringing an agent into your business.</span><span class="who">For entrepreneurs, business owners and managers</span><span class="go">Start launching</span></a></li>
+    </ul>
+    </details>
+  </section>
+  <section class="fold first" aria-labelledby="h-first">
+    <details>
+      <summary><h2 id="h-first">Your first 60 minutes</h2></summary>
+    <p>You do not need to understand the whole reference. Four steps in one hour leave you with a defined business problem, a first solution concept and a clear next step.</p>
+    <ol class="hour">
+      <li><a href="first-hour.en.html#understand"><span class="k">10 minutes</span><span class="t">Understand the opportunity</span><span class="d">What an AI agent is, and why it matters to a Saudi business.</span></a></li>
+      <li><a href="first-hour.en.html#problem"><span class="k">15 minutes</span><span class="t">Identify a business problem</span><span class="d">Score two candidate workflows in the opportunity scorer.</span></a></li>
+      <li><a href="first-hour.en.html#solution"><span class="k">20 minutes</span><span class="t">Explore a practical solution</span><span class="d">Agent or automation? Then see what a complete solution looks like.</span></a></li>
+      <li><a href="first-hour.en.html#plan"><span class="k">15 minutes</span><span class="t">Create your next-step plan</span><span class="d">Choose your pathway and one next step with a date.</span></a></li>
+    </ol>
+    <div class="actions">
+      <a class="btn" href="first-hour.en.html">Start the first hour</a>
+    </div>
+    <p class="more"><a href="quick-wins.en.html">Quick wins: six experiences, one sitting each</a><a href="start.en.html">Six detailed journeys by need</a></p>
+    </details>
   </section>
   <section class="fold overview" aria-labelledby="h-overview">
     <details>
@@ -593,13 +617,11 @@ BODY_EN = r'''<body class="home wide">
   </section>
   <section class="fold" aria-labelledby="h-cases">
     <details>
-      <summary><h2 id="h-cases">Cases and opportunities</h2></summary>
-    <p>What others have tried in this market, with the evidence level of each case; and real problems waiting for builders, once they arrive.</p>
+      <summary><h2 id="h-cases">Cases and company paths</h2></summary>
+    <p>What others have tried in this market, with the evidence level of each case.</p>
     <ul class="grid">
       <li><a href="read.html?p=06-case-studies/README.md#in-english"><span class="lang">Published sources</span><span class="t">{N_CASES} operating cases, {N_SAUDI} of them Saudi</span><span class="d">Each with its evidence level. What a company says about itself is attributed to it, not presented as verified.</span></a></li>
       <li><a href="read.html?p=06-case-studies/ventures/README.md"><span class="lang">Published sources</span><span class="t">Company paths</span><span class="d">Growth, funding and regulatory decisions in Saudi, regional and global companies building agents.</span></a></li>
-      <li><a href="read.html?p=opportunities/README.md#in-english"><span class="lang">Empty so far</span><span class="t">Agentic AI Opportunity Exchange</span><span class="d">A registry of real problems from Saudi businesses, one format, three confidentiality tiers. No opportunity has been recorded yet.</span></a></li>
-      <li><a href="read.html?p=challenge/README.md"><span class="lang">Not open</span><span class="t">Agentic AI Venture Challenge</span><span class="d">A cohort that turns problems from the exchange into working agents and then a paying customer. No call published; no participants or host businesses yet.</span></a></li>
     </ul>
     </details>
   </section>

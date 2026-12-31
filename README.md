@@ -21,15 +21,13 @@
 >
 > مرجع مفتوح لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة، محتواه باللغة العربية أساساً: يُستخدم اليوم، دون تسجيل ودون انتظار فوج، لاكتشاف الفرص، وتصميم حلول الذكاء الاصطناعي القائمة على الوكلاء (Agentic AI) وبنائها، وتأسيس مشاريع قابلة للتشغيل والتوسع في السوق السعودي.
 
-### اختر مدخلك
+### من أين تبدأ؟ ثلاثة أبواب
 
-| [أريد أن أستكشف](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#explore) | [أريد أن أبني](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#build) | [أريد أن أُطلق مشروعاً أو أطوّر منشأة قائمة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#launch) |
+| [**شخّص مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | [**عندي سؤال**](guides/README.md) | [**ابحث عن برنامج أو ممول**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) |
 |---|---|---|
-| تعرف ما الوكيل الذكي وما ليس وكيلاً، وأين تقع الفرص في السوق السعودي، وكيف تتحول مشكلة متكررة إلى مشروع | تشغّل وكيلاً على جهازك، ثم تصمم وكيلك لعمل حقيقي، وتختبره وتقيّمه قبل أن تعرضه على أحد | تنتقل من فرصة محددة إلى نموذج عمل وسعر تعرف أساسه، وتعرف ما يلزمك نظامياً في المملكة، وكيف يدخل الوكيل منشأة قائمة دون أن يعطّلها |
-| **[ابدأ الاستكشاف ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#explore)** | **[ابدأ البناء ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#build)** | **[ابدأ الإطلاق ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#launch)** |
+| ثلاثون سؤالاً عن الأدلة التي بين يديك، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً | عشرة أدلة، يبدأ كل منها من سؤال عملي وبثلاث خطوات لجلسة واحدة | 121 مورداً خارجياً: أين تؤسس، ومن يموّل، وأي منصة تلزمك، ولكل مورد تاريخ تحقق |
+| **[ابدأ التشخيص ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html)** | **[اختر سؤالك ←](guides/README.md)** | **[افتح مركز الموارد ←](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html)** |
 
-- **لديك ساعة واحدة؟** [أول 60 دقيقة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html): أربع خطوات تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية.
-- **لديك مشروع؟** [شخّص جاهزيته](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) في نحو عشرين دقيقة.
 - **تمثّل جامعة أو حاضنة أو جهة داعمة؟** [صفحة الجهات](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.html) و[حقيبة التبنّي المؤسسي](08-community/institutional-adoption-package.md).
 - **مختص يراجع؟** [برنامج المراجعة المتخصصة](ecosystem/expert-review.md).
 
@@ -41,22 +39,24 @@
 
 <p align="center"><sub>المرجع في صورة واحدة: من المعرفة إلى مشروع مستدام، بمراحله الأربع وبوابات اجتيازها، ومحاوره الثمانية، ومقرراته، وما يميّزه، ومستويات جاهزيته كما هي في الإصدار 0.16. اضغط الصورة لعرضها بالحجم الكامل · <a href="assets/infographics/saaea-infographic-ar.svg">الملف المصدري (SVG)</a></sub></p>
 
-## ابدأ من هنا
+## ما وراء كل باب
 
-المداخل الثلاثة أعلاه تكفي للبداية. ومن أراد الوصول إلى مورد بعينه فهذه أبرز موارد المرجع، ولكل منها صفحة قائمة بذاتها تصلح للمشاركة:
+كل ما كان مدخلاً مستقلاً صار تحت الباب الذي يناسبه، بعنوانه القديم نفسه. ولكل مورد صفحة قائمة بذاتها تصلح للمشاركة.
 
-| | المدخل | المخرج الرئيس |
+| الباب | ما تصل إليه منه | المخرج الرئيس |
 |---|---|---|
-| **1** | [**ابدأ من هنا**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) | ست رحلات تبدأ من حاجتك لا من المنهج: فكرة، أو مشكلة تتحقق منها، أو فرصة لوكيل ذكي، أو أول وكيل، أو أول عميل يدفع، أو منشأة قائمة. لكل رحلة موارد البداية، والأدوات، ومجالات السوق السعودي، والحالات، ونشاط عملي، وخطوة تالية |
-| **2** | [**إنجازات عملية سريعة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.html) | ست تجارب قصيرة قائمة بذاتها، لكل منها هدف وخطوات مرتبة ومخرج ملموس، والمدة كما تذكرها الموارد نفسها |
-| **3** | [**شخّص جاهزية مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً مرتبطة بموارد المرجع. نحو عشرين دقيقة، ولا يُرسَل شيء مما تكتبه |
-| **4** | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ولكل أداة صفحة عربية وأخرى [إنجليزية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html)، ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
-| **5** | [**أدلة الأسئلة العشرة**](guides/README.md) | كل دليل يبدأ بقسم «ابدأ اليوم»: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس |
-| **6** | [**مكتبة الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | كل ما في المرجع في مكان واحد (433 مورداً، منها موارد المركز الخارجية)، يُبحث فيه بالكلمة أو بالمشكلة بحثاً مرتَّباً يردّ الكلمة إلى جذرها ويقابل المصطلح العربي بالإنجليزي، ويُصفّى بحسب دورك وسؤالك ومرحلتك ولغته ومجاله في السوق السعودي ومستوى الدليل عليه |
-| **7** | [**مركز موارد المؤسس السعودي**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) | 121 مورداً من خارج المرجع: أين تؤسس، ومن يموّل، ومنصات التمويل الجماعي بالدين المرخصة، وأي منصة للتوظيف والضريبة والمنافسات؛ لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، بثماني رحلات بحسب حاجتك |
-| **8** | [**الحالات بحسب المشكلة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) | دراسات الحالة مرتبة بحسب المشكلة التجارية (خدمة العملاء، والمواعيد، والمخزون، والمبيعات، وغيرها)، ولكل حالة وسم بنوع الدليل الذي وراءها |
+| **شخّص مشروعك** | [**شخّص جاهزية مشروعك**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.html) | ثلاثون سؤالاً عن الأدلة التي بين يديك في ستة أبعاد، ثم تقرير بالفجوات الحرجة لمرحلتك وخطة لثلاثين يوماً مرتبطة بموارد المرجع. نحو عشرين دقيقة، ولا يُرسَل شيء مما تكتبه |
+|  | [**أول 60 دقيقة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.html) | أربع خطوات في ساعة واحدة، تخرج منها بمشكلة محددة وتصور أولي لحل وخطوة تالية |
+|  | [**المسارات الثلاثة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html) | [أستكشف](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#explore)، أو [أبني](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#build)، أو [أُطلق مشروعاً أو أطوّر منشأة قائمة](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.html#launch): خطوات مرتبة، وكل خطوة تفتح موارد قائمة |
+| **عندي سؤال** | [**أدلة الأسئلة العشرة**](guides/README.md) | كل دليل يبدأ بقسم «ابدأ اليوم»: ثلاث خطوات لجلسة واحدة تنتهي بمخرج ملموس |
+|  | [**إنجازات عملية سريعة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.html) | ست تجارب قصيرة قائمة بذاتها، لكل منها هدف وخطوات مرتبة ومخرج ملموس، والمدة كما تذكرها الموارد نفسها |
+|  | [**الحالات بحسب المشكلة**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.html) | دراسات الحالة مرتبة بحسب المشكلة التجارية (خدمة العملاء، والمواعيد، والمخزون، والمبيعات، وغيرها)، ولكل حالة وسم بنوع الدليل الذي وراءها |
+|  | [**ابدأ من هنا**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.html) | ست رحلات تبدأ من حاجتك لا من المنهج: فكرة، أو مشكلة تتحقق منها، أو فرصة لوكيل ذكي، أو أول وكيل، أو أول عميل يدفع، أو منشأة قائمة. لكل رحلة موارد البداية، والأدوات، ومجالات السوق السعودي، والحالات، ونشاط عملي، وخطوة تالية |
+| **ابحث عن برنامج أو ممول** | [**مركز موارد المؤسس السعودي**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.html) | 121 مورداً من خارج المرجع: أين تؤسس، ومن يموّل، ومنصات التمويل الجماعي بالدين المرخصة، وأي منصة للتوظيف والضريبة والمنافسات؛ لكل منها ما يحله وكيف تستعمله وتاريخ التحقق منه، بثماني رحلات بحسب حاجتك |
+| **لمن يعرف ما يريد** | [**مكتبة الموارد**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.html) | كل ما في المرجع في مكان واحد (433 مورداً، منها موارد المركز الخارجية)، يُبحث فيه بالكلمة أو بالمشكلة بحثاً مرتَّباً يردّ الكلمة إلى جذرها ويقابل المصطلح العربي بالإنجليزي، ويُصفّى بحسب دورك وسؤالك ومرحلتك ولغته ومجاله في السوق السعودي ومستوى الدليل عليه |
+|  | [**رحلة المشروع وأدواته**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.html) | سبع عشرة أداة في المتصفح في ست مراحل، من التحقق من المشكلة إلى التسعير والتجربة التشغيلية المدفوعة والتوقع المالي والجاهزية التنظيمية، منها [الحاسبات الخمس](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.html)؛ ولكل أداة صفحة عربية وأخرى [إنجليزية](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html)، ومعها ملف مشروع في متصفحك يُصدَّر Markdown أو PDF. دون تثبيت ودون إرسال |
 
-**أو ابدأ من حاجتك مباشرة:**
+**الأدلة العشرة بحسب حاجتك:**
 
 | تريد أن | ابدأ من |
 |---|---|

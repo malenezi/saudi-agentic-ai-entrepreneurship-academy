@@ -6,7 +6,7 @@
 
 ## بالعربية
 
-**المبادرة اليوم مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة.** يُنتفع به من الزيارة الأولى دون تسجيل ودون انتظار فوج، ومداخله الرئيسة: [تشخيص جاهزية المشروع](diagnostic.html)، و[مركز موارد المؤسس](hub.html)، و[أدوات المتصفح](tools.html)، و[أدلة الأسئلة العشرة](guides/README.md)، و[دليل الموارد](explore.html). أما الأكاديمية ومقرراتها ورحلة المشروع ذات الأسابيع الاثني عشر فمكوّن اختياري لمن يريد مساراً موجَّهاً ([هوية المبادرة](ecosystem/README.md)).
+**المبادرة اليوم مرجع مفتوح، محتواه باللغة العربية أساساً، لريادة الأعمال بالذكاء الاصطناعي الوكيلي في المملكة.** يُنتفع به من الزيارة الأولى دون تسجيل ودون انتظار فوج، وأبوابه ثلاثة: [شخّص مشروعك](diagnostic.html)، و[عندي سؤال](guides/README.md)، و[ابحث عن برنامج أو ممول](hub.html)، ومن داخلها بقية المداخل، ومعها [أدوات المتصفح](tools.html) و[مكتبة الموارد](explore.html). أما الأكاديمية ومقرراتها ورحلة المشروع ذات الأسابيع الاثني عشر فمكوّن اختياري لمن يريد مساراً موجَّهاً ([هوية المبادرة](ecosystem/README.md)).
 
 **ما تغيّر في الإصدار 0.16:** صارت الخارطة خمسة آفاق بعد أن كانت أربعة. لم يعد السؤال: كم مورداً في المرجع؟ بل: هل نفع أحداً، وهل يثق به الناس، وهل يقوم بغير مؤسسه، وهل يُفضي إلى مشاريع سعودية حقيقية؟ بقي الأفقان الأول والثاني على غايتهما، وأُعيد بناء الثالث والرابع، وأُضيف أفق خامس لنضج المنظومة. ونص الأفقين الثالث والرابع كما كُتبا في الإصدار 0.15 محفوظ في القسم الإنجليزي.
 
@@ -97,7 +97,7 @@
 
 ## In English
 
-SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**, useful on the first visit with no registration and no cohort to wait for. Its entry points are the [readiness diagnostic](diagnostic.en.html), the [Founder Resource Hub](hub.en.html), the [browser tools](tools.html), the ten [question guides](guides/README.md) and the [resource directory](explore.en.html). The academy, its four courses and the twelve-week [venture journey](journey/README.md) are one optional component for those who want a guided path ([identity and ecosystem](ecosystem/README.md)).
+SAAEA is **an open, Arabic-first reference for building agentic AI businesses in Saudi Arabia**, useful on the first visit with no registration and no cohort to wait for. It has three front doors: [diagnose my venture](diagnostic.en.html), [I have a question](guides/README.md#in-english) and [find a program or funder](hub.en.html). The other entry pages are reached from inside them, beside the [browser tools](tools.en.html) and the [resource library](explore.en.html). The academy, its four courses and the twelve-week [venture journey](journey/README.md) are one optional component for those who want a guided path ([identity and ecosystem](ecosystem/README.md)).
 
 **What v0.16 changes.** The roadmap moves from four horizons to **five**. Horizons 1 and 2 keep their objectives. Horizons 3 and 4 are rebuilt, and Horizon 5, ecosystem maturity, is new. The question is no longer how much SAAEA contains, but whether it is **useful, trusted, adopted, independently maintained and able to produce real Saudi entrepreneurial outcomes**. The v0.15 text of Horizons 3 and 4 is kept [below](#horizons-3-and-4-as-written-in-v015) as a record. The detailed horizon cards are in [ecosystem/roadmap.md](ecosystem/roadmap.md).
 

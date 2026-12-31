@@ -192,6 +192,8 @@ PAGE = '''<!doctype html>
 
       <section id="ssrd-report" class="report" tabindex="-1" aria-live="polite" aria-labelledby="h-report" hidden></section>
 
+      {inside}
+
       <section class="limits" aria-labelledby="h-limits">
         <h2 id="h-limits">{limits_h}</h2>
         <ul>
@@ -289,9 +291,10 @@ def page(model, scenarios, lang):
     for key, value in values.items():
         out = out.replace("{%s}" % key, html.escape(value, quote=True))
     out = out.replace("{limits}", "\n".join("          <li>%s</li>" % html.escape(x) for x in ui["limits"]))
+    out = out.replace("{inside}", site_nav.inside(lang, "diagnostic"))
     out = out.replace("{ld}", json.dumps(ld, ensure_ascii=False))
     out = out.replace("{chrome_assets}", chrome.assets("", ("tools.css", "ssrd.css"), lang))
-    out = out.replace("{chrome_header}", chrome.header(lang, "", "", "diagnostic.en.html" if lang == "ar" else "diagnostic.html", skip_to="doc"))
+    out = out.replace("{chrome_header}", chrome.header(lang, "", "diagnostic.html" if lang == "ar" else "diagnostic.en.html", "diagnostic.en.html" if lang == "ar" else "diagnostic.html", skip_to="doc"))
     out = out.replace("{chrome_footer}", chrome.footer(lang, "", html.escape(ui["footer"])))
     hub = build_hub.diagnostic_index(build_hub.load()[0])
     return out.replace("{model}", blob(model)).replace("{scenarios}", blob(scenarios)).replace("{ui}", blob(ui)).replace("{hub}", blob(hub))

@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Three front doors (31 December 2026)
+
+- **One way in, three doors:** «شخّص مشروعك» (the readiness diagnostic), «عندي سؤال» (the ten question guides) and «ابحث عن برنامج أو ممول» (the Founder Resource Hub), Arabic first with English beside it. They lead both landing pages, both READMEs, `START-HERE.md`, `llms.txt`, the site header and the footer, and stand at the top of `start.html`.
+- **Demoted, not deleted:** the three pathways, the first 60 minutes, quick wins, cases by problem and the six journeys keep their addresses and are reached from inside the doors: a section on the diagnostic and hub pages, links in `guides/README.md`, two folds on the landing pages. The resource library stays in the header as the place to browse everything.
+- **This replaces the arrangement of 15 December 2026,** in which the three pathways led the landing pages. The tests that held that order now hold the three doors.
+- **Courses never lead:** the landing grid lists them last, marked optional, and the technical founder's row in `START-HERE.md` starts from the guides.
+- **Opportunity Exchange and Venture Challenge** were not in the site header. Their cards are removed from the landing pages; the pages stay, linked from the roadmap, the ecosystem page and the READMEs.
+- **Corrected on the way:** the English landing page said the hub holds seventy-two resources; it now takes the count from the hub (121). The English part of `guides/README.md` lists the ten guides as links.
+- **No page moved or renamed:** the sitemap holds the same addresses before and after. The new arrangement has not been tried with visitors, and the social preview image still shows the three pathways.
+
 ### Product-engineer loop figure in the MVP card (29 December 2026)
 
 - **New section and diagram** in [`09-methodology-library/cards/minimum-viable-product.md`](09-methodology-library/cards/minimum-viable-product.md): "من يملك الحلقة؟" — notice where the pain is and whose it is, choose the smallest thing that helps, build with agents, test against the written pass mark, release to one customer and then widen, measure whether the people served are better off, then return to noticing. The diagram ([`product-engineer-loop.svg`](09-methodology-library/diagrams/product-engineer-loop.svg), generated from `diagrams.json`) marks the build step as the one where build agents work and where a ticket-taking engineer stops; the decisions in the other five steps stay human.

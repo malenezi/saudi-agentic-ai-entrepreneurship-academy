@@ -225,3 +225,8 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--teal-700); }
   a { color: inherit; } .doc pre { background: #fff; color: #000; border: 1px solid #999; white-space: pre-wrap; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 @media (forced-colors: active) { .btn, .badge, .lvl { border: 1px solid; } .top nav a[aria-current] { border-block-end-color: Highlight; } }
+
+/* The three front doors as a strip, on the older entry pages that sit inside them. */
+.doors { display: flex; flex-wrap: wrap; gap: 8px 12px; margin-block: 18px 6px; }
+.doors a { padding: 10px 16px; min-block-size: 44px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); font-weight: 700; text-decoration: none; color: var(--link); }
+.doors a:hover, .doors a:focus-visible { border-color: var(--accent); }

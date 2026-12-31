@@ -19,15 +19,13 @@
 >
 > An open, Arabic-first reference for building agentic AI businesses in Saudi Arabia: usable today, with no registration and no cohort to wait for, to find opportunities, design and build agentic AI solutions, and found ventures that can operate and grow in the Saudi market.
 
-### Choose your way in
+### Where do you start? Three doors
 
-| [I want to explore](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore) | [I want to build](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build) | [I want to launch or transform a business](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch) |
+| [**Diagnose my venture**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | [**I have a question**](guides/README.md#in-english) | [**Find a program or funder**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) |
 |---|---|---|
-| Know what an AI agent is and is not, where the opportunities lie in the Saudi market, and how a recurring problem becomes a venture | Run an agent on your own computer, then design your own for real work, and test and evaluate it before showing it to anyone | Move from a defined opportunity to a business model and a price you can justify, know what Saudi regulation requires of you, and bring an agent into an existing business without disrupting it |
-| **[Start exploring →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore)** | **[Start building →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build)** | **[Start launching →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch)** |
+| Thirty questions about the evidence you hold, then a report with the critical gaps for your stage and a 30-day plan | Ten guides, each starting from a practical question, with three steps for one sitting | 121 external resources: where to register, who funds what and which platforms you need, each with its check date |
+| **[Start the diagnostic →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html)** | **[Choose your question →](guides/README.md#in-english)** | **[Open the resource hub →](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html)** |
 
-- **One hour to spare?** [Your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that leave you with a defined problem, a first solution concept and a next step.
-- **Already have a venture?** [Diagnose its readiness](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) in about twenty minutes.
 - **A university, incubator or support organization?** The page [for institutions](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/institutions.en.html) and the [institutional adoption package](08-community/institutional-adoption-package.md).
 - **A specialist who can review a page?** The [specialist review programme](ecosystem/expert-review.md#english).
 
@@ -39,22 +37,24 @@ Two thirds of Saudi establishments have not started using AI (GASTAT, 2025), and
 
 <p align="center"><sub>SAAEA at a glance: from knowledge to a sustainable venture, with the four stages and their gates, the eight pillars, the courses, what sets the reference apart, and its readiness levels as of v0.16. Select the image for full size · <a href="assets/infographics/saaea-infographic-en.svg">Source file (SVG)</a></sub></p>
 
-## Start here
+## Behind each door
 
-The three ways in above are enough to begin. To reach one resource directly, these are the strongest, each on a page of its own that can be shared by itself:
+Everything that used to be an entry point of its own now sits under the door it belongs to, at the same address. Each has a page of its own that can be shared by itself.
 
-| | Entry point | What you leave with |
+| Door | What you reach from it | What you leave with |
 |---|---|---|
-| **1** | [**Start here**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.en.html) | Six journeys that start from what you need, not from the curriculum: an idea, a problem to validate, an AI agent opportunity, a first agent, a first paying customer, or an existing business. Each gives starting resources, tools, Saudi market domains, cases, a practical activity and a next step |
-| **2** | [**Quick wins**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.en.html) | Six short, self-contained experiences, each with an objective, ordered steps and a tangible output, with times as the resources themselves state them |
-| **3** | [**Diagnose your venture's readiness**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | Thirty questions about the evidence you hold, across six dimensions, then the critical gaps for your stage and a 30-day plan linked to the reference's resources. About twenty minutes; nothing you type is sent anywhere |
-| **4** | [**The Venture Toolkit**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.en.html) | Seventeen browser tools in six stages, from validating the problem to pricing, paid pilots, a financial forecast and regulatory readiness, including the [five calculators](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html); every tool has an English and an Arabic page, with a private workspace (in Arabic) that exports Markdown or PDF. Nothing to install, nothing sent |
-| **5** | [**Ten question guides**](guides/README.md) | Each opens with **Start today**: three steps for one sitting that end in something concrete |
-| **6** | [**Resource library**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | Everything in the reference in one place (433 resources, including the hub's external records), with ranked search that reduces Arabic words to their stems and pairs Arabic and English terms, filtered by role, question, stage, language, Saudi market domain and evidence level |
-| **7** | [**Saudi Founder Resource Hub**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) | 121 external resources: where to register, who funds what, the licensed debt crowdfunding platforms, which platforms handle hiring, tax and tenders; each with the problem it solves, how to use it and the date it was checked, in eight journeys by need |
-| **8** | [**Cases by business problem**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html) | The case studies arranged by business problem (customer service, appointments, inventory, sales and more), each labelled with the kind of evidence behind it |
+| **Diagnose my venture** | [**Diagnose your venture's readiness**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html) | Thirty questions about the evidence you hold, across six dimensions, then the critical gaps for your stage and a 30-day plan linked to the reference's resources. About twenty minutes; nothing you type is sent anywhere |
+|  | [**Your first 60 minutes**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html) | Four steps in one hour that leave you with a defined problem, a first solution concept and a next step |
+|  | [**The three pathways**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html) | [Explore](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#explore), [build](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#build), or [launch or transform a business](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html#launch): ordered steps, each opening existing resources |
+| **I have a question** | [**Ten question guides**](guides/README.md) | Each opens with **Start today**: three steps for one sitting that end in something concrete |
+|  | [**Quick wins**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/quick-wins.en.html) | Six short, self-contained experiences, each with an objective, ordered steps and a tangible output, with times as the resources themselves state them |
+|  | [**Cases by business problem**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html) | The case studies arranged by business problem (customer service, appointments, inventory, sales and more), each labelled with the kind of evidence behind it |
+|  | [**Start here**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/start.en.html) | Six journeys that start from what you need, not from the curriculum: an idea, a problem to validate, an AI agent opportunity, a first agent, a first paying customer, or an existing business. Each gives starting resources, tools, Saudi market domains, cases, a practical activity and a next step |
+| **Find a program or funder** | [**Saudi Founder Resource Hub**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html) | 121 external resources: where to register, who funds what, the licensed debt crowdfunding platforms, which platforms handle hiring, tax and tenders; each with the problem it solves, how to use it and the date it was checked, in eight journeys by need |
+| **When you know what you want** | [**Resource library**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/explore.en.html) | Everything in the reference in one place (433 resources, including the hub's external records), with ranked search that reduces Arabic words to their stems and pairs Arabic and English terms, filtered by role, question, stage, language, Saudi market domain and evidence level |
+|  | [**The Venture Toolkit**](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.en.html) | Seventeen browser tools in six stages, from validating the problem to pricing, paid pilots, a financial forecast and regulatory readiness, including the [five calculators](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/tools.en.html); every tool has an English and an Arabic page, with a private workspace (in Arabic) that exports Markdown or PDF. Nothing to install, nothing sent |
 
-**Or start from what you need:**
+**The ten guides, by what you need:**
 
 | You want to | Start with |
 |---|---|
