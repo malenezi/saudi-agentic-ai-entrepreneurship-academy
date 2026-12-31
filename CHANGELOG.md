@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## v0.18 (2026-12-31)
+
+Three front doors, and stronger provenance: everything merged since v0.17 (#142 to #148), then one way into the site, a CST source and supplier assurance in the oversight test, the NEED-to-VALUE card and a re-verification rule for the hub.
+Nothing in it has been tried with users or a business, and nothing has been reviewed by a specialist.
+
 ### Re-verification rule for the Resource Hub (31 December 2026)
 
 - **The rule,** in [`hub/maintenance.md`](hub/maintenance.md), Arabic and English: the thirty records with the highest priority scores are re-verified every quarter, the rest once a year. A record past its window is labelled stale to visitors until the provider's page is opened again.
