@@ -55,13 +55,13 @@ Run this in a test or shadow environment, with no real customer data and no prod
 
 <div dir="rtl">
 
-قد لا تطوّر نموذجاً ولا تكتب شيفرة، ومع ذلك ترث مخاطر من طوّر وكتب. تنبّه ورقة هيئة الاتصالات والفضاء والتقنية إلى أن النماذج الخارجية ومكونات البرمجيات ومصادر البيانات وواجهات API والخدمات المستضافة قد تنقل إلى تطبيقك خللاً لم تصنعه. واعتمادك على مورّد يوزّع مهام الحماية ولا يعفيك من المسؤولية عن أثر الوكيل في منشأتك. املأ صفاً لكل مكوّن يعتمد عليه الوكيل. وما لا تملك عليه دليلاً فاكتب «لا دليل»، ولا تتركه فارغاً.
+قد لا تطوّر نموذجاً ولا تكتب شيفرة، ومع ذلك ترث مخاطر من طوّر وكتب. تنبّه ورقة هيئة الاتصالات والفضاء والتقنية إلى أن النماذج الخارجية ومكونات البرمجيات ومصادر البيانات وواجهات API والخدمات المستضافة قد تنقل إلى تطبيقك خللاً لم تصنعه. واعتمادك على مورّد يوزّع مهام الحماية ولا يعفيك من المسؤولية عن أثر الوكيل في منشأتك. املأ صفاً لكل مكوّن يعتمد عليه الوكيل. في «نحن أم المورّد؟» اكتب من يحمي ماذا، وفي «أقصى أثر» ما يصل إليه المكوّن إن اختُرق. وما لا تملك عليه دليلاً فاكتب «لا دليل»، ولا تتركه فارغاً.
 
 </div>
 
-You inherit risk from external models, software components, data sources, APIs and hosted services even if you build none of them. Relying on a supplier divides the security work; it does not remove your accountability for what the agent does in your business. Fill one row per component, and write "no evidence" where you have none.
+You inherit risk from external models, software components, data sources, APIs and hosted services even if you build none of them. Relying on a supplier divides the security work; it does not remove your accountability for what the agent does in your business. Fill one row per component: under "Secured by", who protects what; under "Worst case", what it could reach if compromised. Write "no evidence" where you have none.
 
-| المكوّن | <bdi dir="ltr" lang="en">Component</bdi> | المورّد والإصدار<br><bdi dir="ltr" lang="en">Supplier and version</bdi> | دليلنا على سلامته<br><bdi dir="ltr" lang="en">Our evidence of its integrity</bdi> | من يحمي ماذا: نحن أم المورّد<br><bdi dir="ltr" lang="en">Who secures what: us or the supplier</bdi> | أقصى ما يصل إليه إن اختُرق<br><bdi dir="ltr" lang="en">The most it can reach if compromised</bdi> | البديل أو خطة العزل<br><bdi dir="ltr" lang="en">Fallback or isolation plan</bdi> |
+| المكوّن | <bdi dir="ltr" lang="en">Component</bdi> | المورّد والإصدار<br><bdi dir="ltr" lang="en">Supplier and version</bdi> | دليل السلامة<br><bdi dir="ltr" lang="en">Integrity evidence</bdi> | نحن أم المورّد؟<br><bdi dir="ltr" lang="en">Secured by</bdi> | أقصى أثر<br><bdi dir="ltr" lang="en">Worst case</bdi> | البديل<br><bdi dir="ltr" lang="en">Fallback</bdi> |
 | --- | --- | --- | --- | --- | --- | --- |
 | النموذج الخارجي | <bdi dir="ltr" lang="en">External model</bdi> |  |  |  |  |  |
 | واجهات API والموصلات | <bdi dir="ltr" lang="en">APIs and connectors</bdi> |  |  |  |  |  |

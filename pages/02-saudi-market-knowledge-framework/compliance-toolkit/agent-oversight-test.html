@@ -136,20 +136,20 @@
 <h3 id="ما-يرثه-الوكيل-من-مورّديه--what-the-agent-inherits-from-its-suppliers" dir="auto">ما يرثه الوكيل من مورّديه · What the agent inherits from its suppliers</h3>
 <div dir="rtl">
 
-<p dir="auto">قد لا تطوّر نموذجاً ولا تكتب شيفرة، ومع ذلك ترث مخاطر من طوّر وكتب. تنبّه ورقة هيئة الاتصالات والفضاء والتقنية إلى أن النماذج الخارجية ومكونات البرمجيات ومصادر البيانات وواجهات API والخدمات المستضافة قد تنقل إلى تطبيقك خللاً لم تصنعه. واعتمادك على مورّد يوزّع مهام الحماية ولا يعفيك من المسؤولية عن أثر الوكيل في منشأتك. املأ صفاً لكل مكوّن يعتمد عليه الوكيل. وما لا تملك عليه دليلاً فاكتب «لا دليل»، ولا تتركه فارغاً.</p>
+<p dir="auto">قد لا تطوّر نموذجاً ولا تكتب شيفرة، ومع ذلك ترث مخاطر من طوّر وكتب. تنبّه ورقة هيئة الاتصالات والفضاء والتقنية إلى أن النماذج الخارجية ومكونات البرمجيات ومصادر البيانات وواجهات API والخدمات المستضافة قد تنقل إلى تطبيقك خللاً لم تصنعه. واعتمادك على مورّد يوزّع مهام الحماية ولا يعفيك من المسؤولية عن أثر الوكيل في منشأتك. املأ صفاً لكل مكوّن يعتمد عليه الوكيل. في «نحن أم المورّد؟» اكتب من يحمي ماذا، وفي «أقصى أثر» ما يصل إليه المكوّن إن اختُرق. وما لا تملك عليه دليلاً فاكتب «لا دليل»، ولا تتركه فارغاً.</p>
 </div>
 
-<p dir="auto">You inherit risk from external models, software components, data sources, APIs and hosted services even if you build none of them. Relying on a supplier divides the security work; it does not remove your accountability for what the agent does in your business. Fill one row per component, and write &quot;no evidence&quot; where you have none.</p>
+<p dir="auto">You inherit risk from external models, software components, data sources, APIs and hosted services even if you build none of them. Relying on a supplier divides the security work; it does not remove your accountability for what the agent does in your business. Fill one row per component: under &quot;Secured by&quot;, who protects what; under &quot;Worst case&quot;, what it could reach if compromised. Write &quot;no evidence&quot; where you have none.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="جدول قابل للتمرير 2"><table>
 <thead>
 <tr>
 <th dir="auto">المكوّن</th>
 <th dir="auto"><bdi dir="ltr" lang="en">Component</bdi></th>
 <th dir="auto">المورّد والإصدار<br><bdi dir="ltr" lang="en">Supplier and version</bdi></th>
-<th dir="auto">دليلنا على سلامته<br><bdi dir="ltr" lang="en">Our evidence of its integrity</bdi></th>
-<th dir="auto">من يحمي ماذا: نحن أم المورّد<br><bdi dir="ltr" lang="en">Who secures what: us or the supplier</bdi></th>
-<th dir="auto">أقصى ما يصل إليه إن اختُرق<br><bdi dir="ltr" lang="en">The most it can reach if compromised</bdi></th>
-<th dir="auto">البديل أو خطة العزل<br><bdi dir="ltr" lang="en">Fallback or isolation plan</bdi></th>
+<th dir="auto">دليل السلامة<br><bdi dir="ltr" lang="en">Integrity evidence</bdi></th>
+<th dir="auto">نحن أم المورّد؟<br><bdi dir="ltr" lang="en">Secured by</bdi></th>
+<th dir="auto">أقصى أثر<br><bdi dir="ltr" lang="en">Worst case</bdi></th>
+<th dir="auto">البديل<br><bdi dir="ltr" lang="en">Fallback</bdi></th>
 </tr>
 </thead>
 <tbody><tr>
