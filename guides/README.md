@@ -10,6 +10,8 @@
 
 **وكل دليل يبدأ بقسم «ابدأ اليوم»:** ثلاث خطوات تنجزها في جلسة واحدة، نحو ساعة، وتخرج منها بمخرج ملموس. وما يحتاج إلى حساب تجده في [أدوات المتصفح](../tools.html): تقييم الفرص والحاسبات الأربع، دون تسجيل ودون تثبيت.
 
+**ومن هذا الباب أيضاً:** [إنجازات عملية سريعة](../quick-wins.html) إن أردت تجربة قصيرة بمخرج ملموس، و[الحالات بحسب المشكلة](../cases.html) إن أردت أن ترى كيف عولجت مشكلة تشبه مشكلتك، و[ست رحلات بحسب حاجتك](../start.html)، و[المسارات الثلاثة](../pathways.html)، و[أول 60 دقيقة](../first-hour.html) إن لم يتضح سؤالك بعد.
+
 ## ابدأ من سؤالك
 
 | السؤال | المخرج الرئيس |
@@ -50,4 +52,19 @@
 
 ## In English
 
-Not sure where to start? The [readiness diagnostic](../diagnostic.en.html) orders these guides by your gaps. Each guide now opens with **Start today**: three steps for one sitting of about an hour, ending in something concrete. Calculations open in the [browser tools](../tools.html); external authorities, programmes and platforms are in the [Founder Resource Hub](../hub.en.html). Ten guides, each starting from a practical question and routing to the resources that answer it, in the order you need them, with what has not been tested stated plainly. No cohort, enrolment or completed course is required. The guides are written in Arabic; each ends with an English summary. Questions: (1) discover and validate an opportunity, (2) where an agent helps an existing business, (3) build a first agent, (4) Saudi regulations, (5) agent economics and pricing, (6) found and fund an agent-native company, (7) evaluate an agent before deployment, (8) integrate an agent into a workflow, (9) Saudi cases and companies, (10) sell to the first customers. By role, use the [resource directory](../explore.en.html), which filters by audience.
+Not sure where to start? The [readiness diagnostic](../diagnostic.en.html) orders these guides by your gaps. Each guide now opens with **Start today**: three steps for one sitting of about an hour, ending in something concrete. Calculations open in the [browser tools](../tools.html); external authorities, programmes and platforms are in the [Founder Resource Hub](../hub.en.html). Ten guides, each starting from a practical question and routing to the resources that answer it, in the order you need them, with what has not been tested stated plainly. No cohort, enrolment or completed course is required. The guides are written in Arabic; each ends with an English summary.
+
+1. [I have an idea: how do I find and validate the opportunity?](01-discover-and-validate-an-opportunity.md)
+2. [I run a business: where can an agent help?](02-agentic-ai-in-your-business.md)
+3. [I want to build a first agent](03-build-your-first-agent.md)
+4. [Which Saudi regulations apply to my venture?](04-saudi-regulations-for-ai-founders.md)
+5. [What does an agent cost to run, and what do I charge?](05-price-an-agent-and-estimate-economics.md)
+6. [I want to found and fund an agent-native company](06-start-an-ai-native-company.md)
+7. [How do I evaluate an agent before it goes live?](07-evaluate-an-agent-before-deployment.md)
+8. [How do I fit an agent into an existing workflow?](08-integrate-an-agent-into-a-workflow.md)
+9. [I am looking for Saudi cases and companies](09-saudi-agentic-ai-cases.md)
+10. [How do I sell to my first customers?](10-take-an-agentic-product-to-market.md)
+
+**Also through this door:** [quick wins](../quick-wins.en.html), [cases by business problem](../cases.en.html), [six journeys by need](../start.en.html), [the three pathways](../pathways.en.html) and [your first 60 minutes](../first-hour.en.html).
+
+By role, use the [resource directory](../explore.en.html), which filters by audience.

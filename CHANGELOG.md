@@ -2,6 +2,43 @@
 
 ## Unreleased
 
+## v0.18 (2026-12-31)
+
+Three front doors, and stronger provenance: everything merged since v0.17 (#142 to #148), then one way into the site, a CST source and supplier assurance in the oversight test, the NEED-to-VALUE card and a re-verification rule for the hub.
+Nothing in it has been tried with users or a business, and nothing has been reviewed by a specialist.
+
+### Re-verification rule for the Resource Hub (31 December 2026)
+
+- **The rule,** in [`hub/maintenance.md`](hub/maintenance.md), Arabic and English: the thirty records with the highest priority scores are re-verified every quarter, the rest once a year. A record past its window is labelled stale to visitors until the provider's page is opened again.
+- **How the thirty are chosen:** the hub's existing score out of 21; ties go to funding and founder-support programs, then to government sources.
+- **On the hub pages:** each record shows its age in days and whether it is within its window, due (last 30 days) or stale, and its review cycle in the details. The freshness filter uses the same three states. `build_hub.py --due`, which the weekly workflow prints, follows the same windows.
+- **What it replaces:** one window for all records (due after 90 days, stale after 180). This is stricter for the thirty and looser for the other 91. The roadmap's KPI is reworded to match. The funding directory's own 90-day flag is unchanged.
+- **No record was re-verified, added or removed** in this change.
+
+### NEED-to-VALUE methodology card (31 December 2026)
+
+- **New card,** the library's 88th: [`need-to-value.md`](09-methodology-library/cards/need-to-value.md), in the standard twelve sections, with a one-page fill-in template of nine decisions and an illustrative example. It closes the gap stated when the article was published on 24 December. Card and [article](01-academy/building-around-real-needs.md) link to each other in both languages.
+- **Labelled as what it is:** the framework of the Academy's founder, not a recognized standard, and not tried with learners or businesses.
+- **Counts:** 88 cards and 434 resources in the READMEs, the identity and architecture pages and the infographic (SVG, PNG and WebP; only the changed digit differs in the images).
+- **Corrected in the library index:** it still said the library is closed at its count until a first cohort has run. That rule ended with the content freeze in v0.15; the index now points to the content policy.
+
+### CST source and supplier assurance in the agent oversight test (31 December 2026)
+
+- **New subsection in part 1 of the [agent oversight test](02-saudi-market-knowledge-framework/compliance-toolkit/agent-oversight-test.md):** «ما يرثه الوكيل من مورّديه» / "What the agent inherits from its suppliers". A fill-in table of five kinds of component (external model, APIs and connectors, software libraries, data sources, hosting platform) and three checks. The six numbered parts and the verdict rule are unchanged.
+- **Saudi primary source beside METR:** CST's *Cybersecurity Risks in AI Adoption*, read on its own page on 31 December 2026 (A340 in [`SOURCES.md`](SOURCES.md)).
+- **How it is cited:** the paper covers the communications, space and technology sectors, recommends practice rather than setting a mandatory regime, and carries a disclaimer that it does not represent CST's official views or regulatory directions. The page says all three.
+- **Evidence level unchanged:** documented, not tried with founders. Not reviewed by a security specialist.
+
+### Three front doors (31 December 2026)
+
+- **One way in, three doors:** «شخّص مشروعك» (the readiness diagnostic), «عندي سؤال» (the ten question guides) and «ابحث عن برنامج أو ممول» (the Founder Resource Hub), Arabic first with English beside it. They lead both landing pages, both READMEs, `START-HERE.md`, `llms.txt`, the site header and the footer, and stand at the top of `start.html`.
+- **Demoted, not deleted:** the three pathways, the first 60 minutes, quick wins, cases by problem and the six journeys keep their addresses and are reached from inside the doors: a section on the diagnostic and hub pages, links in `guides/README.md`, two folds on the landing pages. The resource library stays in the header as the place to browse everything.
+- **This replaces the arrangement of 15 December 2026,** in which the three pathways led the landing pages. The tests that held that order now hold the three doors.
+- **Courses never lead:** the landing grid lists them last, marked optional, and the technical founder's row in `START-HERE.md` starts from the guides.
+- **Opportunity Exchange and Venture Challenge** were not in the site header. Their cards are removed from the landing pages; the pages stay, linked from the roadmap, the ecosystem page and the READMEs.
+- **Corrected on the way:** the English landing page said the hub holds seventy-two resources; it now takes the count from the hub (121). The English part of `guides/README.md` lists the ten guides as links.
+- **No page moved or renamed:** the sitemap holds the same addresses before and after. The new arrangement has not been tried with visitors, and the social preview image still shows the three pathways.
+
 ### Product-engineer loop figure in the MVP card (29 December 2026)
 
 - **New section and diagram** in [`09-methodology-library/cards/minimum-viable-product.md`](09-methodology-library/cards/minimum-viable-product.md): "من يملك الحلقة؟" — notice where the pain is and whose it is, choose the smallest thing that helps, build with agents, test against the written pass mark, release to one customer and then widen, measure whether the people served are better off, then return to noticing. The diagram ([`product-engineer-loop.svg`](09-methodology-library/diagrams/product-engineer-loop.svg), generated from `diagrams.json`) marks the build step as the one where build agents work and where a ticket-taking engineer stops; the decisions in the other five steps stay human.

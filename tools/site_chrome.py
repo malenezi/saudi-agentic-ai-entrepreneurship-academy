@@ -51,7 +51,9 @@ UI = {
 }
 # (Arabic label, English label, Arabic target, English target). Targets from the site root, or an absolute address.
 FOOT_LINKS = [
-    ("المسارات الثلاثة", "The three pathways", "pathways.html", "pathways.en.html"),
+    ("شخّص مشروعك", "Diagnose my venture", "diagnostic.html", "diagnostic.en.html"),
+    ("عندي سؤال", "I have a question", "pages/guides/README.html", "pages/guides/README.html"),
+    ("ابحث عن برنامج أو ممول", "Find a program or funder", "hub.html", "hub.en.html"),
     ("مكتبة الموارد", "Resource library", "explore.html", "explore.en.html"),
     ("المقررات", "Courses", "pages/03-courses/README.html", "pages/03-courses/README.html"),
     ("عن المرجع", "About", "pages/START-HERE.html", "pages/README.en.html"),

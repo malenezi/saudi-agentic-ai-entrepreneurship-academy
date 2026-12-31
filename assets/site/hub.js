@@ -14,15 +14,24 @@
     var d = new Date(iso + "T00:00:00");
     return Math.floor((today - d) / 86400000);
   }
-  function freshness(iso) {
-    var a = age(iso);
-    return a <= ui.freshDays ? "fresh" : a <= ui.staleDays ? "due" : "stale";
+  // Each record has its own re-verification window (hub/maintenance.md): 90 days for the thirty most relevant, 365 for the rest.
+  function freshness(li) {
+    var a = age(li.getAttribute("data-date")), w = Number(li.getAttribute("data-window"));
+    return a > w ? "stale" : a > w - ui.dueDays ? "due" : "fresh";
+  }
+  function ago(n) {
+    if (n < 1) return ui.lang === "ar" ? "اليوم" : "today";
+    if (ui.lang !== "ar") return n === 1 ? "1 day ago" : n + " days ago";
+    if (n === 1) return "قبل يوم";
+    if (n === 2) return "قبل يومين";
+    var r = n % 100;
+    return "قبل " + n + (r >= 3 && r <= 10 ? " أيام" : r >= 11 ? " يوماً" : " يوم");
   }
   items.forEach(function (li) {
-    var f = freshness(li.getAttribute("data-date"));
+    var f = freshness(li);
     li.setAttribute("data-fresh", f);
     var span = li.querySelector(".fresh");
-    if (span) { span.textContent = "· " + ui[f]; span.className = "fresh " + f; span.hidden = false; }
+    if (span) { span.textContent = "· " + ago(age(li.getAttribute("data-date"))) + " · " + ui[f]; span.className = "fresh " + f; span.hidden = false; }
   });
 
   function norm(s) { return (s || "").toLowerCase().replace(/[ً-ْـ]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي"); }

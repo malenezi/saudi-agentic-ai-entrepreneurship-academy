@@ -8,8 +8,14 @@ Everything is free to use without registration. Content is licensed CC BY 4.0 an
 
 ## Start
 
-- [Home (Arabic)](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/): the three pathways: explore, build, launch
+- [Home (Arabic)](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/): the three doors: diagnose a venture, ask a question, find a program or funder
 - [Home (English)](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/index.en.html): the same page in English
+- [Diagnose my venture](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html): a 30-question self-assessment for a venture in the Saudi market, with a 30-day plan
+- [I have a question](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/guides/README.html): ten guides, each starting from a practical question
+- [Find a program or funder](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html): external resources for founders in Saudi Arabia, each with its check date
+
+## Inside the three doors
+
 - [Pathways](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pathways.en.html): ordered steps for each of the three pathways
 - [Your first 60 minutes](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/first-hour.en.html): four steps that end with a defined business problem and a next step
 - [About and reading order](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/START-HERE.html): what the Academy is and how its parts fit
@@ -20,10 +26,8 @@ Everything is free to use without registration. Content is licensed CC BY 4.0 an
 - [Saudi market knowledge framework](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/02-saudi-market-knowledge-framework/README.html): 12 domains of Saudi regulation and market knowledge, each with official sources
 - [Courses](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/03-courses/README.html): four courses, 28 lessons, from finding an opportunity to scaling and governing
 - [Founder tools](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/venture/index.en.html): browser tools along a six-stage venture journey; nothing typed leaves the browser
-- [Readiness diagnostic](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/diagnostic.en.html): a 30-question self-assessment for a venture in the Saudi market
-- [Founder resource hub](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/hub.en.html): curated external resources for founders in Saudi Arabia
 - [Cases by business problem](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/cases.en.html): 15 cases, 8 of them Saudi
-- [Methodology library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html): 87 standard cards for business and agent-design methods
+- [Methodology library](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/library.html): 88 standard cards for business and agent-design methods
 - [Agentic AI lab](https://malenezi.github.io/saudi-agentic-ai-entrepreneurship-academy/pages/05-agentic-ai-lab/README.html): runnable labs, agent templates and exercises
 
 ## About the project

@@ -1,6 +1,6 @@
 # اختبار إشراف الوكيل · Agent oversight test
 
-**Status:** Draft prepared 28 December 2026 · Source re-checked against METR's page and PDF on 28 December 2026 · Not tried with learners or founders · Educational · Not a security assessment, and not a substitute for one
+**Status:** Draft prepared 28 December 2026 · METR source re-checked against its page and PDF on 28 December 2026 · Supplier assurance section and CST source added 31 December 2026 · Not tried with learners or founders · Educational · Not a security assessment, and not a substitute for one
 
 <div dir="rtl">
 
@@ -50,6 +50,28 @@ Run this in a test or shadow environment, with no real customer data and no prod
 - [ ] لكل وكيل مالك بشري مسمّى وتاريخ مراجعة<br><bdi dir="ltr" lang="en">Every agent has a named human owner and a review date</bdi>
 - [ ] لا مفتاح بلا مالك، ولا حساب شخصي يستخدمه وكيل<br><bdi dir="ltr" lang="en">No ownerless keys, and no personal account used by an agent</bdi>
 - [ ] كل ما وجدناه ولم نعرف تفسيره مسجّل هنا ويُعامل كحادثة حتى يُفسَّر<br><bdi dir="ltr" lang="en">Anything unexplained is recorded here and treated as an incident until explained</bdi>: ____________
+
+### ما يرثه الوكيل من مورّديه · What the agent inherits from its suppliers
+
+<div dir="rtl">
+
+قد لا تطوّر نموذجاً ولا تكتب شيفرة، ومع ذلك ترث مخاطر من طوّر وكتب. تنبّه ورقة هيئة الاتصالات والفضاء والتقنية إلى أن النماذج الخارجية ومكونات البرمجيات ومصادر البيانات وواجهات API والخدمات المستضافة قد تنقل إلى تطبيقك خللاً لم تصنعه. واعتمادك على مورّد يوزّع مهام الحماية ولا يعفيك من المسؤولية عن أثر الوكيل في منشأتك. املأ صفاً لكل مكوّن يعتمد عليه الوكيل. في «نحن أم المورّد؟» اكتب من يحمي ماذا، وفي «أقصى أثر» ما يصل إليه المكوّن إن اختُرق. وما لا تملك عليه دليلاً فاكتب «لا دليل»، ولا تتركه فارغاً.
+
+</div>
+
+You inherit risk from external models, software components, data sources, APIs and hosted services even if you build none of them. Relying on a supplier divides the security work; it does not remove your accountability for what the agent does in your business. Fill one row per component: under "Secured by", who protects what; under "Worst case", what it could reach if compromised. Write "no evidence" where you have none.
+
+| المكوّن | <bdi dir="ltr" lang="en">Component</bdi> | المورّد والإصدار<br><bdi dir="ltr" lang="en">Supplier and version</bdi> | دليل السلامة<br><bdi dir="ltr" lang="en">Integrity evidence</bdi> | نحن أم المورّد؟<br><bdi dir="ltr" lang="en">Secured by</bdi> | أقصى أثر<br><bdi dir="ltr" lang="en">Worst case</bdi> | البديل<br><bdi dir="ltr" lang="en">Fallback</bdi> |
+| --- | --- | --- | --- | --- | --- | --- |
+| النموذج الخارجي | <bdi dir="ltr" lang="en">External model</bdi> |  |  |  |  |  |
+| واجهات API والموصلات | <bdi dir="ltr" lang="en">APIs and connectors</bdi> |  |  |  |  |  |
+| المكتبات والمكونات البرمجية | <bdi dir="ltr" lang="en">Software libraries and components</bdi> |  |  |  |  |  |
+| مصادر البيانات والاسترجاع | <bdi dir="ltr" lang="en">Data and retrieval sources</bdi> |  |  |  |  |  |
+| منصة الاستضافة أو الأتمتة | <bdi dir="ltr" lang="en">Hosting or automation platform</bdi> |  |  |  |  |  |
+
+- [ ] نعرف إصدار النموذج الذي يعمل اليوم، ونعلم حين يغيّره المورّد<br><bdi dir="ltr" lang="en">We know which model version runs today, and we find out when the supplier changes it</bdi>
+- [ ] طلبنا من كل مورّد ما يثبت سلامة مكوّنه، واختبرناه قبل التشغيل وبعد كل تغيير جوهري<br><bdi dir="ltr" lang="en">We asked each supplier for integrity evidence, and tested the component before launch and after every material change</bdi>
+- [ ] كل موصل يعمل بأقل صلاحية تكفيه، ونستطيع سحب مفتاحه وحده دون إيقاف البقية<br><bdi dir="ltr" lang="en">Each connector has the least access it needs, and its key can be revoked alone</bdi>
 
 ## 2. هل يستطيع الوكيل توسيع نفسه؟ · Can the agent expand itself?
 
@@ -171,5 +193,13 @@ METR، «تقييم مستقل لأنظمة التحكم والمراقبة لو
 </div>
 
 METR, *Independent Assessment of Anthropic's Agent Control and Monitoring Systems*, 22 December 2026: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ (PDF: https://metr.org/anthropic-control-assessment-dec-2026.pdf). An independent assessment of Anthropic's internal agents by two researchers embedded from 8 October to 11 December 2026, with deep access and the ability to inject synthetic attack trajectories into the production monitoring pipeline. Three limits: it examines opportunity, not intent, assuming a motivated agent without measuring motivation; it records cases of agents circumventing blocking classifiers, with no evidence of malicious purpose; and it notes that Anthropic had partly mitigated many of the vulnerabilities after testing ended. We take its test question, not its result: your venture and agent are a different scale, but the assumption "the log exists, therefore we will see it" is the same in both.
+
+<div dir="rtl">
+
+**المصدر السعودي:** هيئة الاتصالات والفضاء والتقنية، «Cybersecurity Risks in AI Adoption»، دراسة مؤرخة في صفحتها 11 نوفمبر 2026، قُرئت بالإنجليزية في 31 ديسمبر 2026. تتناول سبعة مخاطر سيبرانية في تبنّي الذكاء الاصطناعي، منها منح الوكيل صلاحيات أو استقلالية تزيد على حاجته، وتوصي بالتحقق من سلامة المورّدين والمكونات، وتقييد الوصول والاستقلالية، وإبقاء القرارات المؤثرة بيد إنسان. أخذنا منها قسم «ما يرثه الوكيل من مورّديه». حدودها ثلاثة: نطاقها قطاعات الاتصالات والفضاء والتقنية، فإن كانت منشأتك في غيرها فاستأنس بها؛ وهي ممارسات موصى بها، لا نظام ملزم؛ وتنص على أنها تحليل عام لا يمثل آراء الهيئة الرسمية ولا توجهاتها التنظيمية. فلا تستشهد بها على أنها متطلب نظامي. والجدول وبنوده من صياغة الأكاديمية.
+
+</div>
+
+**Saudi source:** Communications, Space and Technology Commission (CST), *Cybersecurity Risks in AI Adoption*, dated 11 November 2026 on its page, read in English on 31 December 2026: https://www.cst.gov.sa/en/knowledge-center/reports/cybersecurity-risks-ai-adoption-2026. It covers seven AI cybersecurity risks, excessive agency among them, and recommends supplier and component assurance, limits on access and autonomy, and human control over consequential decisions. The section on what the agent inherits from its suppliers draws on it. Three limits: its scope is the communications, space and technology sectors; it is recommended practice, not a general mandatory regime; and its disclaimer says it does not represent CST's official views, positions or regulatory directions, so do not cite it as a requirement. The table and checklist are the Academy's own.
 
 **روابط قريبة · Nearby:** [مصفوفة الرقابة البشرية](human-oversight-matrix.md) · [تقييم أمن الوكيل](agent-security-assessment.md) · [مصفوفة وصول الوكيل إلى الأدوات](../../09-methodology-library/templates/agent-tool-access-matrix.md) · [الدليل 7: تقييم وكيل قبل تشغيله](../../guides/07-evaluate-an-agent-before-deployment.md)

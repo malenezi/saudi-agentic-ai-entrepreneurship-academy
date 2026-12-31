@@ -327,7 +327,7 @@ def start_page(lang, R):
               {"@type": "ListItem", "position": i, "name": j["ar" if ar else "en"], "url": SITE + me + "#" + j["id"]} for i, j in enumerate(F.JOURNEYS, 1)]}}
     out = [head("Start here", lang, ui["title"], ui["desc"], me, pair, ld)]
     out.append('<main id="main">\n<div class="hero"><div class="wrap">\n  <h1>%s</h1>\n  <p class="lead">%s</p>\n</div></div>\n' % (e(ui["h1"]), e(ui["lead"])))
-    out.append('<div class="wrap">\n  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents">\n' % e(ui["pick"]))
+    out.append('<div class="wrap">\n' + site_nav.doors(lang) + '  <section aria-labelledby="h-pick">\n    <h2 id="h-pick">%s</h2>\n    <ol class="intents">\n' % e(ui["pick"]))
     for i, j in enumerate(F.JOURNEYS, 1):
         out.append('      <li><a href="#%s"><span class="n">%d</span><span class="t">%s</span><span class="d">%s</span></a></li>\n'
                    % (j["id"], i, e(j["ar" if ar else "en"]), e(j["goal_ar" if ar else "goal_en"])))
